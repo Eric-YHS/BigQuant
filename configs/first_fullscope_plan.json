@@ -1,0 +1,15 @@
+{
+  "plan_id": "first-fullscope-20261024-bd",
+  "created_at": "2026-10-24T20:14:42.801676+08:00",
+  "experiment": "M015",
+  "notebook": "M015.ipynb",
+  "notebook_sha256": "a205ce4531efa8a296702b8bd93207030ebdd91c2b44e016573408be504a3a8a",
+  "script_sha256": "1941d567821b0286da793e6b0a1a9e56e350e19b30c765a7d9b586191bee7f93",
+  "start": "2021-01-01 00:00:00",
+  "end": "2025-12-30 23:59:59",
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "reference_plan": "first-annual-20261024-bb",
+  "scope": "full_request_runtime_coverage_and_monthly_audit"
+}

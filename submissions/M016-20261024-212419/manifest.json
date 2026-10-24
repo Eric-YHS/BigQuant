@@ -1,0 +1,19 @@
+{
+  "experiment_id": "M016",
+  "created_at": "2026-10-24T21:24:19.034158+08:00",
+  "notebook_sha256": "a728dd0e9c90c31eda5dda3bf9bec19af73ef3c68a4f126e719b2c5b5b82f7dc",
+  "source_sha256": "a4bd4b83aeec14ba92ece74e1fccca70ecacf38a19f4684a5078305bfcdcdcea",
+  "platform_run_status": "validated",
+  "platform_submission_id": null,
+  "platform_dependencies": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.1",
+    "pyarrow": "13.0.0",
+    "bigmodule": "0.1.0.post10+gd0777e3",
+    "threadpoolctl": "3.5.0",
+    "python": "3.11.8"
+  },
+  "validation_plan": "first-repair-annual-20261024-bg",
+  "validation_plan_sha256": "b8a2585a8fbc5f19d96e6d8f66409b475ed0b39e7fddc58d7c4fccd063b9f919",
+  "availability_policy": "exclude_1130_and_1500_source_bars"
+}

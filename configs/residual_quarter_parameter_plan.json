@@ -1,0 +1,20 @@
+{
+  "plan_id": "residual-quarter-parameters-20261024-av",
+  "created_at": "2026-10-24T19:44:51.347639+08:00",
+  "operation": "fixed_weight_average_of_matching_past_only_parameter_snapshots",
+  "residual_coefficient_weight": 0.25,
+  "input_models": [
+    {
+      "path": "parameters/slot_year/parameters.json",
+      "sha256": "6f0e44fe1850f9fe15cc0dddaaf6b2ac67d612e8d0defc87f2387ff3d1dd6dca",
+      "training_plan": "slot-prefix-fit-20261024-ak"
+    },
+    {
+      "path": "parameters/slot_residual/parameters.json",
+      "sha256": "c4cbe9a9ced51a79353945d8f6d8847553009902ed6034b66dcb87e68885f0c5",
+      "training_plan": "residual-prefix-fit-20261024-ar"
+    }
+  ],
+  "script_sha256": "fd03121288e0afc785074abe0d2877f55e77b2efb9d65da1d5512d02f643dcb0",
+  "helper_sha256": "1d328a6e581eb4385a25a9eddd9a5c5ada68987543effe880a73c724f5095f71"
+}

@@ -1,0 +1,25 @@
+{
+  "plan_id": "residual-balanced-preflight-20261024-au",
+  "created_at": "2026-10-24T19:35:41.565477+08:00",
+  "blas_threads": 1,
+  "parameter_build_plan": "residual-balanced-parameters-20261024-at",
+  "comparison_plan": "residual-preflight-20261024-as",
+  "cases": [
+    {
+      "case_id": "M010-DEV24",
+      "experiment": "M010",
+      "notebook": "M010.ipynb",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-02-29 23:59:59",
+      "role": "paired_reused_research_development"
+    },
+    {
+      "case_id": "M010-RECENT25",
+      "experiment": "M010",
+      "notebook": "M010.ipynb",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-02-28 23:59:59",
+      "role": "paired_reused_research_development"
+    }
+  ]
+}

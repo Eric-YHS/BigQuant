@@ -1,0 +1,16 @@
+{
+  "plan_id": "memory-primary-20261024-ba",
+  "created_at": "2026-10-24T20:04:26.456229+08:00",
+  "blas_threads": 1,
+  "research_role": "paired_previously_observed_research_periods",
+  "cases": [
+    {
+      "case_id": "M015-PRIMARY24_25",
+      "experiment": "M015",
+      "notebook": "M015.ipynb",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "paired_primary_reused_research_period"
+    }
+  ]
+}

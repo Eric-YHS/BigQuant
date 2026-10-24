@@ -1,0 +1,29 @@
+{
+  "captured_at": "2026-10-24T11:13:28.344022+00:00",
+  "dependencies": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.1",
+    "pyarrow": "13.0.0",
+    "bigmodule": "0.1.0.post10+gd0777e3",
+    "threadpoolctl": "3.5.0",
+    "python": "3.11.8"
+  },
+  "cpu_count": 4,
+  "memory_gib": 16.0,
+  "exposure_columns": {
+    "date": "datetime64[ns]",
+    "instrument": "object",
+    "industry_level1_code": "object",
+    "SIZE": "float64",
+    "BETA": "float64",
+    "MOMENTUM": "float64",
+    "RESVOL": "float64",
+    "SIZENL": "float64",
+    "BTOP": "float64",
+    "LIQUIDTY": "float64",
+    "EARNYILD": "float64",
+    "GROWTH": "float64",
+    "LEVERAGE": "float64"
+  },
+  "schema_rows": 0
+}

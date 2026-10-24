@@ -6,6 +6,8 @@
 
 2026-10-24 13:05，M008 官方公榜综合分为 **0.90993**，团队排名 **第 2**，已达到 0.90 研究目标。代码、正式指标与达标证据见 [研究目标](docs/RESEARCH_TARGET.md)。
 
+2026-10-25 首份提交已准备为 [M016.ipynb](submissions/first-20261025/M016.ipynb)。在 2024-01-01 至 2025-12-30 的配对研究中，IC、ICIR、夏普提高，换手和最大回撤降低。文件、完整检查和提交步骤见 [首份说明](docs/FIRST_SUBMISSION_20261025.md)，研究过程见 [第十一轮](docs/ELEVENTH_ROUND.md)。
+
 共享仓库：[Eric-YHS/BigQuant](https://github.com/Eric-YHS/BigQuant)。队友提交因子与成绩的步骤见 [协作说明](CONTRIBUTING.md)，团队候选集中保存在 [team_factors](team_factors/README.md)。
 
 ## 开始研究
@@ -49,6 +51,8 @@ python scripts/build_year_candidate.py parameters/slot_year/parameters.json
 | [第八轮研究](docs/EIGHTH_ROUND.md) | 成熟历史收益、月度 CPU 模型与时间边界 |
 | [第九轮研究](docs/NINTH_ROUND.md) | 团队短窗特征、因果分时点回归与压力组合 |
 | [第十轮研究](docs/TENTH_ROUND.md) | 按年封存成熟历史参数、收盘前报价与受限历史检验 |
+| [第十一轮研究](docs/ELEVENTH_ROUND.md) | 历史风险残差拟合、盘口状态与明日首份选择 |
+| [首份候选对照](docs/ROUND11_RESULTS.md) | 五项指标、主区间门槛与年度结果 |
 | [模型年度比较](docs/CPU_COMPARISON.md) | 同年度官方指标、训练月数与历史窗口证据 |
 | [长区间与统计诊断](docs/CPU_SCOPE_DIAGNOSTICS.md) | M002 五年单次调用、资源记录和分块区间 |
 | [实验目录](docs/EXPERIMENTS.md) | 固定版本、年度评测数量与公榜记录 |

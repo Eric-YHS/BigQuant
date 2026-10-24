@@ -1,0 +1,2 @@
+case_id,experiment,role,start,end,ic_mean,ic_ir,sharpe_ratio,turnover,max_drawdown,rows,sections,compute_seconds,evaluation_seconds,process_rss_mb,notebook_sha256
+M008-PRIMARY24_25,M008,paired_primary_reused_research_period,2024-01-01 00:00:00,2025-12-30 23:59:59,0.035493964961546505,0.6236083796140798,19.736643027135123,0.7737199746492234,0.1558471750367295,2319136,7744,442.1276986030862,77.99036964215338,1659.42578125,82adccfc4b051af6107dcb437a91f4782cb68d7727c74008c40b7bc7f516a34c

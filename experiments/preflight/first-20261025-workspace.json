@@ -1,0 +1,14 @@
+{
+  "observed_at": "2026-10-24T13:18:21.845860+00:00",
+  "files": [
+    {
+      "experiment": "M016",
+      "filename": "M016.ipynb",
+      "sha256": "a728dd0e9c90c31eda5dda3bf9bec19af73ef3c68a4f126e719b2c5b5b82f7dc",
+      "expected_match": true,
+      "metadata_match": true
+    }
+  ],
+  "all_equal": true,
+  "script_sha256": "5adc192bcd66171cc5bf1db3b5332b64e8b0e0f802da1b72436f148c140668eb"
+}

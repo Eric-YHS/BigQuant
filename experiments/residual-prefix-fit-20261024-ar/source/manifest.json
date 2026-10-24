@@ -1,0 +1,27 @@
+[
+  {
+    "source_path": "scripts/train_residual_prefix_models.py",
+    "file": "train_residual_prefix_models.py",
+    "sha256": "da356b8cc7761365f083f31b0cfb0dbbb5d1376973055d12435fd734241585b1"
+  },
+  {
+    "source_path": "src/gifp_factor/residual_training.py",
+    "file": "residual_training.py",
+    "sha256": "33b0e950002378db4efb5457bd37ba7d4547e1e1910caef0cb9c0c62a75473ba"
+  },
+  {
+    "source_path": "scripts/run_platform_validation.py",
+    "file": "run_platform_validation.py",
+    "sha256": "264a04ccfc6638e23926ba0cc4859de7ae19cbbb071a83fe6cec05d8ef0508fa"
+  },
+  {
+    "source_path": "tests/test_residual_training.py",
+    "file": "test_residual_training.py",
+    "sha256": "7f46c2c44a0242cd4c107e1bf10ab838c6cf4217b5116b407ae2bee5b3ed28b7"
+  },
+  {
+    "source_path": "configs/residual_prefix_fit_plan.json",
+    "file": "residual_prefix_fit_plan.json",
+    "sha256": "e8e0065dacb51e5e0ae9dfbb25ad973c1ec50b57b63af84b91382841edd69090"
+  }
+]

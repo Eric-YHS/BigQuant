@@ -1,0 +1,32 @@
+[
+  {
+    "source_path": "scripts/run_platform_validation.py",
+    "file": "run_platform_validation.py",
+    "sha256": "264a04ccfc6638e23926ba0cc4859de7ae19cbbb071a83fe6cec05d8ef0508fa"
+  },
+  {
+    "source_path": "scripts/import_validation_state.py",
+    "file": "import_validation_state.py",
+    "sha256": "d6dcc4dfcb4939e39d87d93491c09d2178758790de35c7890ea3760a98c8db26"
+  },
+  {
+    "source_path": "scripts/build_long_pressure_candidate.py",
+    "file": "build_long_pressure_candidate.py",
+    "sha256": "d6f2dac5739d17a9b0667143cfe157a643b28a22c54d255671937d4adb6eebf8"
+  },
+  {
+    "source_path": "scripts/build_residual_candidate.py",
+    "file": "build_residual_candidate.py",
+    "sha256": "2bb607145c9f69106e128b0dadebe60ebab9ab627b267ae87ee3e5e6aa181cb9"
+  },
+  {
+    "source_path": "src/gifp_factor/residual_entry.py",
+    "file": "residual_entry.py",
+    "sha256": "56c7552e193903059deeafbbbac7e7175440fe850ea7b121a067d89e069df7f6"
+  },
+  {
+    "source_path": "configs/baseline_primary_plan.json",
+    "file": "baseline_primary_plan.json",
+    "sha256": "fdb1904c338f8a3df659a8b91177cf27e2e6e5d4989f6da0714e3419377c8f58"
+  }
+]

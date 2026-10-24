@@ -1,0 +1,27 @@
+[
+  {
+    "source_path": "scripts/build_balanced_parameters.py",
+    "file": "build_balanced_parameters.py",
+    "sha256": "32adb5c392c28c73ac65472caf03fea8994f08768910a6697f8c25ed66b070e5"
+  },
+  {
+    "source_path": "src/gifp_factor/balanced_parameters.py",
+    "file": "balanced_parameters.py",
+    "sha256": "1d328a6e581eb4385a25a9eddd9a5c5ada68987543effe880a73c724f5095f71"
+  },
+  {
+    "source_path": "parameters/slot_year/parameters.json",
+    "file": "raw_parameters.json",
+    "sha256": "6f0e44fe1850f9fe15cc0dddaaf6b2ac67d612e8d0defc87f2387ff3d1dd6dca"
+  },
+  {
+    "source_path": "parameters/slot_residual/parameters.json",
+    "file": "residual_parameters.json",
+    "sha256": "c4cbe9a9ced51a79353945d8f6d8847553009902ed6034b66dcb87e68885f0c5"
+  },
+  {
+    "source_path": "configs/residual_balanced_parameter_plan.json",
+    "file": "residual_balanced_parameter_plan.json",
+    "sha256": "876b38ac5b2f9e8d5107081d0c2606498906bd9f4f441d8be3f4cbda2b1460fa"
+  }
+]

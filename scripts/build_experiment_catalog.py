@@ -16,6 +16,8 @@ def build():
     queue = json.loads(queue_path.read_text(encoding='utf-8')) if queue_path.exists() else {}
     queued = {item['experiment'] for item in queue.get('queue', [])}
     priority = set(queue.get('next_day_batch', queued))
+    first_path=ROOT/'submissions/first-20261025.json'
+    first=json.loads(first_path.read_text(encoding='utf-8')) if first_path.exists() else {}
     for path in (ROOT / 'experiments').glob('*/results.json'):
         result = json.loads(path.read_text(encoding='utf-8'))
         for case in result.get('completed', []):
@@ -64,6 +66,12 @@ def build():
             direction = f'短窗模型×{1-weight:g} + 压力×{weight:g}'
             if meta.get('closing_quote_weight'):
                 direction += f"，收盘模型内报价权重 {meta['closing_quote_weight']:g}"
+            if meta.get('residual_coefficient_weight'):
+                direction += f"，模型内残差系数占比 {meta['residual_coefficient_weight']:g}"
+            if meta.get('one_slot_memory_weight'):
+                direction += f"，上一截面状态 {meta['one_slot_memory_weight']:g}"
+            if meta.get('pressure_window_minutes'):
+                direction += f"，盘口状态 {meta['pressure_window_minutes']} 分钟"
         if meta.get('weights'):
             direction = ' + '.join(f'{key}×{value:g}' for key, value in meta['weights'].items())
         window = meta.get('window_minutes', 45 if kind.endswith('smooth3') or kind == 'fixed_rank_ensemble' else 15)
@@ -72,10 +80,13 @@ def build():
         score = public.get('displayed_public_score')
         observed_at = datetime.fromisoformat(public['observed_at']).astimezone(ZoneInfo('Asia/Shanghai')).strftime('%m-%d %H:%M') if public else ''
         display = f"{score:.5f}，{observed_at}" if score is not None and score >= 0 else '评分中' if public else '下一日优先核对' if name in priority else '后续对照候选' if name in queued else '研究版本'
+        if not public and first.get('experiment')==name and first.get('status')=='prepared_awaiting_official_submission':
+            display=first['submission_date']+' 首份已准备'
         availability = '排除' if meta.get('availability_policy') == 'exclude_1130_and_1500_source_bars' else '保留'
         lines.append(f'| [{name}](../notebooks/candidates/{name}/factor.ipynb) | {definition} | {direction} | {window} 分钟 | {availability} | {len(observed)} | {display} |')
     lines.extend(['', '## 结果入口', ''])
-    for doc, label in [('STATUS.md', '当前候选与总进度'), ('SECOND_ROUND.md', '第二轮与统计诊断'),
+    for doc, label in [('STATUS.md', '当前候选与总进度'), ('ELEVENTH_ROUND.md','明日首份候选与五项门槛'),
+                       ('ROUND11_RESULTS.md','首份候选全部固定对照'), ('SECOND_ROUND.md', '第二轮与统计诊断'),
                        ('THIRD_ROUND.md', '第三轮固定定义与选择过程'), ('THIRD_ROUND_RESULTS.md', '第三轮五项指标及覆盖失败'),
                        ('FOURTH_ROUND.md', '第四轮报价响应与条件压力'), ('INTRADAY_DIAGNOSTICS.md', '主候选的日内统计诊断'),
                        ('FIFTH_ROUND.md', '第五轮深层盘口与方向开发'), ('ROUND5_RESULTS.md', '第五轮全部方向结果'),

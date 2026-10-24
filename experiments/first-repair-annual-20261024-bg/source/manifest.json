@@ -1,0 +1,52 @@
+[
+  {
+    "source_path": "scripts/run_platform_validation.py",
+    "file": "run_platform_validation.py",
+    "sha256": "264a04ccfc6638e23926ba0cc4859de7ae19cbbb071a83fe6cec05d8ef0508fa"
+  },
+  {
+    "source_path": "scripts/import_validation_state.py",
+    "file": "import_validation_state.py",
+    "sha256": "d6dcc4dfcb4939e39d87d93491c09d2178758790de35c7890ea3760a98c8db26"
+  },
+  {
+    "source_path": "scripts/run_slot_causality.py",
+    "file": "run_slot_causality.py",
+    "sha256": "5eb5a075a56603697035833554256fea6e8aea2e17b7cd1f96206411c966e111"
+  },
+  {
+    "source_path": "scripts/import_slot_causality.py",
+    "file": "import_slot_causality.py",
+    "sha256": "976463b8cde7da3a7d1b21b141bd61c0f62b7343750e1f25d53a6c8e03dab553"
+  },
+  {
+    "source_path": "scripts/run_year_scope_profile.py",
+    "file": "run_year_scope_profile.py",
+    "sha256": "1941d567821b0286da793e6b0a1a9e56e350e19b30c765a7d9b586191bee7f93"
+  },
+  {
+    "source_path": "scripts/import_year_scope_profile.py",
+    "file": "import_year_scope_profile.py",
+    "sha256": "878b4f98f9e234b16717aa5cb9004317f487a8570c4b2e1b25dfc2e54c0e5490"
+  },
+  {
+    "source_path": "scripts/build_day_memory_candidate.py",
+    "file": "build_day_memory_candidate.py",
+    "sha256": "1ca96d1745c4109f4c582cdddef17c0f0ed11cc65278a52495bbca7dd04f2a2d"
+  },
+  {
+    "source_path": "src/gifp_factor/day_memory.py",
+    "file": "day_memory.py",
+    "sha256": "b9ea24399f9c5dd99eee97e23846231c6b676d1cb583e71c5f6b557076500d9c"
+  },
+  {
+    "source_path": "tests/test_day_memory.py",
+    "file": "test_day_memory.py",
+    "sha256": "f90fba6ccf02052a2a849f2dfbd3a5ef693c7238c25d3e4f24870c5541c500b7"
+  },
+  {
+    "source_path": "configs/repair_annual_plan.json",
+    "file": "repair_annual_plan.json",
+    "sha256": "b8a2585a8fbc5f19d96e6d8f66409b475ed0b39e7fddc58d7c4fccd063b9f919"
+  }
+]

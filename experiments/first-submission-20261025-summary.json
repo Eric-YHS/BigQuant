@@ -1,0 +1,608 @@
+{
+  "submission_date": "2026-10-25",
+  "scope": "prepare_one_first_submission_only",
+  "selected_candidate": "M016",
+  "primary_comparisons": [
+    {
+      "baseline": "M008",
+      "candidate": "M011",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "metrics": {
+        "ic_mean": {
+          "baseline": 0.035493964961546505,
+          "candidate": 0.03550550700011064,
+          "change": 1.1542038564134327e-05,
+          "improved": true
+        },
+        "ic_ir": {
+          "baseline": 0.6236083796140798,
+          "candidate": 0.6232876361964026,
+          "change": -0.00032074341767718284,
+          "improved": false
+        },
+        "sharpe_ratio": {
+          "baseline": 19.736643027135123,
+          "candidate": 20.20287904916649,
+          "change": 0.46623602203136727,
+          "improved": true
+        },
+        "turnover": {
+          "baseline": 0.7737199746492234,
+          "candidate": 0.7721216509775525,
+          "change": -0.0015983236716708982,
+          "improved": true
+        },
+        "max_drawdown": {
+          "baseline": 0.1558471750367295,
+          "candidate": 0.14025472849457865,
+          "change": -0.015592446542150862,
+          "improved": true
+        }
+      },
+      "all_five_improved": false
+    },
+    {
+      "baseline": "M008",
+      "candidate": "M013",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "metrics": {
+        "ic_mean": {
+          "baseline": 0.035493964961546505,
+          "candidate": 0.03725903975057886,
+          "change": 0.0017650747890323518,
+          "improved": true
+        },
+        "ic_ir": {
+          "baseline": 0.6236083796140798,
+          "candidate": 0.6708842890596057,
+          "change": 0.047275909445525954,
+          "improved": true
+        },
+        "sharpe_ratio": {
+          "baseline": 19.736643027135123,
+          "candidate": 20.863167771182194,
+          "change": 1.126524744047071,
+          "improved": true
+        },
+        "turnover": {
+          "baseline": 0.7737199746492234,
+          "candidate": 0.7892783007482501,
+          "change": 0.015558326099026742,
+          "improved": false
+        },
+        "max_drawdown": {
+          "baseline": 0.1558471750367295,
+          "candidate": 0.11300150887192717,
+          "change": -0.04284566616480234,
+          "improved": true
+        }
+      },
+      "all_five_improved": false
+    },
+    {
+      "baseline": "M008",
+      "candidate": "M015",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "metrics": {
+        "ic_mean": {
+          "baseline": 0.035493964961546505,
+          "candidate": 0.037040254417478144,
+          "change": 0.001546289455931639,
+          "improved": true
+        },
+        "ic_ir": {
+          "baseline": 0.6236083796140798,
+          "candidate": 0.6592135929151902,
+          "change": 0.03560521330111044,
+          "improved": true
+        },
+        "sharpe_ratio": {
+          "baseline": 19.736643027135123,
+          "candidate": 20.796280822838526,
+          "change": 1.0596377957034022,
+          "improved": true
+        },
+        "turnover": {
+          "baseline": 0.7737199746492234,
+          "candidate": 0.7115109823799179,
+          "change": -0.06220899226930543,
+          "improved": true
+        },
+        "max_drawdown": {
+          "baseline": 0.1558471750367295,
+          "candidate": 0.14386699988005747,
+          "change": -0.011980175156672046,
+          "improved": true
+        }
+      },
+      "all_five_improved": true
+    },
+    {
+      "baseline": "M008",
+      "candidate": "M016",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "metrics": {
+        "ic_mean": {
+          "baseline": 0.035493964961546505,
+          "candidate": 0.037040254417478144,
+          "change": 0.001546289455931639,
+          "improved": true
+        },
+        "ic_ir": {
+          "baseline": 0.6236083796140798,
+          "candidate": 0.6592135929151902,
+          "change": 0.03560521330111044,
+          "improved": true
+        },
+        "sharpe_ratio": {
+          "baseline": 19.736643027135123,
+          "candidate": 20.796280822838526,
+          "change": 1.0596377957034022,
+          "improved": true
+        },
+        "turnover": {
+          "baseline": 0.7737199746492234,
+          "candidate": 0.7115109823799179,
+          "change": -0.06220899226930543,
+          "improved": true
+        },
+        "max_drawdown": {
+          "baseline": 0.1558471750367295,
+          "candidate": 0.14386699988005747,
+          "change": -0.011980175156672046,
+          "improved": true
+        }
+      },
+      "all_five_improved": true
+    }
+  ],
+  "annual_comparisons": [
+    {
+      "baseline": "M008",
+      "candidate": "M015",
+      "start": "2022-01-01 00:00:00",
+      "end": "2022-12-31 23:59:59",
+      "metrics": {
+        "ic_mean": {
+          "baseline": 0.037330216482381794,
+          "candidate": 0.03962885797715092,
+          "change": 0.0022986414947691255,
+          "improved": true
+        },
+        "ic_ir": {
+          "baseline": 0.6987338485306505,
+          "candidate": 0.7413174946015868,
+          "change": 0.04258364607093634,
+          "improved": true
+        },
+        "sharpe_ratio": {
+          "baseline": 24.155570628268165,
+          "candidate": 25.99966815803103,
+          "change": 1.8440975297628661,
+          "improved": true
+        },
+        "turnover": {
+          "baseline": 0.7972610044599574,
+          "candidate": 0.7226536746170255,
+          "change": -0.07460732984293195,
+          "improved": true
+        },
+        "max_drawdown": {
+          "baseline": 0.09233401963103272,
+          "candidate": 0.10863634769191421,
+          "change": 0.0163023280608815,
+          "improved": false
+        }
+      },
+      "all_five_improved": false
+    },
+    {
+      "baseline": "M008",
+      "candidate": "M015",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "metrics": {
+        "ic_mean": {
+          "baseline": 0.03486835573150262,
+          "candidate": 0.03730057679118869,
+          "change": 0.002432221059686074,
+          "improved": true
+        },
+        "ic_ir": {
+          "baseline": 0.6245681456631101,
+          "candidate": 0.6741277465095565,
+          "change": 0.049559600846446394,
+          "improved": true
+        },
+        "sharpe_ratio": {
+          "baseline": 20.936002621331596,
+          "candidate": 21.483536600815174,
+          "change": 0.5475339794835783,
+          "improved": true
+        },
+        "turnover": {
+          "baseline": 0.7636546184738956,
+          "candidate": 0.7037711822901361,
+          "change": -0.059883436183759464,
+          "improved": true
+        },
+        "max_drawdown": {
+          "baseline": 0.15584723560281788,
+          "candidate": 0.10145790275794397,
+          "change": -0.054389332844873906,
+          "improved": true
+        }
+      },
+      "all_five_improved": true
+    },
+    {
+      "baseline": "M008",
+      "candidate": "M015",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-12-31 23:59:59",
+      "metrics": {
+        "ic_mean": {
+          "baseline": 0.02854331168064292,
+          "candidate": 0.02843808179930581,
+          "change": -0.00010522988133710928,
+          "improved": false
+        },
+        "ic_ir": {
+          "baseline": 0.5092962425173597,
+          "candidate": 0.5030664266219889,
+          "change": -0.0062298158953708604,
+          "improved": false
+        },
+        "sharpe_ratio": {
+          "baseline": 20.45743401743473,
+          "candidate": 21.44143600422794,
+          "change": 0.9840019867932099,
+          "improved": true
+        },
+        "turnover": {
+          "baseline": 0.776511466296039,
+          "candidate": 0.6956451239286542,
+          "change": -0.08086634236738477,
+          "improved": true
+        },
+        "max_drawdown": {
+          "baseline": 0.10238348692180832,
+          "candidate": 0.08169907843027369,
+          "change": -0.020684408491534634,
+          "improved": true
+        }
+      },
+      "all_five_improved": false
+    },
+    {
+      "baseline": "M008",
+      "candidate": "M015",
+      "start": "2023-01-01 00:00:00",
+      "end": "2023-12-31 23:59:59",
+      "metrics": {
+        "ic_mean": {
+          "baseline": 0.03775293800600033,
+          "candidate": 0.03992896074706917,
+          "change": 0.002176022741068838,
+          "improved": true
+        },
+        "ic_ir": {
+          "baseline": 0.712576268019257,
+          "candidate": 0.7490033573653015,
+          "change": 0.03642708934604455,
+          "improved": true
+        },
+        "sharpe_ratio": {
+          "baseline": 22.38762465482873,
+          "candidate": 24.66431143098441,
+          "change": 2.276686776155678,
+          "improved": true
+        },
+        "turnover": {
+          "baseline": 0.791538819153882,
+          "candidate": 0.7209390980939098,
+          "change": -0.07059972105997225,
+          "improved": true
+        },
+        "max_drawdown": {
+          "baseline": 0.06628756170552419,
+          "candidate": 0.05429574141682758,
+          "change": -0.011991820288696609,
+          "improved": true
+        }
+      },
+      "all_five_improved": true
+    },
+    {
+      "baseline": "M008",
+      "candidate": "M015",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-12-31 23:59:59",
+      "metrics": {
+        "ic_mean": {
+          "baseline": 0.0363442520670455,
+          "candidate": 0.03691946638031652,
+          "change": 0.0005752143132710177,
+          "improved": true
+        },
+        "ic_ir": {
+          "baseline": 0.6219161315871345,
+          "candidate": 0.6426772566926234,
+          "change": 0.020761125105488887,
+          "improved": true
+        },
+        "sharpe_ratio": {
+          "baseline": 19.005466264290092,
+          "candidate": 20.40866692590675,
+          "change": 1.4032006616166584,
+          "improved": true
+        },
+        "turnover": {
+          "baseline": 0.7833457450549632,
+          "candidate": 0.7189986674281363,
+          "change": -0.0643470776268269,
+          "improved": true
+        },
+        "max_drawdown": {
+          "baseline": 0.13695269417651257,
+          "candidate": 0.14386699988005747,
+          "change": 0.0069143057035448985,
+          "improved": false
+        }
+      },
+      "all_five_improved": false
+    },
+    {
+      "baseline": "M008",
+      "candidate": "M016",
+      "start": "2022-01-01 00:00:00",
+      "end": "2022-12-31 23:59:59",
+      "metrics": {
+        "ic_mean": {
+          "baseline": 0.037330216482381794,
+          "candidate": 0.03962885797715092,
+          "change": 0.0022986414947691255,
+          "improved": true
+        },
+        "ic_ir": {
+          "baseline": 0.6987338485306505,
+          "candidate": 0.7413174946015868,
+          "change": 0.04258364607093634,
+          "improved": true
+        },
+        "sharpe_ratio": {
+          "baseline": 24.155570628268165,
+          "candidate": 25.99966815803103,
+          "change": 1.8440975297628661,
+          "improved": true
+        },
+        "turnover": {
+          "baseline": 0.7972610044599574,
+          "candidate": 0.7226536746170255,
+          "change": -0.07460732984293195,
+          "improved": true
+        },
+        "max_drawdown": {
+          "baseline": 0.09233401963103272,
+          "candidate": 0.10863634769191421,
+          "change": 0.0163023280608815,
+          "improved": false
+        }
+      },
+      "all_five_improved": false
+    },
+    {
+      "baseline": "M008",
+      "candidate": "M016",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "metrics": {
+        "ic_mean": {
+          "baseline": 0.03486835573150262,
+          "candidate": 0.037300571526264766,
+          "change": 0.0024322157947621464,
+          "improved": true
+        },
+        "ic_ir": {
+          "baseline": 0.6245681456631101,
+          "candidate": 0.6741276782351484,
+          "change": 0.04955953257203827,
+          "improved": true
+        },
+        "sharpe_ratio": {
+          "baseline": 20.936002621331596,
+          "candidate": 21.483536600815174,
+          "change": 0.5475339794835783,
+          "improved": true
+        },
+        "turnover": {
+          "baseline": 0.7636546184738956,
+          "candidate": 0.7037711822901361,
+          "change": -0.059883436183759464,
+          "improved": true
+        },
+        "max_drawdown": {
+          "baseline": 0.15584723560281788,
+          "candidate": 0.10145790275794397,
+          "change": -0.054389332844873906,
+          "improved": true
+        }
+      },
+      "all_five_improved": true
+    },
+    {
+      "baseline": "M008",
+      "candidate": "M016",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-12-31 23:59:59",
+      "metrics": {
+        "ic_mean": {
+          "baseline": 0.02854331168064292,
+          "candidate": 0.02843808179930581,
+          "change": -0.00010522988133710928,
+          "improved": false
+        },
+        "ic_ir": {
+          "baseline": 0.5092962425173597,
+          "candidate": 0.5030664266219889,
+          "change": -0.0062298158953708604,
+          "improved": false
+        },
+        "sharpe_ratio": {
+          "baseline": 20.45743401743473,
+          "candidate": 21.44143600422794,
+          "change": 0.9840019867932099,
+          "improved": true
+        },
+        "turnover": {
+          "baseline": 0.776511466296039,
+          "candidate": 0.6956451239286542,
+          "change": -0.08086634236738477,
+          "improved": true
+        },
+        "max_drawdown": {
+          "baseline": 0.10238348692180832,
+          "candidate": 0.08169907843027369,
+          "change": -0.020684408491534634,
+          "improved": true
+        }
+      },
+      "all_five_improved": false
+    },
+    {
+      "baseline": "M008",
+      "candidate": "M016",
+      "start": "2023-01-01 00:00:00",
+      "end": "2023-12-31 23:59:59",
+      "metrics": {
+        "ic_mean": {
+          "baseline": 0.03775293800600033,
+          "candidate": 0.03992896074706917,
+          "change": 0.002176022741068838,
+          "improved": true
+        },
+        "ic_ir": {
+          "baseline": 0.712576268019257,
+          "candidate": 0.7490033573653015,
+          "change": 0.03642708934604455,
+          "improved": true
+        },
+        "sharpe_ratio": {
+          "baseline": 22.38762465482873,
+          "candidate": 24.66431143098441,
+          "change": 2.276686776155678,
+          "improved": true
+        },
+        "turnover": {
+          "baseline": 0.791538819153882,
+          "candidate": 0.7209390980939098,
+          "change": -0.07059972105997225,
+          "improved": true
+        },
+        "max_drawdown": {
+          "baseline": 0.06628756170552419,
+          "candidate": 0.05429574141682758,
+          "change": -0.011991820288696609,
+          "improved": true
+        }
+      },
+      "all_five_improved": true
+    },
+    {
+      "baseline": "M008",
+      "candidate": "M016",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-12-31 23:59:59",
+      "metrics": {
+        "ic_mean": {
+          "baseline": 0.0363442520670455,
+          "candidate": 0.03691946638031652,
+          "change": 0.0005752143132710177,
+          "improved": true
+        },
+        "ic_ir": {
+          "baseline": 0.6219161315871345,
+          "candidate": 0.6426772566926234,
+          "change": 0.020761125105488887,
+          "improved": true
+        },
+        "sharpe_ratio": {
+          "baseline": 19.005466264290092,
+          "candidate": 20.40866692590675,
+          "change": 1.4032006616166584,
+          "improved": true
+        },
+        "turnover": {
+          "baseline": 0.7833457450549632,
+          "candidate": 0.7189986674281363,
+          "change": -0.0643470776268269,
+          "improved": true
+        },
+        "max_drawdown": {
+          "baseline": 0.13695269417651257,
+          "candidate": 0.14386699988005747,
+          "change": 0.0069143057035448985,
+          "improved": false
+        }
+      },
+      "all_five_improved": false
+    }
+  ],
+  "completed_official_cases": 31,
+  "plans": [
+    {
+      "plan_id": "residual-preflight-20261024-as",
+      "status": "complete",
+      "completed": 4
+    },
+    {
+      "plan_id": "residual-balanced-preflight-20261024-au",
+      "status": "complete",
+      "completed": 2
+    },
+    {
+      "plan_id": "pressure-refinement-preflight-20261024-ax",
+      "status": "complete",
+      "completed": 6
+    },
+    {
+      "plan_id": "memory-preflight-20261024-az",
+      "status": "complete",
+      "completed": 4
+    },
+    {
+      "plan_id": "baseline-primary-20261024-aw",
+      "status": "complete",
+      "completed": 1
+    },
+    {
+      "plan_id": "pressure-primary-20261024-ay",
+      "status": "complete",
+      "completed": 2
+    },
+    {
+      "plan_id": "memory-primary-20261024-ba",
+      "status": "complete",
+      "completed": 1
+    },
+    {
+      "plan_id": "first-repair-primary-20261024-be",
+      "status": "complete",
+      "completed": 1
+    },
+    {
+      "plan_id": "first-annual-20261024-bb",
+      "status": "complete",
+      "completed": 5
+    },
+    {
+      "plan_id": "first-repair-annual-20261024-bg",
+      "status": "complete",
+      "completed": 5
+    }
+  ]
+}

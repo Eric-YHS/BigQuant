@@ -1,0 +1,56 @@
+{
+  "submission_date": "2026-10-25",
+  "prepared_at": "2026-10-24T21:24:49.641541+08:00",
+  "experiment": "M016",
+  "notebook": "submissions/first-20261025/M016.ipynb",
+  "frozen_notebook": "submissions/M016-20261024-212419/factor.ipynb",
+  "notebook_sha256": "a728dd0e9c90c31eda5dda3bf9bec19af73ef3c68a4f126e719b2c5b5b82f7dc",
+  "cloud_notebook": "first_submission_20261025/M016.ipynb",
+  "status": "prepared_awaiting_official_submission",
+  "official_submission_id": null,
+  "primary_comparison": {
+    "baseline": "M008",
+    "candidate": "M016",
+    "start": "2024-01-01 00:00:00",
+    "end": "2025-12-30 23:59:59",
+    "metrics": {
+      "ic_mean": {
+        "baseline": 0.035493964961546505,
+        "candidate": 0.037040254417478144,
+        "change": 0.001546289455931639,
+        "improved": true
+      },
+      "ic_ir": {
+        "baseline": 0.6236083796140798,
+        "candidate": 0.6592135929151902,
+        "change": 0.03560521330111044,
+        "improved": true
+      },
+      "sharpe_ratio": {
+        "baseline": 19.736643027135123,
+        "candidate": 20.796280822838526,
+        "change": 1.0596377957034022,
+        "improved": true
+      },
+      "turnover": {
+        "baseline": 0.7737199746492234,
+        "candidate": 0.7115109823799179,
+        "change": -0.06220899226930543,
+        "improved": true
+      },
+      "max_drawdown": {
+        "baseline": 0.1558471750367295,
+        "candidate": 0.14386699988005747,
+        "change": -0.011980175156672046,
+        "improved": true
+      }
+    },
+    "all_five_improved": true
+  },
+  "comparison_role": "previously_observed_research_period",
+  "annual_plan": "first-repair-annual-20261024-bg",
+  "causality_plan": "first-repair-causality-20261024-bf",
+  "full_scope_plan": "first-repair-fullscope-20261024-bh",
+  "workspace_check": "experiments/preflight/first-20261025-workspace.json",
+  "later_four_opportunities": "Choose subsequent directions only after the first official result."
+}

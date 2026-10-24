@@ -1,0 +1,17 @@
+{
+  "plan_id": "first-repair-causality-20261024-bf",
+  "created_at": "2026-10-24T20:56:07.895783+08:00",
+  "script_sha256": "5eb5a075a56603697035833554256fea6e8aea2e17b7cd1f96206411c966e111",
+  "start": "2024-01-01 00:00:00",
+  "end": "2024-02-29 23:59:59",
+  "prefix_end": "2024-01-31 23:59:59",
+  "suffix_start": "2024-01-16 10:00:00",
+  "absolute_tolerance": 1e-07,
+  "candidates": [
+    {
+      "experiment": "M016",
+      "notebook": "M016.ipynb",
+      "notebook_sha256": "a728dd0e9c90c31eda5dda3bf9bec19af73ef3c68a4f126e719b2c5b5b82f7dc"
+    }
+  ]
+}

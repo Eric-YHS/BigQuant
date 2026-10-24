@@ -1,0 +1,47 @@
+[
+  {
+    "source_path": "scripts/run_platform_validation.py",
+    "file": "run_platform_validation.py",
+    "sha256": "264a04ccfc6638e23926ba0cc4859de7ae19cbbb071a83fe6cec05d8ef0508fa"
+  },
+  {
+    "source_path": "scripts/import_validation_state.py",
+    "file": "import_validation_state.py",
+    "sha256": "d6dcc4dfcb4939e39d87d93491c09d2178758790de35c7890ea3760a98c8db26"
+  },
+  {
+    "source_path": "scripts/build_residual_candidate.py",
+    "file": "build_residual_candidate.py",
+    "sha256": "440addaaba785120081a5d8a525cb041c1297e87a3c3c5b4d3ca4371accbaf20"
+  },
+  {
+    "source_path": "src/gifp_factor/residual_entry.py",
+    "file": "residual_entry.py",
+    "sha256": "56c7552e193903059deeafbbbac7e7175440fe850ea7b121a067d89e069df7f6"
+  },
+  {
+    "source_path": "src/gifp_factor/balanced_parameters.py",
+    "file": "balanced_parameters.py",
+    "sha256": "1d328a6e581eb4385a25a9eddd9a5c5ada68987543effe880a73c724f5095f71"
+  },
+  {
+    "source_path": "tests/test_residual_training.py",
+    "file": "test_residual_training.py",
+    "sha256": "31bfc86bffe1dd19889fe858f4c821b7103f51a46dea69373a8af18fb658ac0b"
+  },
+  {
+    "source_path": "tests/test_balanced_parameters.py",
+    "file": "test_balanced_parameters.py",
+    "sha256": "1ec7f94f3d57578c0bd95bf9fbdf7c6dc773f272bc7094cff7a5296160fab367"
+  },
+  {
+    "source_path": "parameters/slot_residual_balanced/parameters.json",
+    "file": "parameters.json",
+    "sha256": "eb50cc97966d759e33dfc412c93ce43d7fb1f8d943cb3382f58a4061f3403521"
+  },
+  {
+    "source_path": "configs/residual_balanced_preflight_plan.json",
+    "file": "residual_balanced_preflight_plan.json",
+    "sha256": "c4a7a6a33385c1e0a36f7d89cc03ecbb0122219b1d1ca0fa0e3e8db932652f50"
+  }
+]

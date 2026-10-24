@@ -1,0 +1,15 @@
+{
+  "plan_id": "first-repair-fullscope-20261024-bh",
+  "created_at": "2026-10-24T20:56:07.912664+08:00",
+  "experiment": "M016",
+  "notebook": "M016.ipynb",
+  "notebook_sha256": "a728dd0e9c90c31eda5dda3bf9bec19af73ef3c68a4f126e719b2c5b5b82f7dc",
+  "script_sha256": "1941d567821b0286da793e6b0a1a9e56e350e19b30c765a7d9b586191bee7f93",
+  "start": "2021-01-01 00:00:00",
+  "end": "2025-12-30 23:59:59",
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "reference_plan": "first-repair-annual-20261024-bg",
+  "scope": "full_request_runtime_coverage_and_monthly_audit"
+}

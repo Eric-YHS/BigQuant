@@ -1,0 +1,10 @@
+{
+  "plan_id": "residual-quarter-parameters-20261024-av",
+  "field": "training_kind",
+  "recorded_value": "equal_raw_and_residual_prefix_average",
+  "interpretation": "fixed_weight_raw_and_residual_prefix_average",
+  "residual_coefficient_weight": 0.25,
+  "parameter_sha256": "8890c046d4faea4ba30fb686b77f2b079dab49d4c97509d4f5f657aa06c4845d",
+  "verification": "Every registered coefficient equals 0.75 times its raw coefficient plus 0.25 times its residual coefficient. The registered parameter bytes are retained.",
+  "test": "tests/test_balanced_parameters.py::test_registered_derived_parameters_match_their_recorded_weight"
+}

@@ -1,0 +1,65 @@
+{
+  "submission_date": "2026-10-25",
+  "timezone": "Asia/Shanghai",
+  "scope": "prepare_one_first_submission_only",
+  "baseline_experiment": "M008",
+  "baseline_notebook_sha256": "82adccfc4b051af6107dcb437a91f4782cb68d7727c74008c40b7bc7f516a34c",
+  "primary_research_direction": "past_only_risk_residualized_prefix_training",
+  "selection_priority": [
+    "ic_mean",
+    "ic_ir",
+    "sharpe_ratio",
+    "turnover",
+    "max_drawdown"
+  ],
+  "required_checks": [
+    "fixed_annual_evaluations",
+    "mature_risk_and_return_timestamps",
+    "exact_overlap_requests",
+    "full_scope_resource_and_coverage",
+    "standalone_notebook_and_workspace_hash"
+  ],
+  "first_candidate": "M016",
+  "later_four_opportunities": "Choose subsequent directions only after the first official result.",
+  "submission_status": "prepared_awaiting_official_submission",
+  "all_five_required": true,
+  "comparison_rule": {
+    "ic_mean": "higher",
+    "ic_ir": "higher",
+    "sharpe_ratio": "higher",
+    "turnover": "lower",
+    "max_drawdown": "lower"
+  },
+  "primary_period": {
+    "start": "2024-01-01 00:00:00",
+    "end": "2025-12-30 23:59:59",
+    "interpretation": "previously_observed_research_period_not_new_holdout"
+  },
+  "baseline_primary_plan": "baseline-primary-20261024-aw",
+  "development_plans": [
+    "residual-preflight-20261024-as",
+    "residual-balanced-preflight-20261024-au",
+    "pressure-refinement-preflight-20261024-ax",
+    "memory-preflight-20261024-az"
+  ],
+  "candidate_primary_plans": [
+    "pressure-primary-20261024-ay",
+    "memory-primary-20261024-ba",
+    "first-repair-primary-20261024-be"
+  ],
+  "annual_validation_plans": [
+    "first-annual-20261024-bb",
+    "first-repair-annual-20261024-bg"
+  ],
+  "selected_annual_plan": "first-repair-annual-20261024-bg",
+  "selected_causality_plan": "first-repair-causality-20261024-bf",
+  "selected_scope_plan": "first-repair-fullscope-20261024-bh",
+  "repair_candidate": "M016",
+  "blocked_candidate": {
+    "experiment": "M015",
+    "reason": "intraday_overlap_request_difference",
+    "plan_id": "first-causality-20261024-bc"
+  },
+  "workspace_check": "experiments/preflight/first-20261025-workspace.json",
+  "frozen_directory": "submissions/M016-20261024-212419"
+}

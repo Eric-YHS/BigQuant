@@ -1,0 +1,37 @@
+[
+  {
+    "source_path": "scripts/run_platform_validation.py",
+    "file": "run_platform_validation.py",
+    "sha256": "264a04ccfc6638e23926ba0cc4859de7ae19cbbb071a83fe6cec05d8ef0508fa"
+  },
+  {
+    "source_path": "scripts/import_validation_state.py",
+    "file": "import_validation_state.py",
+    "sha256": "d6dcc4dfcb4939e39d87d93491c09d2178758790de35c7890ea3760a98c8db26"
+  },
+  {
+    "source_path": "scripts/build_memory_candidates.py",
+    "file": "build_memory_candidates.py",
+    "sha256": "6f2b6b4dafaf885057d461134f0bc16224ebe681db6fcb46bf10651f53093d72"
+  },
+  {
+    "source_path": "src/gifp_factor/slot_memory.py",
+    "file": "slot_memory.py",
+    "sha256": "3e1e51ec73533fafd98b720f0cd69a646093239cf4343a728360c5966cf8c7b7"
+  },
+  {
+    "source_path": "scripts/build_residual_candidate.py",
+    "file": "build_residual_candidate.py",
+    "sha256": "2bb607145c9f69106e128b0dadebe60ebab9ab627b267ae87ee3e5e6aa181cb9"
+  },
+  {
+    "source_path": "src/gifp_factor/residual_entry.py",
+    "file": "residual_entry.py",
+    "sha256": "56c7552e193903059deeafbbbac7e7175440fe850ea7b121a067d89e069df7f6"
+  },
+  {
+    "source_path": "configs/first_annual_plan.json",
+    "file": "first_annual_plan.json",
+    "sha256": "4b2162d8a186b0b351c6b03afdeb88f24c8a24a540a016956451bb900f5f8ccb"
+  }
+]
