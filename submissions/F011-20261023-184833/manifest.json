@@ -15,7 +15,7 @@
   "validation_plan": "order-size-reverse-20261023-g",
   "validation_plan_sha256": "8b69e11919b113cef9e6f8d94b6d388c559b6d7ec0d08ab6823691df24e8ed59",
   "availability_policy": "exclude_1130_and_1500_source_bars",
-  "platform_displayed_score": 0.35603,
+  "platform_displayed_score": 0.3415,
   "downloaded_notebook_sha256": "dc4c9311725ffd53e89eaa9e3edd2adc56a50cff3d6bba55851c58e2591b4afb",
   "downloaded_notebook_json_equal": true
 }

@@ -1,0 +1,18 @@
+{
+  "plan_id": "slot-model-pure-20261024-ag",
+  "plan_sha256": "efe16dc6ddc84ea30d8449d016f3d793eb08b215c59719986b890b5523e260e6",
+  "status": "failed",
+  "numeric_threads": [
+    {
+      "api": "openblas",
+      "threads": 1
+    }
+  ],
+  "completed": [],
+  "failure": {
+    "case_id": "M005-Y2022",
+    "type": "ValueError",
+    "message": "Missing rate exceeds 40%:",
+    "coverage_excerpt": "Missing rate exceeds 40%:\n                     expected  present  missing_rate\ndate                                                \n2022-11-16 10:30:00       300      123          0.59\n2022-11-16 10:45:00       300      123          0.59"
+  }
+}

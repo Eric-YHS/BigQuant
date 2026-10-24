@@ -18,7 +18,7 @@
   "validation_plan": "depth-rank-blend-20261023-w",
   "validation_plan_sha256": "100fd4971d8659c25c60427e16ae8ed2ef96bf3fd28bdafeff3a7fdb4a846c3b",
   "availability_policy": "exclude_1130_and_1500_source_bars",
-  "platform_displayed_score": 0.55887,
+  "platform_displayed_score": 0.54014,
   "downloaded_notebook_sha256": "496e67b9ba69e6ddea1607d3d03a53d259af69deb3ee6fe91483b9687396c353",
   "downloaded_notebook_json_equal": true
 }

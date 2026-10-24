@@ -18,7 +18,7 @@
   "validation_plan": "cpu-model-pure-20261023-y",
   "validation_plan_sha256": "da94db7fe0295a70e2ee402484c54df30d011a05fdfdebedd00e120810773d40",
   "availability_policy": "exclude_1130_and_1500_source_bars",
-  "platform_displayed_score": 0.42695,
+  "platform_displayed_score": 0.40748,
   "downloaded_notebook_sha256": "20d68d300205f6a9efd51714563fe8ef63b2a4823ed7a5d1d6310ebcf591cd27",
   "downloaded_notebook_json_equal": true
 }

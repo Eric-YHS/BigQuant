@@ -1,0 +1,17 @@
+[
+  {
+    "source_path": "scripts/train_slot_prefix_models.py",
+    "file": "train_slot_prefix_models.py",
+    "sha256": "6251155dc5ca68a58252ce8fca2a86615dedc96cb7967855ef5d2c67b7dc37e6"
+  },
+  {
+    "source_path": "scripts/run_platform_validation.py",
+    "file": "run_platform_validation.py",
+    "sha256": "92d5694125f264777af713028ae47a4e331a3b5f81a0adfee60073f7c65a118e"
+  },
+  {
+    "source_path": "configs/slot_prefix_fit_plan.json",
+    "file": "slot_prefix_fit_plan.json",
+    "sha256": "aa1cb4aab331a733654fdd15630aa299acc1cf083f057e0ed1386c871bc562c5"
+  }
+]

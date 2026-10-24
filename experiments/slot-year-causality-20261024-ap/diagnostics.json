@@ -1,0 +1,33 @@
+{
+  "plan_id": "slot-year-causality-20261024-ap",
+  "plan_sha256": "ee94b84b5040350c5ad42735c1099b4e51c9b1be267f3f7230fdf4040f12dc26",
+  "script_sha256": "5eb5a075a56603697035833554256fea6e8aea2e17b7cd1f96206411c966e111",
+  "status": "complete",
+  "completed": [
+    {
+      "experiment": "M008",
+      "notebook_sha256": "82adccfc4b051af6107dcb437a91f4782cb68d7727c74008c40b7bc7f516a34c",
+      "checks": [
+        {
+          "request": "prefix",
+          "start": "2024-01-01 00:00:00",
+          "end": "2024-01-31 23:59:59",
+          "rows": 105600,
+          "max_absolute_difference": 0.0,
+          "monthly_training_audits_equal": true
+        },
+        {
+          "request": "suffix",
+          "start": "2024-01-16 00:00:00",
+          "end": "2024-02-29 23:59:59",
+          "rows": 129600,
+          "max_absolute_difference": 0.0,
+          "monthly_training_audits_equal": true
+        }
+      ],
+      "compute_seconds": 189.1988695980981
+    }
+  ],
+  "completed_at": "2026-10-24T04:29:30.569085+00:00",
+  "process_peak_rss_mb": 4196.3046875
+}

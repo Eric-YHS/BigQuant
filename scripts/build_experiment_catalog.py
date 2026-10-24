@@ -36,6 +36,8 @@ def build():
                    'spread_context_smooth3': '相对历史同时点价差调节的反向压力',
                    'amount_context_smooth3': '相对历史同时点成交额调节的反向压力',
                    'causal_cpu_model': '按月拟合成熟历史收益的 CPU 模型',
+                   'causal_slot_model': '按月拟合的分时点短窗微观结构回归',
+                   'causal_year_model': '按年封存成熟历史参数的分时点回归',
                    'fixed_rank_ensemble': '截面排名组合', 'window_ablation': '父版本窗口比较'}
     for notebook in sorted((ROOT / 'notebooks/candidates').glob('*/factor.ipynb')):
         name = notebook.parent.name
@@ -57,6 +59,11 @@ def build():
         if kind == 'causal_cpu_model':
             weight = meta['model_weight']
             direction = f'基础压力×{1-weight:g} + 模型×{weight:g}'
+        if kind in ('causal_slot_model','causal_year_model'):
+            weight = meta['pressure_weight']
+            direction = f'短窗模型×{1-weight:g} + 压力×{weight:g}'
+            if meta.get('closing_quote_weight'):
+                direction += f"，收盘模型内报价权重 {meta['closing_quote_weight']:g}"
         if meta.get('weights'):
             direction = ' + '.join(f'{key}×{value:g}' for key, value in meta['weights'].items())
         window = meta.get('window_minutes', 45 if kind.endswith('smooth3') or kind == 'fixed_rank_ensemble' else 15)
@@ -77,7 +84,11 @@ def build():
                        ('EIGHTH_ROUND.md', '第八轮因果月度 CPU 模型'), ('ROUND8_RESULTS.md', '第八轮平台结果'),
                        ('CPU_COMPARISON.md', 'CPU 模型与完整年度基准比较'),
                        ('CPU_SCOPE_DIAGNOSTICS.md', 'M002 长区间运行与日均统计'),
-                       ('M001_SCOPE_DIAGNOSTICS.md', 'M001 长区间运行与日均统计')]:
+                       ('M001_SCOPE_DIAGNOSTICS.md', 'M001 长区间运行与日均统计'),
+                       ('NINTH_ROUND.md', '第九轮团队特征与因果回归'),
+                       ('ROUND9_RESULTS.md', '第九轮评测与重叠区间复算'),
+                       ('TENTH_ROUND.md', '第十轮成熟历史参数与受限历史检验'),
+                       ('ROUND10_RESULTS.md', '第十轮年度与对照指标')]:
         lines.append(f'- [{label}]({doc})')
     lines.extend(['', '表中观测时间使用北京时间，收盘源 Bar 指 11:30、15:00 两个输入时点。'
                   '计划目录中的 `results.json` 保存区间、角色、文件摘要、覆盖统计、运行耗时和五项官方指标。'

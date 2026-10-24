@@ -1,0 +1,17 @@
+[
+  {
+    "source_path": "scripts/run_slot_causality.py",
+    "file": "run_slot_causality.py",
+    "sha256": "5eb5a075a56603697035833554256fea6e8aea2e17b7cd1f96206411c966e111"
+  },
+  {
+    "source_path": "scripts/run_platform_validation.py",
+    "file": "run_platform_validation.py",
+    "sha256": "264a04ccfc6638e23926ba0cc4859de7ae19cbbb071a83fe6cec05d8ef0508fa"
+  },
+  {
+    "source_path": "configs/slot_year_causality_plan.json",
+    "file": "slot_year_causality_plan.json",
+    "sha256": "ee94b84b5040350c5ad42735c1099b4e51c9b1be267f3f7230fdf4040f12dc26"
+  }
+]

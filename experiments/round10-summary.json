@@ -1,0 +1,29 @@
+{
+  "completed_official_cases": 13,
+  "plans": [
+    {
+      "plan_id": "slot-year-preflight-20261024-al",
+      "status": "complete",
+      "completed": 4
+    },
+    {
+      "plan_id": "slot-year-limited-20261024-am",
+      "status": "complete",
+      "completed": 2
+    },
+    {
+      "plan_id": "slot-year-annual-20261024-an",
+      "status": "complete",
+      "completed": 5
+    },
+    {
+      "plan_id": "slot-year-control-20261024-ao",
+      "status": "complete",
+      "completed": 2
+    }
+  ],
+  "annual_plan_complete": true,
+  "control_plan_complete": true,
+  "overlap_checks": "complete",
+  "parameter_fit_plan": "slot-prefix-fit-20261024-ak"
+}

@@ -15,7 +15,7 @@
   "validation_plan": "window-b005-20261023-j",
   "validation_plan_sha256": "a62f5dd91d651970eb6777b7f0932919905e0270d15f229cda9c055bbc4e734d",
   "availability_policy": "exclude_1130_and_1500_source_bars",
-  "platform_displayed_score": 0.78723,
+  "platform_displayed_score": 0.78367,
   "downloaded_notebook_sha256": "9dafac03425102c01980967ed4d957e848b4bc96b8b537e7651c241ab999a934",
   "downloaded_notebook_json_equal": true
 }

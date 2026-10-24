@@ -1,0 +1,112 @@
+{
+  "plan_id": "slot-history-sensitivity-20261024-aj",
+  "plan_sha256": "cb2f05c07cfa73b8e53bdb675861b6657b260dc39d335f96498065a2d32e717e",
+  "status": "complete",
+  "numeric_threads": [
+    {
+      "api": "openblas",
+      "threads": 1
+    }
+  ],
+  "completed": [
+    {
+      "case_id": "M006-HISTORY-DEV24",
+      "experiment": "M006",
+      "notebook": "M006.ipynb",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-02-29 23:59:59",
+      "role": "simulated_limited_history_reused_research",
+      "notebook_sha256": "263f7c60d31e55be1c0bd9f5d58033d63f18c9107336fd7e324c4cbd726c971f",
+      "completed_at": "2026-10-24T03:52:43.138789+00:00",
+      "metrics": {
+        "ic_ir": 0.23130743521114028,
+        "ic_mean": 0.017089667429994456,
+        "max_drawdown": 0.33752522777049354,
+        "sharpe_ratio": 10.77948742197147,
+        "turnover": 0.7379279279279279
+      },
+      "rows": 177600,
+      "sections": 592,
+      "min_rows_per_section": 300,
+      "compute_seconds": 16.53229469060898,
+      "evaluation_seconds": 5.48944768961519,
+      "process_rss_mb": 428.640625,
+      "evaluation_exclusions": [],
+      "slot_model_audit": [
+        {
+          "cutoff": "2024-01-01 00:00:00",
+          "training_rows": 0,
+          "training_days": 0,
+          "trained": false,
+          "trained_slots": [],
+          "feature_count": 48,
+          "slot_training_sections": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "prediction_rows": 105600
+        },
+        {
+          "cutoff": "2024-02-01 00:00:00",
+          "training_rows": 100800,
+          "training_days": 21,
+          "trained": true,
+          "trained_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "feature_count": 48,
+          "slot_training_sections": [
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21
+          ],
+          "latest_origin": "2024-01-30 15:00:00",
+          "latest_endpoint": "2024-01-31 15:00:00",
+          "prediction_rows": 72000
+        }
+      ]
+    }
+  ]
+}

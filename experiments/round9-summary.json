@@ -1,0 +1,30 @@
+{
+  "completed_official_cases": 7,
+  "plans": [
+    {
+      "plan_id": "slot-model-preflight-20261024-ae",
+      "status": "failed",
+      "completed": 0
+    },
+    {
+      "plan_id": "slot-model-partition-preflight-20261024-af",
+      "status": "complete",
+      "completed": 2
+    },
+    {
+      "plan_id": "slot-model-pure-20261024-ag",
+      "status": "failed",
+      "completed": 0
+    },
+    {
+      "plan_id": "slot-model-blend-20261024-ah",
+      "status": "complete",
+      "completed": 5
+    }
+  ],
+  "eligible_candidate": "M006",
+  "rejected_candidate": "M005",
+  "rejection_reason": "2022_section_missing_rate_59_percent",
+  "annual_plan_complete": true,
+  "overlap_checks": "complete"
+}

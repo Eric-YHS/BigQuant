@@ -1,0 +1,15 @@
+{
+  "plan_id": "slot-year-fullscope-20261024-aq",
+  "created_at": "2026-10-24T12:41:38.622382+08:00",
+  "experiment": "M008",
+  "notebook": "M008.ipynb",
+  "notebook_sha256": "82adccfc4b051af6107dcb437a91f4782cb68d7727c74008c40b7bc7f516a34c",
+  "script_sha256": "1941d567821b0286da793e6b0a1a9e56e350e19b30c765a7d9b586191bee7f93",
+  "start": "2021-01-01 00:00:00",
+  "end": "2025-12-30 23:59:59",
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "reference_plan": "slot-year-annual-20261024-an",
+  "scope": "full_request_runtime_coverage_and_monthly_audit"
+}

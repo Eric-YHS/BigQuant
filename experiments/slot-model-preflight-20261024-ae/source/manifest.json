@@ -1,0 +1,52 @@
+[
+  {
+    "source_path": "scripts/run_platform_validation.py",
+    "file": "run_platform_validation.py",
+    "sha256": "92d5694125f264777af713028ae47a4e331a3b5f81a0adfee60073f7c65a118e"
+  },
+  {
+    "source_path": "scripts/build_slot_candidates.py",
+    "file": "build_slot_candidates.py",
+    "sha256": "9d405f88c503efd20899e7408a8431b9e43a06b5e5f6aa8c28bc15a297c5ba55"
+  },
+  {
+    "source_path": "scripts/build_round3_candidates.py",
+    "file": "build_round3_candidates.py",
+    "sha256": "eeac8ea52b739c0b9ff6f12d80cce9de2d37f7bd14254928060ed0e66f4c21a8"
+  },
+  {
+    "source_path": "scripts/import_validation_state.py",
+    "file": "import_validation_state.py",
+    "sha256": "c8cfb75497167bbbb3ed408b1ff1f99b62e8990b6b17279c6ba57dadca5c2aeb"
+  },
+  {
+    "source_path": "src/gifp_factor/baseline.py",
+    "file": "baseline.py",
+    "sha256": "4c62bdd507830b873ab209945a451e6a650090ce2b72cde06d4436f9c5f16414"
+  },
+  {
+    "source_path": "src/gifp_factor/slot_features.py",
+    "file": "slot_features.py",
+    "sha256": "1f5285d60b6f412e7622c01ca1253190bc8c890874c1d73e4cafe72641b9b9bb"
+  },
+  {
+    "source_path": "src/gifp_factor/slot_model.py",
+    "file": "slot_model.py",
+    "sha256": "15d226d58fe2a154383e440cb75a17e3b9ad3a57ed5030cad328936354f89ebf"
+  },
+  {
+    "source_path": "tests/test_slot_model.py",
+    "file": "test_slot_model.py",
+    "sha256": "adda6af6459d185221e1f93beb6eb7ee2bd323eddf7faa9295e24032c954ce03"
+  },
+  {
+    "source_path": "pyproject.toml",
+    "file": "pyproject.toml",
+    "sha256": "70e59ea2c4a7228912a0065c6b3e0b5d195c0ed01dbe20ce78f869f1f178a5da"
+  },
+  {
+    "source_path": "configs/slot_model_preflight_plan.json",
+    "file": "slot_model_preflight_plan.json",
+    "sha256": "9a3994542b9f060df5bf2338ead533fe6af53347f6207de2e3aff0f225c7bb03"
+  }
+]

@@ -2,20 +2,20 @@
   "observed_date": "2026-10-24",
   "timezone": "Asia/Shanghai",
   "submission_limit_per_day": 5,
-  "created_submissions_today": 3,
+  "created_submissions_today": 4,
   "source": "response_to_competition_ui_submission",
   "last_attempt": {
-    "filename": "C004.ipynb",
+    "filename": "M006.ipynb",
     "exchange_date": "2026-10-24",
     "http_status": 200,
     "business_code": 0,
     "message": "OK",
-    "submission_id": "78e05546-cf78-4083-9ff1-4f80d820db59",
-    "observed_at": "2026-10-24T01:40:05.827Z",
-    "experiment": "C004",
+    "submission_id": "4a0dcae7-d138-4109-a54e-292581010fb4",
+    "observed_at": "2026-10-24T04:04:37.318Z",
+    "experiment": "M006",
     "submission_created": true
   },
-  "next_action": "Reconcile the stronger team submission and its factor direction before choosing the next personal-account submission.",
+  "next_action": "Verify M008 full-range resource and coverage profile before the last daily submission.",
   "queue": [
     {
       "experiment": "M002",
@@ -69,6 +69,23 @@
       "frozen_directory": "submissions/C003-20261023-195734",
       "status": "validated_deferred_after_priority_batch",
       "planned_priority": 7
+    },
+    {
+      "experiment": "M006",
+      "frozen_directory": "submissions/M006-20261024-114023",
+      "status": "scored",
+      "notebook_sha256": "263f7c60d31e55be1c0bd9f5d58033d63f18c9107336fd7e324c4cbd726c971f",
+      "selected_after": "five_causal_annual_evaluations_and_exact_overlap_reproduction",
+      "priority_for_remaining_today": 1,
+      "submission_id": "4a0dcae7-d138-4109-a54e-292581010fb4",
+      "displayed_public_score": 0.74694
+    },
+    {
+      "experiment": "M008",
+      "frozen_directory": "submissions/M008-20261024-124521",
+      "status": "validated_waiting_fullscope_profile",
+      "notebook_sha256": "82adccfc4b051af6107dcb437a91f4782cb68d7727c74008c40b7bc7f516a34c",
+      "selected_after": "five_past_only_annual_runs_two_controls_limited_history_and_exact_overlaps"
     }
   ],
   "next_day_batch": [
@@ -116,10 +133,31 @@
       "basis": "Five annual ICIR and drawdown improvements, four annual IC and Sharpe improvements; test deep-book information after both CPU models failed to improve the public baseline.",
       "annual_scope": "five_previously_observed_research_years",
       "creation_evidence": "experiments/preflight/C004-submission-created-20261024.json"
+    },
+    {
+      "experiment": "M006",
+      "basis": "Team 48-feature monthly mature-label model plus 25% B004 rank: five annual checks passed, pure model coverage failed, overlapping live outputs identical.",
+      "annual_scope": "five_previously_observed_research_years",
+      "evidence": [
+        "experiments/slot-model-blend-20261024-ah/results.json",
+        "experiments/slot-model-causality-20261024-ai/diagnostics.json"
+      ]
+    },
+    {
+      "experiment": "M008",
+      "basis": "All five annual IC and ICIR improved over M006; four annual Sharpe and drawdown improvements. Higher turnover remains a tradeoff. Dated prefix parameters retained short-period IC under clipped runtime history, unlike M006.",
+      "annual_scope": "five_previously_observed_research_years",
+      "evidence": [
+        "experiments/slot-year-annual-20261024-an/results.json",
+        "experiments/slot-year-control-20261024-ao/results.json",
+        "experiments/slot-year-limited-20261024-am/results.json",
+        "experiments/slot-year-causality-20261024-ap/diagnostics.json"
+      ]
     }
   ],
   "team_standing_evidence": "experiments/team-standing-20261024.json",
-  "known_personal_created_today": 3,
-  "nominal_personal_remaining_today": 2,
-  "quota_scope": "Five-per-day limit observed; whether the counter is account-wide or team-wide remains unconfirmed."
+  "known_personal_created_today": 4,
+  "nominal_personal_remaining_today": 1,
+  "quota_scope": "Five-per-day limit observed; whether the counter is account-wide or team-wide remains unconfirmed.",
+  "team_source_commit": "f72e6b9"
 }

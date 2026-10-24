@@ -1,0 +1,17 @@
+{
+  "plan_id": "slot-model-preflight-20261024-ae",
+  "plan_sha256": "9a3994542b9f060df5bf2338ead533fe6af53347f6207de2e3aff0f225c7bb03",
+  "status": "failed",
+  "numeric_threads": [
+    {
+      "api": "openblas",
+      "threads": 1
+    }
+  ],
+  "completed": [],
+  "failure": {
+    "case_id": "M003-DEV24",
+    "type": "PermissionException",
+    "message": "Permission Error: 请在查询表 cpt_gifp_2026_instruments 时使用 filters 参数指定分区范围（一般为 date 或 instrument ）：dai.query(sql, filters={\"date\": [\"2020-01-01\", \"2020-02-01\"]})。若确需全表扫描，请设置 full_db_scan 参数：dai.query(sql, full_db_scan=True)"
+  }
+}

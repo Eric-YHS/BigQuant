@@ -1,0 +1,32 @@
+{
+  "plan_id": "slot-year-limited-20261024-am",
+  "created_at": "2026-10-24T12:18:53.447942+08:00",
+  "blas_threads": 1,
+  "cases": [
+    {
+      "case_id": "M007-LIMITED24",
+      "experiment": "M007",
+      "notebook": "M007.ipynb",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-02-29 23:59:59",
+      "role": "simulated_limited_history"
+    },
+    {
+      "case_id": "M008-LIMITED24",
+      "experiment": "M008",
+      "notebook": "M008.ipynb",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-02-29 23:59:59",
+      "role": "simulated_limited_history"
+    }
+  ],
+  "parameter_sha256": "6f0e44fe1850f9fe15cc0dddaaf6b2ac67d612e8d0defc87f2387ff3d1dd6dca",
+  "training_policy": "latest_matured_year_prefix_else_causal_monthly",
+  "closing_quote_overlay": {
+    "M007": 0.0,
+    "M008": 0.5
+  },
+  "history_available_from": "2024-01-01 00:00:00",
+  "simulation": "authorized_history_clipped_at_request_start",
+  "sensitivity_runner_sha256": "0b6c7f26e8a8fb89316bbc05682a9789062d8509351577567ac5f85c19df7f2e"
+}

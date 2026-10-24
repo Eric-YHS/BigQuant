@@ -1,0 +1,25 @@
+{
+  "plan_id": "slot-year-control-20261024-ao",
+  "created_at": "2026-10-24T12:25:28.916590+08:00",
+  "blas_threads": 1,
+  "parameter_sha256": "6f0e44fe1850f9fe15cc0dddaaf6b2ac67d612e8d0defc87f2387ff3d1dd6dca",
+  "research_role": "previously_observed_research_years_past_only_prefix_parameters",
+  "cases": [
+    {
+      "case_id": "M007-Y2024",
+      "experiment": "M007",
+      "notebook": "M007.ipynb",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-12-31 23:59:59",
+      "role": "reused_research_prefix_annual_validation"
+    },
+    {
+      "case_id": "M007-Y2025",
+      "experiment": "M007",
+      "notebook": "M007.ipynb",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "reused_research_prefix_annual_validation"
+    }
+  ]
+}

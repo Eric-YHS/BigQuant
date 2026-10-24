@@ -1,0 +1,17 @@
+{
+  "plan_id": "slot-model-causality-20261024-ai",
+  "created_at": "2026-10-24T11:22:51.560522+08:00",
+  "script_sha256": "9a87014c7fbbb56113de4f519514dd72050a8f4643a6c841aff3139902b15731",
+  "start": "2024-01-01 00:00:00",
+  "end": "2024-02-29 23:59:59",
+  "prefix_end": "2024-01-31 23:59:59",
+  "suffix_start": "2024-01-16 00:00:00",
+  "absolute_tolerance": 1e-07,
+  "candidates": [
+    {
+      "experiment": "M006",
+      "notebook": "M006.ipynb",
+      "notebook_sha256": "263f7c60d31e55be1c0bd9f5d58033d63f18c9107336fd7e324c4cbd726c971f"
+    }
+  ]
+}

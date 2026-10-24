@@ -149,6 +149,19 @@ def run(plan_path="validation_plan.json"):
                         record['cpu_model_audit'] = [
                             {key: value for key, value in month.items() if key in fields}
                             for month in factor.attrs['cpu_model_audit']]
+                    if 'slot_model_audit' in factor.attrs:
+                        fields = {'cutoff','training_rows','training_days','prediction_rows','trained',
+                                  'latest_origin','latest_endpoint','feature_count','trained_slots','slot_training_sections'}
+                        record['slot_model_audit'] = [
+                            {key:value for key,value in month.items() if key in fields}
+                            for month in factor.attrs['slot_model_audit']]
+                    if 'year_model_audit' in factor.attrs:
+                        fields = {'cutoff','training_rows','training_days','prediction_rows','trained',
+                                  'latest_origin','latest_endpoint','feature_count','trained_slots','slot_training_sections',
+                                  'snapshot_cutoff','history_kind'}
+                        record['year_model_audit'] = [
+                            {key:value for key,value in month.items() if key in fields}
+                            for month in factor.attrs['year_model_audit']]
                     state["completed"].append(record)
                     state.update(updated_at=stamp(), phase="case_complete")
                     save(state_path, state)

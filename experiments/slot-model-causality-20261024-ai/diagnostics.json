@@ -1,0 +1,33 @@
+{
+  "plan_id": "slot-model-causality-20261024-ai",
+  "plan_sha256": "8dcec39c1f7e58005a668a60ba2063eaf5b205b6dfd38cf5df2e2b0222a92997",
+  "script_sha256": "9a87014c7fbbb56113de4f519514dd72050a8f4643a6c841aff3139902b15731",
+  "status": "complete",
+  "completed": [
+    {
+      "experiment": "M006",
+      "notebook_sha256": "263f7c60d31e55be1c0bd9f5d58033d63f18c9107336fd7e324c4cbd726c971f",
+      "checks": [
+        {
+          "request": "prefix",
+          "start": "2024-01-01 00:00:00",
+          "end": "2024-01-31 23:59:59",
+          "rows": 105600,
+          "max_absolute_difference": 0.0,
+          "monthly_training_audits_equal": true
+        },
+        {
+          "request": "suffix",
+          "start": "2024-01-16 00:00:00",
+          "end": "2024-02-29 23:59:59",
+          "rows": 129600,
+          "max_absolute_difference": 0.0,
+          "monthly_training_audits_equal": true
+        }
+      ],
+      "compute_seconds": 188.72998781315982
+    }
+  ],
+  "completed_at": "2026-10-24T03:27:19.406499+00:00",
+  "process_peak_rss_mb": 4196.40625
+}

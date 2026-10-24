@@ -1,0 +1,37 @@
+{
+  "plan_id": "slot-model-preflight-20261024-ae",
+  "created_at": "2026-10-24T11:10:40.592516+08:00",
+  "evaluation_module": "gifp_eval.v1",
+  "blas_threads": 1,
+  "training_market_days": 127,
+  "minimum_training_days": 20,
+  "minimum_label_names": 180,
+  "feature_count": 48,
+  "ridge": 50.0,
+  "monthly_cutoff": "month_start",
+  "historical_labels": "fully_matured_injected_bar_adjusted_prices",
+  "feature_source_commit": "f72e6b9",
+  "feature_pool": "point_in_time_official_pool",
+  "closing_source_policy": "exclude_1130_1500_and_anchor_to_last_available_minute",
+  "normalization": "contemporaneous_cross_section",
+  "risk_data": "official_evaluator_only",
+  "research_role": "reused_research_causal_team_feature_preflight",
+  "cases": [
+    {
+      "case_id": "M003-DEV24",
+      "experiment": "M003",
+      "notebook": "M003.ipynb",
+      "role": "reused_research_causal_preflight",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-02-29 23:59:59"
+    },
+    {
+      "case_id": "M004-DEV24",
+      "experiment": "M004",
+      "notebook": "M004.ipynb",
+      "role": "reused_research_causal_preflight",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-02-29 23:59:59"
+    }
+  ]
+}

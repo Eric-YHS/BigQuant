@@ -6,20 +6,20 @@
 | --- | --- | --- | --- | --- | ---: | --- |
 | [B002](../notebooks/candidates/B002/factor.ipynb) | 三档队列失衡 | -1 | 15 分钟 | 保留 | 3 | 研究版本 |
 | [B003](../notebooks/candidates/B003/factor.ipynb) | 三档队列失衡状态 | -1 | 45 分钟 | 保留 | 7 | 研究版本 |
-| [B004](../notebooks/candidates/B004/factor.ipynb) | 三档队列失衡状态 | -1 | 45 分钟 | 排除 | 8 | 0.79007，10-24 09:40 |
-| [B005](../notebooks/candidates/B005/factor.ipynb) | 父版本窗口比较，B004 | -1 | 90 分钟 | 排除 | 5 | 0.78723，10-24 09:40 |
+| [B004](../notebooks/candidates/B004/factor.ipynb) | 三档队列失衡状态 | -1 | 45 分钟 | 排除 | 8 | 0.78639，10-24 12:04 |
+| [B005](../notebooks/candidates/B005/factor.ipynb) | 父版本窗口比较，B004 | -1 | 90 分钟 | 排除 | 5 | 0.78367，10-24 12:04 |
 | [C001](../notebooks/candidates/C001/factor.ipynb) | 截面排名组合 | B004×1 + F007×1 | 45 分钟 | 排除 | 5 | 下一日优先核对 |
 | [C002](../notebooks/candidates/C002/factor.ipynb) | 截面排名组合 | B004×1 + F011×1 | 45 分钟 | 排除 | 5 | 研究版本 |
 | [C003](../notebooks/candidates/C003/factor.ipynb) | 截面排名组合 | B004×1 + F007×1 + F011×1 | 45 分钟 | 排除 | 5 | 后续对照候选 |
-| [C004](../notebooks/candidates/C004/factor.ipynb) | 截面排名组合 | B004×1 + F017×1 | 45 分钟 | 排除 | 5 | 0.55887，10-24 09:40 |
+| [C004](../notebooks/candidates/C004/factor.ipynb) | 截面排名组合 | B004×1 + F017×1 | 45 分钟 | 排除 | 5 | 0.54014，10-24 12:04 |
 | [F002](../notebooks/candidates/F002/factor.ipynb) | 一档与三档失衡差 | 1 | 15 分钟 | 保留 | 3 | 研究版本 |
 | [F005](../notebooks/candidates/F005/factor.ipynb) | 一档与三档失衡差状态 | 1 | 45 分钟 | 保留 | 7 | 研究版本 |
 | [F006](../notebooks/candidates/F006/factor.ipynb) | 一档与三档失衡差状态 | 1 | 45 分钟 | 排除 | 7 | 研究版本 |
-| [F007](../notebooks/candidates/F007/factor.ipynb) | 报价条件队列变化状态 | -1 | 45 分钟 | 排除 | 5 | 0.32128，10-24 09:40 |
+| [F007](../notebooks/candidates/F007/factor.ipynb) | 报价条件队列变化状态 | -1 | 45 分钟 | 排除 | 5 | 0.30408，10-24 12:04 |
 | [F008](../notebooks/candidates/F008/factor.ipynb) | 三档平均每笔委托量失衡状态 | 1 | 45 分钟 | 排除 | 5 | 研究版本 |
 | [F009](../notebooks/candidates/F009/factor.ipynb) | 父版本窗口比较，F007 | -1 | 15 分钟 | 排除 | 1 | 研究版本 |
-| [F010](../notebooks/candidates/F010/factor.ipynb) | 父版本窗口比较，F007 | -1 | 90 分钟 | 排除 | 5 | 0.30851，10-24 09:40 |
-| [F011](../notebooks/candidates/F011/factor.ipynb) | 三档平均每笔委托量失衡状态 | -1 | 45 分钟 | 排除 | 5 | 0.35603，10-24 09:40 |
+| [F010](../notebooks/candidates/F010/factor.ipynb) | 父版本窗口比较，F007 | -1 | 90 分钟 | 排除 | 5 | 0.29048，10-24 12:04 |
+| [F011](../notebooks/candidates/F011/factor.ipynb) | 三档平均每笔委托量失衡状态 | -1 | 45 分钟 | 排除 | 5 | 0.34150，10-24 12:04 |
 | [F012](../notebooks/candidates/F012/factor.ipynb) | 同向压力确认的报价移动 | -1 | 45 分钟 | 排除 | 5 | 后续对照候选 |
 | [F013](../notebooks/candidates/F013/factor.ipynb) | 报价不变时的三档压力 | -1 | 45 分钟 | 排除 | 5 | 研究版本 |
 | [F014](../notebooks/candidates/F014/factor.ipynb) | 第四至十档压力 | -1 | 45 分钟 | 排除 | 5 | 研究版本 |
@@ -28,8 +28,14 @@
 | [F017](../notebooks/candidates/F017/factor.ipynb) | 远端与近端压力差 | 1 | 45 分钟 | 排除 | 5 | 下一日优先核对 |
 | [F018](../notebooks/candidates/F018/factor.ipynb) | 相对历史同时点价差调节的反向压力 | -1 | 45 分钟 | 排除 | 5 | 研究版本 |
 | [F019](../notebooks/candidates/F019/factor.ipynb) | 相对历史同时点成交额调节的反向压力 | -1 | 45 分钟 | 排除 | 5 | 研究版本 |
-| [M001](../notebooks/candidates/M001/factor.ipynb) | 按月拟合成熟历史收益的 CPU 模型 | 基础压力×0 + 模型×1 | 45 分钟 | 排除 | 12 | 0.42695，10-24 09:40 |
-| [M002](../notebooks/candidates/M002/factor.ipynb) | 按月拟合成熟历史收益的 CPU 模型 | 基础压力×0.75 + 模型×0.25 | 45 分钟 | 排除 | 12 | 0.77801，10-24 09:40 |
+| [M001](../notebooks/candidates/M001/factor.ipynb) | 按月拟合成熟历史收益的 CPU 模型 | 基础压力×0 + 模型×1 | 45 分钟 | 排除 | 12 | 0.40748，10-24 12:04 |
+| [M002](../notebooks/candidates/M002/factor.ipynb) | 按月拟合成熟历史收益的 CPU 模型 | 基础压力×0.75 + 模型×0.25 | 45 分钟 | 排除 | 12 | 0.77415，10-24 12:04 |
+| [M003](../notebooks/candidates/M003/factor.ipynb) | 按月拟合的分时点短窗微观结构回归 | 短窗模型×1 + 压力×0 | 15 分钟 | 排除 | 0 | 研究版本 |
+| [M004](../notebooks/candidates/M004/factor.ipynb) | 按月拟合的分时点短窗微观结构回归 | 短窗模型×0.75 + 压力×0.25 | 15 分钟 | 排除 | 0 | 研究版本 |
+| [M005](../notebooks/candidates/M005/factor.ipynb) | 按月拟合的分时点短窗微观结构回归 | 短窗模型×1 + 压力×0 | 15 分钟 | 排除 | 1 | 研究版本 |
+| [M006](../notebooks/candidates/M006/factor.ipynb) | 按月拟合的分时点短窗微观结构回归 | 短窗模型×0.75 + 压力×0.25 | 15 分钟 | 排除 | 7 | 0.74694，10-24 12:04 |
+| [M007](../notebooks/candidates/M007/factor.ipynb) | 按年封存成熟历史参数的分时点回归 | 短窗模型×0.75 + 压力×0.25 | 15 分钟 | 排除 | 5 | 研究版本 |
+| [M008](../notebooks/candidates/M008/factor.ipynb) | 按年封存成熟历史参数的分时点回归 | 短窗模型×0.75 + 压力×0.25，收盘模型内报价权重 0.5 | 15 分钟 | 排除 | 8 | 后续对照候选 |
 
 ## 结果入口
 
@@ -50,5 +56,9 @@
 - [CPU 模型与完整年度基准比较](CPU_COMPARISON.md)
 - [M002 长区间运行与日均统计](CPU_SCOPE_DIAGNOSTICS.md)
 - [M001 长区间运行与日均统计](M001_SCOPE_DIAGNOSTICS.md)
+- [第九轮团队特征与因果回归](NINTH_ROUND.md)
+- [第九轮评测与重叠区间复算](ROUND9_RESULTS.md)
+- [第十轮成熟历史参数与受限历史检验](TENTH_ROUND.md)
+- [第十轮年度与对照指标](ROUND10_RESULTS.md)
 
 表中观测时间使用北京时间，收盘源 Bar 指 11:30、15:00 两个输入时点。计划目录中的 `results.json` 保存区间、角色、文件摘要、覆盖统计、运行耗时和五项官方指标。公榜页面显示精度与逐次分数保存在 `experiments/<编号>-public-submission.json`，冻结提交记录位于 `submissions/`。

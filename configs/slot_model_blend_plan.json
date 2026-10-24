@@ -1,0 +1,61 @@
+{
+  "plan_id": "slot-model-blend-20261024-ah",
+  "created_at": "2026-10-24T11:17:40.940004+08:00",
+  "evaluation_module": "gifp_eval.v1",
+  "blas_threads": 1,
+  "training_market_days": 127,
+  "minimum_training_days": 20,
+  "minimum_label_names": 180,
+  "feature_count": 48,
+  "ridge": 50.0,
+  "monthly_cutoff": "month_start",
+  "historical_labels": "fully_matured_injected_bar_adjusted_prices",
+  "feature_source_commit": "f72e6b9",
+  "feature_pool": "point_in_time_official_pool",
+  "closing_source_policy": "exclude_1130_1500_and_anchor_to_last_available_minute",
+  "normalization": "contemporaneous_cross_section",
+  "risk_data": "official_evaluator_only",
+  "research_role": "five_previously_observed_research_years_causal_monthly_fit",
+  "cases": [
+    {
+      "case_id": "M006-Y2022",
+      "experiment": "M006",
+      "notebook": "M006.ipynb",
+      "role": "reused_research_annual_coverage_and_stability",
+      "start": "2022-01-01 00:00:00",
+      "end": "2022-12-31 23:59:59"
+    },
+    {
+      "case_id": "M006-Y2025",
+      "experiment": "M006",
+      "notebook": "M006.ipynb",
+      "role": "reused_research_annual_coverage_and_stability",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    },
+    {
+      "case_id": "M006-Y2021",
+      "experiment": "M006",
+      "notebook": "M006.ipynb",
+      "role": "reused_research_annual_coverage_and_stability",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-12-31 23:59:59"
+    },
+    {
+      "case_id": "M006-Y2023",
+      "experiment": "M006",
+      "notebook": "M006.ipynb",
+      "role": "reused_research_annual_coverage_and_stability",
+      "start": "2023-01-01 00:00:00",
+      "end": "2023-12-31 23:59:59"
+    },
+    {
+      "case_id": "M006-Y2024",
+      "experiment": "M006",
+      "notebook": "M006.ipynb",
+      "role": "reused_research_annual_coverage_and_stability",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-12-31 23:59:59"
+    }
+  ]
+}

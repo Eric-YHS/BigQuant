@@ -1,0 +1,17 @@
+[
+  {
+    "source_path": "scripts/run_slot_history_sensitivity.py",
+    "file": "run_slot_history_sensitivity.py",
+    "sha256": "0b6c7f26e8a8fb89316bbc05682a9789062d8509351577567ac5f85c19df7f2e"
+  },
+  {
+    "source_path": "scripts/run_platform_validation.py",
+    "file": "run_platform_validation.py",
+    "sha256": "92d5694125f264777af713028ae47a4e331a3b5f81a0adfee60073f7c65a118e"
+  },
+  {
+    "source_path": "configs/slot_history_sensitivity_plan.json",
+    "file": "slot_history_sensitivity_plan.json",
+    "sha256": "cb2f05c07cfa73b8e53bdb675861b6657b260dc39d335f96498065a2d32e717e"
+  }
+]

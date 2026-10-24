@@ -1,0 +1,42 @@
+[
+  {
+    "source_path": "scripts/run_platform_validation.py",
+    "file": "run_platform_validation.py",
+    "sha256": "264a04ccfc6638e23926ba0cc4859de7ae19cbbb071a83fe6cec05d8ef0508fa"
+  },
+  {
+    "source_path": "scripts/build_year_candidate.py",
+    "file": "build_year_candidate.py",
+    "sha256": "70e76ad06376c3604d5323aa6c9cd65aacc317b95e25878acad50f8d54123514"
+  },
+  {
+    "source_path": "scripts/run_slot_history_sensitivity.py",
+    "file": "run_slot_history_sensitivity.py",
+    "sha256": "0b6c7f26e8a8fb89316bbc05682a9789062d8509351577567ac5f85c19df7f2e"
+  },
+  {
+    "source_path": "scripts/import_validation_state.py",
+    "file": "import_validation_state.py",
+    "sha256": "d6dcc4dfcb4939e39d87d93491c09d2178758790de35c7890ea3760a98c8db26"
+  },
+  {
+    "source_path": "src/gifp_factor/year_model.py",
+    "file": "year_model.py",
+    "sha256": "08e610098f3efae7ae2b9d05250a5752bce94cb187ebeca9bb411f28e36822da"
+  },
+  {
+    "source_path": "tests/test_year_model.py",
+    "file": "test_year_model.py",
+    "sha256": "de3fb8e8f1b7719df61b32e22f60d55c0ae5b9860fb9b0708eaa71e68f83391f"
+  },
+  {
+    "source_path": "parameters/slot_year/parameters.json",
+    "file": "parameters.json",
+    "sha256": "6f0e44fe1850f9fe15cc0dddaaf6b2ac67d612e8d0defc87f2387ff3d1dd6dca"
+  },
+  {
+    "source_path": "configs/slot_year_preflight_plan.json",
+    "file": "slot_year_preflight_plan.json",
+    "sha256": "1c67c32646a307d930140d1aab375c6e446ef9d7a90cca8405eeb54f4702d32e"
+  }
+]

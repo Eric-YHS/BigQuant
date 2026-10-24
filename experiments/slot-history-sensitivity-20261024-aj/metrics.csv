@@ -1,0 +1,2 @@
+case_id,experiment,role,start,end,ic_mean,ic_ir,sharpe_ratio,turnover,max_drawdown,rows,sections,compute_seconds,evaluation_seconds,process_rss_mb,notebook_sha256
+M006-HISTORY-DEV24,M006,simulated_limited_history_reused_research,2024-01-01 00:00:00,2024-02-29 23:59:59,0.017089667429994456,0.23130743521114028,10.77948742197147,0.7379279279279279,0.33752522777049354,177600,592,16.53229469060898,5.48944768961519,428.640625,263f7c60d31e55be1c0bd9f5d58033d63f18c9107336fd7e324c4cbd726c971f

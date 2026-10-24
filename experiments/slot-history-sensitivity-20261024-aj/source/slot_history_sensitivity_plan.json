@@ -1,0 +1,18 @@
+{
+  "plan_id": "slot-history-sensitivity-20261024-aj",
+  "created_at": "2026-10-24T11:52:05.089448+08:00",
+  "blas_threads": 1,
+  "history_available_from": "2024-01-01 00:00:00",
+  "sensitivity_runner_sha256": "0b6c7f26e8a8fb89316bbc05682a9789062d8509351577567ac5f85c19df7f2e",
+  "simulation": "authorized_bar_history_clipped_at_request_start_unchanged_notebook",
+  "cases": [
+    {
+      "case_id": "M006-HISTORY-DEV24",
+      "experiment": "M006",
+      "notebook": "M006.ipynb",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-02-29 23:59:59",
+      "role": "simulated_limited_history_reused_research"
+    }
+  ]
+}

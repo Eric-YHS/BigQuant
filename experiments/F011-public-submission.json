@@ -1,13 +1,13 @@
 {
   "experiment": "F011",
   "submission_id": "12dbb5d2-0dca-426e-a9d7-11416e2c7678",
-  "observed_at": "2026-10-24T01:40:05.827Z",
+  "observed_at": "2026-10-24T04:04:37.318Z",
   "source": "competition_submission_record_ui",
   "source_url": "https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c?activeKey=submissions",
   "submitted_file": "F011.ipynb",
   "local_notebook_sha256": "f7d1372763c4a6a79036edec9535805ba241da32b6171792cbbc16a24ea03c44",
   "metrics_display_precision": "rounded_by_platform_ui",
-  "displayed_public_score": 0.35603,
+  "displayed_public_score": 0.3415,
   "score_status": "scored",
   "private_candidate_selected": false,
   "score_observations": [
@@ -86,6 +86,22 @@
     {
       "observed_at": "2026-10-24T01:40:05.827Z",
       "displayed_score": 0.35603
+    },
+    {
+      "observed_at": "2026-10-24T03:44:10.103Z",
+      "displayed_score": 0.32733
+    },
+    {
+      "observed_at": "2026-10-24T03:45:49.945Z",
+      "displayed_score": 0.32733
+    },
+    {
+      "observed_at": "2026-10-24T03:50:10.188Z",
+      "displayed_score": 0.32733
+    },
+    {
+      "observed_at": "2026-10-24T04:04:37.318Z",
+      "displayed_score": 0.3415
     }
   ],
   "metrics": {

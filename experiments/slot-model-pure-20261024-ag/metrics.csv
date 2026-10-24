@@ -1,0 +1,1 @@
+case_id,experiment,role,start,end,ic_mean,ic_ir,sharpe_ratio,turnover,max_drawdown,rows,sections,compute_seconds,evaluation_seconds,process_rss_mb,notebook_sha256

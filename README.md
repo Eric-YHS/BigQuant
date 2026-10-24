@@ -22,6 +22,8 @@ python scripts/build_deep_book_candidates.py
 python scripts/build_liquidity_candidates.py
 python scripts/build_depth_ensemble.py
 python scripts/build_cpu_candidates.py
+python scripts/build_slot_candidates.py
+python scripts/build_year_candidate.py parameters/slot_year/parameters.json
 ```
 
 将 `notebooks/baseline_sql.ipynb` 上传至 GIFP 比赛空间，在已授权的开发日期内运行调试单元格，再调用官方评测模块。入口代码包含在 Notebook 中，可独立调用 `main(datasources, start_date, end_date)`。
@@ -45,6 +47,8 @@ python scripts/build_cpu_candidates.py
 | [第六轮研究](docs/SIXTH_ROUND.md) | 价差、成交额相对过去同时点历史的条件压力 |
 | [第七轮研究](docs/SEVENTH_ROUND.md) | 近端反向压力与远近盘口差排名组合 |
 | [第八轮研究](docs/EIGHTH_ROUND.md) | 成熟历史收益、月度 CPU 模型与时间边界 |
+| [第九轮研究](docs/NINTH_ROUND.md) | 团队短窗特征、因果分时点回归与压力组合 |
+| [第十轮研究](docs/TENTH_ROUND.md) | 按年封存成熟历史参数、收盘前报价与受限历史检验 |
 | [模型年度比较](docs/CPU_COMPARISON.md) | 同年度官方指标、训练月数与历史窗口证据 |
 | [长区间与统计诊断](docs/CPU_SCOPE_DIAGNOSTICS.md) | M002 五年单次调用、资源记录和分块区间 |
 | [实验目录](docs/EXPERIMENTS.md) | 固定版本、年度评测数量与公榜记录 |

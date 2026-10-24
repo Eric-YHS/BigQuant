@@ -1,0 +1,27 @@
+[
+  {
+    "source_path": "scripts/run_year_scope_profile.py",
+    "file": "run_year_scope_profile.py",
+    "sha256": "1941d567821b0286da793e6b0a1a9e56e350e19b30c765a7d9b586191bee7f93"
+  },
+  {
+    "source_path": "scripts/run_platform_validation.py",
+    "file": "run_platform_validation.py",
+    "sha256": "264a04ccfc6638e23926ba0cc4859de7ae19cbbb071a83fe6cec05d8ef0508fa"
+  },
+  {
+    "source_path": "scripts/build_year_candidate.py",
+    "file": "build_year_candidate.py",
+    "sha256": "70e76ad06376c3604d5323aa6c9cd65aacc317b95e25878acad50f8d54123514"
+  },
+  {
+    "source_path": "src/gifp_factor/year_model.py",
+    "file": "year_model.py",
+    "sha256": "08e610098f3efae7ae2b9d05250a5752bce94cb187ebeca9bb411f28e36822da"
+  },
+  {
+    "source_path": "configs/slot_year_fullscope_plan.json",
+    "file": "slot_year_fullscope_plan.json",
+    "sha256": "c81f3f7fe168150d830df57cd958723828b4bfedebc40900012f8d5747ca00d2"
+  }
+]

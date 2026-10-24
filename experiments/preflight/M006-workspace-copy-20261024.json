@@ -1,0 +1,15 @@
+{
+  "observed_at": "2026-10-24T03:42:03.184337+00:00",
+  "files": [
+    {
+      "experiment": "M006",
+      "filename": "M006.ipynb",
+      "sha256": "263f7c60d31e55be1c0bd9f5d58033d63f18c9107336fd7e324c4cbd726c971f",
+      "expected_match": true,
+      "metadata_match": true
+    }
+  ],
+  "all_equal": true,
+  "script_sha256": "5adc192bcd66171cc5bf1db3b5332b64e8b0e0f802da1b72436f148c140668eb",
+  "workspace_folder": "slot_model_candidates"
+}
