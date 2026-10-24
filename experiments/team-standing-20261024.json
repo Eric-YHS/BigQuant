@@ -1,13 +1,13 @@
 {
-  "observed_at": "2026-10-24T04:09:06.335Z",
-  "rank": 4,
-  "score": 0.86507,
-  "submissions": 11,
+  "observed_at": "2026-10-24T05:05:25.499Z",
+  "rank": 2,
+  "score": 0.90993,
+  "submissions": 12,
   "source_url": "https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c?activeKey=leaderboard",
   "scope": "team_leaderboard",
   "membership_verified_in_team_tab": true,
-  "personal_visible_submission_count": 9,
-  "personal_visible_maximum_score": 0.78639,
-  "personal_submission_observed_at": "2026-10-24T04:04:37.318Z",
+  "personal_visible_submission_count": 10,
+  "personal_visible_maximum_score": 0.90993,
+  "personal_submission_observed_at": "2026-10-24T05:03:18.271Z",
   "submissions_outside_current_account_view": 2
 }

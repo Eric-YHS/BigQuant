@@ -18,7 +18,7 @@
   "validation_plan": "cpu-model-blend-20261023-z",
   "validation_plan_sha256": "c29cc93124f8beca2a3389ce8a160abfc61f2ef547ee434f996e81d8effcf896",
   "availability_policy": "exclude_1130_and_1500_source_bars",
-  "platform_displayed_score": 0.77415,
+  "platform_displayed_score": 0.76424,
   "downloaded_notebook_sha256": "ea4331df6d7b4b8b2d74bec273b669e40955a61a124fd3aa226f0e58bf13c48c",
   "downloaded_notebook_json_equal": true
 }

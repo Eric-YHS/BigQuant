@@ -2,20 +2,20 @@
   "observed_date": "2026-10-24",
   "timezone": "Asia/Shanghai",
   "submission_limit_per_day": 5,
-  "created_submissions_today": 4,
+  "created_submissions_today": 5,
   "source": "response_to_competition_ui_submission",
   "last_attempt": {
-    "filename": "M006.ipynb",
+    "filename": "M008.ipynb",
     "exchange_date": "2026-10-24",
     "http_status": 200,
     "business_code": 0,
     "message": "OK",
-    "submission_id": "4a0dcae7-d138-4109-a54e-292581010fb4",
-    "observed_at": "2026-10-24T04:04:37.318Z",
-    "experiment": "M006",
+    "submission_id": "4af80d41-db86-4669-92c5-3821256807fc",
+    "observed_at": "2026-10-24T05:03:18.271Z",
+    "experiment": "M008",
     "submission_created": true
   },
-  "next_action": "Verify M008 full-range resource and coverage profile before the last daily submission.",
+  "next_action": "Public 0.90 target achieved by frozen M008. Preserve the version and use separate identifiers for subsequent research.",
   "queue": [
     {
       "experiment": "M002",
@@ -24,7 +24,7 @@
       "selected_after": "five_annual_evaluations_and_exact_independent_reproduction_in_round8",
       "planned_priority": 1,
       "submission_id": "46effc45-4a11-4e4a-88b1-d8c56dac5e6c",
-      "displayed_public_score": 0.77319
+      "displayed_public_score": 0.76424
     },
     {
       "experiment": "M001",
@@ -33,7 +33,7 @@
       "selected_after": "five_annual_evaluations_and_exact_independent_reproduction_in_round8",
       "planned_priority": 2,
       "submission_id": "8c22557e-8582-4dc2-bb40-5d825e1f87ef",
-      "displayed_public_score": 0.42662
+      "displayed_public_score": 0.39669
     },
     {
       "experiment": "C004",
@@ -42,7 +42,7 @@
       "selected_after": "five_annual_official_evaluations_in_round7",
       "planned_priority": 3,
       "submission_id": "78e05546-cf78-4083-9ff1-4f80d820db59",
-      "displayed_public_score": 0.55887
+      "displayed_public_score": 0.52781
     },
     {
       "experiment": "F017",
@@ -78,14 +78,17 @@
       "selected_after": "five_causal_annual_evaluations_and_exact_overlap_reproduction",
       "priority_for_remaining_today": 1,
       "submission_id": "4a0dcae7-d138-4109-a54e-292581010fb4",
-      "displayed_public_score": 0.74694
+      "displayed_public_score": 0.73377
     },
     {
       "experiment": "M008",
       "frozen_directory": "submissions/M008-20261024-124521",
-      "status": "validated_waiting_fullscope_profile",
+      "status": "scored",
       "notebook_sha256": "82adccfc4b051af6107dcb437a91f4782cb68d7727c74008c40b7bc7f516a34c",
-      "selected_after": "five_past_only_annual_runs_two_controls_limited_history_and_exact_overlaps"
+      "selected_after": "five_past_only_annual_runs_two_controls_limited_history_and_exact_overlaps",
+      "fullscope_evidence": "experiments/slot-year-fullscope-20261024-aq/profile.json",
+      "submission_id": "4af80d41-db86-4669-92c5-3821256807fc",
+      "displayed_public_score": 0.90993
     }
   ],
   "next_day_batch": [
@@ -151,13 +154,15 @@
         "experiments/slot-year-annual-20261024-an/results.json",
         "experiments/slot-year-control-20261024-ao/results.json",
         "experiments/slot-year-limited-20261024-am/results.json",
-        "experiments/slot-year-causality-20261024-ap/diagnostics.json"
+        "experiments/slot-year-causality-20261024-ap/diagnostics.json",
+        "experiments/slot-year-fullscope-20261024-aq/profile.json"
       ]
     }
   ],
   "team_standing_evidence": "experiments/team-standing-20261024.json",
-  "known_personal_created_today": 4,
-  "nominal_personal_remaining_today": 1,
+  "known_personal_created_today": 5,
+  "nominal_personal_remaining_today": 0,
   "quota_scope": "Five-per-day limit observed; whether the counter is account-wide or team-wide remains unconfirmed.",
-  "team_source_commit": "f72e6b9"
+  "team_source_commit": "f72e6b9",
+  "target_achievement_evidence": "experiments/target-090-achievement.json"
 }

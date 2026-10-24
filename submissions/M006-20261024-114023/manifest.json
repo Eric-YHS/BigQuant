@@ -15,7 +15,7 @@
   "validation_plan": "slot-model-blend-20261024-ah",
   "validation_plan_sha256": "d9f7a6bd8e989cf62e9c9922bb6f34fee2129dcfeca33b9d4f3892e773f46c1f",
   "availability_policy": "exclude_1130_and_1500_source_bars",
-  "platform_displayed_score": 0.74694,
+  "platform_displayed_score": 0.73377,
   "downloaded_notebook_sha256": "dd4911601a6ddd56830aa9fd653a7ec94812022193be210d2bbc05a9c67ef5d8",
   "downloaded_notebook_json_equal": true
 }

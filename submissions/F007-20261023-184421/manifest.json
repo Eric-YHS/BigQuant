@@ -15,7 +15,7 @@
   "validation_plan": "microstructure-20261023-e",
   "validation_plan_sha256": "fab7fa84c5dc8cfd7a1c639d022105baede2211acf19e70284d46e3c46a73576",
   "availability_policy": "exclude_1130_and_1500_source_bars",
-  "platform_displayed_score": 0.30408,
+  "platform_displayed_score": 0.29404,
   "downloaded_notebook_sha256": "84ab62b9fc59d7f0fa2c8bd429122372997b687842e6c4c48f8f69760a87c457",
   "downloaded_notebook_json_equal": true
 }

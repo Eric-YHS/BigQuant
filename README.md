@@ -4,7 +4,7 @@
 
 比赛入口：[比赛详情](https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c) · [GIFP 空间](https://gifp.bigquant.com/)
 
-当前研究目标为官方公榜综合分至少 0.90，进度与达标证据见 [研究目标](docs/RESEARCH_TARGET.md)。
+2026-10-24 13:05，M008 官方公榜综合分为 **0.90993**，团队排名 **第 2**，已达到 0.90 研究目标。代码、正式指标与达标证据见 [研究目标](docs/RESEARCH_TARGET.md)。
 
 共享仓库：[Eric-YHS/BigQuant](https://github.com/Eric-YHS/BigQuant)。队友提交因子与成绩的步骤见 [协作说明](CONTRIBUTING.md)，团队候选集中保存在 [team_factors](team_factors/README.md)。
 
@@ -28,9 +28,9 @@ python scripts/build_year_candidate.py parameters/slot_year/parameters.json
 
 将 `notebooks/baseline_sql.ipynb` 上传至 GIFP 比赛空间，在已授权的开发日期内运行调试单元格，再调用官方评测模块。入口代码包含在 Notebook 中，可独立调用 `main(datasources, start_date, end_date)`。
 
-第一版采用前三档订单簿不平衡度的 15 分钟均值，作为研究比较基准。当前候选使用最近三个 15 分钟窗口的盘口状态，并根据源 Bar 的信息可用时间排除 11:30、15:00 两条输入。当前表现和平台运行状态见 [进度](docs/STATUS.md)。
+第一版采用前三档订单簿不平衡度的 15 分钟均值，作为研究比较基准。B004 使用最近三个 15 分钟窗口的反向盘口状态；M008 将 48 个短窗特征的分时点预测与 B004 排名组合，并按预测日期选用已封存的历史参数。两者排除 11:30、15:00 的源 Bar，当前表现和平台运行状态见 [进度](docs/STATUS.md)。
 
-`notebooks/candidates/B004/factor.ipynb` 为反向订单簿压力；F007 为报价条件下的队列变化，F011 为反向平均每笔委托量失衡。每个目录包含一个可独立运行的入口 Notebook。历史版本与结果按实验编号保存。
+达标入口为 `notebooks/candidates/M008/factor.ipynb`，正式提交的冻结副本位于 `submissions/M008-20261024-124521/`。B004 为反向订单簿压力；F007 为报价条件下的队列变化，F011 为反向平均每笔委托量失衡。每个候选目录包含一个可独立运行的入口 Notebook，历史版本与结果按实验编号保存。
 
 ## 项目资料
 

@@ -3,8 +3,8 @@
   "created_at": "2026-10-24T12:45:21.096344+08:00",
   "notebook_sha256": "82adccfc4b051af6107dcb437a91f4782cb68d7727c74008c40b7bc7f516a34c",
   "source_sha256": "adcecce58b22d1dc49f1aea7914fe58738927529c00ddce16a9065397daeb2c5",
-  "platform_run_status": "validated",
-  "platform_submission_id": null,
+  "platform_run_status": "scored",
+  "platform_submission_id": "4af80d41-db86-4669-92c5-3821256807fc",
   "platform_dependencies": {
     "pandas": "2.2.1",
     "numpy": "1.26.4",
@@ -14,5 +14,8 @@
   },
   "validation_plan": "slot-year-annual-20261024-an",
   "validation_plan_sha256": "ea6f2e84e8693e4890d43989fc07da1652887f6907c67ada839218db472895d9",
-  "availability_policy": "exclude_1130_and_1500_source_bars"
+  "availability_policy": "exclude_1130_and_1500_source_bars",
+  "platform_displayed_score": 0.90993,
+  "downloaded_notebook_sha256": "5a56ee3d26f6538b9f623ff9be1482ef7207680454357718353dbac968d467aa",
+  "downloaded_notebook_json_equal": true
 }

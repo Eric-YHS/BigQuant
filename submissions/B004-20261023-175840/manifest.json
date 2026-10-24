@@ -15,7 +15,7 @@
   "validation_plan": "pressure45safe-20261023-d",
   "validation_plan_sha256": "d635055de3d9d3ed392408bd86568ab78c7053c6bd1b28fb8c2e8b82908d1d0f",
   "availability_policy": "exclude_1130_and_1500_source_bars",
-  "platform_displayed_score": 0.78639,
+  "platform_displayed_score": 0.77947,
   "downloaded_notebook_sha256": "32c6284dea975a5c663c8732a69a9ae7db63620f66ab07b353529ed6f3e2a201",
   "downloaded_notebook_json_equal": true,
   "observed_team_public_rank": 8

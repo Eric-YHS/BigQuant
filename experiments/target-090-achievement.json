@@ -1,0 +1,30 @@
+{
+  "target": "official_public_score_at_least_0.90",
+  "threshold": 0.9,
+  "status": "achieved",
+  "experiment": "M008",
+  "submission_id": "4af80d41-db86-4669-92c5-3821256807fc",
+  "observed_at": "2026-10-24T05:03:18.271Z",
+  "official_public_score": 0.90993,
+  "metrics": {
+    "ic_ir": 0.5672,
+    "ic_mean": 0.0309,
+    "turnover": 0.7596,
+    "max_drawdown": 0.0955,
+    "sharpe_ratio": 18.8968
+  },
+  "notebook_sha256": "82adccfc4b051af6107dcb437a91f4782cb68d7727c74008c40b7bc7f516a34c",
+  "frozen_directory": "submissions/M008-20261024-124521",
+  "platform_saved_notebook_json_equal": true,
+  "platform_saved_entry_source_equal": true,
+  "team_rank": 2,
+  "team_rank_observed_at": "2026-10-24T05:05:25.499Z",
+  "submission_source_url": "https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c?activeKey=submissions",
+  "leaderboard_source_url": "https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c?activeKey=leaderboard",
+  "annual_evidence": "experiments/slot-year-annual-20261024-an/results.json",
+  "overlap_evidence": "experiments/slot-year-causality-20261024-ap/diagnostics.json",
+  "runtime_evidence": "experiments/slot-year-fullscope-20261024-aq/profile.json",
+  "parameter_provenance": "experiments/slot-prefix-fit-20261024-ak/training.json",
+  "submission_evidence": "experiments/M008-public-submission.json",
+  "team_evidence": "experiments/team-standing-20261024.json"
+}

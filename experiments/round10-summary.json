@@ -25,5 +25,8 @@
   "annual_plan_complete": true,
   "control_plan_complete": true,
   "overlap_checks": "complete",
-  "parameter_fit_plan": "slot-prefix-fit-20261024-ak"
+  "parameter_fit_plan": "slot-prefix-fit-20261024-ak",
+  "fullscope_complete": true,
+  "formal_submission_id": "4af80d41-db86-4669-92c5-3821256807fc",
+  "formal_score": 0.90993
 }
