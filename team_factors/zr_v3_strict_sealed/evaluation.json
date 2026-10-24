@@ -1,0 +1,31 @@
+{
+  "submission_id": "42f14590-5391-42b6-bdb8-fbd3de272569",
+  "observed_at": "2026-10-24T21:48:00+08:00",
+  "public_score": 0.8858,
+  "metrics": {
+    "ic_mean": 0.0324,
+    "ic_ir": 0.5842,
+    "sharpe_ratio": 18.0835,
+    "turnover": 0.6383,
+    "max_drawdown": 0.1655
+  },
+  "notebook_sha256": "09b21ed188a9db11ab4e58078e9be66e4fa4bfb5fef4a2f8d596c53c7677c65a",
+  "notebook_bytes": 719877,
+  "notebook_source": "copy stored by the competition platform for this submission (downloaded from the submission file link)",
+  "workspace_file": "submission/v3_strict_sealed.ipynb",
+  "earlier_observations": [
+    {
+      "public_score": 0.8896,
+      "note": "first score shortly after submission"
+    },
+    {
+      "public_score": 0.89177,
+      "note": "later the same day"
+    },
+    {
+      "public_score": 0.89057,
+      "note": "after further submissions by other teams"
+    }
+  ],
+  "note": "Public score is a percentile-based composite and moves as other submissions arrive; compare the five raw metrics. Metrics are the platform public-board values."
+}

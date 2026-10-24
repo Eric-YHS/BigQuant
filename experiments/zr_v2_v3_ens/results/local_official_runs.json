@@ -1,0 +1,50 @@
+{
+  "purpose": "Local runs of the official evaluator (M.gifp_eval._latest) in the GIFP workspace on windows of my own choosing; not the platform public window.",
+  "runs": [
+    {
+      "factor": "v2 structure, weights/trees fitted on 2021-2023 only",
+      "window": "four half-years 2024H1..2025H2 (average)",
+      "role": "out-of-sample",
+      "ic_mean": 0.0472,
+      "ic_ir": 0.824,
+      "sharpe_ratio": 30.3,
+      "max_drawdown": 0.101,
+      "turnover": 0.794,
+      "baseline_v1_same_protocol": {
+        "ic_mean": 0.0429,
+        "ic_ir": 0.733,
+        "sharpe_ratio": 24.9,
+        "max_drawdown": 0.111,
+        "turnover": 0.824
+      }
+    },
+    {
+      "factor": "ens_v3_m008_v2 (v2 child fitted on all data; v3 and M008 sealed by year)",
+      "window": "2024-03-01..2024-03-29",
+      "role": "v3/M008 out-of-sample, v2 child in-sample",
+      "ic_mean": 0.0525,
+      "ic_ir": 0.9569,
+      "sharpe_ratio": 26.7363,
+      "max_drawdown": 0.0626,
+      "turnover": 0.7624
+    }
+  ],
+  "resources": {
+    "ens_v3_m008_v2 one month": {
+      "seconds": 284.7
+    },
+    "ens_v3_m008_v2 2024-01..2025-12 single call": {
+      "seconds": 1730,
+      "peak_rss_gb": 6.8,
+      "rows": 2327924,
+      "sections": 7760
+    }
+  },
+  "public_board_same_snapshot_2026-10-24": {
+    "ens_v3_m008_v2": 0.90062,
+    "v2_linear_gbdt": 0.89753,
+    "v3_strict_sealed": 0.8858,
+    "v1a_slotFM_raw": 0.8284,
+    "v1b_slotFM_ema0.7": 0.79938
+  }
+}
