@@ -1,0 +1,46 @@
+{
+  "observed_at": "2026-10-24T01:32:54.208004+00:00",
+  "files": [
+    {
+      "experiment": "M002",
+      "filename": "M002.ipynb",
+      "sha256": "5fdd9e65d87d01e5064120b1db92445aed6033a15c00cc592656a738c33bd76a",
+      "expected_match": true,
+      "metadata_match": true
+    },
+    {
+      "experiment": "M001",
+      "filename": "M001.ipynb",
+      "sha256": "d8b99cd13993a70e72565366c48c94903ae2b1b866078264afaf8c8d63dd2b8c",
+      "expected_match": true,
+      "metadata_match": true
+    },
+    {
+      "experiment": "C004",
+      "filename": "C004.ipynb",
+      "sha256": "2bcf0e228c991e90abd7d8c794a225481628acf6405eb9f992fa919e503d4c86",
+      "expected_match": true,
+      "metadata_match": true
+    },
+    {
+      "experiment": "F017",
+      "filename": "F017.ipynb",
+      "sha256": "eb474883bc25e819fb731616e156ad5a675718cd2f961ee06235ffdfa7149c9e",
+      "expected_match": true,
+      "metadata_match": true
+    },
+    {
+      "experiment": "C001",
+      "filename": "C001.ipynb",
+      "sha256": "d6066590e7fecd364d86d5fe0980aa7575098527f0baba910ad67f043ca6b194",
+      "expected_match": true,
+      "metadata_match": true
+    }
+  ],
+  "all_equal": true,
+  "script_sha256": "5adc192bcd66171cc5bf1db3b5332b64e8b0e0f802da1b72436f148c140668eb",
+  "workspace_folder": "submission_batch_20261024",
+  "ui_folder_visible": true,
+  "ui_inspection_cancelled": true,
+  "status": "prepared_waiting_next_day_quota"
+}

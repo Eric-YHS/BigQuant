@@ -1,0 +1,12 @@
+[
+  {
+    "source_path": "scripts/run_rank_ic_diagnostics.py",
+    "file": "run_rank_ic_diagnostics.py",
+    "sha256": "df0c7f92dbeaaeae0a76d84dfd3e0d9cdf9cbc064dee1ece31e01cd93108c0af"
+  },
+  {
+    "source_path": "src/gifp_factor/statistics.py",
+    "file": "statistics.py",
+    "sha256": "4b41d818eca4defe911ec9560f971f98f8414a782f6c8610586469eab2923c11"
+  }
+]

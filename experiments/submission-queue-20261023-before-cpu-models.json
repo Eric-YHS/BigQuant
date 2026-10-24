@@ -1,0 +1,46 @@
+{
+  "observed_date": "2026-10-23",
+  "timezone": "Asia/Shanghai",
+  "submission_limit_per_day": 5,
+  "created_submissions_today": 5,
+  "source": "response_to_competition_ui_submission",
+  "last_attempt": {
+    "experiment": "C001",
+    "http_status": 403,
+    "code": 403,
+    "reason": "FORBIDDEN",
+    "message": "每天最多提交 5 次，今日提交次数已达上限",
+    "submission_created": false
+  },
+  "next_action": "Recheck the platform daily quota on the next day and submit the evaluated frozen versions.",
+  "queue": [
+    {
+      "experiment": "C001",
+      "frozen_directory": "submissions/C001-20261023-195734",
+      "status": "validated_waiting_daily_quota"
+    },
+    {
+      "experiment": "C003",
+      "frozen_directory": "submissions/C003-20261023-195734",
+      "status": "validated_ready"
+    },
+    {
+      "experiment": "F012",
+      "frozen_directory": "submissions/F012-20261023-203523",
+      "status": "validated_ready",
+      "selected_after": "five_annual_official_evaluations_in_round4"
+    },
+    {
+      "experiment": "F017",
+      "frozen_directory": "submissions/F017-20261023-210925",
+      "status": "validated_ready",
+      "selected_after": "five_annual_official_evaluations_with_direction_registered_after_2021_2022"
+    },
+    {
+      "experiment": "C004",
+      "frozen_directory": "submissions/C004-20261023-215031",
+      "status": "validated_ready",
+      "selected_after": "five_annual_official_evaluations_in_round7"
+    }
+  ]
+}

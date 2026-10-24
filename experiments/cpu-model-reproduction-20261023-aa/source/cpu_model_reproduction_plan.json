@@ -1,0 +1,28 @@
+{
+  "plan_id": "cpu-model-reproduction-20261023-aa",
+  "created_at": "2026-10-23T22:22:45.292446+08:00",
+  "evaluation_module": "gifp_eval.v1",
+  "blas_threads": 1,
+  "reproduction_of": "cpu-model-preflight-20261023-x",
+  "research_role": "independent_standalone_notebook_reproduction",
+  "cases": [
+    {
+      "case_id": "M001-REPRO24",
+      "experiment": "M001",
+      "notebook": "M001.ipynb",
+      "role": "independent_notebook_reproduction",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-02-29 23:59:59",
+      "expected_ic": 0.02104135566917734
+    },
+    {
+      "case_id": "M002-REPRO24",
+      "experiment": "M002",
+      "notebook": "M002.ipynb",
+      "role": "independent_notebook_reproduction",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-02-29 23:59:59",
+      "expected_ic": 0.02504905350418062
+    }
+  ]
+}

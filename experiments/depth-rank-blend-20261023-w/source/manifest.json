@@ -1,0 +1,42 @@
+[
+  {
+    "source_path": "scripts/run_platform_validation.py",
+    "file": "run_platform_validation.py",
+    "sha256": "da2e10f2bce8045b24b1a5297dccb7c1c30861498623d7299f404703b1bb0036"
+  },
+  {
+    "source_path": "scripts/build_depth_ensemble.py",
+    "file": "build_depth_ensemble.py",
+    "sha256": "ca9408b9f5b8f929b5e22e04c6b016e2e471acc9cbb4dae6476cab202a3ed218"
+  },
+  {
+    "source_path": "scripts/build_round3_candidates.py",
+    "file": "build_round3_candidates.py",
+    "sha256": "eeac8ea52b739c0b9ff6f12d80cce9de2d37f7bd14254928060ed0e66f4c21a8"
+  },
+  {
+    "source_path": "src/gifp_factor/ensemble.py",
+    "file": "ensemble.py",
+    "sha256": "e644c6b0b97af750b0e106b10f40e910be87891b142f444817c9c95c7d7e3ac6"
+  },
+  {
+    "source_path": "tests/test_depth_ensemble.py",
+    "file": "test_depth_ensemble.py",
+    "sha256": "294ad7a752251332124c02797ebc6be534a9c2e4f28f49125036bf065439c440"
+  },
+  {
+    "source_path": "configs/depth_rank_blend_plan.json",
+    "file": "depth_rank_blend_plan.json",
+    "sha256": "100fd4971d8659c25c60427e16ae8ed2ef96bf3fd28bdafeff3a7fdb4a846c3b"
+  },
+  {
+    "source_path": "notebooks/candidates/B004/factor.ipynb",
+    "file": "B004.ipynb",
+    "sha256": "f1cb2da95c3a49b497980572e22136f0e31dfe492bea2bb8da0d297782ae56d2"
+  },
+  {
+    "source_path": "notebooks/candidates/F017/factor.ipynb",
+    "file": "F017.ipynb",
+    "sha256": "eb474883bc25e819fb731616e156ad5a675718cd2f961ee06235ffdfa7149c9e"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "experiment_id": "C003",
+  "created_at": "2026-10-23T19:57:34.642835+08:00",
+  "notebook_sha256": "007152bc7766c86cb352b565dbc297a36ccd249d6fdeae0c502ea3134e4ffd1d",
+  "source_sha256": "a1133f7d85543944dedea0843b18bc152e9c6d41a0f01d9581f8971e69f48aac",
+  "platform_run_status": "validated",
+  "platform_submission_id": null,
+  "platform_dependencies": {
+    "pandas": "2.2.1",
+    "numpy": "1.26.4",
+    "pyarrow": "13.0.0",
+    "bigmodule": "0.1.0.post10+gd0777e3",
+    "python": "3.11.8"
+  },
+  "validation_plan": "rank-blend-20261023-i",
+  "validation_plan_sha256": "432e8ee283061b5dc4d5133dccc4c08a029e4c7cfd7e3b4953fad8b3e92f21bf",
+  "availability_policy": "exclude_1130_and_1500_source_bars"
+}

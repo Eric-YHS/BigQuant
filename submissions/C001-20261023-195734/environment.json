@@ -1,0 +1,12 @@
+{
+  "captured_at": "2026-10-23T10:42:29.454970+00:00",
+  "dependencies": {
+    "pandas": "2.2.1",
+    "numpy": "1.26.4",
+    "pyarrow": "13.0.0",
+    "bigmodule": "0.1.0.post10+gd0777e3",
+    "python": "3.11.8"
+  },
+  "cpu_count": 4,
+  "memory_gib": 16.0
+}

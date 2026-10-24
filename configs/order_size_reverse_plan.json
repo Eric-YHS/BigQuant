@@ -1,0 +1,54 @@
+{
+  "plan_id": "order-size-reverse-20261023-g",
+  "created_at": "2026-10-23T18:35:43.5334008+08:00",
+  "evaluation_module": "gifp_eval.v1",
+  "blas_threads": 1,
+  "direction_selection": {
+    "source_case": "F008-Y2021",
+    "source_ic": -0.011353367162073177,
+    "selected_direction": -1,
+    "note": "Selected before observing F008 later-year metrics"
+  },
+  "cases": [
+    {
+      "case_id": "F011-Y2021",
+      "experiment": "F011",
+      "notebook": "F011.ipynb",
+      "role": "direction_selection_reproduction",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-12-31 23:59:59"
+    },
+    {
+      "case_id": "F011-Y2022",
+      "experiment": "F011",
+      "notebook": "F011.ipynb",
+      "role": "historical_validation",
+      "start": "2022-01-01 00:00:00",
+      "end": "2022-12-31 23:59:59"
+    },
+    {
+      "case_id": "F011-Y2023",
+      "experiment": "F011",
+      "notebook": "F011.ipynb",
+      "role": "historical_validation",
+      "start": "2023-01-01 00:00:00",
+      "end": "2023-12-31 23:59:59"
+    },
+    {
+      "case_id": "F011-Y2024",
+      "experiment": "F011",
+      "notebook": "F011.ipynb",
+      "role": "reused_research_comparison",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-12-31 23:59:59"
+    },
+    {
+      "case_id": "F011-Y2025",
+      "experiment": "F011",
+      "notebook": "F011.ipynb",
+      "role": "reused_research_comparison",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    }
+  ]
+}

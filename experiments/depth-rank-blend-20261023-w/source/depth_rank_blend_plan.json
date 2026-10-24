@@ -1,0 +1,59 @@
+{
+  "plan_id": "depth-rank-blend-20261023-w",
+  "created_at": "2026-10-23T21:39:32.656919+08:00",
+  "evaluation_module": "gifp_eval.v1",
+  "blas_threads": 1,
+  "weights": {
+    "B004": 1.0,
+    "F017": 1.0
+  },
+  "window_minutes": 45,
+  "component_notebook_sha256": {
+    "B004": "f1cb2da95c3a49b497980572e22136f0e31dfe492bea2bb8da0d297782ae56d2",
+    "F017": "eb474883bc25e819fb731616e156ad5a675718cd2f961ee06235ffdfa7149c9e"
+  },
+  "research_role": "retrospective_research_after_round5",
+  "selection_basis": "B004 highest observed public score and F017 positive annual IC across five reused years",
+  "cases": [
+    {
+      "case_id": "C004-Y2021",
+      "experiment": "C004",
+      "notebook": "C004.ipynb",
+      "role": "reused_research_comparison",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-12-31 23:59:59"
+    },
+    {
+      "case_id": "C004-Y2022",
+      "experiment": "C004",
+      "notebook": "C004.ipynb",
+      "role": "reused_research_comparison",
+      "start": "2022-01-01 00:00:00",
+      "end": "2022-12-31 23:59:59"
+    },
+    {
+      "case_id": "C004-Y2023",
+      "experiment": "C004",
+      "notebook": "C004.ipynb",
+      "role": "reused_research_comparison",
+      "start": "2023-01-01 00:00:00",
+      "end": "2023-12-31 23:59:59"
+    },
+    {
+      "case_id": "C004-Y2024",
+      "experiment": "C004",
+      "notebook": "C004.ipynb",
+      "role": "reused_research_comparison",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-12-31 23:59:59"
+    },
+    {
+      "case_id": "C004-Y2025",
+      "experiment": "C004",
+      "notebook": "C004.ipynb",
+      "role": "reused_research_comparison",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    }
+  ]
+}

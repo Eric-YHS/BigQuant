@@ -1,0 +1,22 @@
+[
+  {
+    "source_path": "scripts/run_platform_validation.py",
+    "file": "run_platform_validation.py",
+    "sha256": "5b01f2d5ad5b1ccb324e4e1b4434422fe66f3997ef6fd71fca3b27b90c9e3e64"
+  },
+  {
+    "source_path": "configs/order_size_reverse_plan.json",
+    "file": "order_size_reverse_plan.json",
+    "sha256": "8b69e11919b113cef9e6f8d94b6d388c559b6d7ec0d08ab6823691df24e8ed59"
+  },
+  {
+    "source_path": "scripts/build_microstructure_candidates.py",
+    "file": "build_microstructure_candidates.py",
+    "sha256": "ad0dd696120591fe6405611be6df24cafcf686cc110bab4d05500692b858ff3e"
+  },
+  {
+    "source_path": "src/gifp_factor/microstructure.py",
+    "file": "microstructure.py",
+    "sha256": "83c2beacad36eb30be7b9834705cbe0935555aeaeb60b7d5afdeac4da0e7b2be"
+  }
+]

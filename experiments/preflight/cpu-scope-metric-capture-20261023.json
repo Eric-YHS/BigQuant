@@ -1,0 +1,24 @@
+{
+  "scope": "official_metric_adapter_compatibility",
+  "reference_plan": "pressure45safe-20261023-d",
+  "reference_case": "B004-DEV",
+  "notebook_sha256": "f1cb2da95c3a49b497980572e22136f0e31dfe492bea2bb8da0d297782ae56d2",
+  "metrics": {
+    "ic_ir": 0.2768918558057277,
+    "ic_mean": 0.019429214532029337,
+    "max_drawdown": 0.25684106706517373,
+    "sharpe_ratio": 11.650099590513857,
+    "turnover": 0.3516816816816817
+  },
+  "metric_differences": {
+    "ic_ir": 1.3676571777310187e-06,
+    "ic_mean": 1.9241870080274892e-07,
+    "max_drawdown": 0.0,
+    "sharpe_ratio": 0.0,
+    "turnover": 0.0
+  },
+  "script_sha256": "f029204e4fca8e7137aafd3648b0398756c71f9e72b527997a3e7f23efa96658",
+  "diagnostic_script_sha256": "6bf6a9e7e7f96623e98a2e440d913a2ef457a88ba308e22db076a25bc998aca9",
+  "observed_at": "2026-10-24T01:33:01.512707+00:00",
+  "ic_within_1e_5": true
+}

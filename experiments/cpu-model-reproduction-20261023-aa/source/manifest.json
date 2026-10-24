@@ -1,0 +1,22 @@
+[
+  {
+    "source_path": "scripts/run_platform_validation.py",
+    "file": "run_platform_validation.py",
+    "sha256": "8cb215d11071bc9051bb8df624025f0628a3c7f99f5113f063f5c878a8ea744e"
+  },
+  {
+    "source_path": "scripts/import_validation_state.py",
+    "file": "import_validation_state.py",
+    "sha256": "3d35188fc05d6a482fe8ff76f0f1f4948aab4d01815bf1469f7c53e6cb69783e"
+  },
+  {
+    "source_path": "src/gifp_factor/adaptive_cpu.py",
+    "file": "adaptive_cpu.py",
+    "sha256": "e3045cb10cd6973f38e241ce2c7b9b2aa655d82b4176e5b50370ff0e99ef2dcc"
+  },
+  {
+    "source_path": "configs/cpu_model_reproduction_plan.json",
+    "file": "cpu_model_reproduction_plan.json",
+    "sha256": "355d656859b0e8f041d26c3a64f6a2160c527ec089bed852d11c22759f6ab4a7"
+  }
+]

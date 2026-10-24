@@ -1,0 +1,74 @@
+{
+  "plan_id": "far-depth-positive-20261023-s",
+  "created_at": "2026-10-23T20:54:36.132187+08:00",
+  "evaluation_module": "gifp_eval.v1",
+  "blas_threads": 1,
+  "direction": 1,
+  "window_minutes": 45,
+  "min_valid_minutes": 5,
+  "research_role": "retrospective_direction_fixed_after_2021_2022",
+  "direction_development_cases": [
+    {
+      "case_id": "F014-Y2021",
+      "ic_mean": -0.007892582547106024,
+      "notebook_sha256": "6b755f4ba5522f6b34c3174bde9636e61b303c746fe42cdbb45e0b8a110ee599"
+    },
+    {
+      "case_id": "F014-Y2022",
+      "ic_mean": -0.0038207472214119285,
+      "notebook_sha256": "6b755f4ba5522f6b34c3174bde9636e61b303c746fe42cdbb45e0b8a110ee599"
+    },
+    {
+      "case_id": "F015-Y2021",
+      "ic_mean": -0.012757221739381375,
+      "notebook_sha256": "fa9309df7ad1ac1b67cc3a58e6c35e3bf36c81137a8b05f2fb9a0ff419a7820b"
+    },
+    {
+      "case_id": "F015-Y2022",
+      "ic_mean": -0.0124435315825368,
+      "notebook_sha256": "fa9309df7ad1ac1b67cc3a58e6c35e3bf36c81137a8b05f2fb9a0ff419a7820b"
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "F016-Y2021",
+      "experiment": "F016",
+      "notebook": "F016.ipynb",
+      "role": "direction_development_reproduction",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-12-31 23:59:59"
+    },
+    {
+      "case_id": "F016-Y2022",
+      "experiment": "F016",
+      "notebook": "F016.ipynb",
+      "role": "direction_development_reproduction",
+      "start": "2022-01-01 00:00:00",
+      "end": "2022-12-31 23:59:59"
+    },
+    {
+      "case_id": "F016-Y2023",
+      "experiment": "F016",
+      "notebook": "F016.ipynb",
+      "role": "subsequent_reused_research_validation",
+      "start": "2023-01-01 00:00:00",
+      "end": "2023-12-31 23:59:59"
+    },
+    {
+      "case_id": "F016-Y2024",
+      "experiment": "F016",
+      "notebook": "F016.ipynb",
+      "role": "subsequent_reused_research_validation",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-12-31 23:59:59"
+    },
+    {
+      "case_id": "F016-Y2025",
+      "experiment": "F016",
+      "notebook": "F016.ipynb",
+      "role": "subsequent_reused_research_validation",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    }
+  ]
+}

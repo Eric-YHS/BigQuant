@@ -1,0 +1,56 @@
+[
+  {
+    "file": "2026-10-23-introduction.txt",
+    "url": "https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c",
+    "captured_date": "2026-10-23",
+    "sha256": "e25d36c3264564da5b6088a85c4e7d7c8b9659c5494b42fc099c9066e685df78"
+  },
+  {
+    "file": "2026-10-23-rules.txt",
+    "url": "https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c?activeKey=rules",
+    "captured_date": "2026-10-23",
+    "sha256": "45fcfff42f4edb97331e25edb3add77ecf50ea413692ba7fcf9cfe46bb92726b"
+  },
+  {
+    "file": "2026-10-23-templates-index.txt",
+    "url": "https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c?activeKey=code",
+    "captured_date": "2026-10-23",
+    "sha256": "51ad8a58f9ef829c29c5561367ac7a4583b1600b4555db025665e920e40b57eb"
+  },
+  {
+    "file": "2026-10-23-official-demo-sql.py",
+    "url": "https://gifp.bigquant.com/codesharev3/368bb3e4-ba5c-46f5-978f-2904834af7c5",
+    "captured_date": "2026-10-23",
+    "sha256": "33201a199e783cb5b6ed2a60a249889ee11c47f05ba6b5833688be46d1215fc1"
+  },
+  {
+    "file": "2026-10-23-official-demo-py.py",
+    "url": "https://gifp.bigquant.com/codesharev3/708ee446-f8c4-482e-9883-e9ec7363873b",
+    "captured_date": "2026-10-23",
+    "sha256": "0339af668be57d5bb12f1e804b469479d6a0dfbaff3130422198d41afeb692b3"
+  },
+  {
+    "file": "2026-10-23-official-demo-udf.py",
+    "url": "https://gifp.bigquant.com/codesharev3/8603bd16-94d1-48e5-88ee-72e3c0412ad1",
+    "captured_date": "2026-10-23",
+    "sha256": "9515ee3e6b920e06f3ad15383a085ac9098bbd2de4f6222207d0c6ac18bfe84e"
+  },
+  {
+    "file": "2026-10-23-newcomer.txt",
+    "url": "https://bigquant.com/wiki/doc/jj3xvSc9k2",
+    "captured_date": "2026-10-23",
+    "sha256": "ab11f907429c5c3e09ee6f0c106f235e44f5203bb82778e93ef74cecb54caa02"
+  },
+  {
+    "file": "2026-10-23-discussion-index.txt",
+    "url": "https://gifp.bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c?activeKey=discussion",
+    "captured_date": "2026-10-23",
+    "sha256": "f44cf66674c7a4633ff595eda5df6683b175c7268e83836d0c35b4652968bca5"
+  },
+  {
+    "file": "2026-10-23-data-page-original.txt",
+    "source": "user_supplied_data_page",
+    "captured_date": "2026-10-23",
+    "sha256": "7350f96daa5d426fb7ba45db6e155315e4601a0b9e2c1c1056cd1c6c2d9fb8c6"
+  }
+]

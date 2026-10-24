@@ -1,0 +1,49 @@
+{
+  "plan_id": "window-b005-20261023-j",
+  "created_at": "2026-10-23T19:21:58.3882262+08:00",
+  "evaluation_module": "gifp_eval.v1",
+  "blas_threads": 1,
+  "research_role": "fixed_window_ablation",
+  "cases": [
+    {
+      "case_id": "B005-Y2021",
+      "experiment": "B005",
+      "notebook": "B005.ipynb",
+      "role": "reused_research_comparison",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-12-31 23:59:59"
+    },
+    {
+      "case_id": "B005-Y2022",
+      "experiment": "B005",
+      "notebook": "B005.ipynb",
+      "role": "reused_research_comparison",
+      "start": "2022-01-01 00:00:00",
+      "end": "2022-12-31 23:59:59"
+    },
+    {
+      "case_id": "B005-Y2023",
+      "experiment": "B005",
+      "notebook": "B005.ipynb",
+      "role": "reused_research_comparison",
+      "start": "2023-01-01 00:00:00",
+      "end": "2023-12-31 23:59:59"
+    },
+    {
+      "case_id": "B005-Y2024",
+      "experiment": "B005",
+      "notebook": "B005.ipynb",
+      "role": "reused_research_comparison",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-12-31 23:59:59"
+    },
+    {
+      "case_id": "B005-Y2025",
+      "experiment": "B005",
+      "notebook": "B005.ipynb",
+      "role": "reused_research_comparison",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    }
+  ]
+}

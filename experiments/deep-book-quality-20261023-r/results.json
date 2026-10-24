@@ -1,0 +1,118 @@
+{
+  "plan_id": "deep-book-quality-20261023-r",
+  "status": "complete",
+  "script_sha256": "9471f12ba59567650cd7f3e7875235a389f505688b24b2b42dae62384aa8ed0d",
+  "scope": "continuous_quotes_with_valid_volume_fields_before_pool_alignment",
+  "years": [
+    {
+      "year": 2021,
+      "counts": {
+        "eligible_minutes": 17229939,
+        "inconsistent_bid4": 0,
+        "inconsistent_bid5": 0,
+        "inconsistent_bid6": 0,
+        "inconsistent_bid7": 0,
+        "inconsistent_bid8": 0,
+        "inconsistent_bid9": 0,
+        "inconsistent_bid10": 0,
+        "inconsistent_ask4": 0,
+        "inconsistent_ask5": 0,
+        "inconsistent_ask6": 0,
+        "inconsistent_ask7": 0,
+        "inconsistent_ask8": 0,
+        "inconsistent_ask9": 0,
+        "inconsistent_ask10": 0,
+        "inconsistent_any": 0,
+        "empty_far_book": 145197
+      }
+    },
+    {
+      "year": 2022,
+      "counts": {
+        "eligible_minutes": 17211110,
+        "inconsistent_bid4": 0,
+        "inconsistent_bid5": 0,
+        "inconsistent_bid6": 0,
+        "inconsistent_bid7": 0,
+        "inconsistent_bid8": 0,
+        "inconsistent_bid9": 0,
+        "inconsistent_bid10": 0,
+        "inconsistent_ask4": 0,
+        "inconsistent_ask5": 0,
+        "inconsistent_ask6": 0,
+        "inconsistent_ask7": 0,
+        "inconsistent_ask8": 0,
+        "inconsistent_ask9": 0,
+        "inconsistent_ask10": 0,
+        "inconsistent_any": 0,
+        "empty_far_book": 145097
+      }
+    },
+    {
+      "year": 2023,
+      "counts": {
+        "eligible_minutes": 17251182,
+        "inconsistent_bid4": 0,
+        "inconsistent_bid5": 0,
+        "inconsistent_bid6": 0,
+        "inconsistent_bid7": 0,
+        "inconsistent_bid8": 0,
+        "inconsistent_bid9": 0,
+        "inconsistent_bid10": 0,
+        "inconsistent_ask4": 0,
+        "inconsistent_ask5": 0,
+        "inconsistent_ask6": 0,
+        "inconsistent_ask7": 0,
+        "inconsistent_ask8": 0,
+        "inconsistent_ask9": 0,
+        "inconsistent_ask10": 0,
+        "inconsistent_any": 0,
+        "empty_far_book": 145189
+      }
+    },
+    {
+      "year": 2024,
+      "counts": {
+        "eligible_minutes": 17200196,
+        "inconsistent_bid4": 0,
+        "inconsistent_bid5": 0,
+        "inconsistent_bid6": 0,
+        "inconsistent_bid7": 0,
+        "inconsistent_bid8": 0,
+        "inconsistent_bid9": 0,
+        "inconsistent_bid10": 0,
+        "inconsistent_ask4": 0,
+        "inconsistent_ask5": 0,
+        "inconsistent_ask6": 0,
+        "inconsistent_ask7": 0,
+        "inconsistent_ask8": 0,
+        "inconsistent_ask9": 0,
+        "inconsistent_ask10": 0,
+        "inconsistent_any": 0,
+        "empty_far_book": 145023
+      }
+    },
+    {
+      "year": 2025,
+      "counts": {
+        "eligible_minutes": 17191160,
+        "inconsistent_bid4": 0,
+        "inconsistent_bid5": 0,
+        "inconsistent_bid6": 0,
+        "inconsistent_bid7": 0,
+        "inconsistent_bid8": 0,
+        "inconsistent_bid9": 0,
+        "inconsistent_bid10": 0,
+        "inconsistent_ask4": 0,
+        "inconsistent_ask5": 0,
+        "inconsistent_ask6": 0,
+        "inconsistent_ask7": 0,
+        "inconsistent_ask8": 0,
+        "inconsistent_ask9": 0,
+        "inconsistent_ask10": 0,
+        "inconsistent_any": 0,
+        "empty_far_book": 144882
+      }
+    }
+  ]
+}

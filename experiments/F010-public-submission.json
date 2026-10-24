@@ -1,0 +1,77 @@
+{
+  "experiment": "F010",
+  "submission_id": "2b3a4108-2173-4257-8d0a-9e6429e9e5bf",
+  "observed_at": "2026-10-24T01:40:05.827Z",
+  "source": "competition_submission_record_ui",
+  "source_url": "https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c?activeKey=submissions",
+  "submitted_file": "F010.ipynb",
+  "local_notebook_sha256": "9a419b5a287237656df6e5b67be3b1c450dfa52d2513353f235470801aaa551a",
+  "metrics_display_precision": "rounded_by_platform_ui",
+  "displayed_public_score": 0.30851,
+  "score_status": "scored",
+  "private_candidate_selected": false,
+  "score_observations": [
+    {
+      "observed_at": "2026-10-23T11:45:57.508Z",
+      "displayed_score": null
+    },
+    {
+      "observed_at": "2026-10-23T11:51:17.315Z",
+      "displayed_score": 0.32846
+    },
+    {
+      "observed_at": "2026-10-23T12:00:19.523Z",
+      "displayed_score": 0.32846
+    },
+    {
+      "observed_at": "2026-10-23T13:41:56.270Z",
+      "displayed_score": 0.33016
+    },
+    {
+      "observed_at": "2026-10-23T14:40:44.422Z",
+      "displayed_score": 0.3176
+    },
+    {
+      "observed_at": "2026-10-23T15:55:04.504Z",
+      "displayed_score": 0.31641
+    },
+    {
+      "observed_at": "2026-10-23T16:00:51.706Z",
+      "displayed_score": 0.31641
+    },
+    {
+      "observed_at": "2026-10-24T01:28:56.799Z",
+      "displayed_score": 0.30942
+    },
+    {
+      "observed_at": "2026-10-24T01:29:55.773Z",
+      "displayed_score": 0.30942
+    },
+    {
+      "observed_at": "2026-10-24T01:33:45.763Z",
+      "displayed_score": 0.30942
+    },
+    {
+      "observed_at": "2026-10-24T01:34:21.709Z",
+      "displayed_score": 0.30791
+    },
+    {
+      "observed_at": "2026-10-24T01:38:27.328Z",
+      "displayed_score": 0.30791
+    },
+    {
+      "observed_at": "2026-10-24T01:40:05.827Z",
+      "displayed_score": 0.30851
+    }
+  ],
+  "downloaded_notebook_sha256": "15aff35a76fcfa1f3c0b1667fb9a4a33ed92a1627100d09e78a800664453b174",
+  "notebook_json_equal": true,
+  "entry_source_equal": true,
+  "metrics": {
+    "ic_ir": 0.0607,
+    "ic_mean": 0.0035,
+    "turnover": 0.3968,
+    "max_drawdown": 0.6194,
+    "sharpe_ratio": -1.5444
+  }
+}

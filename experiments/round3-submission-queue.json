@@ -1,0 +1,125 @@
+{
+  "observed_date": "2026-10-24",
+  "timezone": "Asia/Shanghai",
+  "submission_limit_per_day": 5,
+  "created_submissions_today": 3,
+  "source": "response_to_competition_ui_submission",
+  "last_attempt": {
+    "filename": "C004.ipynb",
+    "exchange_date": "2026-10-24",
+    "http_status": 200,
+    "business_code": 0,
+    "message": "OK",
+    "submission_id": "78e05546-cf78-4083-9ff1-4f80d820db59",
+    "observed_at": "2026-10-24T01:40:05.827Z",
+    "experiment": "C004",
+    "submission_created": true
+  },
+  "next_action": "Reconcile the stronger team submission and its factor direction before choosing the next personal-account submission.",
+  "queue": [
+    {
+      "experiment": "M002",
+      "frozen_directory": "submissions/M002-20261023-225028",
+      "status": "scored",
+      "selected_after": "five_annual_evaluations_and_exact_independent_reproduction_in_round8",
+      "planned_priority": 1,
+      "submission_id": "46effc45-4a11-4e4a-88b1-d8c56dac5e6c",
+      "displayed_public_score": 0.77319
+    },
+    {
+      "experiment": "M001",
+      "frozen_directory": "submissions/M001-20261023-225028",
+      "status": "scored",
+      "selected_after": "five_annual_evaluations_and_exact_independent_reproduction_in_round8",
+      "planned_priority": 2,
+      "submission_id": "8c22557e-8582-4dc2-bb40-5d825e1f87ef",
+      "displayed_public_score": 0.42662
+    },
+    {
+      "experiment": "C004",
+      "frozen_directory": "submissions/C004-20261023-215031",
+      "status": "scored",
+      "selected_after": "five_annual_official_evaluations_in_round7",
+      "planned_priority": 3,
+      "submission_id": "78e05546-cf78-4083-9ff1-4f80d820db59",
+      "displayed_public_score": 0.55887
+    },
+    {
+      "experiment": "F017",
+      "frozen_directory": "submissions/F017-20261023-210925",
+      "status": "validated_ready",
+      "selected_after": "five_annual_official_evaluations_with_direction_registered_after_2021_2022",
+      "planned_priority": 4
+    },
+    {
+      "experiment": "C001",
+      "frozen_directory": "submissions/C001-20261023-195734",
+      "status": "validated_waiting_daily_quota",
+      "planned_priority": 5
+    },
+    {
+      "experiment": "F012",
+      "frozen_directory": "submissions/F012-20261023-203523",
+      "status": "validated_deferred_after_priority_batch",
+      "selected_after": "five_annual_official_evaluations_in_round4",
+      "planned_priority": 6
+    },
+    {
+      "experiment": "C003",
+      "frozen_directory": "submissions/C003-20261023-195734",
+      "status": "validated_deferred_after_priority_batch",
+      "planned_priority": 7
+    }
+  ],
+  "next_day_batch": [
+    "M002",
+    "M001",
+    "C004",
+    "F017",
+    "C001"
+  ],
+  "deferred_comparisons": [
+    "F012",
+    "C003"
+  ],
+  "priority_reviewed_at": "2026-10-23T22:51:34.474963+08:00",
+  "priority_basis": "model_diversity_and_full_annual_official_metrics_after_round8",
+  "selection_policy": "Review each accepted submission against the contemporaneous B004 metrics before spending the next daily opportunity.",
+  "paused_directions": [
+    {
+      "direction": "further_cpu_model_blend_weights",
+      "reason": "M001 was weaker than B004 on all five displayed public metrics; M002 had similar IC and weaker turnover, Sharpe and drawdown.",
+      "evidence": [
+        "experiments/M001-public-submission.json",
+        "experiments/M002-public-submission.json"
+      ]
+    },
+    {
+      "direction": "immediate_F017_submission",
+      "reason": "C004 returned weaker values than B004 on all five public metrics. Reconsider the standalone related deep-book factor after team coordination.",
+      "evidence": [
+        "experiments/C004-public-submission.json",
+        "experiments/B004-public-submission.json"
+      ]
+    }
+  ],
+  "remaining_candidate_evidence": "experiments/remaining-candidate-comparison-20261024.json",
+  "selection_decisions": [
+    {
+      "experiment": "M001",
+      "basis": "Five annual IC improvements and positive raw daily block intervals; test the standalone learned signal after the 25% blend failed to improve the public baseline.",
+      "annual_scope": "five_previously_observed_research_years",
+      "creation_evidence": "experiments/preflight/M001-submission-created-20261024.json"
+    },
+    {
+      "experiment": "C004",
+      "basis": "Five annual ICIR and drawdown improvements, four annual IC and Sharpe improvements; test deep-book information after both CPU models failed to improve the public baseline.",
+      "annual_scope": "five_previously_observed_research_years",
+      "creation_evidence": "experiments/preflight/C004-submission-created-20261024.json"
+    }
+  ],
+  "team_standing_evidence": "experiments/team-standing-20261024.json",
+  "known_personal_created_today": 3,
+  "nominal_personal_remaining_today": 2,
+  "quota_scope": "Five-per-day limit observed; whether the counter is account-wide or team-wide remains unconfirmed."
+}

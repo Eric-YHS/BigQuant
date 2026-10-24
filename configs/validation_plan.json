@@ -1,0 +1,18 @@
+{
+  "plan_id": "frozen-candidates-20261023-a",
+  "created_date": "2026-10-23",
+  "evaluation_module": "gifp_eval.v1",
+  "blas_threads": 1,
+  "cases": [
+    {"case_id": "B002-REPRO", "experiment": "B002", "notebook": "B002.ipynb", "role": "reproduction", "start": "2024-01-01 00:00:00", "end": "2024-02-29 23:59:59", "expected_ic": 0.01654643251460545},
+    {"case_id": "F002-REPRO", "experiment": "F002", "notebook": "F002.ipynb", "role": "reproduction", "start": "2024-01-01 00:00:00", "end": "2024-02-29 23:59:59", "expected_ic": 0.009603991606693058},
+    {"case_id": "B002-VAL", "experiment": "B002", "notebook": "B002.ipynb", "role": "chronological_validation", "start": "2024-03-04 00:00:00", "end": "2024-06-28 23:59:59"},
+    {"case_id": "F002-VAL", "experiment": "F002", "notebook": "F002.ipynb", "role": "chronological_validation", "start": "2024-03-04 00:00:00", "end": "2024-06-28 23:59:59"}
+  ],
+  "reserved_periods": [
+    {"role": "holdout", "start": "2024-07-02", "end": "2024-12-30"},
+    {"role": "final_holdout", "start": "2025-01-02", "end": "2025-12-30"}
+  ],
+  "boundary_rule": "February 29 labels end on March 1; validation begins March 4. June 28 labels end on July 1; the next holdout begins July 2.",
+  "source_policy": "Only the named authorized bar1m and historical pool tables; official evaluation handles labels."
+}

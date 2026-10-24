@@ -1,0 +1,27 @@
+[
+  {
+    "source_path": "scripts/run_intraday_diagnostics.py",
+    "file": "run_intraday_diagnostics.py",
+    "sha256": "95fc2356a07c39f4c1f9528f52f6193df70095696e9ef447da6f3089a9fa5571"
+  },
+  {
+    "source_path": "scripts/run_platform_validation.py",
+    "file": "run_platform_validation.py",
+    "sha256": "da2e10f2bce8045b24b1a5297dccb7c1c30861498623d7299f404703b1bb0036"
+  },
+  {
+    "source_path": "src/gifp_factor/statistics.py",
+    "file": "statistics.py",
+    "sha256": "4b41d818eca4defe911ec9560f971f98f8414a782f6c8610586469eab2923c11"
+  },
+  {
+    "source_path": "configs/intraday_diagnostics_plan.json",
+    "file": "intraday_diagnostics_plan.json",
+    "sha256": "72f4e2dd6075d744ce50bdde90406e57b4a9a780ce53ecbad901a9fed3e03aad"
+  },
+  {
+    "source_path": "tests/test_intraday_diagnostics.py",
+    "file": "test_intraday_diagnostics.py",
+    "sha256": "9ee8c0a8dbf15242a1c6b8e6e2aeeb3dbed43044177c1fff87e16d9e5e54aaa6"
+  }
+]

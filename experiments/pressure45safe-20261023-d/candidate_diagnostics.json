@@ -1,0 +1,71 @@
+{
+  "scope": "raw_factor_cross_sectional_similarity",
+  "notebook_sha256": {
+    "B004": "f1cb2da95c3a49b497980572e22136f0e31dfe492bea2bb8da0d297782ae56d2",
+    "F006": "698f19765c09f0b14ad871236893cf7d8454d8d15819a8225950b0d0c8adb89f"
+  },
+  "years": [
+    {
+      "year": 2021,
+      "sections": 3888,
+      "paired_rows": 1160975,
+      "min_paired_rows": 290,
+      "correlation_sections": 3888,
+      "pearson_mean": 0.6595908518013295,
+      "pearson_median": 0.6691298116056914,
+      "pearson_p10": 0.5730757753753584,
+      "pearson_p90": 0.7305955203418752,
+      "section_missing_max": 0.033333333333333326
+    },
+    {
+      "year": 2022,
+      "sections": 3872,
+      "paired_rows": 1158370,
+      "min_paired_rows": 287,
+      "correlation_sections": 3872,
+      "pearson_mean": 0.6372144708905602,
+      "pearson_median": 0.6430263040583791,
+      "pearson_p10": 0.5520609525892105,
+      "pearson_p90": 0.7141691781580077,
+      "section_missing_max": 0.043333333333333335
+    },
+    {
+      "year": 2023,
+      "sections": 3872,
+      "paired_rows": 1160288,
+      "min_paired_rows": 294,
+      "correlation_sections": 3872,
+      "pearson_mean": 0.657482748702951,
+      "pearson_median": 0.6619335552513528,
+      "pearson_p10": 0.5772608282400266,
+      "pearson_p90": 0.7319480696200508,
+      "section_missing_max": 0.020000000000000018
+    },
+    {
+      "year": 2024,
+      "sections": 3872,
+      "paired_rows": 1157609,
+      "min_paired_rows": 221,
+      "correlation_sections": 3872,
+      "pearson_mean": 0.680726114700551,
+      "pearson_median": 0.6889971306938392,
+      "pearson_p10": 0.5976256590245493,
+      "pearson_p90": 0.7527452891944483,
+      "section_missing_max": 0.2633333333333333
+    },
+    {
+      "year": 2025,
+      "sections": 3872,
+      "paired_rows": 1156667,
+      "min_paired_rows": 221,
+      "correlation_sections": 3872,
+      "pearson_mean": 0.6788212705024004,
+      "pearson_median": 0.6834452204801322,
+      "pearson_p10": 0.6010447236360646,
+      "pearson_p90": 0.7498592409706448,
+      "section_missing_max": 0.2633333333333333
+    }
+  ],
+  "status": "complete",
+  "script_sha256": "dfed1a94df6c8bc5d789edd9ed68145d8905f4e02fe72b525a52496b32f51235"
+}

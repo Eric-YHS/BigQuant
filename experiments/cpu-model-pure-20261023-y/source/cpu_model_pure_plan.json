@@ -1,0 +1,105 @@
+{
+  "plan_id": "cpu-model-pure-20261023-y",
+  "created_at": "2026-10-23T22:13:38.066792+08:00",
+  "evaluation_module": "gifp_eval.v1",
+  "blas_threads": 1,
+  "model_weight": 1.0,
+  "training_market_days": 127,
+  "minimum_training_rows": 50000,
+  "minimum_training_days": 20,
+  "minimum_label_names": 180,
+  "monthly_cutoff": "month_start",
+  "random_seed": 20261023,
+  "historical_labels": "fully_matured_injected_bar_adjusted_prices",
+  "research_role": "reused_research_validation_after_compatibility_check",
+  "compatibility_plan": "cpu-model-preflight-20261023-x",
+  "compatibility_case": {
+    "case_id": "M001-DEV24",
+    "experiment": "M001",
+    "notebook": "M001.ipynb",
+    "role": "reused_research_preflight",
+    "start": "2024-01-01 00:00:00",
+    "end": "2024-02-29 23:59:59",
+    "notebook_sha256": "d8b99cd13993a70e72565366c48c94903ae2b1b866078264afaf8c8d63dd2b8c",
+    "completed_at": "2026-10-23T14:09:16.873385+00:00",
+    "metrics": {
+      "ic_ir": 0.22835171589520933,
+      "ic_mean": 0.02104135566917734,
+      "max_drawdown": 0.3273498222272567,
+      "sharpe_ratio": 1.3322084007647925,
+      "turnover": 0.4635135135135135
+    },
+    "rows": 177381,
+    "sections": 592,
+    "min_rows_per_section": 293,
+    "compute_seconds": 82.64303913200274,
+    "evaluation_seconds": 11.317444378975779,
+    "process_rss_mb": 417.23046875,
+    "evaluation_exclusions": [],
+    "cpu_model_audit": [
+      {
+        "cutoff": "2024-01-01 00:00:00",
+        "training_rows": 603947,
+        "training_days": 126,
+        "prediction_rows": 105525,
+        "trained": true,
+        "latest_origin": "2023-12-28 15:00:00",
+        "latest_endpoint": "2023-12-29 15:00:00",
+        "feature_count": 10
+      },
+      {
+        "cutoff": "2024-02-01 00:00:00",
+        "training_rows": 604112,
+        "training_days": 126,
+        "prediction_rows": 71856,
+        "trained": true,
+        "latest_origin": "2024-01-30 15:00:00",
+        "latest_endpoint": "2024-01-31 15:00:00",
+        "feature_count": 10
+      }
+    ]
+  },
+  "parameters_unchanged_after_compatibility": true,
+  "cases": [
+    {
+      "case_id": "M001-Y2021",
+      "experiment": "M001",
+      "notebook": "M001.ipynb",
+      "role": "reused_research_validation",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-12-31 23:59:59"
+    },
+    {
+      "case_id": "M001-Y2022",
+      "experiment": "M001",
+      "notebook": "M001.ipynb",
+      "role": "reused_research_validation",
+      "start": "2022-01-01 00:00:00",
+      "end": "2022-12-31 23:59:59"
+    },
+    {
+      "case_id": "M001-Y2023",
+      "experiment": "M001",
+      "notebook": "M001.ipynb",
+      "role": "reused_research_validation",
+      "start": "2023-01-01 00:00:00",
+      "end": "2023-12-31 23:59:59"
+    },
+    {
+      "case_id": "M001-Y2024",
+      "experiment": "M001",
+      "notebook": "M001.ipynb",
+      "role": "reused_research_validation",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-12-31 23:59:59"
+    },
+    {
+      "case_id": "M001-Y2025",
+      "experiment": "M001",
+      "notebook": "M001.ipynb",
+      "role": "reused_research_validation",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    }
+  ]
+}

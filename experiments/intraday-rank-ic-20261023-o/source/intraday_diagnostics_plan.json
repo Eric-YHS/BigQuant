@@ -1,0 +1,41 @@
+{
+  "plan_id": "intraday-rank-ic-20261023-o",
+  "created_at": "2026-10-23T20:30:11.601009+08:00",
+  "experiment": "B004",
+  "notebook": "B004.ipynb",
+  "research_role": "retrospective_diagnostic_no_time_filter_selection",
+  "settings": {
+    "min_names": 180,
+    "min_sections_per_day": 8,
+    "block_trading_days": 5,
+    "bootstrap_samples": 2000,
+    "seed": 20261023
+  },
+  "years": [
+    {
+      "year": 2021,
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-12-31 23:59:59"
+    },
+    {
+      "year": 2022,
+      "start": "2022-01-01 00:00:00",
+      "end": "2022-12-31 23:59:59"
+    },
+    {
+      "year": 2023,
+      "start": "2023-01-01 00:00:00",
+      "end": "2023-12-31 23:59:59"
+    },
+    {
+      "year": 2024,
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-12-31 23:59:59"
+    },
+    {
+      "year": 2025,
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    }
+  ]
+}

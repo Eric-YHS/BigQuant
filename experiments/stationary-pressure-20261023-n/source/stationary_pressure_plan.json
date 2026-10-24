@@ -1,0 +1,52 @@
+{
+  "plan_id": "stationary-pressure-20261023-n",
+  "created_at": "2026-10-23T20:19:27.795965+08:00",
+  "evaluation_module": "gifp_eval.v1",
+  "blas_threads": 1,
+  "research_role": "retrospective_research_after_round3",
+  "direction": -1,
+  "window_minutes": 45,
+  "min_valid_minutes": 5,
+  "cases": [
+    {
+      "case_id": "F013-Y2021",
+      "experiment": "F013",
+      "notebook": "F013.ipynb",
+      "role": "reused_research_comparison",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-12-31 23:59:59"
+    },
+    {
+      "case_id": "F013-Y2022",
+      "experiment": "F013",
+      "notebook": "F013.ipynb",
+      "role": "reused_research_comparison",
+      "start": "2022-01-01 00:00:00",
+      "end": "2022-12-31 23:59:59"
+    },
+    {
+      "case_id": "F013-Y2023",
+      "experiment": "F013",
+      "notebook": "F013.ipynb",
+      "role": "reused_research_comparison",
+      "start": "2023-01-01 00:00:00",
+      "end": "2023-12-31 23:59:59"
+    },
+    {
+      "case_id": "F013-Y2024",
+      "experiment": "F013",
+      "notebook": "F013.ipynb",
+      "role": "reused_research_comparison",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-12-31 23:59:59"
+    },
+    {
+      "case_id": "F013-Y2025",
+      "experiment": "F013",
+      "notebook": "F013.ipynb",
+      "role": "reused_research_comparison",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    }
+  ]
+}

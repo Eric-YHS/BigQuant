@@ -1,0 +1,34 @@
+{
+  "original_plan": "cpu-model-preflight-20261023-x",
+  "reproduction_plan": "cpu-model-reproduction-20261023-aa",
+  "comparisons": [
+    {
+      "experiment": "M001",
+      "notebook_sha256": "d8b99cd13993a70e72565366c48c94903ae2b1b866078264afaf8c8d63dd2b8c",
+      "metric_differences": {
+        "ic_ir": 0.0,
+        "ic_mean": 0.0,
+        "max_drawdown": 0.0,
+        "sharpe_ratio": 0.0,
+        "turnover": 0.0
+      },
+      "all_metrics_within_1e_8": true,
+      "ic_within_1e_5": true,
+      "monthly_audit_equal": true
+    },
+    {
+      "experiment": "M002",
+      "notebook_sha256": "5fdd9e65d87d01e5064120b1db92445aed6033a15c00cc592656a738c33bd76a",
+      "metric_differences": {
+        "ic_ir": 0.0,
+        "ic_mean": 0.0,
+        "max_drawdown": 0.0,
+        "sharpe_ratio": 0.0,
+        "turnover": 0.0
+      },
+      "all_metrics_within_1e_8": true,
+      "ic_within_1e_5": true,
+      "monthly_audit_equal": true
+    }
+  ]
+}

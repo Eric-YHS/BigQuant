@@ -1,0 +1,42 @@
+[
+  {
+    "source_path": "scripts/run_platform_validation.py",
+    "file": "run_platform_validation.py",
+    "sha256": "8cb215d11071bc9051bb8df624025f0628a3c7f99f5113f063f5c878a8ea744e"
+  },
+  {
+    "source_path": "scripts/build_cpu_candidates.py",
+    "file": "build_cpu_candidates.py",
+    "sha256": "d8beada00b8169bb730ec5b55b59123d4834edf68d919b24bb356eeb91f2b966"
+  },
+  {
+    "source_path": "scripts/build_round3_candidates.py",
+    "file": "build_round3_candidates.py",
+    "sha256": "eeac8ea52b739c0b9ff6f12d80cce9de2d37f7bd14254928060ed0e66f4c21a8"
+  },
+  {
+    "source_path": "src/gifp_factor/baseline.py",
+    "file": "baseline.py",
+    "sha256": "4c62bdd507830b873ab209945a451e6a650090ce2b72cde06d4436f9c5f16414"
+  },
+  {
+    "source_path": "src/gifp_factor/adaptive_cpu.py",
+    "file": "adaptive_cpu.py",
+    "sha256": "e3045cb10cd6973f38e241ce2c7b9b2aa655d82b4176e5b50370ff0e99ef2dcc"
+  },
+  {
+    "source_path": "tests/test_adaptive_cpu.py",
+    "file": "test_adaptive_cpu.py",
+    "sha256": "a53ed5e64c1f238476cff9a573e84da666ab3c2f9782b864a2c18c56e3df1c88"
+  },
+  {
+    "source_path": "pyproject.toml",
+    "file": "pyproject.toml",
+    "sha256": "70e59ea2c4a7228912a0065c6b3e0b5d195c0ed01dbe20ce78f869f1f178a5da"
+  },
+  {
+    "source_path": "configs/cpu_model_preflight_plan.json",
+    "file": "cpu_model_preflight_plan.json",
+    "sha256": "4c9468ba55ec1dbe263e859fb0c9d045726d9b9e8638b3255226762c13bcbff5"
+  }
+]

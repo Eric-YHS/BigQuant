@@ -1,0 +1,144 @@
+{
+  "cpu_count": 4,
+  "memory_gib": 16.0,
+  "observations": [
+    {
+      "observed_at": "2026-10-23T14:20:30.048665+00:00",
+      "jobs": [
+        {
+          "plan_id": "cpu-model-pure-20261023-y",
+          "status": "running",
+          "phase": "factor",
+          "completed_cases": 1,
+          "rss_mb": 1389.04296875,
+          "cpu_seconds": 417.53
+        },
+        {
+          "plan_id": "cpu-model-blend-20261023-z",
+          "status": "running",
+          "phase": "factor",
+          "completed_cases": 1,
+          "rss_mb": 839.81640625,
+          "cpu_seconds": 413.31
+        }
+      ],
+      "monitor_sha256": "c3342c6f11452a9d687addad42849b102e1c258567aa4b733745330b91bb70bc"
+    },
+    {
+      "observed_at": "2026-10-23T14:25:43.878948+00:00",
+      "jobs": [
+        {
+          "plan_id": "cpu-model-pure-20261023-y",
+          "status": "running",
+          "phase": "official_evaluation",
+          "completed_cases": 1,
+          "rss_mb": 1619.8359375,
+          "cpu_seconds": 625.12
+        },
+        {
+          "plan_id": "cpu-model-blend-20261023-z",
+          "status": "running",
+          "phase": "official_evaluation",
+          "completed_cases": 1,
+          "rss_mb": 644.09765625,
+          "cpu_seconds": 617.71
+        },
+        {
+          "plan_id": "cpu-model-reproduction-20261023-aa",
+          "status": "running",
+          "phase": "factor",
+          "completed_cases": 1,
+          "rss_mb": 1114.46484375,
+          "cpu_seconds": 120.66
+        }
+      ],
+      "monitor_sha256": "c3342c6f11452a9d687addad42849b102e1c258567aa4b733745330b91bb70bc"
+    },
+    {
+      "observed_at": "2026-10-23T14:28:05.366738+00:00",
+      "jobs": [
+        {
+          "plan_id": "cpu-model-pure-20261023-y",
+          "status": "running",
+          "phase": "factor",
+          "completed_cases": 2,
+          "rss_mb": 1418.50390625,
+          "cpu_seconds": 749.05
+        },
+        {
+          "plan_id": "cpu-model-blend-20261023-z",
+          "status": "running",
+          "phase": "factor",
+          "completed_cases": 2,
+          "rss_mb": 1202.2890625,
+          "cpu_seconds": 742.49
+        },
+        {
+          "plan_id": "cpu-model-reproduction-20261023-aa",
+          "status": "complete",
+          "phase": "complete",
+          "completed_cases": 2
+        }
+      ],
+      "monitor_sha256": "c3342c6f11452a9d687addad42849b102e1c258567aa4b733745330b91bb70bc"
+    },
+    {
+      "observed_at": "2026-10-23T14:39:43.166043+00:00",
+      "jobs": [
+        {
+          "plan_id": "cpu-model-pure-20261023-y",
+          "status": "running",
+          "phase": "official_evaluation",
+          "completed_cases": 3,
+          "rss_mb": 2137.4140625,
+          "cpu_seconds": 1328.1599999999999
+        },
+        {
+          "plan_id": "cpu-model-blend-20261023-z",
+          "status": "running",
+          "phase": "official_evaluation",
+          "completed_cases": 3,
+          "rss_mb": 1021.9921875,
+          "cpu_seconds": 1314.2
+        },
+        {
+          "plan_id": "cpu-model-reproduction-20261023-aa",
+          "status": "complete",
+          "phase": "complete",
+          "completed_cases": 2
+        }
+      ],
+      "monitor_sha256": "c3342c6f11452a9d687addad42849b102e1c258567aa4b733745330b91bb70bc"
+    },
+    {
+      "observed_at": "2026-10-23T14:53:33.059477+00:00",
+      "jobs": [
+        {
+          "plan_id": "cpu-model-pure-20261023-y",
+          "status": "complete",
+          "phase": "complete",
+          "completed_cases": 5
+        },
+        {
+          "plan_id": "cpu-model-blend-20261023-z",
+          "status": "complete",
+          "phase": "complete",
+          "completed_cases": 5
+        },
+        {
+          "plan_id": "cpu-model-reproduction-20261023-aa",
+          "status": "complete",
+          "phase": "complete",
+          "completed_cases": 2
+        },
+        {
+          "plan_id": "baseline-annual-reference-20261023-ab",
+          "status": "complete",
+          "phase": "complete",
+          "completed_cases": 1
+        }
+      ],
+      "monitor_sha256": "c3342c6f11452a9d687addad42849b102e1c258567aa4b733745330b91bb70bc"
+    }
+  ]
+}

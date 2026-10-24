@@ -1,0 +1,90 @@
+{
+  "plan_id": "frozen-candidates-20261023-b",
+  "created_date": "2026-10-23",
+  "evaluation_module": "gifp_eval.v1",
+  "blas_threads": 1,
+  "cases": [
+    {
+      "case_id": "B002-Y2021",
+      "experiment": "B002",
+      "notebook": "B002.ipynb",
+      "role": "historical_stability",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-12-31 23:59:59"
+    },
+    {
+      "case_id": "F002-Y2021",
+      "experiment": "F002",
+      "notebook": "F002.ipynb",
+      "role": "historical_stability",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-12-31 23:59:59"
+    },
+    {
+      "case_id": "B002-Y2022",
+      "experiment": "B002",
+      "notebook": "B002.ipynb",
+      "role": "historical_stability",
+      "start": "2022-01-01 00:00:00",
+      "end": "2022-12-31 23:59:59"
+    },
+    {
+      "case_id": "F002-Y2022",
+      "experiment": "F002",
+      "notebook": "F002.ipynb",
+      "role": "historical_stability",
+      "start": "2022-01-01 00:00:00",
+      "end": "2022-12-31 23:59:59"
+    },
+    {
+      "case_id": "B002-Y2023",
+      "experiment": "B002",
+      "notebook": "B002.ipynb",
+      "role": "historical_stability",
+      "start": "2023-01-01 00:00:00",
+      "end": "2023-12-31 23:59:59"
+    },
+    {
+      "case_id": "F002-Y2023",
+      "experiment": "F002",
+      "notebook": "F002.ipynb",
+      "role": "historical_stability",
+      "start": "2023-01-01 00:00:00",
+      "end": "2023-12-31 23:59:59"
+    },
+    {
+      "case_id": "B002-HOLDOUT24",
+      "experiment": "B002",
+      "notebook": "B002.ipynb",
+      "role": "chronological_holdout",
+      "start": "2024-07-02 00:00:00",
+      "end": "2024-12-30 23:59:59"
+    },
+    {
+      "case_id": "F002-HOLDOUT24",
+      "experiment": "F002",
+      "notebook": "F002.ipynb",
+      "role": "chronological_holdout",
+      "start": "2024-07-02 00:00:00",
+      "end": "2024-12-30 23:59:59"
+    },
+    {
+      "case_id": "B002-HOLDOUT25",
+      "experiment": "B002",
+      "notebook": "B002.ipynb",
+      "role": "final_chronological_holdout",
+      "start": "2025-01-02 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    },
+    {
+      "case_id": "F002-HOLDOUT25",
+      "experiment": "F002",
+      "notebook": "F002.ipynb",
+      "role": "final_chronological_holdout",
+      "start": "2025-01-02 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    }
+  ],
+  "parameter_policy": "B002 and F002 formulas and directions frozen before plan A; no parameter changes during plan B.",
+  "label_policy": "Official evaluation only; each case uses its explicitly defined factor timestamps."
+}

@@ -1,0 +1,58 @@
+{
+  "plan_id": "amount-context-20261023-v",
+  "created_at": "2026-10-23T21:31:46.173286+08:00",
+  "evaluation_module": "gifp_eval.v1",
+  "blas_threads": 1,
+  "direction": -1,
+  "window_minutes": 45,
+  "history_market_trading_days": 20,
+  "min_history_observations": 5,
+  "multiplier_bounds": [
+    0.5,
+    2.0
+  ],
+  "missing_multiplier": 1.0,
+  "research_role": "retrospective_research_after_round5",
+  "cases": [
+    {
+      "case_id": "F019-Y2021",
+      "experiment": "F019",
+      "notebook": "F019.ipynb",
+      "role": "reused_research_comparison",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-12-31 23:59:59"
+    },
+    {
+      "case_id": "F019-Y2022",
+      "experiment": "F019",
+      "notebook": "F019.ipynb",
+      "role": "reused_research_comparison",
+      "start": "2022-01-01 00:00:00",
+      "end": "2022-12-31 23:59:59"
+    },
+    {
+      "case_id": "F019-Y2023",
+      "experiment": "F019",
+      "notebook": "F019.ipynb",
+      "role": "reused_research_comparison",
+      "start": "2023-01-01 00:00:00",
+      "end": "2023-12-31 23:59:59"
+    },
+    {
+      "case_id": "F019-Y2024",
+      "experiment": "F019",
+      "notebook": "F019.ipynb",
+      "role": "reused_research_comparison",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-12-31 23:59:59"
+    },
+    {
+      "case_id": "F019-Y2025",
+      "experiment": "F019",
+      "notebook": "F019.ipynb",
+      "role": "reused_research_comparison",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    }
+  ]
+}

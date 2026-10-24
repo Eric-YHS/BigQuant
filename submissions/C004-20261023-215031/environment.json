@@ -1,0 +1,22 @@
+{
+  "captured_at": "2026-10-23T13:05:58.696294+00:00",
+  "dependencies": {
+    "python": "3.11.8",
+    "numpy": "1.26.4",
+    "pandas": "2.2.1",
+    "pyarrow": "13.0.0",
+    "bigmodule": "0.1.0.post10+gd0777e3",
+    "scikit-learn": "1.4.2",
+    "lightgbm": "4.3.0",
+    "xgboost": "1.7.3"
+  },
+  "cpu_count": 4,
+  "memory_gib": 16.0,
+  "script_sha256": "5ddb22f9cac1f4165507b36ea6c3f974f0b2b85a144394c4176090112364068c",
+  "data_scope": "synthetic_random_arrays_only",
+  "synthetic_fit": {
+    "model": "HistGradientBoostingRegressor",
+    "finite_predictions": true,
+    "elapsed_seconds": 0.3032732190331444
+  }
+}

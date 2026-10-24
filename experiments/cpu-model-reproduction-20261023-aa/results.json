@@ -1,0 +1,107 @@
+{
+  "plan_id": "cpu-model-reproduction-20261023-aa",
+  "plan_sha256": "355d656859b0e8f041d26c3a64f6a2160c527ec089bed852d11c22759f6ab4a7",
+  "status": "complete",
+  "numeric_threads": [
+    {
+      "api": "openblas",
+      "threads": 1
+    }
+  ],
+  "completed": [
+    {
+      "case_id": "M001-REPRO24",
+      "experiment": "M001",
+      "notebook": "M001.ipynb",
+      "role": "independent_notebook_reproduction",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-02-29 23:59:59",
+      "expected_ic": 0.02104135566917734,
+      "notebook_sha256": "d8b99cd13993a70e72565366c48c94903ae2b1b866078264afaf8c8d63dd2b8c",
+      "completed_at": "2026-10-23T14:25:00.661536+00:00",
+      "metrics": {
+        "ic_ir": 0.22835171589520933,
+        "ic_mean": 0.02104135566917734,
+        "max_drawdown": 0.3273498222272567,
+        "sharpe_ratio": 1.3322084007647925,
+        "turnover": 0.4635135135135135
+      },
+      "rows": 177381,
+      "sections": 592,
+      "min_rows_per_section": 293,
+      "compute_seconds": 95.34217624005396,
+      "evaluation_seconds": 26.669832600979134,
+      "process_rss_mb": 410.0625,
+      "evaluation_exclusions": [],
+      "cpu_model_audit": [
+        {
+          "cutoff": "2024-01-01 00:00:00",
+          "training_rows": 603947,
+          "training_days": 126,
+          "prediction_rows": 105525,
+          "trained": true,
+          "latest_origin": "2023-12-28 15:00:00",
+          "latest_endpoint": "2023-12-29 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2024-02-01 00:00:00",
+          "training_rows": 604112,
+          "training_days": 126,
+          "prediction_rows": 71856,
+          "trained": true,
+          "latest_origin": "2024-01-30 15:00:00",
+          "latest_endpoint": "2024-01-31 15:00:00",
+          "feature_count": 10
+        }
+      ]
+    },
+    {
+      "case_id": "M002-REPRO24",
+      "experiment": "M002",
+      "notebook": "M002.ipynb",
+      "role": "independent_notebook_reproduction",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-02-29 23:59:59",
+      "expected_ic": 0.02504905350418062,
+      "notebook_sha256": "5fdd9e65d87d01e5064120b1db92445aed6033a15c00cc592656a738c33bd76a",
+      "completed_at": "2026-10-23T14:26:44.503557+00:00",
+      "metrics": {
+        "ic_ir": 0.30914070837819535,
+        "ic_mean": 0.02504905350418062,
+        "max_drawdown": 0.20415795079398402,
+        "sharpe_ratio": 8.487231163414663,
+        "turnover": 0.3866666666666667
+      },
+      "rows": 177381,
+      "sections": 592,
+      "min_rows_per_section": 293,
+      "compute_seconds": 71.3048283320386,
+      "evaluation_seconds": 32.50044881703798,
+      "process_rss_mb": 474.60546875,
+      "evaluation_exclusions": [],
+      "cpu_model_audit": [
+        {
+          "cutoff": "2024-01-01 00:00:00",
+          "training_rows": 603947,
+          "training_days": 126,
+          "prediction_rows": 105525,
+          "trained": true,
+          "latest_origin": "2023-12-28 15:00:00",
+          "latest_endpoint": "2023-12-29 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2024-02-01 00:00:00",
+          "training_rows": 604112,
+          "training_days": 126,
+          "prediction_rows": 71856,
+          "trained": true,
+          "latest_origin": "2024-01-30 15:00:00",
+          "latest_endpoint": "2024-01-31 15:00:00",
+          "feature_count": 10
+        }
+      ]
+    }
+  ]
+}

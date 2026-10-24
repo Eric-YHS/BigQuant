@@ -1,0 +1,22 @@
+[
+  {
+    "source_path": "scripts/run_platform_validation.py",
+    "file": "run_platform_validation.py",
+    "sha256": "8cb215d11071bc9051bb8df624025f0628a3c7f99f5113f063f5c878a8ea744e"
+  },
+  {
+    "source_path": "src/gifp_factor/baseline.py",
+    "file": "baseline.py",
+    "sha256": "4c62bdd507830b873ab209945a451e6a650090ce2b72cde06d4436f9c5f16414"
+  },
+  {
+    "source_path": "configs/baseline_annual_reference_plan.json",
+    "file": "baseline_annual_reference_plan.json",
+    "sha256": "545a7638b8565397862d0978d5ed35fe2253b3db3987d69e0063d6a41e56811c"
+  },
+  {
+    "source_path": "notebooks/candidates/B004/factor.ipynb",
+    "file": "B004.ipynb",
+    "sha256": "f1cb2da95c3a49b497980572e22136f0e31dfe492bea2bb8da0d297782ae56d2"
+  }
+]

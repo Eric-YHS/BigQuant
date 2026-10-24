@@ -1,0 +1,37 @@
+[
+  {
+    "source_path": "scripts/run_platform_validation.py",
+    "file": "run_platform_validation.py",
+    "sha256": "da2e10f2bce8045b24b1a5297dccb7c1c30861498623d7299f404703b1bb0036"
+  },
+  {
+    "source_path": "scripts/run_research_batch.py",
+    "file": "run_research_batch.py",
+    "sha256": "1d68737af734a3a3b025121476ea2aac5feb4dee5a412e095e65a47482234650"
+  },
+  {
+    "source_path": "scripts/build_price_response_candidates.py",
+    "file": "build_price_response_candidates.py",
+    "sha256": "2fb34bae2b0ffcfc0a999d64f903e6d6798abc8794bb6ff396e046becf212ace"
+  },
+  {
+    "source_path": "src/gifp_factor/baseline.py",
+    "file": "baseline.py",
+    "sha256": "4c62bdd507830b873ab209945a451e6a650090ce2b72cde06d4436f9c5f16414"
+  },
+  {
+    "source_path": "src/gifp_factor/price_response.py",
+    "file": "price_response.py",
+    "sha256": "7754ff3b87500fe64495191c03e0dace4538a56d2c77d38a4c5621c55370236e"
+  },
+  {
+    "source_path": "tests/test_price_response.py",
+    "file": "test_price_response.py",
+    "sha256": "099c26160d5310d48eccdb130250153914bad6589021748b8822e58591a39dc8"
+  },
+  {
+    "source_path": "configs/impact_reversal_plan.json",
+    "file": "impact_reversal_plan.json",
+    "sha256": "f966853c115a64c583f5aa77d78d4cec4cc9976b414b926c11a884f3285dc7fb"
+  }
+]

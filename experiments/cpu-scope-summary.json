@@ -1,0 +1,9 @@
+{
+  "finished": true,
+  "plan_id": "cpu-model-fullrange-20261023-ac",
+  "completed_annual_cases": 5,
+  "max_absolute_official_ic_difference": 2.2704769345877063e-08,
+  "full_request_compute_seconds": 966.1481275290134,
+  "full_request_rows": 5793909,
+  "process_peak_rss_mb": 13352.67578125
+}

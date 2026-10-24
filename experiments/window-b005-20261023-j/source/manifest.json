@@ -1,0 +1,37 @@
+[
+  {
+    "source_path": "scripts/run_platform_validation.py",
+    "file": "run_platform_validation.py",
+    "sha256": "da2e10f2bce8045b24b1a5297dccb7c1c30861498623d7299f404703b1bb0036"
+  },
+  {
+    "source_path": "scripts/run_research_batch.py",
+    "file": "run_research_batch.py",
+    "sha256": "1d68737af734a3a3b025121476ea2aac5feb4dee5a412e095e65a47482234650"
+  },
+  {
+    "source_path": "scripts/build_round3_candidates.py",
+    "file": "build_round3_candidates.py",
+    "sha256": "eeac8ea52b739c0b9ff6f12d80cce9de2d37f7bd14254928060ed0e66f4c21a8"
+  },
+  {
+    "source_path": "src/gifp_factor/baseline.py",
+    "file": "baseline.py",
+    "sha256": "4c62bdd507830b873ab209945a451e6a650090ce2b72cde06d4436f9c5f16414"
+  },
+  {
+    "source_path": "src/gifp_factor/microstructure.py",
+    "file": "microstructure.py",
+    "sha256": "83c2beacad36eb30be7b9834705cbe0935555aeaeb60b7d5afdeac4da0e7b2be"
+  },
+  {
+    "source_path": "src/gifp_factor/ensemble.py",
+    "file": "ensemble.py",
+    "sha256": "e644c6b0b97af750b0e106b10f40e910be87891b142f444817c9c95c7d7e3ac6"
+  },
+  {
+    "source_path": "configs/window_b005.json",
+    "file": "window_b005.json",
+    "sha256": "a62f5dd91d651970eb6777b7f0932919905e0270d15f229cda9c055bbc4e734d"
+  }
+]

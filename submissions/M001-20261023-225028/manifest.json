@@ -1,0 +1,24 @@
+{
+  "experiment_id": "M001",
+  "created_at": "2026-10-23T22:50:28.380820+08:00",
+  "notebook_sha256": "d8b99cd13993a70e72565366c48c94903ae2b1b866078264afaf8c8d63dd2b8c",
+  "source_sha256": "0fdd6b37329deb7c686daccbfd198136ef5fd42d1a4173b1318cb3df3006724e",
+  "platform_run_status": "scored",
+  "platform_submission_id": "8c22557e-8582-4dc2-bb40-5d825e1f87ef",
+  "platform_dependencies": {
+    "python": "3.11.8",
+    "numpy": "1.26.4",
+    "pandas": "2.2.1",
+    "pyarrow": "13.0.0",
+    "bigmodule": "0.1.0.post10+gd0777e3",
+    "scikit-learn": "1.4.2",
+    "lightgbm": "4.3.0",
+    "xgboost": "1.7.3"
+  },
+  "validation_plan": "cpu-model-pure-20261023-y",
+  "validation_plan_sha256": "da94db7fe0295a70e2ee402484c54df30d011a05fdfdebedd00e120810773d40",
+  "availability_policy": "exclude_1130_and_1500_source_bars",
+  "platform_displayed_score": 0.42695,
+  "downloaded_notebook_sha256": "20d68d300205f6a9efd51714563fe8ef63b2a4823ed7a5d1d6310ebcf591cd27",
+  "downloaded_notebook_json_equal": true
+}

@@ -1,0 +1,2570 @@
+{
+  "plan_id": "intraday-rank-ic-20261023-o",
+  "status": "complete",
+  "plan_sha256": "72f4e2dd6075d744ce50bdde90406e57b4a9a780ce53ecbad901a9fed3e03aad",
+  "script_sha256": "95fc2356a07c39f4c1f9528f52f6193df70095696e9ef447da6f3089a9fa5571",
+  "statistics_sha256": "4b41d818eca4defe911ec9560f971f98f8414a782f6c8610586469eab2923c11",
+  "notebook_sha256": "f1cb2da95c3a49b497980572e22136f0e31dfe492bea2bb8da0d297782ae56d2",
+  "experiment": "B004",
+  "scope": "raw_spearman_before_official_residualization",
+  "label_usage": "retrospective_evaluation_only",
+  "settings": {
+    "min_names": 180,
+    "min_sections_per_day": 8,
+    "block_trading_days": 5,
+    "bootstrap_samples": 2000,
+    "seed": 20261023
+  },
+  "years": [
+    {
+      "year": 2021,
+      "sections": 3884,
+      "annual": {
+        "days": 243,
+        "mean_daily_rank_ic": 0.0036965601614526397,
+        "std_daily_rank_ic": 0.08856176647772238,
+        "positive_day_fraction": 0.5102880658436214,
+        "iid_standard_error": 0.005681239968424643,
+        "hac5_standard_error": 0.005380788170858538,
+        "hac5_ci95": [
+          -0.006849784653430096,
+          0.014242904976335374
+        ],
+        "hac10_standard_error": 0.005449228804625047,
+        "hac10_ci95": [
+          -0.0069839282956124515,
+          0.01437704861851773
+        ],
+        "bootstrap_block_trading_days": 5,
+        "bootstrap_samples": 2000,
+        "bootstrap_seed": 20261023,
+        "bootstrap_ci95": [
+          -0.0070227116357459525,
+          0.014136069486913658
+        ]
+      },
+      "time_of_day": [
+        {
+          "time": "09:45",
+          "days": 243,
+          "min_names": 272,
+          "status": "estimated",
+          "inference": {
+            "days": 243,
+            "mean_daily_rank_ic": 0.004509549596282203,
+            "std_daily_rank_ic": 0.10354122959984964,
+            "positive_day_fraction": 0.49382716049382713,
+            "iid_standard_error": 0.006642172975744226,
+            "hac5_standard_error": 0.007110611675972294,
+            "hac5_ci95": [
+              -0.009427249288623492,
+              0.0184463484811879
+            ],
+            "hac10_standard_error": 0.00697613740510415,
+            "hac10_ci95": [
+              -0.009163679717721931,
+              0.018182778910286336
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.00927440634787632,
+              0.018132422267767484
+            ]
+          }
+        },
+        {
+          "time": "10:00",
+          "days": 243,
+          "min_names": 272,
+          "status": "estimated",
+          "inference": {
+            "days": 243,
+            "mean_daily_rank_ic": 0.009262038058794001,
+            "std_daily_rank_ic": 0.10738277224417754,
+            "positive_day_fraction": 0.5349794238683128,
+            "iid_standard_error": 0.006888608051278242,
+            "hac5_standard_error": 0.00735587327970667,
+            "hac5_ci95": [
+              -0.005155473569431072,
+              0.023679549687019075
+            ],
+            "hac10_standard_error": 0.007373172888691196,
+            "hac10_ci95": [
+              -0.005189380803040744,
+              0.023713456920628748
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.004871051496477034,
+              0.02317076000358344
+            ]
+          }
+        },
+        {
+          "time": "10:15",
+          "days": 243,
+          "min_names": 272,
+          "status": "estimated",
+          "inference": {
+            "days": 243,
+            "mean_daily_rank_ic": 0.00219846549436412,
+            "std_daily_rank_ic": 0.11478108202125027,
+            "positive_day_fraction": 0.4691358024691358,
+            "iid_standard_error": 0.007363209844760596,
+            "hac5_standard_error": 0.007212905634307824,
+            "hac5_ci95": [
+              -0.011938829548879214,
+              0.016335760537607453
+            ],
+            "hac10_standard_error": 0.007081460055940636,
+            "hac10_ci95": [
+              -0.011681196215279528,
+              0.016078127204007767
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.012055075049734493,
+              0.016208800761944704
+            ]
+          }
+        },
+        {
+          "time": "10:30",
+          "days": 243,
+          "min_names": 272,
+          "status": "estimated",
+          "inference": {
+            "days": 243,
+            "mean_daily_rank_ic": 0.0034535399833107282,
+            "std_daily_rank_ic": 0.11696938955949444,
+            "positive_day_fraction": 0.5061728395061729,
+            "iid_standard_error": 0.0075035898387911465,
+            "hac5_standard_error": 0.00731113769646073,
+            "hac5_ci95": [
+              -0.010876289901752302,
+              0.01778336986837376
+            ],
+            "hac10_standard_error": 0.007421962535422366,
+            "hac10_ci95": [
+              -0.01109350658611711,
+              0.018000586552738566
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.010962898921131187,
+              0.01772876515547276
+            ]
+          }
+        },
+        {
+          "time": "10:45",
+          "days": 243,
+          "min_names": 272,
+          "status": "estimated",
+          "inference": {
+            "days": 243,
+            "mean_daily_rank_ic": 0.008648897269339926,
+            "std_daily_rank_ic": 0.12048459517884103,
+            "positive_day_fraction": 0.51440329218107,
+            "iid_standard_error": 0.0077290903844118835,
+            "hac5_standard_error": 0.007033141948416179,
+            "hac5_ci95": [
+              -0.005136060949555784,
+              0.022433855488235635
+            ],
+            "hac10_standard_error": 0.00720289940659489,
+            "hac10_ci95": [
+              -0.005468785567586058,
+              0.02276658010626591
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.005020053590014105,
+              0.022350678656602656
+            ]
+          }
+        },
+        {
+          "time": "11:00",
+          "days": 241,
+          "min_names": 272,
+          "status": "estimated",
+          "inference": {
+            "days": 241,
+            "mean_daily_rank_ic": 0.007973314608690385,
+            "std_daily_rank_ic": 0.12009428932936522,
+            "positive_day_fraction": 0.5228215767634855,
+            "iid_standard_error": 0.00773595322644092,
+            "hac5_standard_error": 0.006945545770739424,
+            "hac5_ci95": [
+              -0.005639955101958884,
+              0.021586584319339654
+            ],
+            "hac10_standard_error": 0.006954199136451775,
+            "hac10_ci95": [
+              -0.005656915698755094,
+              0.021603544916135864
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.0059510692943630554,
+              0.02124598271277631
+            ]
+          }
+        },
+        {
+          "time": "11:15",
+          "days": 243,
+          "min_names": 272,
+          "status": "estimated",
+          "inference": {
+            "days": 243,
+            "mean_daily_rank_ic": 0.0008130910760723347,
+            "std_daily_rank_ic": 0.1187324034792844,
+            "positive_day_fraction": 0.48559670781893005,
+            "iid_standard_error": 0.007616687234477345,
+            "hac5_standard_error": 0.006539901716840505,
+            "hac5_ci95": [
+              -0.012005116288935056,
+              0.013631298441079725
+            ],
+            "hac10_standard_error": 0.006534719303449417,
+            "hac10_ci95": [
+              -0.011994958758688523,
+              0.013621140910833192
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.011690261154139826,
+              0.013103516765757519
+            ]
+          }
+        },
+        {
+          "time": "11:30",
+          "days": 243,
+          "min_names": 272,
+          "status": "estimated",
+          "inference": {
+            "days": 243,
+            "mean_daily_rank_ic": -0.0025137894956411893,
+            "std_daily_rank_ic": 0.11862419587315129,
+            "positive_day_fraction": 0.51440329218107,
+            "iid_standard_error": 0.007609745713307421,
+            "hac5_standard_error": 0.006528316744748356,
+            "hac5_ci95": [
+              -0.015309290315347966,
+              0.01028171132406559
+            ],
+            "hac10_standard_error": 0.0066456055615398265,
+            "hac10_ci95": [
+              -0.01553917639625925,
+              0.010511597404976869
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.015071638008727527,
+              0.009615999321489202
+            ]
+          }
+        },
+        {
+          "time": "13:15",
+          "days": 243,
+          "min_names": 271,
+          "status": "estimated",
+          "inference": {
+            "days": 243,
+            "mean_daily_rank_ic": 0.005109055508561927,
+            "std_daily_rank_ic": 0.1131026014801766,
+            "positive_day_fraction": 0.5349794238683128,
+            "iid_standard_error": 0.0072555352678474365,
+            "hac5_standard_error": 0.006230200348068813,
+            "hac5_ci95": [
+              -0.007102137173652947,
+              0.0173202481907768
+            ],
+            "hac10_standard_error": 0.005906661986543793,
+            "hac10_ci95": [
+              -0.006468001985063907,
+              0.016686113002187763
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.007675834044773031,
+              0.017404539134143523
+            ]
+          }
+        },
+        {
+          "time": "13:30",
+          "days": 243,
+          "min_names": 271,
+          "status": "estimated",
+          "inference": {
+            "days": 243,
+            "mean_daily_rank_ic": 0.0014483340937083873,
+            "std_daily_rank_ic": 0.11734294583341699,
+            "positive_day_fraction": 0.5267489711934157,
+            "iid_standard_error": 0.00752755348493633,
+            "hac5_standard_error": 0.006471418569486783,
+            "hac5_ci95": [
+              -0.011235646302485707,
+              0.014132314489902481
+            ],
+            "hac10_standard_error": 0.006343208396203989,
+            "hac10_ci95": [
+              -0.010984354362851431,
+              0.013881022550268206
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.012028731983385724,
+              0.013646563619288517
+            ]
+          }
+        },
+        {
+          "time": "13:45",
+          "days": 243,
+          "min_names": 272,
+          "status": "estimated",
+          "inference": {
+            "days": 243,
+            "mean_daily_rank_ic": 0.0020162380896862884,
+            "std_daily_rank_ic": 0.11808256995165803,
+            "positive_day_fraction": 0.51440329218107,
+            "iid_standard_error": 0.00757500039424362,
+            "hac5_standard_error": 0.006491279696711617,
+            "hac5_ci95": [
+              -0.010706670115868481,
+              0.014739146295241057
+            ],
+            "hac10_standard_error": 0.006375417784860673,
+            "hac10_ci95": [
+              -0.01047958076864063,
+              0.014512056948013207
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.011506606360803289,
+              0.014417576493372695
+            ]
+          }
+        },
+        {
+          "time": "14:00",
+          "days": 243,
+          "min_names": 272,
+          "status": "estimated",
+          "inference": {
+            "days": 243,
+            "mean_daily_rank_ic": 0.005296818569787777,
+            "std_daily_rank_ic": 0.11744886867610901,
+            "positive_day_fraction": 0.51440329218107,
+            "iid_standard_error": 0.007534348438463172,
+            "hac5_standard_error": 0.006695338820139418,
+            "hac5_ci95": [
+              -0.007826045517685482,
+              0.018419682657261034
+            ],
+            "hac10_standard_error": 0.0063872268735748056,
+            "hac10_ci95": [
+              -0.007222146102418842,
+              0.017815783241994395
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.008382528580678325,
+              0.018329131898324705
+            ]
+          }
+        },
+        {
+          "time": "14:15",
+          "days": 243,
+          "min_names": 272,
+          "status": "estimated",
+          "inference": {
+            "days": 243,
+            "mean_daily_rank_ic": 0.0055072099562819155,
+            "std_daily_rank_ic": 0.11647322441162161,
+            "positive_day_fraction": 0.5267489711934157,
+            "iid_standard_error": 0.0074717608297148255,
+            "hac5_standard_error": 0.0069403559251984895,
+            "hac5_ci95": [
+              -0.008095887657107123,
+              0.019110307569670956
+            ],
+            "hac10_standard_error": 0.006860153184994475,
+            "hac10_ci95": [
+              -0.007938690286307256,
+              0.01895311019887109
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.007943757825788723,
+              0.018674848102382752
+            ]
+          }
+        },
+        {
+          "time": "14:30",
+          "days": 243,
+          "min_names": 272,
+          "status": "estimated",
+          "inference": {
+            "days": 243,
+            "mean_daily_rank_ic": 0.0021251664194999174,
+            "std_daily_rank_ic": 0.11450350381234962,
+            "positive_day_fraction": 0.51440329218107,
+            "iid_standard_error": 0.007345403194357266,
+            "hac5_standard_error": 0.007449282722221183,
+            "hac5_ci95": [
+              -0.0124754277160536,
+              0.016725760555053436
+            ],
+            "hac10_standard_error": 0.007272907353643093,
+            "hac10_ci95": [
+              -0.012129731993640544,
+              0.01638006483264038
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.012631444940379303,
+              0.016483791966600745
+            ]
+          }
+        },
+        {
+          "time": "14:45",
+          "days": 243,
+          "min_names": 271,
+          "status": "estimated",
+          "inference": {
+            "days": 243,
+            "mean_daily_rank_ic": 0.0017462910114611197,
+            "std_daily_rank_ic": 0.11099187343722354,
+            "positive_day_fraction": 0.5102880658436214,
+            "iid_standard_error": 0.007120132000760209,
+            "hac5_standard_error": 0.007064582243324329,
+            "hac5_ci95": [
+              -0.012100290185454566,
+              0.015592872208376804
+            ],
+            "hac10_standard_error": 0.0066547607909318825,
+            "hac10_ci95": [
+              -0.01129704013876537,
+              0.014789622161687608
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.012026152175985997,
+              0.015400736184023062
+            ]
+          }
+        },
+        {
+          "time": "15:00",
+          "days": 241,
+          "min_names": 271,
+          "status": "estimated",
+          "inference": {
+            "days": 241,
+            "mean_daily_rank_ic": 0.002803471154462873,
+            "std_daily_rank_ic": 0.10631873249282764,
+            "positive_day_fraction": 0.5020746887966805,
+            "iid_standard_error": 0.006848591604579225,
+            "hac5_standard_error": 0.006842374043928389,
+            "hac5_ci95": [
+              -0.010607581971636769,
+              0.016214524280562515
+            ],
+            "hac10_standard_error": 0.00632707186605925,
+            "hac10_ci95": [
+              -0.009597589703013255,
+              0.015204532011939002
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.010895942492738645,
+              0.01677298215134172
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "sections": 3868,
+      "annual": {
+        "days": 242,
+        "mean_daily_rank_ic": 0.0059557438964852535,
+        "std_daily_rank_ic": 0.08328404045308088,
+        "positive_day_fraction": 0.5165289256198347,
+        "iid_standard_error": 0.00535370088808984,
+        "hac5_standard_error": 0.005306615958418732,
+        "hac5_ci95": [
+          -0.004445223382015461,
+          0.016356711174985966
+        ],
+        "hac10_standard_error": 0.005063301153613344,
+        "hac10_ci95": [
+          -0.003968326364596901,
+          0.01587981415756741
+        ],
+        "bootstrap_block_trading_days": 5,
+        "bootstrap_samples": 2000,
+        "bootstrap_seed": 20261023,
+        "bootstrap_ci95": [
+          -0.004698630890926855,
+          0.016778654820146673
+        ]
+      },
+      "time_of_day": [
+        {
+          "time": "09:45",
+          "days": 242,
+          "min_names": 272,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": -7.264395099970448e-05,
+            "std_daily_rank_ic": 0.11097425263660522,
+            "positive_day_fraction": 0.5289256198347108,
+            "iid_standard_error": 0.007133695143313878,
+            "hac5_standard_error": 0.007225035663754331,
+            "hac5_ci95": [
+              -0.014233713851958193,
+              0.014088425949958783
+            ],
+            "hac10_standard_error": 0.007539197414854566,
+            "hac10_ci95": [
+              -0.014849470884114653,
+              0.014704182982115243
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.014636442464805964,
+              0.013830178303401592
+            ]
+          }
+        },
+        {
+          "time": "10:00",
+          "days": 242,
+          "min_names": 272,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.0034967025344515724,
+            "std_daily_rank_ic": 0.12343188936420059,
+            "positive_day_fraction": 0.5371900826446281,
+            "iid_standard_error": 0.007934502362190357,
+            "hac5_standard_error": 0.008465661837922637,
+            "hac5_ci95": [
+              -0.013095994667876797,
+              0.020089399736779943
+            ],
+            "hac10_standard_error": 0.008771230081640225,
+            "hac10_ci95": [
+              -0.013694908425563269,
+              0.020688313494466412
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.013735094066834298,
+              0.020520756582774396
+            ]
+          }
+        },
+        {
+          "time": "10:15",
+          "days": 242,
+          "min_names": 272,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.0013158196706466961,
+            "std_daily_rank_ic": 0.12304166553148436,
+            "positive_day_fraction": 0.5041322314049587,
+            "iid_standard_error": 0.007909417824163607,
+            "hac5_standard_error": 0.007823430142621138,
+            "hac5_ci95": [
+              -0.014018103408890734,
+              0.016649742750184125
+            ],
+            "hac10_standard_error": 0.007802041627430402,
+            "hac10_ci95": [
+              -0.013976181919116893,
+              0.016607821260410285
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.014260113301738002,
+              0.016767556953863227
+            ]
+          }
+        },
+        {
+          "time": "10:30",
+          "days": 240,
+          "min_names": 272,
+          "status": "estimated",
+          "inference": {
+            "days": 240,
+            "mean_daily_rank_ic": 0.003384403979503482,
+            "std_daily_rank_ic": 0.11457217796772416,
+            "positive_day_fraction": 0.5208333333333334,
+            "iid_standard_error": 0.007395602286795133,
+            "hac5_standard_error": 0.007200853295314418,
+            "hac5_ci95": [
+              -0.010729268479312777,
+              0.01749807643831974
+            ],
+            "hac10_standard_error": 0.007070280600445843,
+            "hac10_ci95": [
+              -0.010473345997370369,
+              0.017242153956377335
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.010907909484873801,
+              0.018304736716880442
+            ]
+          }
+        },
+        {
+          "time": "10:45",
+          "days": 240,
+          "min_names": 272,
+          "status": "estimated",
+          "inference": {
+            "days": 240,
+            "mean_daily_rank_ic": 0.004117127086332181,
+            "std_daily_rank_ic": 0.11255127943754399,
+            "positive_day_fraction": 0.5166666666666667,
+            "iid_standard_error": 0.007265153847599085,
+            "hac5_standard_error": 0.006876276393726733,
+            "hac5_ci95": [
+              -0.009360374645372215,
+              0.017594628818036577
+            ],
+            "hac10_standard_error": 0.006577777710056207,
+            "hac10_ci95": [
+              -0.008775317225377985,
+              0.017009571398042347
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.009023762719878857,
+              0.018981196945412036
+            ]
+          }
+        },
+        {
+          "time": "11:00",
+          "days": 242,
+          "min_names": 272,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.0055535385169003465,
+            "std_daily_rank_ic": 0.1124990487402058,
+            "positive_day_fraction": 0.5041322314049587,
+            "iid_standard_error": 0.007231712749203223,
+            "hac5_standard_error": 0.0073688276258232705,
+            "hac5_ci95": [
+              -0.008889363629713265,
+              0.019996440663513956
+            ],
+            "hac10_standard_error": 0.006968303637438128,
+            "hac10_ci95": [
+              -0.008104336612478384,
+              0.019211413646279075
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.00933996887372103,
+              0.020496262039743814
+            ]
+          }
+        },
+        {
+          "time": "11:15",
+          "days": 242,
+          "min_names": 272,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.007794872459203785,
+            "std_daily_rank_ic": 0.11660758828716446,
+            "positive_day_fraction": 0.5,
+            "iid_standard_error": 0.007495819674151184,
+            "hac5_standard_error": 0.007707326255806225,
+            "hac5_ci95": [
+              -0.007311487002176415,
+              0.022901231920583985
+            ],
+            "hac10_standard_error": 0.007318221826837164,
+            "hac10_ci95": [
+              -0.006548842321397055,
+              0.022138587239804625
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.007999348074308339,
+              0.0233271943561323
+            ]
+          }
+        },
+        {
+          "time": "11:30",
+          "days": 242,
+          "min_names": 271,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.0075904976615849325,
+            "std_daily_rank_ic": 0.1163864635904996,
+            "positive_day_fraction": 0.5082644628099173,
+            "iid_standard_error": 0.00748160524028759,
+            "hac5_standard_error": 0.007236490110563017,
+            "hac5_ci95": [
+              -0.00659302295511858,
+              0.021774018278288447
+            ],
+            "hac10_standard_error": 0.006710519604320958,
+            "hac10_ci95": [
+              -0.005562120762884145,
+              0.02074311608605401
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.0071516809251852545,
+              0.022361392587228867
+            ]
+          }
+        },
+        {
+          "time": "13:15",
+          "days": 242,
+          "min_names": 271,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.012805701272926264,
+            "std_daily_rank_ic": 0.1107114126689265,
+            "positive_day_fraction": 0.5578512396694215,
+            "iid_standard_error": 0.007116799150267289,
+            "hac5_standard_error": 0.00676994186743613,
+            "hac5_ci95": [
+              -0.00046338478724855005,
+              0.026074787333101077
+            ],
+            "hac10_standard_error": 0.006623083587732145,
+            "hac10_ci95": [
+              -0.00017554255902874072,
+              0.02578694510488127
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.0007133919631734245,
+              0.0263224273421359
+            ]
+          }
+        },
+        {
+          "time": "13:30",
+          "days": 242,
+          "min_names": 271,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.00863687481672809,
+            "std_daily_rank_ic": 0.11603772374590728,
+            "positive_day_fraction": 0.5082644628099173,
+            "iid_standard_error": 0.007459187394016574,
+            "hac5_standard_error": 0.007040967218170144,
+            "hac5_ci95": [
+              -0.0051634209308853915,
+              0.022437170564341573
+            ],
+            "hac10_standard_error": 0.006809567497642408,
+            "hac10_ci95": [
+              -0.00470987747865103,
+              0.02198362711210721
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.0055948983430960594,
+              0.022585392674417185
+            ]
+          }
+        },
+        {
+          "time": "13:45",
+          "days": 242,
+          "min_names": 271,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.004504629880299402,
+            "std_daily_rank_ic": 0.11827051880239907,
+            "positive_day_fraction": 0.5,
+            "iid_standard_error": 0.007602716896329769,
+            "hac5_standard_error": 0.007586664021657083,
+            "hac5_ci95": [
+              -0.010365231602148481,
+              0.019374491362747284
+            ],
+            "hac10_standard_error": 0.0076297647131005645,
+            "hac10_ci95": [
+              -0.010449708957377703,
+              0.019458968717976508
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.010131392473623282,
+              0.019321547511261493
+            ]
+          }
+        },
+        {
+          "time": "14:00",
+          "days": 242,
+          "min_names": 270,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.005295023120618453,
+            "std_daily_rank_ic": 0.117185579335696,
+            "positive_day_fraction": 0.512396694214876,
+            "iid_standard_error": 0.007532974345958618,
+            "hac5_standard_error": 0.007359165931881054,
+            "hac5_ci95": [
+              -0.009128942105868412,
+              0.01971898834710532
+            ],
+            "hac10_standard_error": 0.007337227136783045,
+            "hac10_ci95": [
+              -0.009085942067476316,
+              0.01967598830871322
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.008568722982403878,
+              0.019502801402534103
+            ]
+          }
+        },
+        {
+          "time": "14:15",
+          "days": 242,
+          "min_names": 269,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.006773501409166761,
+            "std_daily_rank_ic": 0.1158155425922273,
+            "positive_day_fraction": 0.5206611570247934,
+            "iid_standard_error": 0.007444905048523941,
+            "hac5_standard_error": 0.007331896297055228,
+            "hac5_ci95": [
+              -0.007597015333061485,
+              0.021144018151395008
+            ],
+            "hac10_standard_error": 0.007327175595665861,
+            "hac10_ci95": [
+              -0.0075877627583383275,
+              0.02113476557667185
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.007339876492942806,
+              0.02065818101725584
+            ]
+          }
+        },
+        {
+          "time": "14:30",
+          "days": 242,
+          "min_names": 269,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.007284985659305735,
+            "std_daily_rank_ic": 0.11337319341859002,
+            "positive_day_fraction": 0.5330578512396694,
+            "iid_standard_error": 0.007287904897369006,
+            "hac5_standard_error": 0.007113184545392688,
+            "hac5_ci95": [
+              -0.0066568560496639345,
+              0.021226827368275403
+            ],
+            "hac10_standard_error": 0.0070485976609511985,
+            "hac10_ci95": [
+              -0.006530265756158614,
+              0.021100237074770083
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.006426499069197109,
+              0.021111626827730445
+            ]
+          }
+        },
+        {
+          "time": "14:45",
+          "days": 242,
+          "min_names": 268,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.007999551057071352,
+            "std_daily_rank_ic": 0.11333696323030763,
+            "positive_day_fraction": 0.5330578512396694,
+            "iid_standard_error": 0.007285575932658266,
+            "hac5_standard_error": 0.0074763153838098406,
+            "hac5_ci95": [
+              -0.006654027095195936,
+              0.022653129209338638
+            ],
+            "hac10_standard_error": 0.007386761921279094,
+            "hac10_ci95": [
+              -0.006478502308635673,
+              0.022477604422778377
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.006783505692981825,
+              0.022398287874896654
+            ]
+          }
+        },
+        {
+          "time": "15:00",
+          "days": 242,
+          "min_names": 268,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.009026655327315657,
+            "std_daily_rank_ic": 0.11357403974400421,
+            "positive_day_fraction": 0.5165289256198347,
+            "iid_standard_error": 0.007300815788157803,
+            "hac5_standard_error": 0.007317987862064995,
+            "hac5_ci95": [
+              -0.005316600882331733,
+              0.023369911536963047
+            ],
+            "hac10_standard_error": 0.007242952237615418,
+            "hac10_ci95": [
+              -0.005169531058410563,
+              0.023222841713041877
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.005147797488745065,
+              0.022999619295937856
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "sections": 3872,
+      "annual": {
+        "days": 242,
+        "mean_daily_rank_ic": 0.0036747483090912012,
+        "std_daily_rank_ic": 0.08236096024219389,
+        "positive_day_fraction": 0.49173553719008267,
+        "iid_standard_error": 0.005294363044753721,
+        "hac5_standard_error": 0.004986743269059656,
+        "hac5_ci95": [
+          -0.0060992684982657235,
+          0.013448765116448125
+        ],
+        "hac10_standard_error": 0.004851092456079511,
+        "hac10_ci95": [
+          -0.005833392904824642,
+          0.013182889523007044
+        ],
+        "bootstrap_block_trading_days": 5,
+        "bootstrap_samples": 2000,
+        "bootstrap_seed": 20261023,
+        "bootstrap_ci95": [
+          -0.005965954566494641,
+          0.01331716944673308
+        ]
+      },
+      "time_of_day": [
+        {
+          "time": "09:45",
+          "days": 242,
+          "min_names": 286,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": -0.0007108024703958433,
+            "std_daily_rank_ic": 0.10814434531795779,
+            "positive_day_fraction": 0.5041322314049587,
+            "iid_standard_error": 0.006951781811027965,
+            "hac5_standard_error": 0.006479657543873167,
+            "hac5_ci95": [
+              -0.013410931256387251,
+              0.011989326315595563
+            ],
+            "hac10_standard_error": 0.006562839967984295,
+            "hac10_ci95": [
+              -0.013573968807645062,
+              0.012152363866853375
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.013874904700665842,
+              0.01181075232491683
+            ]
+          }
+        },
+        {
+          "time": "10:00",
+          "days": 242,
+          "min_names": 286,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": -0.004182572473452499,
+            "std_daily_rank_ic": 0.11115777741201467,
+            "positive_day_fraction": 0.4793388429752066,
+            "iid_standard_error": 0.0071454925626964014,
+            "hac5_standard_error": 0.006454539988626022,
+            "hac5_ci95": [
+              -0.0168334708511595,
+              0.008468325904254503
+            ],
+            "hac10_standard_error": 0.006266541966919561,
+            "hac10_ci95": [
+              -0.01646499472861484,
+              0.008099849781709842
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.017022383874095826,
+              0.008363643659664853
+            ]
+          }
+        },
+        {
+          "time": "10:15",
+          "days": 242,
+          "min_names": 286,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": -0.006474675325441907,
+            "std_daily_rank_ic": 0.11343225464519384,
+            "positive_day_fraction": 0.4628099173553719,
+            "iid_standard_error": 0.007291701496808711,
+            "hac5_standard_error": 0.006321444685424971,
+            "hac5_ci95": [
+              -0.018864706908874852,
+              0.005915356257991037
+            ],
+            "hac10_standard_error": 0.005895121193292622,
+            "hac10_ci95": [
+              -0.018029112864295448,
+              0.005079762213411632
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.019616351028373565,
+              0.0061670786656271015
+            ]
+          }
+        },
+        {
+          "time": "10:30",
+          "days": 242,
+          "min_names": 286,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.0015240404452879087,
+            "std_daily_rank_ic": 0.11523329839202395,
+            "positive_day_fraction": 0.48760330578512395,
+            "iid_standard_error": 0.007407476973772093,
+            "hac5_standard_error": 0.007203411818000284,
+            "hac5_ci95": [
+              -0.012594646717992647,
+              0.015642727608568465
+            ],
+            "hac10_standard_error": 0.007078060342793448,
+            "hac10_ci95": [
+              -0.012348957826587249,
+              0.015397038717163065
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.012638314869124692,
+              0.015416967676438558
+            ]
+          }
+        },
+        {
+          "time": "10:45",
+          "days": 242,
+          "min_names": 286,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.002063857598849135,
+            "std_daily_rank_ic": 0.11693795178897264,
+            "positive_day_fraction": 0.5165289256198347,
+            "iid_standard_error": 0.0075170562443680105,
+            "hac5_standard_error": 0.007319926971210661,
+            "hac5_ci95": [
+              -0.012283199264723762,
+              0.01641091446242203
+            ],
+            "hac10_standard_error": 0.0072036231899611025,
+            "hac10_ci95": [
+              -0.012055243853474625,
+              0.016182959051172896
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.011848460258263662,
+              0.016396070086995795
+            ]
+          }
+        },
+        {
+          "time": "11:00",
+          "days": 242,
+          "min_names": 286,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.004363527654645684,
+            "std_daily_rank_ic": 0.122148220533206,
+            "positive_day_fraction": 0.5,
+            "iid_standard_error": 0.007851985004445441,
+            "hac5_standard_error": 0.0075510301805121844,
+            "hac5_ci95": [
+              -0.010436491499158197,
+              0.019163546808449564
+            ],
+            "hac10_standard_error": 0.007459303514272584,
+            "hac10_ci95": [
+              -0.01025670723332858,
+              0.01898376254261995
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.010461294718131373,
+              0.01889585663626593
+            ]
+          }
+        },
+        {
+          "time": "11:15",
+          "days": 242,
+          "min_names": 286,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.0036663734474476637,
+            "std_daily_rank_ic": 0.12076034404583133,
+            "positive_day_fraction": 0.47520661157024796,
+            "iid_standard_error": 0.007762768924838896,
+            "hac5_standard_error": 0.00738275215419152,
+            "hac5_ci95": [
+              -0.010803820774767714,
+              0.018136567669663043
+            ],
+            "hac10_standard_error": 0.007282111506682374,
+            "hac10_ci95": [
+              -0.01060656510564979,
+              0.017939312000545115
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.01126304002220688,
+              0.01750587911610524
+            ]
+          }
+        },
+        {
+          "time": "11:30",
+          "days": 242,
+          "min_names": 286,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.004595689338153914,
+            "std_daily_rank_ic": 0.11494275055879756,
+            "positive_day_fraction": 0.5,
+            "iid_standard_error": 0.007388799851669053,
+            "hac5_standard_error": 0.0072329211018442394,
+            "hac5_ci95": [
+              -0.009580836021460794,
+              0.018772214697768623
+            ],
+            "hac10_standard_error": 0.007317414361509398,
+            "hac10_ci95": [
+              -0.009746442810404508,
+              0.018937821486712334
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.01024563399966946,
+              0.018128469727003507
+            ]
+          }
+        },
+        {
+          "time": "13:15",
+          "days": 242,
+          "min_names": 285,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.00596398196216327,
+            "std_daily_rank_ic": 0.10805658155831496,
+            "positive_day_fraction": 0.5289256198347108,
+            "iid_standard_error": 0.006946140142883795,
+            "hac5_standard_error": 0.006342874679472439,
+            "hac5_ci95": [
+              -0.00646805240960271,
+              0.01839601633392925
+            ],
+            "hac10_standard_error": 0.006042986385254831,
+            "hac10_ci95": [
+              -0.005880271352936198,
+              0.01780823527726274
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.006311130418930235,
+              0.018506632326753838
+            ]
+          }
+        },
+        {
+          "time": "13:30",
+          "days": 242,
+          "min_names": 285,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.005258285404794573,
+            "std_daily_rank_ic": 0.11249919877410877,
+            "positive_day_fraction": 0.5206611570247934,
+            "iid_standard_error": 0.0072317223937477864,
+            "hac5_standard_error": 0.0068529670935258595,
+            "hac5_ci95": [
+              -0.00817353009851611,
+              0.01869010090810526
+            ],
+            "hac10_standard_error": 0.006899666493158139,
+            "hac10_ci95": [
+              -0.008265060921795377,
+              0.018781631731384526
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.0077618284375915135,
+              0.018437819484983867
+            ]
+          }
+        },
+        {
+          "time": "13:45",
+          "days": 242,
+          "min_names": 285,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.0035034326053380387,
+            "std_daily_rank_ic": 0.11291245261451388,
+            "positive_day_fraction": 0.5289256198347108,
+            "iid_standard_error": 0.007258287356738862,
+            "hac5_standard_error": 0.006547900830059126,
+            "hac5_ci95": [
+              -0.009330453021577848,
+              0.016337318232253924
+            ],
+            "hac10_standard_error": 0.006569460679142026,
+            "hac10_ci95": [
+              -0.009372710325780331,
+              0.016379575536456407
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.008690389797520896,
+              0.016374692035954406
+            ]
+          }
+        },
+        {
+          "time": "14:00",
+          "days": 242,
+          "min_names": 285,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.001521365984597746,
+            "std_daily_rank_ic": 0.11214883705690278,
+            "positive_day_fraction": 0.5165289256198347,
+            "iid_standard_error": 0.007209200289556466,
+            "hac5_standard_error": 0.006635466211373795,
+            "hac5_ci95": [
+              -0.011484147789694891,
+              0.014526879758890382
+            ],
+            "hac10_standard_error": 0.006915932477675723,
+            "hac10_ci95": [
+              -0.012033861671646672,
+              0.015076593640842163
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.010800344085401245,
+              0.013797722777030019
+            ]
+          }
+        },
+        {
+          "time": "14:15",
+          "days": 242,
+          "min_names": 285,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.004076238190597592,
+            "std_daily_rank_ic": 0.11226623887926575,
+            "positive_day_fraction": 0.512396694214876,
+            "iid_standard_error": 0.0072167471645306945,
+            "hac5_standard_error": 0.007003363518376926,
+            "hac5_ci95": [
+              -0.009650354305421181,
+              0.017802830686616367
+            ],
+            "hac10_standard_error": 0.007350650235264221,
+            "hac10_ci95": [
+              -0.010331036270520282,
+              0.018483512651715463
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.009406476887456734,
+              0.016734233933502714
+            ]
+          }
+        },
+        {
+          "time": "14:30",
+          "days": 242,
+          "min_names": 285,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.006911760256292826,
+            "std_daily_rank_ic": 0.11105384047957477,
+            "positive_day_fraction": 0.5330578512396694,
+            "iid_standard_error": 0.007138811243628767,
+            "hac5_standard_error": 0.007221282647799616,
+            "hac5_ci95": [
+              -0.007241953733394421,
+              0.021065474245980074
+            ],
+            "hac10_standard_error": 0.0074179756769523625,
+            "hac10_ci95": [
+              -0.007627472070533805,
+              0.021450992583119458
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.007506266648511231,
+              0.020515955536594875
+            ]
+          }
+        },
+        {
+          "time": "14:45",
+          "days": 242,
+          "min_names": 285,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.011694254589175243,
+            "std_daily_rank_ic": 0.11085863137274383,
+            "positive_day_fraction": 0.5578512396694215,
+            "iid_standard_error": 0.007126262726975174,
+            "hac5_standard_error": 0.007371551371591098,
+            "hac5_ci95": [
+              -0.002753986099143308,
+              0.026142495277493794
+            ],
+            "hac10_standard_error": 0.007588904496910841,
+            "hac10_ci95": [
+              -0.0031799982247700063,
+              0.026568507403120493
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.0028290581439503635,
+              0.025671929623644448
+            ]
+          }
+        },
+        {
+          "time": "15:00",
+          "days": 242,
+          "min_names": 285,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.015021215737405868,
+            "std_daily_rank_ic": 0.11398555884996403,
+            "positive_day_fraction": 0.5619834710743802,
+            "iid_standard_error": 0.0073272692381952595,
+            "hac5_standard_error": 0.0074946343117754935,
+            "hac5_ci95": [
+              0.00033173248632590094,
+              0.029710698988485836
+            ],
+            "hac10_standard_error": 0.0077158884514098225,
+            "hac10_ci95": [
+              -0.00010192562735738403,
+              0.03014435710216912
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              0.0003486357189115533,
+              0.02920106298293208
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "sections": 3872,
+      "annual": {
+        "days": 242,
+        "mean_daily_rank_ic": 0.019158540876540037,
+        "std_daily_rank_ic": 0.11046990838881347,
+        "positive_day_fraction": 0.5413223140495868,
+        "iid_standard_error": 0.007101274667162425,
+        "hac5_standard_error": 0.007118235069480496,
+        "hac5_ci95": [
+          0.005206800140358266,
+          0.03311028161272181
+        ],
+        "hac10_standard_error": 0.007725353489467428,
+        "hac10_ci95": [
+          0.0040168480371838775,
+          0.034300233715896196
+        ],
+        "bootstrap_block_trading_days": 5,
+        "bootstrap_samples": 2000,
+        "bootstrap_seed": 20261023,
+        "bootstrap_ci95": [
+          0.004916400245613785,
+          0.03364516248714597
+        ]
+      },
+      "time_of_day": [
+        {
+          "time": "09:45",
+          "days": 242,
+          "min_names": 244,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.0038902975370016493,
+            "std_daily_rank_ic": 0.1356586133514899,
+            "positive_day_fraction": 0.5082644628099173,
+            "iid_standard_error": 0.008720465947927494,
+            "hac5_standard_error": 0.00924333187542251,
+            "hac5_ci95": [
+              -0.014226632938826467,
+              0.022007228012829765
+            ],
+            "hac10_standard_error": 0.010135094167160694,
+            "hac10_ci95": [
+              -0.01597448703063331,
+              0.02375508210463661
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.013540960636175919,
+              0.021616584152068023
+            ]
+          }
+        },
+        {
+          "time": "10:00",
+          "days": 242,
+          "min_names": 254,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.010545495209408354,
+            "std_daily_rank_ic": 0.15360860682041433,
+            "positive_day_fraction": 0.512396694214876,
+            "iid_standard_error": 0.009874335230121194,
+            "hac5_standard_error": 0.009994485449972184,
+            "hac5_ci95": [
+              -0.009043696272537125,
+              0.030134686691353833
+            ],
+            "hac10_standard_error": 0.01005516994361267,
+            "hac10_ci95": [
+              -0.009162637880072478,
+              0.030253628298889185
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.008885710413742412,
+              0.03025988661257194
+            ]
+          }
+        },
+        {
+          "time": "10:15",
+          "days": 242,
+          "min_names": 255,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.010674794209035776,
+            "std_daily_rank_ic": 0.16346457094671385,
+            "positive_day_fraction": 0.5041322314049587,
+            "iid_standard_error": 0.010507900600015533,
+            "hac5_standard_error": 0.010939493729002525,
+            "hac5_ci95": [
+              -0.010766613499809171,
+              0.03211620191788073
+            ],
+            "hac10_standard_error": 0.011207417089888875,
+            "hac10_ci95": [
+              -0.011291743287146418,
+              0.03264133170521797
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.01077923220032502,
+              0.03265146786138119
+            ]
+          }
+        },
+        {
+          "time": "10:30",
+          "days": 242,
+          "min_names": 226,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.025288630008899683,
+            "std_daily_rank_ic": 0.15993582182495963,
+            "positive_day_fraction": 0.5413223140495868,
+            "iid_standard_error": 0.010281064015188399,
+            "hac5_standard_error": 0.010794247265285635,
+            "hac5_ci95": [
+              0.004131905368939839,
+              0.04644535464885953
+            ],
+            "hac10_standard_error": 0.011488184324854994,
+            "hac10_ci95": [
+              0.002771788732183894,
+              0.04780547128561547
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              0.003958807245917551,
+              0.04610803750114017
+            ]
+          }
+        },
+        {
+          "time": "10:45",
+          "days": 242,
+          "min_names": 225,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.03136517740215611,
+            "std_daily_rank_ic": 0.15058444472271926,
+            "positive_day_fraction": 0.6033057851239669,
+            "iid_standard_error": 0.009679934727695055,
+            "hac5_standard_error": 0.009792689472160233,
+            "hac5_ci95": [
+              0.012171506036722051,
+              0.05055884876759016
+            ],
+            "hac10_standard_error": 0.010560760010126,
+            "hac10_ci95": [
+              0.01066608778230915,
+              0.05206426702200306
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              0.01241272588072395,
+              0.050647939046017915
+            ]
+          }
+        },
+        {
+          "time": "11:00",
+          "days": 242,
+          "min_names": 223,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.025757999225045135,
+            "std_daily_rank_ic": 0.14835939613638924,
+            "positive_day_fraction": 0.5991735537190083,
+            "iid_standard_error": 0.009536903187343829,
+            "hac5_standard_error": 0.009261284753222635,
+            "hac5_ci95": [
+              0.007605881108728771,
+              0.0439101173413615
+            ],
+            "hac10_standard_error": 0.009836984941146322,
+            "hac10_ci95": [
+              0.006477508740398343,
+              0.04503848970969193
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              0.007804938729830701,
+              0.04374274924008159
+            ]
+          }
+        },
+        {
+          "time": "11:15",
+          "days": 242,
+          "min_names": 222,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.020109903968344223,
+            "std_daily_rank_ic": 0.14984748808503043,
+            "positive_day_fraction": 0.5702479338842975,
+            "iid_standard_error": 0.00963256136079049,
+            "hac5_standard_error": 0.009461712869833916,
+            "hac5_ci95": [
+              0.0015649467434697487,
+              0.0386548611932187
+            ],
+            "hac10_standard_error": 0.00965701887552436,
+            "hac10_ci95": [
+              0.0011821469723164793,
+              0.039037660964371966
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              0.002312305306197713,
+              0.03828019429430686
+            ]
+          }
+        },
+        {
+          "time": "11:30",
+          "days": 242,
+          "min_names": 221,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.017369491009119633,
+            "std_daily_rank_ic": 0.15153583327825754,
+            "positive_day_fraction": 0.5661157024793388,
+            "iid_standard_error": 0.009741092300346364,
+            "hac5_standard_error": 0.00957534935912289,
+            "hac5_ci95": [
+              -0.00139819373476123,
+              0.036137175753000496
+            ],
+            "hac10_standard_error": 0.009344133462378468,
+            "hac10_ci95": [
+              -0.0009450105771421635,
+              0.03568399259538143
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.0019381239867468673,
+              0.03639487090300666
+            ]
+          }
+        },
+        {
+          "time": "13:15",
+          "days": 242,
+          "min_names": 257,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.018949185275325433,
+            "std_daily_rank_ic": 0.1401670181875064,
+            "positive_day_fraction": 0.5454545454545454,
+            "iid_standard_error": 0.009010277187189447,
+            "hac5_standard_error": 0.008092249796305387,
+            "hac5_ci95": [
+              0.0030883756745668754,
+              0.034809994876083994
+            ],
+            "hac10_standard_error": 0.008057765879390734,
+            "hac10_ci95": [
+              0.003155964151719596,
+              0.034742406398931266
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              0.0024699231246794367,
+              0.03640378214048467
+            ]
+          }
+        },
+        {
+          "time": "13:30",
+          "days": 242,
+          "min_names": 258,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.017567733248758998,
+            "std_daily_rank_ic": 0.15354200885051608,
+            "positive_day_fraction": 0.5371900826446281,
+            "iid_standard_error": 0.009870054150473165,
+            "hac5_standard_error": 0.00850740310579966,
+            "hac5_ci95": [
+              0.0008932231613916659,
+              0.03424224333612633
+            ],
+            "hac10_standard_error": 0.008315576211293065,
+            "hac10_ci95": [
+              0.0012692038746245915,
+              0.033866262622893405
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              0.0004019437173144241,
+              0.03534053907912313
+            ]
+          }
+        },
+        {
+          "time": "13:45",
+          "days": 242,
+          "min_names": 258,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.016496877812206837,
+            "std_daily_rank_ic": 0.15581888604365712,
+            "positive_day_fraction": 0.5165289256198347,
+            "iid_standard_error": 0.010016417359854896,
+            "hac5_standard_error": 0.008901865292725767,
+            "hac5_ci95": [
+              -0.0009507781615356661,
+              0.03394453378594934
+            ],
+            "hac10_standard_error": 0.008694303694698062,
+            "hac10_ci95": [
+              -0.0005439574294013629,
+              0.03353771305381503
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.001364574263008741,
+              0.03463951843808922
+            ]
+          }
+        },
+        {
+          "time": "14:00",
+          "days": 242,
+          "min_names": 258,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.019424430513353918,
+            "std_daily_rank_ic": 0.15509705183818387,
+            "positive_day_fraction": 0.5330578512396694,
+            "iid_standard_error": 0.009970016099711028,
+            "hac5_standard_error": 0.008819314327149011,
+            "hac5_ci95": [
+              0.0021385744321418577,
+              0.036710286594565975
+            ],
+            "hac10_standard_error": 0.00874756151876647,
+            "hac10_ci95": [
+              0.002279209936571637,
+              0.0365696510901362
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              0.0020785156484490297,
+              0.03804259897347064
+            ]
+          }
+        },
+        {
+          "time": "14:15",
+          "days": 242,
+          "min_names": 250,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.020797940419944518,
+            "std_daily_rank_ic": 0.1528435878840465,
+            "positive_day_fraction": 0.5537190082644629,
+            "iid_standard_error": 0.009825157950335575,
+            "hac5_standard_error": 0.00971809477748203,
+            "hac5_ci95": [
+              0.0017504746560797375,
+              0.0398454061838093
+            ],
+            "hac10_standard_error": 0.009759830299126852,
+            "hac10_ci95": [
+              0.001668673033655886,
+              0.03992720780623315
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              0.0010446293331064418,
+              0.03992788002923535
+            ]
+          }
+        },
+        {
+          "time": "14:30",
+          "days": 242,
+          "min_names": 264,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.022998662568674545,
+            "std_daily_rank_ic": 0.14828822271430023,
+            "positive_day_fraction": 0.5661157024793388,
+            "iid_standard_error": 0.009532327986489338,
+            "hac5_standard_error": 0.010185755059407983,
+            "hac5_ci95": [
+              0.003034582652234899,
+              0.04296274248511419
+            ],
+            "hac10_standard_error": 0.010438706489829922,
+            "hac10_ci95": [
+              0.002538797848607898,
+              0.043458527288741194
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              0.0027628557319437593,
+              0.043216184641340374
+            ]
+          }
+        },
+        {
+          "time": "14:45",
+          "days": 242,
+          "min_names": 259,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.023344225547154752,
+            "std_daily_rank_ic": 0.1473795820076502,
+            "positive_day_fraction": 0.5371900826446281,
+            "iid_standard_error": 0.009473918349640759,
+            "hac5_standard_error": 0.010255991728078943,
+            "hac5_ci95": [
+              0.0032424817601200244,
+              0.04344596933418948
+            ],
+            "hac10_standard_error": 0.010893082369407354,
+            "hac10_ci95": [
+              0.0019937841031163403,
+              0.04469466699119316
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              0.002977977809916856,
+              0.043620563153317665
+            ]
+          }
+        },
+        {
+          "time": "15:00",
+          "days": 242,
+          "min_names": 254,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.021955810070211065,
+            "std_daily_rank_ic": 0.15619973824197741,
+            "positive_day_fraction": 0.5371900826446281,
+            "iid_standard_error": 0.010040899466405993,
+            "hac5_standard_error": 0.01112714742875194,
+            "hac5_ci95": [
+              0.00014660110985726185,
+              0.04376501903056487
+            ],
+            "hac10_standard_error": 0.012240534041345024,
+            "hac10_ci95": [
+              -0.0020356366508251823,
+              0.04594725679124731
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.00020507550318629356,
+              0.04446100475027903
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "sections": 3872,
+      "annual": {
+        "days": 242,
+        "mean_daily_rank_ic": -0.0009330544103686584,
+        "std_daily_rank_ic": 0.09772645466052853,
+        "positive_day_fraction": 0.47520661157024796,
+        "iid_standard_error": 0.00628209443561631,
+        "hac5_standard_error": 0.006479336234872297,
+        "hac5_ci95": [
+          -0.01363255343071836,
+          0.011766444609981044
+        ],
+        "hac10_standard_error": 0.0064538474593155,
+        "hac10_ci95": [
+          -0.013582595430627039,
+          0.011716486609889722
+        ],
+        "bootstrap_block_trading_days": 5,
+        "bootstrap_samples": 2000,
+        "bootstrap_seed": 20261023,
+        "bootstrap_ci95": [
+          -0.013816319363312386,
+          0.01176594846902386
+        ]
+      },
+      "time_of_day": [
+        {
+          "time": "09:45",
+          "days": 242,
+          "min_names": 287,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.009107458715105531,
+            "std_daily_rank_ic": 0.12976131271259145,
+            "positive_day_fraction": 0.5413223140495868,
+            "iid_standard_error": 0.008341373104976506,
+            "hac5_standard_error": 0.008233965038240029,
+            "hac5_ci95": [
+              -0.007031112759844924,
+              0.025246030190055987
+            ],
+            "hac10_standard_error": 0.007438458000806096,
+            "hac10_ci95": [
+              -0.005471918966474417,
+              0.02368683639668548
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.007566730677066127,
+              0.026109445759384127
+            ]
+          }
+        },
+        {
+          "time": "10:00",
+          "days": 242,
+          "min_names": 287,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.008851458910259792,
+            "std_daily_rank_ic": 0.12893925188786567,
+            "positive_day_fraction": 0.5454545454545454,
+            "iid_standard_error": 0.008288529033730016,
+            "hac5_standard_error": 0.00791364712083572,
+            "hac5_ci95": [
+              -0.006659289446578218,
+              0.024362207267097803
+            ],
+            "hac10_standard_error": 0.00782509910410666,
+            "hac10_ci95": [
+              -0.0064857353337892595,
+              0.024188653154308844
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.007284768572061137,
+              0.024211429271537136
+            ]
+          }
+        },
+        {
+          "time": "10:15",
+          "days": 242,
+          "min_names": 287,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.006009783449049061,
+            "std_daily_rank_ic": 0.13216426777257245,
+            "positive_day_fraction": 0.5371900826446281,
+            "iid_standard_error": 0.008495840906594606,
+            "hac5_standard_error": 0.008134257073970306,
+            "hac5_ci95": [
+              -0.00993336041593274,
+              0.02195292731403086
+            ],
+            "hac10_standard_error": 0.008455177698900584,
+            "hac10_ci95": [
+              -0.010562364840796085,
+              0.02258193173889421
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.010135411805219928,
+              0.02189149802034224
+            ]
+          }
+        },
+        {
+          "time": "10:30",
+          "days": 242,
+          "min_names": 285,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.009295149087159027,
+            "std_daily_rank_ic": 0.1363360686112834,
+            "positive_day_fraction": 0.5371900826446281,
+            "iid_standard_error": 0.008764014421395717,
+            "hac5_standard_error": 0.008838509025698084,
+            "hac5_ci95": [
+              -0.008028328603209218,
+              0.02661862677752727
+            ],
+            "hac10_standard_error": 0.009242767353985751,
+            "hac10_ci95": [
+              -0.008820674926653045,
+              0.027410973100971098
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.007775926242612536,
+              0.026556743659010736
+            ]
+          }
+        },
+        {
+          "time": "10:45",
+          "days": 242,
+          "min_names": 285,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.004744336173989301,
+            "std_daily_rank_ic": 0.14434059738257943,
+            "positive_day_fraction": 0.49586776859504134,
+            "iid_standard_error": 0.009278565019067195,
+            "hac5_standard_error": 0.009835148235347466,
+            "hac5_ci95": [
+              -0.014532554367291731,
+              0.024021226715270332
+            ],
+            "hac10_standard_error": 0.009959752965254592,
+            "hac10_ci95": [
+              -0.014776779637909701,
+              0.024265451985888302
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.013944763502504723,
+              0.024728589455711093
+            ]
+          }
+        },
+        {
+          "time": "11:00",
+          "days": 242,
+          "min_names": 285,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": -0.0006701051840539069,
+            "std_daily_rank_ic": 0.1370600536597067,
+            "positive_day_fraction": 0.45041322314049587,
+            "iid_standard_error": 0.008810553942960972,
+            "hac5_standard_error": 0.009113117143196152,
+            "hac5_ci95": [
+              -0.018531814784718364,
+              0.017191604416610547
+            ],
+            "hac10_standard_error": 0.00899596456653071,
+            "hac10_ci95": [
+              -0.0183021957344541,
+              0.016961985366346282
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.018185219702839515,
+              0.01782934655036686
+            ]
+          }
+        },
+        {
+          "time": "11:15",
+          "days": 242,
+          "min_names": 282,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": -0.01089250290938604,
+            "std_daily_rank_ic": 0.13824866692768817,
+            "positive_day_fraction": 0.4297520661157025,
+            "iid_standard_error": 0.008886960897688062,
+            "hac5_standard_error": 0.009044103990995426,
+            "hac5_ci95": [
+              -0.028618946731737076,
+              0.006833940912964995
+            ],
+            "hac10_standard_error": 0.008985750219381855,
+            "hac10_ci95": [
+              -0.028504573339374478,
+              0.006719567520602397
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.029549899043369094,
+              0.0067917031762050155
+            ]
+          }
+        },
+        {
+          "time": "11:30",
+          "days": 242,
+          "min_names": 281,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": -0.012587626775031228,
+            "std_daily_rank_ic": 0.1364112750814206,
+            "positive_day_fraction": 0.4628099173553719,
+            "iid_standard_error": 0.00876884887639782,
+            "hac5_standard_error": 0.008960287088340133,
+            "hac5_ci95": [
+              -0.03014978946817789,
+              0.004974535918115433
+            ],
+            "hac10_standard_error": 0.009295888998903597,
+            "hac10_ci95": [
+              -0.030807569212882278,
+              0.005632315662819822
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.03026451175497684,
+              0.004586558975592009
+            ]
+          }
+        },
+        {
+          "time": "13:15",
+          "days": 242,
+          "min_names": 258,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.004390837552941939,
+            "std_daily_rank_ic": 0.13091902819655962,
+            "positive_day_fraction": 0.5371900826446281,
+            "iid_standard_error": 0.00841579387492183,
+            "hac5_standard_error": 0.00732624120771038,
+            "hac5_ci95": [
+              -0.009968595214170406,
+              0.01875027032005428
+            ],
+            "hac10_standard_error": 0.006905161870599371,
+            "hac10_ci95": [
+              -0.009143279713432829,
+              0.017924954819316705
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.010230601970147971,
+              0.019006688083591856
+            ]
+          }
+        },
+        {
+          "time": "13:30",
+          "days": 242,
+          "min_names": 259,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.005922665373749014,
+            "std_daily_rank_ic": 0.1310986192471852,
+            "positive_day_fraction": 0.5082644628099173,
+            "iid_standard_error": 0.00842733842489799,
+            "hac5_standard_error": 0.007809043209180742,
+            "hac5_ci95": [
+              -0.009383059316245241,
+              0.021228390063743267
+            ],
+            "hac10_standard_error": 0.006972963196435954,
+            "hac10_ci95": [
+              -0.007744342491265456,
+              0.019589673238763483
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.010580462696487002,
+              0.021460105128434284
+            ]
+          }
+        },
+        {
+          "time": "13:45",
+          "days": 242,
+          "min_names": 259,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.002758561395861493,
+            "std_daily_rank_ic": 0.1340485641483564,
+            "positive_day_fraction": 0.5165289256198347,
+            "iid_standard_error": 0.00861696806523843,
+            "hac5_standard_error": 0.008083650114232543,
+            "hac5_ci95": [
+              -0.013085392828034292,
+              0.018602515619757277
+            ],
+            "hac10_standard_error": 0.007346660101609926,
+            "hac10_ci95": [
+              -0.011640892403293962,
+              0.01715801519501695
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.013381353610822284,
+              0.01903116436768555
+            ]
+          }
+        },
+        {
+          "time": "14:00",
+          "days": 242,
+          "min_names": 252,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": 0.0026374626004551853,
+            "std_daily_rank_ic": 0.12903389429216044,
+            "positive_day_fraction": 0.5330578512396694,
+            "iid_standard_error": 0.008294612877899527,
+            "hac5_standard_error": 0.008347218320669599,
+            "hac5_ci95": [
+              -0.013723085308057228,
+              0.0189980105089676
+            ],
+            "hac10_standard_error": 0.00776372473717093,
+            "hac10_ci95": [
+              -0.012579437884399837,
+              0.01785436308531021
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.01403690186693915,
+              0.019974767584492473
+            ]
+          }
+        },
+        {
+          "time": "14:15",
+          "days": 242,
+          "min_names": 245,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": -0.0035486106423220916,
+            "std_daily_rank_ic": 0.12953699926101203,
+            "positive_day_fraction": 0.48760330578512395,
+            "iid_standard_error": 0.008326953690183492,
+            "hac5_standard_error": 0.008594313597972388,
+            "hac5_ci95": [
+              -0.020393465294347973,
+              0.013296244009703789
+            ],
+            "hac10_standard_error": 0.008086591946692097,
+            "hac10_ci95": [
+              -0.0193983308578386,
+              0.012301109573194417
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.021277583659848574,
+              0.014230371128609778
+            ]
+          }
+        },
+        {
+          "time": "14:30",
+          "days": 242,
+          "min_names": 191,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": -0.00967797537220385,
+            "std_daily_rank_ic": 0.12819937407406634,
+            "positive_day_fraction": 0.4834710743801653,
+            "iid_standard_error": 0.008240967886513018,
+            "hac5_standard_error": 0.008850041823268928,
+            "hac5_ci95": [
+              -0.02702405734581095,
+              0.007668106601403251
+            ],
+            "hac10_standard_error": 0.008716564155976976,
+            "hac10_ci95": [
+              -0.02676244111791872,
+              0.007406490373511022
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.027220099322568466,
+              0.007745872105832482
+            ]
+          }
+        },
+        {
+          "time": "14:45",
+          "days": 242,
+          "min_names": 221,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": -0.014516943074640581,
+            "std_daily_rank_ic": 0.12971036028729152,
+            "positive_day_fraction": 0.4256198347107438,
+            "iid_standard_error": 0.008338097759026736,
+            "hac5_standard_error": 0.008967664174001891,
+            "hac5_ci95": [
+              -0.032093564855684285,
+              0.003059678706403125
+            ],
+            "hac10_standard_error": 0.009130880269277762,
+            "hac10_ci95": [
+              -0.032413468402425,
+              0.003379582253143833
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.03200537697838925,
+              0.0028124350013145312
+            ]
+          }
+        },
+        {
+          "time": "15:00",
+          "days": 242,
+          "min_names": 222,
+          "status": "estimated",
+          "inference": {
+            "days": 242,
+            "mean_daily_rank_ic": -0.016752819866831227,
+            "std_daily_rank_ic": 0.1317007859036518,
+            "positive_day_fraction": 0.4049586776859504,
+            "iid_standard_error": 0.008466047163642715,
+            "hac5_standard_error": 0.00899721088794841,
+            "hac5_ci95": [
+              -0.034387353207210106,
+              0.0008817134735476552
+            ],
+            "hac10_standard_error": 0.00928281817527881,
+            "hac10_ci95": [
+              -0.0349471434903777,
+              0.0014415037567152428
+            ],
+            "bootstrap_block_trading_days": 5,
+            "bootstrap_samples": 2000,
+            "bootstrap_seed": 20261023,
+            "bootstrap_ci95": [
+              -0.034975481245526505,
+              0.0005983562193046373
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

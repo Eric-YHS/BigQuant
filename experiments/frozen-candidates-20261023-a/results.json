@@ -1,0 +1,107 @@
+{
+  "plan_id": "frozen-candidates-20261023-a",
+  "plan_sha256": "7a62b1e58618a6c2f21cedd1c5802d400259d26053c474ff11dea6bcfafd05b7",
+  "status": "complete",
+  "numeric_threads": [
+    {
+      "api": "openblas",
+      "threads": 1
+    }
+  ],
+  "completed": [
+    {
+      "case_id": "B002-REPRO",
+      "experiment": "B002",
+      "notebook": "B002.ipynb",
+      "role": "reproduction",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-02-29 23:59:59",
+      "expected_ic": 0.01654643251460545,
+      "notebook_sha256": "2fdc8cc47add0008e39d972122e192af08161ad9f74697ca336bada627c56a45",
+      "completed_at": "2026-10-23T09:03:35.970614+00:00",
+      "metrics": {
+        "ic_ir": 0.2531064438907624,
+        "ic_mean": 0.01654366758323958,
+        "max_drawdown": 0.20013103171297209,
+        "sharpe_ratio": 9.854752548178922,
+        "turnover": 0.641940561250906
+      },
+      "rows": 177281,
+      "sections": 592,
+      "min_rows_per_section": 291,
+      "compute_seconds": 2.1004059829865582,
+      "evaluation_seconds": 18.104610578971915,
+      "process_rss_mb": 302.70703125
+    },
+    {
+      "case_id": "F002-REPRO",
+      "experiment": "F002",
+      "notebook": "F002.ipynb",
+      "role": "reproduction",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-02-29 23:59:59",
+      "expected_ic": 0.009603991606693058,
+      "notebook_sha256": "aaedfe84b9092bbc330981a0e50c82389c8afc27673700e5faea2455e1f50149",
+      "completed_at": "2026-10-23T09:03:49.875099+00:00",
+      "metrics": {
+        "ic_ir": 0.1662206522811137,
+        "ic_mean": 0.009603402512920238,
+        "max_drawdown": 0.19372197070453667,
+        "sharpe_ratio": 7.652097985496306,
+        "turnover": 0.7537144040592316
+      },
+      "rows": 177281,
+      "sections": 592,
+      "min_rows_per_section": 291,
+      "compute_seconds": 2.07781334099127,
+      "evaluation_seconds": 11.786367391992826,
+      "process_rss_mb": 345.8984375
+    },
+    {
+      "case_id": "B002-VAL",
+      "experiment": "B002",
+      "notebook": "B002.ipynb",
+      "role": "chronological_validation",
+      "start": "2024-03-04 00:00:00",
+      "end": "2024-06-28 23:59:59",
+      "notebook_sha256": "2fdc8cc47add0008e39d972122e192af08161ad9f74697ca336bada627c56a45",
+      "completed_at": "2026-10-23T09:04:22.174364+00:00",
+      "metrics": {
+        "ic_ir": 0.24984038312028625,
+        "ic_mean": 0.013625703355992105,
+        "max_drawdown": 0.24738350414443078,
+        "sharpe_ratio": 10.169193979752691,
+        "turnover": 0.608008658008658
+      },
+      "rows": 378641,
+      "sections": 1264,
+      "min_rows_per_section": 293,
+      "compute_seconds": 4.388712670013774,
+      "evaluation_seconds": 27.867351004038937,
+      "process_rss_mb": 365.28515625
+    },
+    {
+      "case_id": "F002-VAL",
+      "experiment": "F002",
+      "notebook": "F002.ipynb",
+      "role": "chronological_validation",
+      "start": "2024-03-04 00:00:00",
+      "end": "2024-06-28 23:59:59",
+      "notebook_sha256": "aaedfe84b9092bbc330981a0e50c82389c8afc27673700e5faea2455e1f50149",
+      "completed_at": "2026-10-23T09:04:55.936448+00:00",
+      "metrics": {
+        "ic_ir": 0.08600861411581878,
+        "ic_mean": 0.004363633433618818,
+        "max_drawdown": 0.1535622787078983,
+        "sharpe_ratio": 4.787768763407311,
+        "turnover": 0.732106782106782
+      },
+      "rows": 378641,
+      "sections": 1264,
+      "min_rows_per_section": 293,
+      "compute_seconds": 4.2438673810102046,
+      "evaluation_seconds": 29.47981037403224,
+      "process_rss_mb": 378.71484375
+    }
+  ]
+}

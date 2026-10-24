@@ -1,0 +1,16 @@
+{
+  "competition_id": "92662faf-b674-4bfd-84b9-1940cc7a532c",
+  "timezone": "Asia/Shanghai",
+  "development_range_status": "2021_to_2025_date_filtered_access_checked",
+  "development_range": ["2024-01-01", "2024-02-29"],
+  "historical_stability_years": [2021, 2022, 2023],
+  "train_range": null,
+  "validation_range": ["2024-03-04", "2024-06-28"],
+  "holdout_ranges": [["2024-07-02", "2024-12-30"], ["2025-01-02", "2025-12-30"]],
+  "completed_plan": "pressure45safe-20261023-d",
+  "future_research_policy": "treat_observed_holdouts_as_research_data_in_later_iterations",
+  "target": "next_market_trading_day_same_minute_adjusted_return",
+  "candidate_planning_count": 2,
+  "baseline": {"kind": "imbalance3", "min_valid_minutes": 5},
+  "random_seed": 20261023
+}

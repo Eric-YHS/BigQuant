@@ -1,0 +1,153 @@
+{
+  "scope": "five_reused_research_years_individual_metric_comparisons",
+  "baseline": "B004",
+  "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "records": [
+    {
+      "experiment": "M001",
+      "annual_improvements_vs_B004": {
+        "ic_mean": 5,
+        "ic_ir": 5,
+        "sharpe_ratio": 1,
+        "turnover": 0,
+        "max_drawdown": 1
+      },
+      "ic_min": 0.01701372349489668,
+      "max_drawdown_worst_year": 0.46347092557519076,
+      "turnover_mean": 0.5554645255949532,
+      "case_ids": [
+        "M001-Y2021",
+        "M001-Y2022",
+        "M001-Y2023",
+        "M001-Y2024",
+        "M001-Y2025"
+      ]
+    },
+    {
+      "experiment": "M002",
+      "annual_improvements_vs_B004": {
+        "ic_mean": 5,
+        "ic_ir": 5,
+        "sharpe_ratio": 2,
+        "turnover": 0,
+        "max_drawdown": 3
+      },
+      "ic_min": 0.005227991840160491,
+      "max_drawdown_worst_year": 0.4564421700105771,
+      "turnover_mean": 0.37976952840903505,
+      "case_ids": [
+        "M002-Y2021",
+        "M002-Y2022",
+        "M002-Y2023",
+        "M002-Y2024",
+        "M002-Y2025"
+      ]
+    },
+    {
+      "experiment": "C001",
+      "annual_improvements_vs_B004": {
+        "ic_mean": 5,
+        "ic_ir": 5,
+        "sharpe_ratio": 4,
+        "turnover": 0,
+        "max_drawdown": 5
+      },
+      "ic_min": 0.006254978844093341,
+      "max_drawdown_worst_year": 0.28626253855293937,
+      "turnover_mean": 0.4875569441593003,
+      "case_ids": [
+        "C001-Y2021",
+        "C001-Y2022",
+        "C001-Y2023",
+        "C001-Y2024",
+        "C001-Y2025"
+      ]
+    },
+    {
+      "experiment": "C003",
+      "annual_improvements_vs_B004": {
+        "ic_mean": 5,
+        "ic_ir": 5,
+        "sharpe_ratio": 3,
+        "turnover": 0,
+        "max_drawdown": 4
+      },
+      "ic_min": 0.008295181101812276,
+      "max_drawdown_worst_year": 0.31285331417419204,
+      "turnover_mean": 0.4365458283024141,
+      "case_ids": [
+        "C003-Y2021",
+        "C003-Y2022",
+        "C003-Y2023",
+        "C003-Y2024",
+        "C003-Y2025"
+      ]
+    },
+    {
+      "experiment": "C004",
+      "annual_improvements_vs_B004": {
+        "ic_mean": 4,
+        "ic_ir": 5,
+        "sharpe_ratio": 4,
+        "turnover": 0,
+        "max_drawdown": 5
+      },
+      "ic_min": 0.005917309411575583,
+      "max_drawdown_worst_year": 0.3326153031255258,
+      "turnover_mean": 0.3785237088381348,
+      "case_ids": [
+        "C004-Y2021",
+        "C004-Y2022",
+        "C004-Y2023",
+        "C004-Y2024",
+        "C004-Y2025"
+      ]
+    },
+    {
+      "experiment": "F017",
+      "annual_improvements_vs_B004": {
+        "ic_mean": 4,
+        "ic_ir": 4,
+        "sharpe_ratio": 3,
+        "turnover": 0,
+        "max_drawdown": 4
+      },
+      "ic_min": 0.00486432559524278,
+      "max_drawdown_worst_year": 0.35862194597030106,
+      "turnover_mean": 0.33289931913382886,
+      "case_ids": [
+        "F017-Y2021",
+        "F017-Y2022",
+        "F017-Y2023",
+        "F017-Y2024",
+        "F017-Y2025"
+      ]
+    },
+    {
+      "experiment": "F012",
+      "annual_improvements_vs_B004": {
+        "ic_mean": 5,
+        "ic_ir": 5,
+        "sharpe_ratio": 2,
+        "turnover": 0,
+        "max_drawdown": 3
+      },
+      "ic_min": 0.009854385572398702,
+      "max_drawdown_worst_year": 0.3795769776165555,
+      "turnover_mean": 0.5181284870236034,
+      "case_ids": [
+        "F012-Y2021",
+        "F012-Y2022",
+        "F012-Y2023",
+        "F012-Y2024",
+        "F012-Y2025"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "experiment": "F011",
+  "submission_id": "12dbb5d2-0dca-426e-a9d7-11416e2c7678",
+  "observed_at": "2026-10-24T01:40:05.827Z",
+  "source": "competition_submission_record_ui",
+  "source_url": "https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c?activeKey=submissions",
+  "submitted_file": "F011.ipynb",
+  "local_notebook_sha256": "f7d1372763c4a6a79036edec9535805ba241da32b6171792cbbc16a24ea03c44",
+  "metrics_display_precision": "rounded_by_platform_ui",
+  "displayed_public_score": 0.35603,
+  "score_status": "scored",
+  "private_candidate_selected": false,
+  "score_observations": [
+    {
+      "observed_at": "2026-10-23T10:54:02.787Z",
+      "displayed_score": null
+    },
+    {
+      "observed_at": "2026-10-23T10:57:15.638Z",
+      "displayed_score": 0.3916
+    },
+    {
+      "observed_at": "2026-10-23T11:35:17.070Z",
+      "displayed_score": 0.38595
+    },
+    {
+      "observed_at": "2026-10-23T11:39:52.029Z",
+      "displayed_score": 0.38595
+    },
+    {
+      "observed_at": "2026-10-23T11:40:29.151Z",
+      "displayed_score": 0.38049
+    },
+    {
+      "observed_at": "2026-10-23T11:40:29.151Z",
+      "displayed_score": 0.38049
+    },
+    {
+      "observed_at": "2026-10-23T11:45:57.508Z",
+      "displayed_score": 0.37097
+    },
+    {
+      "observed_at": "2026-10-23T11:51:17.315Z",
+      "displayed_score": 0.38049
+    },
+    {
+      "observed_at": "2026-10-23T12:00:19.523Z",
+      "displayed_score": 0.38049
+    },
+    {
+      "observed_at": "2026-10-23T13:41:56.270Z",
+      "displayed_score": 0.38095
+    },
+    {
+      "observed_at": "2026-10-23T14:40:44.422Z",
+      "displayed_score": 0.3688
+    },
+    {
+      "observed_at": "2026-10-23T15:55:04.504Z",
+      "displayed_score": 0.36719
+    },
+    {
+      "observed_at": "2026-10-23T16:00:51.706Z",
+      "displayed_score": 0.36719
+    },
+    {
+      "observed_at": "2026-10-24T01:28:56.799Z",
+      "displayed_score": 0.35725
+    },
+    {
+      "observed_at": "2026-10-24T01:29:55.773Z",
+      "displayed_score": 0.35725
+    },
+    {
+      "observed_at": "2026-10-24T01:33:45.763Z",
+      "displayed_score": 0.35725
+    },
+    {
+      "observed_at": "2026-10-24T01:34:21.709Z",
+      "displayed_score": 0.3554
+    },
+    {
+      "observed_at": "2026-10-24T01:38:27.328Z",
+      "displayed_score": 0.3554
+    },
+    {
+      "observed_at": "2026-10-24T01:40:05.827Z",
+      "displayed_score": 0.35603
+    }
+  ],
+  "metrics": {
+    "ic_ir": 0.1034,
+    "ic_mean": 0.0056,
+    "turnover": 0.3117,
+    "max_drawdown": 0.5652,
+    "sharpe_ratio": -0.0176
+  },
+  "downloaded_notebook_sha256": "dc4c9311725ffd53e89eaa9e3edd2adc56a50cff3d6bba55851c58e2591b4afb",
+  "notebook_json_equal": true,
+  "entry_source_equal": true
+}

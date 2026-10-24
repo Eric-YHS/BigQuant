@@ -1,0 +1,126 @@
+{
+  "plan_id": "pressure45safe-20261023-d",
+  "created_date": "2026-10-23",
+  "evaluation_module": "gifp_eval.v1",
+  "blas_threads": 1,
+  "cases": [
+    {
+      "case_id": "B004-DEV",
+      "experiment": "B004",
+      "notebook": "B004.ipynb",
+      "role": "development",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-02-29 23:59:59"
+    },
+    {
+      "case_id": "F006-DEV",
+      "experiment": "F006",
+      "notebook": "F006.ipynb",
+      "role": "development",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-02-29 23:59:59"
+    },
+    {
+      "case_id": "B004-Y2022",
+      "experiment": "B004",
+      "notebook": "B004.ipynb",
+      "role": "historical_stability",
+      "start": "2022-01-01 00:00:00",
+      "end": "2022-12-31 23:59:59"
+    },
+    {
+      "case_id": "F006-Y2022",
+      "experiment": "F006",
+      "notebook": "F006.ipynb",
+      "role": "historical_stability",
+      "start": "2022-01-01 00:00:00",
+      "end": "2022-12-31 23:59:59"
+    },
+    {
+      "case_id": "B004-Y2021",
+      "experiment": "B004",
+      "notebook": "B004.ipynb",
+      "role": "historical_stability",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-12-31 23:59:59"
+    },
+    {
+      "case_id": "F006-Y2021",
+      "experiment": "F006",
+      "notebook": "F006.ipynb",
+      "role": "historical_stability",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-12-31 23:59:59"
+    },
+    {
+      "case_id": "B004-Y2023",
+      "experiment": "B004",
+      "notebook": "B004.ipynb",
+      "role": "historical_stability",
+      "start": "2023-01-01 00:00:00",
+      "end": "2023-12-31 23:59:59"
+    },
+    {
+      "case_id": "F006-Y2023",
+      "experiment": "F006",
+      "notebook": "F006.ipynb",
+      "role": "historical_stability",
+      "start": "2023-01-01 00:00:00",
+      "end": "2023-12-31 23:59:59"
+    },
+    {
+      "case_id": "B004-VAL",
+      "experiment": "B004",
+      "notebook": "B004.ipynb",
+      "role": "chronological_validation",
+      "start": "2024-03-04 00:00:00",
+      "end": "2024-06-28 23:59:59"
+    },
+    {
+      "case_id": "F006-VAL",
+      "experiment": "F006",
+      "notebook": "F006.ipynb",
+      "role": "chronological_validation",
+      "start": "2024-03-04 00:00:00",
+      "end": "2024-06-28 23:59:59"
+    },
+    {
+      "case_id": "B004-HOLDOUT24",
+      "experiment": "B004",
+      "notebook": "B004.ipynb",
+      "role": "chronological_holdout",
+      "start": "2024-07-02 00:00:00",
+      "end": "2024-12-30 23:59:59"
+    },
+    {
+      "case_id": "F006-HOLDOUT24",
+      "experiment": "F006",
+      "notebook": "F006.ipynb",
+      "role": "chronological_holdout",
+      "start": "2024-07-02 00:00:00",
+      "end": "2024-12-30 23:59:59"
+    },
+    {
+      "case_id": "B004-HOLDOUT25",
+      "experiment": "B004",
+      "notebook": "B004.ipynb",
+      "role": "final_chronological_holdout",
+      "start": "2025-01-02 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    },
+    {
+      "case_id": "F006-HOLDOUT25",
+      "experiment": "F006",
+      "notebook": "F006.ipynb",
+      "role": "final_chronological_holdout",
+      "start": "2025-01-02 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    }
+  ],
+  "parameter_policy": "Fixed 45-minute clock-time average of up to three current-or-earlier valid 15-minute pressure bins. Same formula at every timestamp.",
+  "motivation": "Original 15-minute candidates failed the 40 percent missing threshold during a 30-minute book gap on 2022-11-16; source data itself remains in the platform.",
+  "label_boundary_policy": "March 1 and July 1 are excluded between selection partitions; final holdout ends December 30 to keep labels inside 2025.",
+  "created_at": "2026-10-23T09:29:32.730223+00:00",
+  "availability_policy": "Exclude source Bars stamped 11:30 and 15:00; retain all 16 output timestamps.",
+  "selection_policy": "The strict source-availability policy is fixed from the data dictionary, before examining later holdout results."
+}

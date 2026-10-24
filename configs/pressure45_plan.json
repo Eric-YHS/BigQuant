@@ -1,0 +1,123 @@
+{
+  "plan_id": "pressure45-20261023-c",
+  "created_date": "2026-10-23",
+  "evaluation_module": "gifp_eval.v1",
+  "blas_threads": 1,
+  "cases": [
+    {
+      "case_id": "B003-DEV",
+      "experiment": "B003",
+      "notebook": "B003.ipynb",
+      "role": "development",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-02-29 23:59:59"
+    },
+    {
+      "case_id": "F005-DEV",
+      "experiment": "F005",
+      "notebook": "F005.ipynb",
+      "role": "development",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-02-29 23:59:59"
+    },
+    {
+      "case_id": "B003-Y2022",
+      "experiment": "B003",
+      "notebook": "B003.ipynb",
+      "role": "historical_stability",
+      "start": "2022-01-01 00:00:00",
+      "end": "2022-12-31 23:59:59"
+    },
+    {
+      "case_id": "F005-Y2022",
+      "experiment": "F005",
+      "notebook": "F005.ipynb",
+      "role": "historical_stability",
+      "start": "2022-01-01 00:00:00",
+      "end": "2022-12-31 23:59:59"
+    },
+    {
+      "case_id": "B003-Y2021",
+      "experiment": "B003",
+      "notebook": "B003.ipynb",
+      "role": "historical_stability",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-12-31 23:59:59"
+    },
+    {
+      "case_id": "F005-Y2021",
+      "experiment": "F005",
+      "notebook": "F005.ipynb",
+      "role": "historical_stability",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-12-31 23:59:59"
+    },
+    {
+      "case_id": "B003-Y2023",
+      "experiment": "B003",
+      "notebook": "B003.ipynb",
+      "role": "historical_stability",
+      "start": "2023-01-01 00:00:00",
+      "end": "2023-12-31 23:59:59"
+    },
+    {
+      "case_id": "F005-Y2023",
+      "experiment": "F005",
+      "notebook": "F005.ipynb",
+      "role": "historical_stability",
+      "start": "2023-01-01 00:00:00",
+      "end": "2023-12-31 23:59:59"
+    },
+    {
+      "case_id": "B003-VAL",
+      "experiment": "B003",
+      "notebook": "B003.ipynb",
+      "role": "chronological_validation",
+      "start": "2024-03-04 00:00:00",
+      "end": "2024-06-28 23:59:59"
+    },
+    {
+      "case_id": "F005-VAL",
+      "experiment": "F005",
+      "notebook": "F005.ipynb",
+      "role": "chronological_validation",
+      "start": "2024-03-04 00:00:00",
+      "end": "2024-06-28 23:59:59"
+    },
+    {
+      "case_id": "B003-HOLDOUT24",
+      "experiment": "B003",
+      "notebook": "B003.ipynb",
+      "role": "chronological_holdout",
+      "start": "2024-07-02 00:00:00",
+      "end": "2024-12-30 23:59:59"
+    },
+    {
+      "case_id": "F005-HOLDOUT24",
+      "experiment": "F005",
+      "notebook": "F005.ipynb",
+      "role": "chronological_holdout",
+      "start": "2024-07-02 00:00:00",
+      "end": "2024-12-30 23:59:59"
+    },
+    {
+      "case_id": "B003-HOLDOUT25",
+      "experiment": "B003",
+      "notebook": "B003.ipynb",
+      "role": "final_chronological_holdout",
+      "start": "2025-01-02 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    },
+    {
+      "case_id": "F005-HOLDOUT25",
+      "experiment": "F005",
+      "notebook": "F005.ipynb",
+      "role": "final_chronological_holdout",
+      "start": "2025-01-02 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    }
+  ],
+  "parameter_policy": "Fixed 45-minute clock-time average of up to three current-or-earlier valid 15-minute pressure bins. Same formula at every timestamp.",
+  "motivation": "Original 15-minute candidates failed the 40 percent missing threshold during a 30-minute book gap on 2022-11-16; source data itself remains in the platform.",
+  "label_boundary_policy": "March 1 and July 1 are excluded between selection partitions; final holdout ends December 30 to keep labels inside 2025."
+}

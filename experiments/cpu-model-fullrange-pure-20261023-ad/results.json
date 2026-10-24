@@ -1,0 +1,1667 @@
+{
+  "plan_id": "cpu-model-fullrange-pure-20261023-ad",
+  "plan_sha256": "1e19c040625b4dc27a58febbae0a2df6687d51401547097bcb264b61f6b8ab46",
+  "status": "complete",
+  "notebook_sha256": "d8b99cd13993a70e72565366c48c94903ae2b1b866078264afaf8c8d63dd2b8c",
+  "script_sha256": "6bf6a9e7e7f96623e98a2e440d913a2ef457a88ba308e22db076a25bc998aca9",
+  "statistics_sha256": "4b41d818eca4defe911ec9560f971f98f8414a782f6c8610586469eab2923c11",
+  "scope": "one_full_range_entry_with_annual_partition_and_raw_rank_ic_checks",
+  "label_usage": "retrospective_evaluation_only",
+  "settings": {
+    "min_names": 180,
+    "min_sections_per_day": 8,
+    "block_trading_days": [
+      5,
+      20
+    ],
+    "bootstrap_samples": 2000,
+    "seed": 20261023
+  },
+  "full_request_compute_seconds": 1142.0916260859813,
+  "full_request_rows": 5793909,
+  "full_request_sections": 19376,
+  "cpu_model_audit": [
+    {
+      "cutoff": "2021-01-01 00:00:00",
+      "training_rows": 0,
+      "training_days": 0,
+      "prediction_rows": 95632,
+      "trained": false
+    },
+    {
+      "cutoff": "2021-02-01 00:00:00",
+      "training_rows": 90849,
+      "training_days": 19,
+      "prediction_rows": 71306,
+      "trained": false
+    },
+    {
+      "cutoff": "2021-03-01 00:00:00",
+      "training_rows": 162154,
+      "training_days": 34,
+      "prediction_rows": 110131,
+      "trained": true,
+      "latest_origin": "2021-02-25 15:00:00",
+      "latest_endpoint": "2021-02-26 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2021-04-01 00:00:00",
+      "training_rows": 272303,
+      "training_days": 57,
+      "prediction_rows": 100304,
+      "trained": true,
+      "latest_origin": "2021-03-30 15:00:00",
+      "latest_endpoint": "2021-03-31 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2021-05-01 00:00:00",
+      "training_rows": 372607,
+      "training_days": 78,
+      "prediction_rows": 86184,
+      "trained": true,
+      "latest_origin": "2021-04-29 15:00:00",
+      "latest_endpoint": "2021-04-30 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2021-06-01 00:00:00",
+      "training_rows": 458774,
+      "training_days": 96,
+      "prediction_rows": 100187,
+      "trained": true,
+      "latest_origin": "2021-05-28 15:00:00",
+      "latest_endpoint": "2021-05-31 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2021-07-01 00:00:00",
+      "training_rows": 558566,
+      "training_days": 117,
+      "prediction_rows": 105013,
+      "trained": true,
+      "latest_origin": "2021-06-29 15:00:00",
+      "latest_endpoint": "2021-06-30 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2021-08-01 00:00:00",
+      "training_rows": 600842,
+      "training_days": 126,
+      "prediction_rows": 105086,
+      "trained": true,
+      "latest_origin": "2021-07-29 15:00:00",
+      "latest_endpoint": "2021-07-30 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2021-09-01 00:00:00",
+      "training_rows": 601125,
+      "training_days": 126,
+      "prediction_rows": 95501,
+      "trained": true,
+      "latest_origin": "2021-08-30 15:00:00",
+      "latest_endpoint": "2021-08-31 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2021-10-01 00:00:00",
+      "training_rows": 600802,
+      "training_days": 126,
+      "prediction_rows": 76540,
+      "trained": true,
+      "latest_origin": "2021-09-29 15:00:00",
+      "latest_endpoint": "2021-09-30 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2021-11-01 00:00:00",
+      "training_rows": 600994,
+      "training_days": 126,
+      "prediction_rows": 105240,
+      "trained": true,
+      "latest_origin": "2021-10-28 15:00:00",
+      "latest_endpoint": "2021-10-29 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2021-12-01 00:00:00",
+      "training_rows": 600575,
+      "training_days": 126,
+      "prediction_rows": 109851,
+      "trained": true,
+      "latest_origin": "2021-11-29 14:45:00",
+      "latest_endpoint": "2021-11-30 14:45:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2022-01-01 00:00:00",
+      "training_rows": 599893,
+      "training_days": 126,
+      "prediction_rows": 90983,
+      "trained": true,
+      "latest_origin": "2021-12-30 15:00:00",
+      "latest_endpoint": "2021-12-31 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2022-02-01 00:00:00",
+      "training_rows": 601077,
+      "training_days": 126,
+      "prediction_rows": 76660,
+      "trained": true,
+      "latest_origin": "2022-01-27 15:00:00",
+      "latest_endpoint": "2022-01-28 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2022-03-01 00:00:00",
+      "training_rows": 601373,
+      "training_days": 126,
+      "prediction_rows": 110072,
+      "trained": true,
+      "latest_origin": "2022-02-25 15:00:00",
+      "latest_endpoint": "2022-02-28 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2022-04-01 00:00:00",
+      "training_rows": 601534,
+      "training_days": 126,
+      "prediction_rows": 90723,
+      "trained": true,
+      "latest_origin": "2022-03-30 15:00:00",
+      "latest_endpoint": "2022-03-31 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2022-05-01 00:00:00",
+      "training_rows": 601545,
+      "training_days": 126,
+      "prediction_rows": 90891,
+      "trained": true,
+      "latest_origin": "2022-04-28 15:00:00",
+      "latest_endpoint": "2022-04-29 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2022-06-01 00:00:00",
+      "training_rows": 601463,
+      "training_days": 126,
+      "prediction_rows": 100460,
+      "trained": true,
+      "latest_origin": "2022-05-30 15:00:00",
+      "latest_endpoint": "2022-05-31 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2022-07-01 00:00:00",
+      "training_rows": 601895,
+      "training_days": 126,
+      "prediction_rows": 100735,
+      "trained": true,
+      "latest_origin": "2022-06-29 15:00:00",
+      "latest_endpoint": "2022-06-30 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2022-08-01 00:00:00",
+      "training_rows": 602456,
+      "training_days": 126,
+      "prediction_rows": 109989,
+      "trained": true,
+      "latest_origin": "2022-07-28 15:00:00",
+      "latest_endpoint": "2022-07-29 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2022-09-01 00:00:00",
+      "training_rows": 602310,
+      "training_days": 126,
+      "prediction_rows": 100647,
+      "trained": true,
+      "latest_origin": "2022-08-30 15:00:00",
+      "latest_endpoint": "2022-08-31 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2022-10-01 00:00:00",
+      "training_rows": 602440,
+      "training_days": 126,
+      "prediction_rows": 76524,
+      "trained": true,
+      "latest_origin": "2022-09-29 15:00:00",
+      "latest_endpoint": "2022-09-30 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2022-11-01 00:00:00",
+      "training_rows": 602467,
+      "training_days": 126,
+      "prediction_rows": 105296,
+      "trained": true,
+      "latest_origin": "2022-10-28 15:00:00",
+      "latest_endpoint": "2022-10-31 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2022-12-01 00:00:00",
+      "training_rows": 601535,
+      "training_days": 126,
+      "prediction_rows": 105390,
+      "trained": true,
+      "latest_origin": "2022-11-29 15:00:00",
+      "latest_endpoint": "2022-11-30 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2023-01-01 00:00:00",
+      "training_rows": 601390,
+      "training_days": 126,
+      "prediction_rows": 76656,
+      "trained": true,
+      "latest_origin": "2022-12-29 15:00:00",
+      "latest_endpoint": "2022-12-30 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2023-02-01 00:00:00",
+      "training_rows": 601776,
+      "training_days": 126,
+      "prediction_rows": 95930,
+      "trained": true,
+      "latest_origin": "2023-01-30 15:00:00",
+      "latest_endpoint": "2023-01-31 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2023-03-01 00:00:00",
+      "training_rows": 602058,
+      "training_days": 126,
+      "prediction_rows": 110227,
+      "trained": true,
+      "latest_origin": "2023-02-27 15:00:00",
+      "latest_endpoint": "2023-02-28 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2023-04-01 00:00:00",
+      "training_rows": 602142,
+      "training_days": 126,
+      "prediction_rows": 91086,
+      "trained": true,
+      "latest_origin": "2023-03-30 15:00:00",
+      "latest_endpoint": "2023-03-31 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2023-05-01 00:00:00",
+      "training_rows": 602191,
+      "training_days": 126,
+      "prediction_rows": 95832,
+      "trained": true,
+      "latest_origin": "2023-04-27 15:00:00",
+      "latest_endpoint": "2023-04-28 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2023-06-01 00:00:00",
+      "training_rows": 603555,
+      "training_days": 126,
+      "prediction_rows": 95824,
+      "trained": true,
+      "latest_origin": "2023-05-30 15:00:00",
+      "latest_endpoint": "2023-05-31 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2023-07-01 00:00:00",
+      "training_rows": 603560,
+      "training_days": 126,
+      "prediction_rows": 100737,
+      "trained": true,
+      "latest_origin": "2023-06-29 15:00:00",
+      "latest_endpoint": "2023-06-30 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2023-08-01 00:00:00",
+      "training_rows": 603852,
+      "training_days": 126,
+      "prediction_rows": 110311,
+      "trained": true,
+      "latest_origin": "2023-07-28 15:00:00",
+      "latest_endpoint": "2023-07-31 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2023-09-01 00:00:00",
+      "training_rows": 603865,
+      "training_days": 126,
+      "prediction_rows": 95965,
+      "trained": true,
+      "latest_origin": "2023-08-30 15:00:00",
+      "latest_endpoint": "2023-08-31 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2023-10-01 00:00:00",
+      "training_rows": 603967,
+      "training_days": 126,
+      "prediction_rows": 81510,
+      "trained": true,
+      "latest_origin": "2023-09-27 15:00:00",
+      "latest_endpoint": "2023-09-28 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2023-11-01 00:00:00",
+      "training_rows": 603975,
+      "training_days": 126,
+      "prediction_rows": 105534,
+      "trained": true,
+      "latest_origin": "2023-10-30 15:00:00",
+      "latest_endpoint": "2023-10-31 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2023-12-01 00:00:00",
+      "training_rows": 604124,
+      "training_days": 126,
+      "prediction_rows": 100676,
+      "trained": true,
+      "latest_origin": "2023-11-29 15:00:00",
+      "latest_endpoint": "2023-11-30 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2024-01-01 00:00:00",
+      "training_rows": 603947,
+      "training_days": 126,
+      "prediction_rows": 105525,
+      "trained": true,
+      "latest_origin": "2023-12-28 15:00:00",
+      "latest_endpoint": "2023-12-29 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2024-02-01 00:00:00",
+      "training_rows": 604112,
+      "training_days": 126,
+      "prediction_rows": 71856,
+      "trained": true,
+      "latest_origin": "2024-01-30 15:00:00",
+      "latest_endpoint": "2024-01-31 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2024-03-01 00:00:00",
+      "training_rows": 603980,
+      "training_days": 126,
+      "prediction_rows": 100587,
+      "trained": true,
+      "latest_origin": "2024-02-28 15:00:00",
+      "latest_endpoint": "2024-02-29 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2024-04-01 00:00:00",
+      "training_rows": 603843,
+      "training_days": 126,
+      "prediction_rows": 95852,
+      "trained": true,
+      "latest_origin": "2024-03-28 15:00:00",
+      "latest_endpoint": "2024-03-29 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2024-05-01 00:00:00",
+      "training_rows": 603744,
+      "training_days": 126,
+      "prediction_rows": 95953,
+      "trained": true,
+      "latest_origin": "2024-04-29 15:00:00",
+      "latest_endpoint": "2024-04-30 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2024-06-01 00:00:00",
+      "training_rows": 603790,
+      "training_days": 126,
+      "prediction_rows": 91167,
+      "trained": true,
+      "latest_origin": "2024-05-30 15:00:00",
+      "latest_endpoint": "2024-05-31 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2024-07-01 00:00:00",
+      "training_rows": 603841,
+      "training_days": 126,
+      "prediction_rows": 110202,
+      "trained": true,
+      "latest_origin": "2024-06-27 15:00:00",
+      "latest_endpoint": "2024-06-28 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2024-08-01 00:00:00",
+      "training_rows": 603743,
+      "training_days": 126,
+      "prediction_rows": 105428,
+      "trained": true,
+      "latest_origin": "2024-07-30 15:00:00",
+      "latest_endpoint": "2024-07-31 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2024-09-01 00:00:00",
+      "training_rows": 603766,
+      "training_days": 126,
+      "prediction_rows": 89701,
+      "trained": true,
+      "latest_origin": "2024-08-29 15:00:00",
+      "latest_endpoint": "2024-08-30 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2024-10-01 00:00:00",
+      "training_rows": 602272,
+      "training_days": 126,
+      "prediction_rows": 85452,
+      "trained": true,
+      "latest_origin": "2024-09-27 15:00:00",
+      "latest_endpoint": "2024-09-30 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2024-11-01 00:00:00",
+      "training_rows": 601063,
+      "training_days": 126,
+      "prediction_rows": 100473,
+      "trained": true,
+      "latest_origin": "2024-10-30 15:00:00",
+      "latest_endpoint": "2024-10-31 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2024-12-01 00:00:00",
+      "training_rows": 600830,
+      "training_days": 126,
+      "prediction_rows": 105413,
+      "trained": true,
+      "latest_origin": "2024-11-28 15:00:00",
+      "latest_endpoint": "2024-11-29 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2025-01-01 00:00:00",
+      "training_rows": 600639,
+      "training_days": 126,
+      "prediction_rows": 86194,
+      "trained": true,
+      "latest_origin": "2024-12-30 15:00:00",
+      "latest_endpoint": "2024-12-31 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2025-02-01 00:00:00",
+      "training_rows": 600466,
+      "training_days": 126,
+      "prediction_rows": 85884,
+      "trained": true,
+      "latest_origin": "2025-01-24 15:00:00",
+      "latest_endpoint": "2025-01-27 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2025-03-01 00:00:00",
+      "training_rows": 600102,
+      "training_days": 126,
+      "prediction_rows": 100353,
+      "trained": true,
+      "latest_origin": "2025-02-27 15:00:00",
+      "latest_endpoint": "2025-02-28 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2025-04-01 00:00:00",
+      "training_rows": 600349,
+      "training_days": 126,
+      "prediction_rows": 100042,
+      "trained": true,
+      "latest_origin": "2025-03-28 15:00:00",
+      "latest_endpoint": "2025-03-31 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2025-05-01 00:00:00",
+      "training_rows": 601856,
+      "training_days": 126,
+      "prediction_rows": 91014,
+      "trained": true,
+      "latest_origin": "2025-04-29 15:00:00",
+      "latest_endpoint": "2025-04-30 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2025-06-01 00:00:00",
+      "training_rows": 601901,
+      "training_days": 126,
+      "prediction_rows": 95781,
+      "trained": true,
+      "latest_origin": "2025-05-29 15:00:00",
+      "latest_endpoint": "2025-05-30 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2025-07-01 00:00:00",
+      "training_rows": 601840,
+      "training_days": 126,
+      "prediction_rows": 110064,
+      "trained": true,
+      "latest_origin": "2025-06-27 15:00:00",
+      "latest_endpoint": "2025-06-30 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2025-08-01 00:00:00",
+      "training_rows": 601882,
+      "training_days": 126,
+      "prediction_rows": 100146,
+      "trained": true,
+      "latest_origin": "2025-07-30 15:00:00",
+      "latest_endpoint": "2025-07-31 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2025-09-01 00:00:00",
+      "training_rows": 601722,
+      "training_days": 126,
+      "prediction_rows": 105135,
+      "trained": true,
+      "latest_origin": "2025-08-28 15:00:00",
+      "latest_endpoint": "2025-08-29 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2025-10-01 00:00:00",
+      "training_rows": 601746,
+      "training_days": 126,
+      "prediction_rows": 81481,
+      "trained": true,
+      "latest_origin": "2025-09-29 15:00:00",
+      "latest_endpoint": "2025-09-30 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2025-11-01 00:00:00",
+      "training_rows": 602389,
+      "training_days": 126,
+      "prediction_rows": 95618,
+      "trained": true,
+      "latest_origin": "2025-10-30 15:00:00",
+      "latest_endpoint": "2025-10-31 15:00:00",
+      "feature_count": 10
+    },
+    {
+      "cutoff": "2025-12-01 00:00:00",
+      "training_rows": 602310,
+      "training_days": 126,
+      "prediction_rows": 104955,
+      "trained": true,
+      "latest_origin": "2025-11-27 15:00:00",
+      "latest_endpoint": "2025-11-28 15:00:00",
+      "feature_count": 10
+    }
+  ],
+  "factor_return_rss_mb": 1471.31640625,
+  "process_peak_rss_mb": 12354.79296875,
+  "completed": [
+    {
+      "case_id": "M001-Y2021",
+      "experiment": "M001",
+      "year": 2021,
+      "role": "full_request_partition_and_retrospective_inference",
+      "notebook": "M001.ipynb",
+      "notebook_sha256": "d8b99cd13993a70e72565366c48c94903ae2b1b866078264afaf8c8d63dd2b8c",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-12-31 23:59:59",
+      "rows": 1160975,
+      "sections": 3888,
+      "min_rows_per_section": 290,
+      "metrics": {
+        "ic_ir": 0.2880694235192279,
+        "ic_mean": 0.0187054853105933,
+        "max_drawdown": 0.46347092557519076,
+        "sharpe_ratio": 6.972570914057902,
+        "turnover": 0.5571734770787908
+      },
+      "metric_differences_from_annual": {
+        "ic_ir": 0.0,
+        "ic_mean": 0.0,
+        "max_drawdown": 0.0,
+        "sharpe_ratio": 0.0,
+        "turnover": 0.0
+      },
+      "ic_within_tolerance": true,
+      "all_metrics_within_1e_8": true,
+      "monthly_audit_equal": true,
+      "cpu_model_audit": [
+        {
+          "cutoff": "2021-01-01 00:00:00",
+          "training_rows": 0,
+          "training_days": 0,
+          "prediction_rows": 95632,
+          "trained": false
+        },
+        {
+          "cutoff": "2021-02-01 00:00:00",
+          "training_rows": 90849,
+          "training_days": 19,
+          "prediction_rows": 71306,
+          "trained": false
+        },
+        {
+          "cutoff": "2021-03-01 00:00:00",
+          "training_rows": 162154,
+          "training_days": 34,
+          "prediction_rows": 110131,
+          "trained": true,
+          "latest_origin": "2021-02-25 15:00:00",
+          "latest_endpoint": "2021-02-26 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2021-04-01 00:00:00",
+          "training_rows": 272303,
+          "training_days": 57,
+          "prediction_rows": 100304,
+          "trained": true,
+          "latest_origin": "2021-03-30 15:00:00",
+          "latest_endpoint": "2021-03-31 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2021-05-01 00:00:00",
+          "training_rows": 372607,
+          "training_days": 78,
+          "prediction_rows": 86184,
+          "trained": true,
+          "latest_origin": "2021-04-29 15:00:00",
+          "latest_endpoint": "2021-04-30 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2021-06-01 00:00:00",
+          "training_rows": 458774,
+          "training_days": 96,
+          "prediction_rows": 100187,
+          "trained": true,
+          "latest_origin": "2021-05-28 15:00:00",
+          "latest_endpoint": "2021-05-31 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2021-07-01 00:00:00",
+          "training_rows": 558566,
+          "training_days": 117,
+          "prediction_rows": 105013,
+          "trained": true,
+          "latest_origin": "2021-06-29 15:00:00",
+          "latest_endpoint": "2021-06-30 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2021-08-01 00:00:00",
+          "training_rows": 600842,
+          "training_days": 126,
+          "prediction_rows": 105086,
+          "trained": true,
+          "latest_origin": "2021-07-29 15:00:00",
+          "latest_endpoint": "2021-07-30 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2021-09-01 00:00:00",
+          "training_rows": 601125,
+          "training_days": 126,
+          "prediction_rows": 95501,
+          "trained": true,
+          "latest_origin": "2021-08-30 15:00:00",
+          "latest_endpoint": "2021-08-31 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2021-10-01 00:00:00",
+          "training_rows": 600802,
+          "training_days": 126,
+          "prediction_rows": 76540,
+          "trained": true,
+          "latest_origin": "2021-09-29 15:00:00",
+          "latest_endpoint": "2021-09-30 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2021-11-01 00:00:00",
+          "training_rows": 600994,
+          "training_days": 126,
+          "prediction_rows": 105240,
+          "trained": true,
+          "latest_origin": "2021-10-28 15:00:00",
+          "latest_endpoint": "2021-10-29 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2021-12-01 00:00:00",
+          "training_rows": 600575,
+          "training_days": 126,
+          "prediction_rows": 109851,
+          "trained": true,
+          "latest_origin": "2021-11-29 14:45:00",
+          "latest_endpoint": "2021-11-30 14:45:00",
+          "feature_count": 10
+        }
+      ],
+      "compute_seconds": 0.0,
+      "evaluation_seconds": 61.860150080989115,
+      "raw_diagnostics_seconds": 1.2050891640246846,
+      "raw_sections": 3884,
+      "daily_first": "2021-01-04",
+      "daily_last": "2021-12-31",
+      "raw_inference_by_block_days": {
+        "5": {
+          "days": 243,
+          "mean_daily_rank_ic": 0.03427254616341551,
+          "std_daily_rank_ic": 0.10541980604518161,
+          "positive_day_fraction": 0.654320987654321,
+          "iid_standard_error": 0.006762683710900415,
+          "hac5_standard_error": 0.0075270410097184595,
+          "hac5_ci95": [
+            0.01951954578436733,
+            0.04902554654246369
+          ],
+          "hac10_standard_error": 0.00693967836844419,
+          "hac10_ci95": [
+            0.020670776561264897,
+            0.047874315765566125
+          ],
+          "bootstrap_block_trading_days": 5,
+          "bootstrap_samples": 2000,
+          "bootstrap_seed": 20261023,
+          "bootstrap_ci95": [
+            0.018858545634663142,
+            0.048662934271510104
+          ]
+        },
+        "20": {
+          "days": 243,
+          "mean_daily_rank_ic": 0.03427254616341551,
+          "std_daily_rank_ic": 0.10541980604518161,
+          "positive_day_fraction": 0.654320987654321,
+          "iid_standard_error": 0.006762683710900415,
+          "hac5_standard_error": 0.0075270410097184595,
+          "hac5_ci95": [
+            0.01951954578436733,
+            0.04902554654246369
+          ],
+          "hac10_standard_error": 0.00693967836844419,
+          "hac10_ci95": [
+            0.020670776561264897,
+            0.047874315765566125
+          ],
+          "bootstrap_block_trading_days": 20,
+          "bootstrap_samples": 2000,
+          "bootstrap_seed": 20261023,
+          "bootstrap_ci95": [
+            0.021059434834112524,
+            0.04601483139430936
+          ]
+        }
+      },
+      "completed_at": "2026-10-23T15:51:38.936748+00:00",
+      "process_rss_mb": 1028.69140625
+    },
+    {
+      "case_id": "M001-Y2022",
+      "experiment": "M001",
+      "year": 2022,
+      "role": "full_request_partition_and_retrospective_inference",
+      "notebook": "M001.ipynb",
+      "notebook_sha256": "d8b99cd13993a70e72565366c48c94903ae2b1b866078264afaf8c8d63dd2b8c",
+      "start": "2022-01-01 00:00:00",
+      "end": "2022-12-31 23:59:59",
+      "rows": 1158370,
+      "sections": 3872,
+      "min_rows_per_section": 287,
+      "metrics": {
+        "ic_ir": 0.35223693603311407,
+        "ic_mean": 0.02237133117319922,
+        "max_drawdown": 0.33395070959757034,
+        "sharpe_ratio": 8.964077667767175,
+        "turnover": 0.5866521528785681
+      },
+      "metric_differences_from_annual": {
+        "ic_ir": 0.0,
+        "ic_mean": 0.0,
+        "max_drawdown": 0.0,
+        "sharpe_ratio": 0.0,
+        "turnover": 0.0
+      },
+      "ic_within_tolerance": true,
+      "all_metrics_within_1e_8": true,
+      "monthly_audit_equal": true,
+      "cpu_model_audit": [
+        {
+          "cutoff": "2022-01-01 00:00:00",
+          "training_rows": 599893,
+          "training_days": 126,
+          "prediction_rows": 90983,
+          "trained": true,
+          "latest_origin": "2021-12-30 15:00:00",
+          "latest_endpoint": "2021-12-31 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2022-02-01 00:00:00",
+          "training_rows": 601077,
+          "training_days": 126,
+          "prediction_rows": 76660,
+          "trained": true,
+          "latest_origin": "2022-01-27 15:00:00",
+          "latest_endpoint": "2022-01-28 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2022-03-01 00:00:00",
+          "training_rows": 601373,
+          "training_days": 126,
+          "prediction_rows": 110072,
+          "trained": true,
+          "latest_origin": "2022-02-25 15:00:00",
+          "latest_endpoint": "2022-02-28 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2022-04-01 00:00:00",
+          "training_rows": 601534,
+          "training_days": 126,
+          "prediction_rows": 90723,
+          "trained": true,
+          "latest_origin": "2022-03-30 15:00:00",
+          "latest_endpoint": "2022-03-31 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2022-05-01 00:00:00",
+          "training_rows": 601545,
+          "training_days": 126,
+          "prediction_rows": 90891,
+          "trained": true,
+          "latest_origin": "2022-04-28 15:00:00",
+          "latest_endpoint": "2022-04-29 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2022-06-01 00:00:00",
+          "training_rows": 601463,
+          "training_days": 126,
+          "prediction_rows": 100460,
+          "trained": true,
+          "latest_origin": "2022-05-30 15:00:00",
+          "latest_endpoint": "2022-05-31 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2022-07-01 00:00:00",
+          "training_rows": 601895,
+          "training_days": 126,
+          "prediction_rows": 100735,
+          "trained": true,
+          "latest_origin": "2022-06-29 15:00:00",
+          "latest_endpoint": "2022-06-30 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2022-08-01 00:00:00",
+          "training_rows": 602456,
+          "training_days": 126,
+          "prediction_rows": 109989,
+          "trained": true,
+          "latest_origin": "2022-07-28 15:00:00",
+          "latest_endpoint": "2022-07-29 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2022-09-01 00:00:00",
+          "training_rows": 602310,
+          "training_days": 126,
+          "prediction_rows": 100647,
+          "trained": true,
+          "latest_origin": "2022-08-30 15:00:00",
+          "latest_endpoint": "2022-08-31 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2022-10-01 00:00:00",
+          "training_rows": 602440,
+          "training_days": 126,
+          "prediction_rows": 76524,
+          "trained": true,
+          "latest_origin": "2022-09-29 15:00:00",
+          "latest_endpoint": "2022-09-30 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2022-11-01 00:00:00",
+          "training_rows": 602467,
+          "training_days": 126,
+          "prediction_rows": 105296,
+          "trained": true,
+          "latest_origin": "2022-10-28 15:00:00",
+          "latest_endpoint": "2022-10-31 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2022-12-01 00:00:00",
+          "training_rows": 601535,
+          "training_days": 126,
+          "prediction_rows": 105390,
+          "trained": true,
+          "latest_origin": "2022-11-29 15:00:00",
+          "latest_endpoint": "2022-11-30 15:00:00",
+          "feature_count": 10
+        }
+      ],
+      "compute_seconds": 0.0,
+      "evaluation_seconds": 37.01502161397366,
+      "raw_diagnostics_seconds": 1.0145719639840536,
+      "raw_sections": 3868,
+      "daily_first": "2022-01-04",
+      "daily_last": "2022-12-30",
+      "raw_inference_by_block_days": {
+        "5": {
+          "days": 242,
+          "mean_daily_rank_ic": 0.04783875325850388,
+          "std_daily_rank_ic": 0.15934677413189247,
+          "positive_day_fraction": 0.6322314049586777,
+          "iid_standard_error": 0.010243198595351118,
+          "hac5_standard_error": 0.010476333120420242,
+          "hac5_ci95": [
+            0.02730514034248021,
+            0.06837236617452755
+          ],
+          "hac10_standard_error": 0.009911515154758813,
+          "hac10_ci95": [
+            0.02841218355517661,
+            0.06726532296183116
+          ],
+          "bootstrap_block_trading_days": 5,
+          "bootstrap_samples": 2000,
+          "bootstrap_seed": 20261023,
+          "bootstrap_ci95": [
+            0.026098475474018074,
+            0.06909188788325105
+          ]
+        },
+        "20": {
+          "days": 242,
+          "mean_daily_rank_ic": 0.04783875325850388,
+          "std_daily_rank_ic": 0.15934677413189247,
+          "positive_day_fraction": 0.6322314049586777,
+          "iid_standard_error": 0.010243198595351118,
+          "hac5_standard_error": 0.010476333120420242,
+          "hac5_ci95": [
+            0.02730514034248021,
+            0.06837236617452755
+          ],
+          "hac10_standard_error": 0.009911515154758813,
+          "hac10_ci95": [
+            0.02841218355517661,
+            0.06726532296183116
+          ],
+          "bootstrap_block_trading_days": 20,
+          "bootstrap_samples": 2000,
+          "bootstrap_seed": 20261023,
+          "bootstrap_ci95": [
+            0.02887281919615538,
+            0.06587565266330979
+          ]
+        }
+      },
+      "completed_at": "2026-10-23T15:52:17.323546+00:00",
+      "process_rss_mb": 1062.87890625
+    },
+    {
+      "case_id": "M001-Y2023",
+      "experiment": "M001",
+      "year": 2023,
+      "role": "full_request_partition_and_retrospective_inference",
+      "notebook": "M001.ipynb",
+      "notebook_sha256": "d8b99cd13993a70e72565366c48c94903ae2b1b866078264afaf8c8d63dd2b8c",
+      "start": "2023-01-01 00:00:00",
+      "end": "2023-12-31 23:59:59",
+      "rows": 1160288,
+      "sections": 3872,
+      "min_rows_per_section": 294,
+      "metrics": {
+        "ic_ir": 0.3592670163197523,
+        "ic_mean": 0.02022349666555848,
+        "max_drawdown": 0.2845803975744221,
+        "sharpe_ratio": 5.516603313185799,
+        "turnover": 0.5494292873051225
+      },
+      "metric_differences_from_annual": {
+        "ic_ir": -5.408764107706077e-07,
+        "ic_mean": -2.389307188210843e-08,
+        "max_drawdown": 0.0,
+        "sharpe_ratio": 0.0,
+        "turnover": 0.0
+      },
+      "ic_within_tolerance": true,
+      "all_metrics_within_1e_8": false,
+      "monthly_audit_equal": true,
+      "cpu_model_audit": [
+        {
+          "cutoff": "2023-01-01 00:00:00",
+          "training_rows": 601390,
+          "training_days": 126,
+          "prediction_rows": 76656,
+          "trained": true,
+          "latest_origin": "2022-12-29 15:00:00",
+          "latest_endpoint": "2022-12-30 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2023-02-01 00:00:00",
+          "training_rows": 601776,
+          "training_days": 126,
+          "prediction_rows": 95930,
+          "trained": true,
+          "latest_origin": "2023-01-30 15:00:00",
+          "latest_endpoint": "2023-01-31 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2023-03-01 00:00:00",
+          "training_rows": 602058,
+          "training_days": 126,
+          "prediction_rows": 110227,
+          "trained": true,
+          "latest_origin": "2023-02-27 15:00:00",
+          "latest_endpoint": "2023-02-28 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2023-04-01 00:00:00",
+          "training_rows": 602142,
+          "training_days": 126,
+          "prediction_rows": 91086,
+          "trained": true,
+          "latest_origin": "2023-03-30 15:00:00",
+          "latest_endpoint": "2023-03-31 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2023-05-01 00:00:00",
+          "training_rows": 602191,
+          "training_days": 126,
+          "prediction_rows": 95832,
+          "trained": true,
+          "latest_origin": "2023-04-27 15:00:00",
+          "latest_endpoint": "2023-04-28 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2023-06-01 00:00:00",
+          "training_rows": 603555,
+          "training_days": 126,
+          "prediction_rows": 95824,
+          "trained": true,
+          "latest_origin": "2023-05-30 15:00:00",
+          "latest_endpoint": "2023-05-31 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2023-07-01 00:00:00",
+          "training_rows": 603560,
+          "training_days": 126,
+          "prediction_rows": 100737,
+          "trained": true,
+          "latest_origin": "2023-06-29 15:00:00",
+          "latest_endpoint": "2023-06-30 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2023-08-01 00:00:00",
+          "training_rows": 603852,
+          "training_days": 126,
+          "prediction_rows": 110311,
+          "trained": true,
+          "latest_origin": "2023-07-28 15:00:00",
+          "latest_endpoint": "2023-07-31 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2023-09-01 00:00:00",
+          "training_rows": 603865,
+          "training_days": 126,
+          "prediction_rows": 95965,
+          "trained": true,
+          "latest_origin": "2023-08-30 15:00:00",
+          "latest_endpoint": "2023-08-31 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2023-10-01 00:00:00",
+          "training_rows": 603967,
+          "training_days": 126,
+          "prediction_rows": 81510,
+          "trained": true,
+          "latest_origin": "2023-09-27 15:00:00",
+          "latest_endpoint": "2023-09-28 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2023-11-01 00:00:00",
+          "training_rows": 603975,
+          "training_days": 126,
+          "prediction_rows": 105534,
+          "trained": true,
+          "latest_origin": "2023-10-30 15:00:00",
+          "latest_endpoint": "2023-10-31 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2023-12-01 00:00:00",
+          "training_rows": 604124,
+          "training_days": 126,
+          "prediction_rows": 100676,
+          "trained": true,
+          "latest_origin": "2023-11-29 15:00:00",
+          "latest_endpoint": "2023-11-30 15:00:00",
+          "feature_count": 10
+        }
+      ],
+      "compute_seconds": 0.0,
+      "evaluation_seconds": 48.22358778497437,
+      "raw_diagnostics_seconds": 0.9847857730346732,
+      "raw_sections": 3872,
+      "daily_first": "2023-01-03",
+      "daily_last": "2023-12-29",
+      "raw_inference_by_block_days": {
+        "5": {
+          "days": 242,
+          "mean_daily_rank_ic": 0.06688768491808907,
+          "std_daily_rank_ic": 0.16007329957385658,
+          "positive_day_fraction": 0.6528925619834711,
+          "iid_standard_error": 0.010289901419598152,
+          "hac5_standard_error": 0.011928854770964965,
+          "hac5_ci95": [
+            0.04350712956699773,
+            0.0902682402691804
+          ],
+          "hac10_standard_error": 0.012166789061415646,
+          "hac10_ci95": [
+            0.0430407783577144,
+            0.09073459147846373
+          ],
+          "bootstrap_block_trading_days": 5,
+          "bootstrap_samples": 2000,
+          "bootstrap_seed": 20261023,
+          "bootstrap_ci95": [
+            0.0443637221962043,
+            0.08871108684798232
+          ]
+        },
+        "20": {
+          "days": 242,
+          "mean_daily_rank_ic": 0.06688768491808907,
+          "std_daily_rank_ic": 0.16007329957385658,
+          "positive_day_fraction": 0.6528925619834711,
+          "iid_standard_error": 0.010289901419598152,
+          "hac5_standard_error": 0.011928854770964965,
+          "hac5_ci95": [
+            0.04350712956699773,
+            0.0902682402691804
+          ],
+          "hac10_standard_error": 0.012166789061415646,
+          "hac10_ci95": [
+            0.0430407783577144,
+            0.09073459147846373
+          ],
+          "bootstrap_block_trading_days": 20,
+          "bootstrap_samples": 2000,
+          "bootstrap_seed": 20261023,
+          "bootstrap_ci95": [
+            0.04557203065228358,
+            0.08725904000959364
+          ]
+        }
+      },
+      "completed_at": "2026-10-23T15:53:06.865462+00:00",
+      "process_rss_mb": 1078.81640625
+    },
+    {
+      "case_id": "M001-Y2024",
+      "experiment": "M001",
+      "year": 2024,
+      "role": "full_request_partition_and_retrospective_inference",
+      "notebook": "M001.ipynb",
+      "notebook_sha256": "d8b99cd13993a70e72565366c48c94903ae2b1b866078264afaf8c8d63dd2b8c",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-12-31 23:59:59",
+      "rows": 1157609,
+      "sections": 3872,
+      "min_rows_per_section": 221,
+      "metrics": {
+        "ic_ir": 0.25329428235478696,
+        "ic_mean": 0.017013700790012666,
+        "max_drawdown": 0.41206892054688504,
+        "sharpe_ratio": 6.504925303213322,
+        "turnover": 0.4840459408324413
+      },
+      "metric_differences_from_annual": {
+        "ic_ir": -2.6814210124515014e-07,
+        "ic_mean": -2.2704884014568272e-08,
+        "max_drawdown": 0.0,
+        "sharpe_ratio": 0.0,
+        "turnover": 0.0
+      },
+      "ic_within_tolerance": true,
+      "all_metrics_within_1e_8": false,
+      "monthly_audit_equal": true,
+      "cpu_model_audit": [
+        {
+          "cutoff": "2024-01-01 00:00:00",
+          "training_rows": 603947,
+          "training_days": 126,
+          "prediction_rows": 105525,
+          "trained": true,
+          "latest_origin": "2023-12-28 15:00:00",
+          "latest_endpoint": "2023-12-29 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2024-02-01 00:00:00",
+          "training_rows": 604112,
+          "training_days": 126,
+          "prediction_rows": 71856,
+          "trained": true,
+          "latest_origin": "2024-01-30 15:00:00",
+          "latest_endpoint": "2024-01-31 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2024-03-01 00:00:00",
+          "training_rows": 603980,
+          "training_days": 126,
+          "prediction_rows": 100587,
+          "trained": true,
+          "latest_origin": "2024-02-28 15:00:00",
+          "latest_endpoint": "2024-02-29 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2024-04-01 00:00:00",
+          "training_rows": 603843,
+          "training_days": 126,
+          "prediction_rows": 95852,
+          "trained": true,
+          "latest_origin": "2024-03-28 15:00:00",
+          "latest_endpoint": "2024-03-29 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2024-05-01 00:00:00",
+          "training_rows": 603744,
+          "training_days": 126,
+          "prediction_rows": 95953,
+          "trained": true,
+          "latest_origin": "2024-04-29 15:00:00",
+          "latest_endpoint": "2024-04-30 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2024-06-01 00:00:00",
+          "training_rows": 603790,
+          "training_days": 126,
+          "prediction_rows": 91167,
+          "trained": true,
+          "latest_origin": "2024-05-30 15:00:00",
+          "latest_endpoint": "2024-05-31 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2024-07-01 00:00:00",
+          "training_rows": 603841,
+          "training_days": 126,
+          "prediction_rows": 110202,
+          "trained": true,
+          "latest_origin": "2024-06-27 15:00:00",
+          "latest_endpoint": "2024-06-28 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2024-08-01 00:00:00",
+          "training_rows": 603743,
+          "training_days": 126,
+          "prediction_rows": 105428,
+          "trained": true,
+          "latest_origin": "2024-07-30 15:00:00",
+          "latest_endpoint": "2024-07-31 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2024-09-01 00:00:00",
+          "training_rows": 603766,
+          "training_days": 126,
+          "prediction_rows": 89701,
+          "trained": true,
+          "latest_origin": "2024-08-29 15:00:00",
+          "latest_endpoint": "2024-08-30 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2024-10-01 00:00:00",
+          "training_rows": 602272,
+          "training_days": 126,
+          "prediction_rows": 85452,
+          "trained": true,
+          "latest_origin": "2024-09-27 15:00:00",
+          "latest_endpoint": "2024-09-30 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2024-11-01 00:00:00",
+          "training_rows": 601063,
+          "training_days": 126,
+          "prediction_rows": 100473,
+          "trained": true,
+          "latest_origin": "2024-10-30 15:00:00",
+          "latest_endpoint": "2024-10-31 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2024-12-01 00:00:00",
+          "training_rows": 600830,
+          "training_days": 126,
+          "prediction_rows": 105413,
+          "trained": true,
+          "latest_origin": "2024-11-28 15:00:00",
+          "latest_endpoint": "2024-11-29 15:00:00",
+          "feature_count": 10
+        }
+      ],
+      "compute_seconds": 0.0,
+      "evaluation_seconds": 36.18668860202888,
+      "raw_diagnostics_seconds": 1.11196018505143,
+      "raw_sections": 3872,
+      "daily_first": "2024-01-02",
+      "daily_last": "2024-12-31",
+      "raw_inference_by_block_days": {
+        "5": {
+          "days": 242,
+          "mean_daily_rank_ic": 0.05911192780014338,
+          "std_daily_rank_ic": 0.20350472763277802,
+          "positive_day_fraction": 0.6074380165289256,
+          "iid_standard_error": 0.013081779355696248,
+          "hac5_standard_error": 0.015005834329600393,
+          "hac5_ci95": [
+            0.029700492514126608,
+            0.08852336308616014
+          ],
+          "hac10_standard_error": 0.014384541181636549,
+          "hac10_ci95": [
+            0.030918227084135743,
+            0.08730562851615101
+          ],
+          "bootstrap_block_trading_days": 5,
+          "bootstrap_samples": 2000,
+          "bootstrap_seed": 20261023,
+          "bootstrap_ci95": [
+            0.029416427795721865,
+            0.08963880886359227
+          ]
+        },
+        "20": {
+          "days": 242,
+          "mean_daily_rank_ic": 0.05911192780014338,
+          "std_daily_rank_ic": 0.20350472763277802,
+          "positive_day_fraction": 0.6074380165289256,
+          "iid_standard_error": 0.013081779355696248,
+          "hac5_standard_error": 0.015005834329600393,
+          "hac5_ci95": [
+            0.029700492514126608,
+            0.08852336308616014
+          ],
+          "hac10_standard_error": 0.014384541181636549,
+          "hac10_ci95": [
+            0.030918227084135743,
+            0.08730562851615101
+          ],
+          "bootstrap_block_trading_days": 20,
+          "bootstrap_samples": 2000,
+          "bootstrap_seed": 20261023,
+          "bootstrap_ci95": [
+            0.03182508774663398,
+            0.08542482315032453
+          ]
+        }
+      },
+      "completed_at": "2026-10-23T15:53:44.665093+00:00",
+      "process_rss_mb": 1099.84765625
+    },
+    {
+      "case_id": "M001-Y2025",
+      "experiment": "M001",
+      "year": 2025,
+      "role": "full_request_partition_and_retrospective_inference",
+      "notebook": "M001.ipynb",
+      "notebook_sha256": "d8b99cd13993a70e72565366c48c94903ae2b1b866078264afaf8c8d63dd2b8c",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "rows": 1156667,
+      "sections": 3872,
+      "min_rows_per_section": 221,
+      "metrics": {
+        "ic_ir": 0.2959908019419814,
+        "ic_mean": 0.018889464771945183,
+        "max_drawdown": 0.3995223122570478,
+        "sharpe_ratio": 5.4632000856700005,
+        "turnover": 0.6000217698798432
+      },
+      "metric_differences_from_annual": {
+        "ic_ir": 0.0,
+        "ic_mean": 0.0,
+        "max_drawdown": 0.0,
+        "sharpe_ratio": 0.0,
+        "turnover": 0.0
+      },
+      "ic_within_tolerance": true,
+      "all_metrics_within_1e_8": true,
+      "monthly_audit_equal": true,
+      "cpu_model_audit": [
+        {
+          "cutoff": "2025-01-01 00:00:00",
+          "training_rows": 600639,
+          "training_days": 126,
+          "prediction_rows": 86194,
+          "trained": true,
+          "latest_origin": "2024-12-30 15:00:00",
+          "latest_endpoint": "2024-12-31 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2025-02-01 00:00:00",
+          "training_rows": 600466,
+          "training_days": 126,
+          "prediction_rows": 85884,
+          "trained": true,
+          "latest_origin": "2025-01-24 15:00:00",
+          "latest_endpoint": "2025-01-27 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2025-03-01 00:00:00",
+          "training_rows": 600102,
+          "training_days": 126,
+          "prediction_rows": 100353,
+          "trained": true,
+          "latest_origin": "2025-02-27 15:00:00",
+          "latest_endpoint": "2025-02-28 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2025-04-01 00:00:00",
+          "training_rows": 600349,
+          "training_days": 126,
+          "prediction_rows": 100042,
+          "trained": true,
+          "latest_origin": "2025-03-28 15:00:00",
+          "latest_endpoint": "2025-03-31 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2025-05-01 00:00:00",
+          "training_rows": 601856,
+          "training_days": 126,
+          "prediction_rows": 91014,
+          "trained": true,
+          "latest_origin": "2025-04-29 15:00:00",
+          "latest_endpoint": "2025-04-30 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2025-06-01 00:00:00",
+          "training_rows": 601901,
+          "training_days": 126,
+          "prediction_rows": 95781,
+          "trained": true,
+          "latest_origin": "2025-05-29 15:00:00",
+          "latest_endpoint": "2025-05-30 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2025-07-01 00:00:00",
+          "training_rows": 601840,
+          "training_days": 126,
+          "prediction_rows": 110064,
+          "trained": true,
+          "latest_origin": "2025-06-27 15:00:00",
+          "latest_endpoint": "2025-06-30 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2025-08-01 00:00:00",
+          "training_rows": 601882,
+          "training_days": 126,
+          "prediction_rows": 100146,
+          "trained": true,
+          "latest_origin": "2025-07-30 15:00:00",
+          "latest_endpoint": "2025-07-31 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2025-09-01 00:00:00",
+          "training_rows": 601722,
+          "training_days": 126,
+          "prediction_rows": 105135,
+          "trained": true,
+          "latest_origin": "2025-08-28 15:00:00",
+          "latest_endpoint": "2025-08-29 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2025-10-01 00:00:00",
+          "training_rows": 601746,
+          "training_days": 126,
+          "prediction_rows": 81481,
+          "trained": true,
+          "latest_origin": "2025-09-29 15:00:00",
+          "latest_endpoint": "2025-09-30 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2025-11-01 00:00:00",
+          "training_rows": 602389,
+          "training_days": 126,
+          "prediction_rows": 95618,
+          "trained": true,
+          "latest_origin": "2025-10-30 15:00:00",
+          "latest_endpoint": "2025-10-31 15:00:00",
+          "feature_count": 10
+        },
+        {
+          "cutoff": "2025-12-01 00:00:00",
+          "training_rows": 602310,
+          "training_days": 126,
+          "prediction_rows": 104955,
+          "trained": true,
+          "latest_origin": "2025-11-27 15:00:00",
+          "latest_endpoint": "2025-11-28 15:00:00",
+          "feature_count": 10
+        }
+      ],
+      "compute_seconds": 0.0,
+      "evaluation_seconds": 35.99878780002473,
+      "raw_diagnostics_seconds": 1.1442462549894117,
+      "raw_sections": 3872,
+      "daily_first": "2025-01-02",
+      "daily_last": "2025-12-30",
+      "raw_inference_by_block_days": {
+        "5": {
+          "days": 242,
+          "mean_daily_rank_ic": 0.029078072538071247,
+          "std_daily_rank_ic": 0.12927140652498076,
+          "positive_day_fraction": 0.6239669421487604,
+          "iid_standard_error": 0.008309880742485164,
+          "hac5_standard_error": 0.008845413859646732,
+          "hac5_ci95": [
+            0.011741061373163653,
+            0.04641508370297884
+          ],
+          "hac10_standard_error": 0.009496584216719551,
+          "hac10_ci95": [
+            0.010464767473300926,
+            0.04769137760284157
+          ],
+          "bootstrap_block_trading_days": 5,
+          "bootstrap_samples": 2000,
+          "bootstrap_seed": 20261023,
+          "bootstrap_ci95": [
+            0.01134589391049575,
+            0.046327250460072966
+          ]
+        },
+        "20": {
+          "days": 242,
+          "mean_daily_rank_ic": 0.029078072538071247,
+          "std_daily_rank_ic": 0.12927140652498076,
+          "positive_day_fraction": 0.6239669421487604,
+          "iid_standard_error": 0.008309880742485164,
+          "hac5_standard_error": 0.008845413859646732,
+          "hac5_ci95": [
+            0.011741061373163653,
+            0.04641508370297884
+          ],
+          "hac10_standard_error": 0.009496584216719551,
+          "hac10_ci95": [
+            0.010464767473300926,
+            0.04769137760284157
+          ],
+          "bootstrap_block_trading_days": 20,
+          "bootstrap_samples": 2000,
+          "bootstrap_seed": 20261023,
+          "bootstrap_ci95": [
+            0.008165480354733278,
+            0.049853674983567575
+          ]
+        }
+      },
+      "completed_at": "2026-10-23T15:54:22.408129+00:00",
+      "process_rss_mb": 1169.09765625
+    }
+  ]
+}

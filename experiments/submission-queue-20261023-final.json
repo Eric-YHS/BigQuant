@@ -1,0 +1,78 @@
+{
+  "observed_date": "2026-10-23",
+  "timezone": "Asia/Shanghai",
+  "submission_limit_per_day": 5,
+  "created_submissions_today": 5,
+  "source": "response_to_competition_ui_submission",
+  "last_attempt": {
+    "experiment": "C001",
+    "http_status": 403,
+    "code": 403,
+    "reason": "FORBIDDEN",
+    "message": "每天最多提交 5 次，今日提交次数已达上限",
+    "submission_created": false
+  },
+  "next_action": "Recheck the platform daily quota on the next day and submit the evaluated frozen versions.",
+  "queue": [
+    {
+      "experiment": "M002",
+      "frozen_directory": "submissions/M002-20261023-225028",
+      "status": "validated_ready",
+      "selected_after": "five_annual_evaluations_and_exact_independent_reproduction_in_round8",
+      "planned_priority": 1
+    },
+    {
+      "experiment": "M001",
+      "frozen_directory": "submissions/M001-20261023-225028",
+      "status": "validated_ready",
+      "selected_after": "five_annual_evaluations_and_exact_independent_reproduction_in_round8",
+      "planned_priority": 2
+    },
+    {
+      "experiment": "C004",
+      "frozen_directory": "submissions/C004-20261023-215031",
+      "status": "validated_ready",
+      "selected_after": "five_annual_official_evaluations_in_round7",
+      "planned_priority": 3
+    },
+    {
+      "experiment": "F017",
+      "frozen_directory": "submissions/F017-20261023-210925",
+      "status": "validated_ready",
+      "selected_after": "five_annual_official_evaluations_with_direction_registered_after_2021_2022",
+      "planned_priority": 4
+    },
+    {
+      "experiment": "C001",
+      "frozen_directory": "submissions/C001-20261023-195734",
+      "status": "validated_waiting_daily_quota",
+      "planned_priority": 5
+    },
+    {
+      "experiment": "F012",
+      "frozen_directory": "submissions/F012-20261023-203523",
+      "status": "validated_deferred_after_priority_batch",
+      "selected_after": "five_annual_official_evaluations_in_round4",
+      "planned_priority": 6
+    },
+    {
+      "experiment": "C003",
+      "frozen_directory": "submissions/C003-20261023-195734",
+      "status": "validated_deferred_after_priority_batch",
+      "planned_priority": 7
+    }
+  ],
+  "next_day_batch": [
+    "M002",
+    "M001",
+    "C004",
+    "F017",
+    "C001"
+  ],
+  "deferred_comparisons": [
+    "F012",
+    "C003"
+  ],
+  "priority_reviewed_at": "2026-10-23T22:51:34.474963+08:00",
+  "priority_basis": "model_diversity_and_full_annual_official_metrics_after_round8"
+}

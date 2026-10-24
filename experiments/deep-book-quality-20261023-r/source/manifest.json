@@ -1,0 +1,17 @@
+[
+  {
+    "source_path": "scripts/run_deep_book_quality.py",
+    "file": "run_deep_book_quality.py",
+    "sha256": "9471f12ba59567650cd7f3e7875235a389f505688b24b2b42dae62384aa8ed0d"
+  },
+  {
+    "source_path": "scripts/run_platform_validation.py",
+    "file": "run_platform_validation.py",
+    "sha256": "da2e10f2bce8045b24b1a5297dccb7c1c30861498623d7299f404703b1bb0036"
+  },
+  {
+    "source_path": "tests/test_deep_book_quality.py",
+    "file": "test_deep_book_quality.py",
+    "sha256": "b976905292d21ab53ed5438b5a535ebb8ea5702b507f08d41d8eff5418bd1e07"
+  }
+]
