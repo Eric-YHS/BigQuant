@@ -1,0 +1,25 @@
+{
+  "observed_at": "2026-10-25T09:40:29.512Z",
+  "source_url": "https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c?activeKey=leaderboard",
+  "team": {
+    "rank": 1,
+    "name": "奶家人永不屈服",
+    "score": 0.90112,
+    "submissions": 17
+  },
+  "top": [
+    {
+      "rank": 1,
+      "name": "奶家人永不屈服",
+      "score": 0.90112,
+      "submissions": 17
+    },
+    {
+      "rank": 2,
+      "name": "小奶龙爱交易",
+      "score": 0.89607,
+      "submissions": 5
+    }
+  ],
+  "lead_over_second": 0.00505
+}

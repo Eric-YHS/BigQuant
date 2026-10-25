@@ -1,0 +1,8 @@
+{
+  "zr_extra_native_checks_plan.json": "b9739d341ba32074aa3c1c3c00695d8bf4fb3ecdbc86074e23aecb982ddd6fff",
+  "run_zr_extra_checks.py": "958ecdc1c0ce701f087a2a6c5ab7abe8fc3f6b0db06bc7bb333d63c72e70caf6",
+  "run_platform_validation.py": "264a04ccfc6638e23926ba0cc4859de7ae19cbbb071a83fe6cec05d8ef0508fa",
+  "M046.ipynb": "ca27d7a0333f26a2b35dc76f4f02f611f6557b3ff2f28720fa8e86f31565a870",
+  "run_zr_refit_checks.py": "221ab65c31845d3d47c22352f5df585105120ea4f476783c2b0e9d8cc5f06837",
+  "research-selection.json": "7a96781b0677e5db1969913019f2b83446675c40d5d11de9f7eeb032b1fcca19"
+}

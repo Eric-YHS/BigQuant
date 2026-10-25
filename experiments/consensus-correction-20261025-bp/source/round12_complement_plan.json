@@ -1,0 +1,27 @@
+{
+  "plan_id": "consensus-correction-20261025-bp",
+  "component_entry": "M032",
+  "notebooks": {
+    "M032": "M032.ipynb"
+  },
+  "candidates": [
+    "M032"
+  ],
+  "windows": [
+    {
+      "id": "PRIMARY24_25",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "previously_observed_research_period"
+    }
+  ],
+  "component_cache_reuse": {
+    "notebook": "../../corrected/M022.ipynb",
+    "notebook_sha256": "396ebd9666a8c0375c0cca5e04cf16f2f8b1dee4ba6b702d5e025a76e6615d64",
+    "plan": "../../corrected/team_tree_components_plan.json",
+    "directory": "../../corrected/.component-cache/c4d1c80199d73004"
+  },
+  "hypothesis": "Restrict the bounded GBDT change to the direction and smaller magnitude also supported by the linear component.",
+  "training_provenance": "Inherited full-period feature-availability selection remains under review; exploratory comparison.",
+  "cloud_working_directory": "round12_candidates/refinement/consensus"
+}

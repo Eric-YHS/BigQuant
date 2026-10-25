@@ -1,0 +1,96 @@
+{
+  "plan_id": "low-influence-ready-20261025-bu",
+  "created_at": "2026-10-25T12:30:30.282878+08:00",
+  "experiment": "M034",
+  "notebook": "M034.ipynb",
+  "notebook_sha256": "adfeebebc011a9d1505a6d773d22f10356ea74b6b83663a2e9676064e94ec0e6",
+  "script_sha256": "e73af63e8e4466e44422ea7a5e357bd4c4baf809eb10bf931d788f8d01a3696b",
+  "absolute_tolerance": 1e-07,
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "requests": [
+    {
+      "id": "EARLY_MODEL_FALLBACK",
+      "start": "2023-01-03 00:00:00",
+      "end": "2023-01-06 23:59:59",
+      "prefix_end": "2023-01-04 23:59:59",
+      "suffix_start": "2023-01-05 10:00:00"
+    },
+    {
+      "id": "FIRST_AVAILABLE_MODEL",
+      "start": "2024-02-01 00:00:00",
+      "end": "2024-02-29 23:59:59",
+      "prefix_end": "2024-02-08 23:59:59",
+      "suffix_start": "2024-02-23 10:00:00"
+    },
+    {
+      "id": "YEAR_PARAMETER_TRANSITION",
+      "start": "2025-01-16 00:00:00",
+      "end": "2025-02-14 23:59:59",
+      "prefix_end": "2025-01-27 23:59:59",
+      "suffix_start": "2025-02-07 10:00:00"
+    }
+  ],
+  "scope": {
+    "start": "2021-01-01 00:00:00",
+    "end": "2025-12-30 23:59:59",
+    "comparison_components": {
+      "base": "../corrected/.component-cache/c4d1c80199d73004/base.parquet",
+      "tree": "../corrected/.component-cache/c4d1c80199d73004/tree.parquet",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    },
+    "evaluations": [
+      {
+        "case_id": "M034-PRIMARY24_25",
+        "start": "2024-01-01 00:00:00",
+        "end": "2025-12-30 23:59:59",
+        "expected_metrics": {
+          "ic_ir": 0.6650753148228946,
+          "ic_mean": 0.037687157117873196,
+          "max_drawdown": 0.14053477505687795,
+          "sharpe_ratio": 21.57126306554826,
+          "turnover": 0.7755944211502704
+        }
+      },
+      {
+        "case_id": "M034-Y2024",
+        "start": "2024-01-01 00:00:00",
+        "end": "2024-12-31 23:59:59"
+      },
+      {
+        "case_id": "M034-Y2025",
+        "start": "2025-01-01 00:00:00",
+        "end": "2025-12-30 23:59:59"
+      }
+    ]
+  },
+  "selection": {
+    "reference_plan": "tree-influence-primary-20261025-bm",
+    "parent_experiment": "M029",
+    "parent_notebook_sha256": "7b0e70f0ce92b0dac39be87a6a40132f3f1fdd096c1d0fe6413399b5c3d76dfd",
+    "reason": "Reserve low-influence tree branch if the first candidate feedback supports reducing tree-driven drawdown cost. Existing two-year IC/IR/Sharpe improve over M008 with lower drawdown than M008.",
+    "repair": "Cast aligned c_lin/c_gb columns to float for wholly empty early-year tree results; original M029 formula and parameters unchanged.",
+    "selection_policy": "Prepared backup only. Select future submissions sequentially after earlier official feedback; no fixed order and no automatic submission.",
+    "research_role": "previously_observed_research_period"
+  },
+  "model_training_provenance_review": {
+    "status": "pending",
+    "issue": "Inherited train_v3.py names_all feature-availability selection used the full panel before filtering each seal-year training prefix.",
+    "required_evidence": "Verify per-seal historical feature eligibility and order against the embedded feature list; if different, retrain under a new experiment identifier.",
+    "label_maturity_policy": "Seal-year models become available on February 1; verify recorded label endpoints remain before activation.",
+    "formal_submission_status": "Await provenance audit, native checks, and user authorization."
+  },
+  "prepared_execution": {
+    "status": "not_started",
+    "working_directory": "round12_candidates/refinement",
+    "runner_filename": "run_m034_request_checks.py",
+    "runner_source": "scripts/run_candidate_request_checks.py",
+    "scope": "three native request-boundary windows, full five-year call, native/cache comparison, primary plus 2024 and 2025 aggregate official evaluations"
+  },
+  "reference_component_sha256": {
+    "base": "c664f7169f95fd10b2b65301264319695ff4ec240b93032f4baf188dabdcecb0",
+    "tree": "e921b43db052ea1284e85ffdbe9e8a222eb2ab6e4c59ecfbabe4b7674c038f42"
+  }
+}

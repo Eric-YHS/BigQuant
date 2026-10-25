@@ -1,0 +1,32 @@
+[
+  {
+    "seal": 2024,
+    "state_splits": {
+      "market_breadth_raw": 18,
+      "market_return_raw": 14
+    },
+    "trees_with_state": 24,
+    "total_splits": 1680,
+    "tree_export_error": 0.0
+  },
+  {
+    "seal": 2025,
+    "state_splits": {
+      "market_breadth_raw": 13,
+      "market_return_raw": 19
+    },
+    "trees_with_state": 28,
+    "total_splits": 1680,
+    "tree_export_error": 0.0
+  },
+  {
+    "seal": 2026,
+    "state_splits": {
+      "market_breadth_raw": 24,
+      "market_return_raw": 17
+    },
+    "trees_with_state": 36,
+    "total_splits": 1680,
+    "tree_export_error": 0.0
+  }
+]

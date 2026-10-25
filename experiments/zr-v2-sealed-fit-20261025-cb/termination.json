@@ -1,0 +1,6 @@
+{
+  "status": "superseded_target_clipping_correction",
+  "completed_months": 41,
+  "successor_plan": "zr-v2-clipped-fit-20261025-cd",
+  "reason": "Original target float32 boundary and both clipped residual normalization passes restored in new source; preserve old source and cloud cache."
+}

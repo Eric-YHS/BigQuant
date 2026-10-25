@@ -1,0 +1,12 @@
+{
+  "plan_id": "current-tree-primary-20261025-bq",
+  "sha256": {
+    "current_tree_primary_plan.json": "0a108a3afa807b0f1c2b96cd45c3156a3653ce265b883645a25da28b8e3196c3",
+    "build_current_tree_candidate.py": "8fab54b2a56911ff2ff8ecffd3da61272b07c1619d954d3d350af287719dd1cf",
+    "run_current_tree_research.py": "c0fad77238c9fd562a6c178fadf76b370134f60c8c704234d3ea5e6c69451bbc",
+    "run_platform_validation.py": "264a04ccfc6638e23926ba0cc4859de7ae19cbbb071a83fe6cec05d8ef0508fa",
+    "test_current_tree_candidate.py": "f46220c767fe75f15c86f9b48bafad589b0cdd415d3cfa9a5e6c67b4249231d1",
+    "M033.ipynb": "360e06c8a70dd31c0474a3e25416d37131af99fa4c96f2572bbb7315a899be6a",
+    "M027.ipynb": "b3274a0608a0657d15ee8703e9bd687a23a6fc83eea8f468c17e92370d6686fa"
+  }
+}

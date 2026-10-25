@@ -1,0 +1,80 @@
+{
+  "plan_id": "tree-feature-audit-20261025-bv",
+  "created_at": "2026-10-25T12:40:46.986726+08:00",
+  "start": "2021-01-01",
+  "end": "2025-12-31",
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "candidate": "M031.ipynb",
+  "feature_source": "feat.py",
+  "script": "audit_tree_feature_availability.py",
+  "warmup_calendar_days": 60,
+  "threshold": 0.9,
+  "threshold_direction": "strictly_greater",
+  "original_constructed_feature_count": 136,
+  "actual_model_feature_count": 135,
+  "suspected_excluded_feature": "abuy_l5",
+  "mask": "observed raw slot/instrument presence before labels and stock pool output join",
+  "training_precision": "build_panel3 KEEP64 conversion",
+  "export": "monthly and year-prefix aggregate counts/rates/list comparisons only",
+  "equivalence_limitations": [
+    "Reconstructed in current authorized account; original teammate panel bytes unavailable.",
+    "60-day chunks restart floating point cumulative sums.",
+    "Original training c_slot/adj_slot label patch omitted because base_series does not use these columns."
+  ],
+  "command": "python audit_tree_feature_availability.py --bar1m cpt_gifp_2026_stock_bar1m --candidate M031.ipynb --feature-source feat.py --output tree_feature_availability_summary.json",
+  "resources": "CPU; run sequentially with other heavy tasks",
+  "supersedes": "tree-feature-audit-20261025-bt",
+  "script_sha256": "2dc2f82a4547780068b494b702028a15e7698cc588a6ed97929f5ecdea0ee164",
+  "candidate_sha256": "6e82d181329c005165ef9f20f8c77d3ea8233a67a319608ddfc091a8c34d042b",
+  "feature_source_sha256": "0a5c85ed7850b7755670eae1dc93dc4ce05d5be332d64325e3bda0d8ccd59bc1",
+  "retry_policy": "recoverable failures retry until success with 30-second capped waits; deterministic failures raise",
+  "query_reuse": "In-process RAM cache of aggregate months; fresh full run queries each of 60 months once; restart refetches first pending warmup then one new month per target",
+  "raw_cache": "RAM only; trim to exact 60-day warmup boundary and discard older months",
+  "local_validation": "25 specialized tests passed; no cloud task executed",
+  "source_manifest": {
+    "audit_tree_feature_availability.py": {
+      "sha256": "2dc2f82a4547780068b494b702028a15e7698cc588a6ed97929f5ecdea0ee164",
+      "bytes": 13930,
+      "repository_path": "scripts/audit_tree_feature_availability.py"
+    },
+    "test_tree_feature_availability_audit.py": {
+      "sha256": "520c380293bc64dd352066d9aa0dfb0cf07291eaf0aa9232a836019bfc7470de",
+      "bytes": 8105,
+      "repository_path": "tests/test_tree_feature_availability_audit.py"
+    },
+    "diagnose_tree_slot_grid.py": {
+      "sha256": "e5cb95018820ede30dbaa4d45f08809b772495a033175bed0735c0b791fc5fd3",
+      "bytes": 2472,
+      "repository_path": ".local/diagnose_tree_slot_grid.py"
+    },
+    "feat.py": {
+      "sha256": "0a5c85ed7850b7755670eae1dc93dc4ce05d5be332d64325e3bda0d8ccd59bc1",
+      "bytes": 10751,
+      "repository_path": "experiments/tree-feature-audit-20261025-bt/source/feat.py"
+    },
+    "build_panel3.py": {
+      "sha256": "11f9680b0b1cccaaf7d15a21087d1e9264042baf5c429c56fe6c37065140ddd6",
+      "bytes": 1773,
+      "repository_path": "experiments/tree-feature-audit-20261025-bt/source/build_panel3.py"
+    },
+    "panel3.py": {
+      "sha256": "54a341161fef9abefe33a1e9a8027a01639a25ff3d6d42244bc56275232fd927",
+      "bytes": 7576,
+      "repository_path": "experiments/tree-feature-audit-20261025-bt/source/panel3.py"
+    },
+    "panel.py": {
+      "sha256": "e9d406ab01730d9c5cdff878ef36c6084fbcc44d8a37ef26b605c3bd7b749f18",
+      "bytes": 9859,
+      "repository_path": "experiments/tree-feature-audit-20261025-bt/source/panel.py"
+    },
+    "M031.ipynb": {
+      "sha256": "6e82d181329c005165ef9f20f8c77d3ea8233a67a319608ddfc091a8c34d042b",
+      "bytes": 450355,
+      "repository_path": "experiments/tree-feature-audit-20261025-bt/source/M031.ipynb"
+    }
+  },
+  "repair": "Canonicalize observed/grid DatetimeIndex units to ns before strict equality; preserve real missing/extra timestamp failures with aggregate diagnostics",
+  "parent_failure": "bt first-month DatetimeIndex.equals failure before summary creation; us/ns equality issue independently reproduced locally"
+}

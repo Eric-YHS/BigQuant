@@ -1,0 +1,46 @@
+{
+  "plan_id": "consensus-periods-20261025-bs",
+  "component_entry": "M032",
+  "notebooks": {
+    "M032": "M032.ipynb"
+  },
+  "candidates": [
+    "M032"
+  ],
+  "notebook_sha256": "c46daa972d7bd90fb5aa93820c56390bbb3b2da7a9169ab55c243d7f9c4e92f1",
+  "script_sha256": "2056299c6cea275878fcee08eb0514faafdace6133150126bec9a9f135d55ba6",
+  "primary_window": {
+    "id": "PRIMARY24_25",
+    "start": "2024-01-01 00:00:00",
+    "end": "2025-12-30 23:59:59",
+    "role": "previously_observed_research_period"
+  },
+  "windows": [
+    {
+      "id": "Y2024",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-12-31 23:59:59",
+      "role": "previously_observed_research_period"
+    },
+    {
+      "id": "Y2025",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "previously_observed_research_period"
+    }
+  ],
+  "component_cache_reuse": {
+    "notebook": "../../corrected/M022.ipynb",
+    "notebook_sha256": "396ebd9666a8c0375c0cca5e04cf16f2f8b1dee4ba6b702d5e025a76e6615d64",
+    "plan": "../../corrected/team_tree_components_plan.json",
+    "plan_sha256": "90223eae61c5eda7a22dd9f44f7113e38196ce6d4a080cb98c01fc2511bb66b7",
+    "directory": "../../corrected/.component-cache/c4d1c80199d73004",
+    "file_sha256": {
+      "base": "c664f7169f95fd10b2b65301264319695ff4ec240b93032f4baf188dabdcecb0",
+      "tree": "e921b43db052ea1284e85ffdbe9e8a222eb2ab6e4c59ecfbabe4b7674c038f42"
+    }
+  },
+  "parameter_availability": "seal_year_February_1; M008 fallback before first seal",
+  "training_provenance": "Inherited full-period feature-availability selection remains under review; exploratory comparison.",
+  "selection": "Fixed M032 formula and coefficients; split previously evaluated primary cache by calendar year."
+}

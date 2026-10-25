@@ -1,0 +1,16 @@
+{
+  "plan_id": "current-slot-primary-20261025-bk",
+  "created_at": "2026-10-25T11:10:00+08:00",
+  "blas_threads": 1,
+  "cases": [
+    {
+      "case_id": "M027-PRIMARY24_25",
+      "experiment": "M027",
+      "notebook": "M027.ipynb",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "previously_observed_research_period",
+      "expected_ic": 0.03725903975057886
+    }
+  ]
+}

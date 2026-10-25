@@ -1,0 +1,10 @@
+{
+  "plan_id": "tree-feature-audit-20261025-bt",
+  "status": "failed_before_first_month_summary",
+  "observed_on": "2026-10-25",
+  "error_type": "ValueError",
+  "message": "Observed slots differ from original complete 16-slot grid",
+  "local_reproduction": "DatetimeIndex.equals rejects identical timestamp values when the indices retain microsecond and nanosecond units.",
+  "replacement_plan": "tree-feature-audit-20261025-bv",
+  "repair": "Normalize timestamp units to nanoseconds before the same strict complete-grid comparison."
+}

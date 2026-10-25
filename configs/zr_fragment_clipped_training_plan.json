@@ -1,0 +1,45 @@
+{
+  "plan_id": "zr-fragment-clipped-fit-20261025-ce",
+  "created_at": "2026-10-25T07:28:22.909741+00:00",
+  "script_sha256": "532ffdc6389c263cef083523fb858ff623ab4bec7c8dc5eca4664f0b6b5c89a6",
+  "start": "2021-01-01",
+  "end": "2025-12-31",
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m",
+    "exposure": "cpt_gifp_2026_exposure"
+  },
+  "sources": {
+    "strict": {
+      "path": "M031.ipynb",
+      "sha256": "6e82d181329c005165ef9f20f8c77d3ea8233a67a319608ddfc091a8c34d042b"
+    },
+    "v2": {
+      "path": "v2.ipynb",
+      "sha256": "37436433ea9dcff99cc346dc1251738a9c85298516b0be56685fa81cd710a6bc"
+    },
+    "features": {
+      "path": "feat.py",
+      "sha256": "0a5c85ed7850b7755670eae1dc93dc4ce05d5be332d64325e3bda0d8ccd59bc1"
+    },
+    "audit_helper": {
+      "path": "audit_tree_feature_availability.py",
+      "sha256": "2dc2f82a4547780068b494b702028a15e7698cc588a6ed97929f5ecdea0ee164"
+    },
+    "baseline_trainer": {
+      "path": "train_zr_v2_sealed_v2.py",
+      "sha256": "85234c49f008b54fca0bc0e8bb5c4473d259fa3b8b920140589ee9b88b559786"
+    }
+  },
+  "cache_directory": ".fragment-clipped-training-cache",
+  "output": "fragment_clipped_parameters.json",
+  "num_threads": 4,
+  "feature_manifest": {
+    "original73": "v2.ipynb:main.FEATURES",
+    "additional": [
+      "frag_l5"
+    ],
+    "formula": "log(dn_l5)-log(a_l5)-log(dn)+log(a)",
+    "invalid": "nonpositive or nonfinite input -> NaN",
+    "activation": "same strict labt last-five-minute window"
+  }
+}

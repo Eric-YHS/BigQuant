@@ -1,0 +1,16 @@
+{
+  "context": {
+    "component_notebook_sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757",
+    "baseline_notebook_sha256": "82adccfc4b051af6107dcb437a91f4782cb68d7727c74008c40b7bc7f516a34c",
+    "start": "2024-01-01 00:00:00",
+    "end": "2025-12-30 23:59:59"
+  },
+  "files": {
+    "components": {
+      "sha256": "063cf32579e865514271839415b1b95c40161d126c62898df1f45a2bdfb198dd",
+      "rows": 2217384,
+      "sections": 7392,
+      "compute_seconds": 737.3638913938776
+    }
+  }
+}

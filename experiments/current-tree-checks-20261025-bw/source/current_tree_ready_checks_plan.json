@@ -1,0 +1,94 @@
+{
+  "plan_id": "current-tree-checks-20261025-bw",
+  "created_at": "2026-10-25T12:43:49.386845+08:00",
+  "experiment": "M033",
+  "notebook": "M033.ipynb",
+  "notebook_sha256": "360e06c8a70dd31c0474a3e25416d37131af99fa4c96f2572bbb7315a899be6a",
+  "script_sha256": "e73af63e8e4466e44422ea7a5e357bd4c4baf809eb10bf931d788f8d01a3696b",
+  "absolute_tolerance": 1e-07,
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "requests": [
+    {
+      "id": "EARLY_MODEL_FALLBACK",
+      "start": "2023-01-03 00:00:00",
+      "end": "2023-01-06 23:59:59",
+      "prefix_end": "2023-01-04 23:59:59",
+      "suffix_start": "2023-01-05 10:00:00"
+    },
+    {
+      "id": "FIRST_AVAILABLE_MODEL",
+      "start": "2024-02-01 00:00:00",
+      "end": "2024-02-29 23:59:59",
+      "prefix_end": "2024-02-08 23:59:59",
+      "suffix_start": "2024-02-23 10:00:00"
+    },
+    {
+      "id": "YEAR_PARAMETER_TRANSITION",
+      "start": "2025-01-16 00:00:00",
+      "end": "2025-02-14 23:59:59",
+      "prefix_end": "2025-01-27 23:59:59",
+      "suffix_start": "2025-02-07 10:00:00"
+    }
+  ],
+  "scope": {
+    "start": "2021-01-01 00:00:00",
+    "end": "2025-12-30 23:59:59",
+    "comparison_components": {
+      "base": "../current_tree/.current-tree-cache/3c71aa4fb50bc830/current-base.parquet",
+      "tree": "../corrected/.component-cache/c4d1c80199d73004/tree.parquet",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    },
+    "evaluations": [
+      {
+        "case_id": "M033-PRIMARY24_25",
+        "start": "2024-01-01 00:00:00",
+        "end": "2025-12-30 23:59:59",
+        "expected_metrics": {
+          "ic_mean": 0.03928631254032908,
+          "ic_ir": 0.7081069766468218,
+          "sharpe_ratio": 22.512241025271397,
+          "turnover": 0.7892372676804247,
+          "max_drawdown": 0.12446982138781326
+        }
+      }
+    ]
+  },
+  "selection": {
+    "reference_plan": "current-tree-primary-20261025-bq",
+    "candidate": "M033",
+    "current_base_experiment": "M027",
+    "tree_source_experiment": "M031",
+    "reason": "Current-response base with low-amplitude mature tree correction retained similar IC and improved IR and drawdown against M031 in the existing two-year research interval.",
+    "factor_formula": "z_cs(M027) + clip(.25*(gbdt-z_cs(M027)), -.125,+.125)",
+    "early_model_fallback": "cross_section_normalized_M027; differs from M031 cross_section_normalized_M008",
+    "parameter_availability": "seal_year_February_1",
+    "research_role": "previously_observed_research_period",
+    "annual_evaluations": "2024 and 2025 aggregate official evaluations are covered by the separate bq research runner; this plan repeats only primary native evaluation.",
+    "formal_submission_policy": "Prepare and validate only; later formal submissions selected sequentially after feedback and user authorization."
+  },
+  "comparison_provenance": {
+    "current_base_cache_key_algorithm": "sha256(M033_notebook_sha256 + calculation_start + calculation_end)[:16]",
+    "current_base_cache_key": "3c71aa4fb50bc830",
+    "current_base_notebook_sha256": "b3274a0608a0657d15ee8703e9bd687a23a6fc83eea8f468c17e92370d6686fa",
+    "current_base_computed_independently_by": "current-tree-primary-20261025-bq",
+    "tree_file_sha256": "e921b43db052ea1284e85ffdbe9e8a222eb2ab6e4c59ecfbabe4b7674c038f42",
+    "tree_parent_notebook_sha256": "396ebd9666a8c0375c0cca5e04cf16f2f8b1dee4ba6b702d5e025a76e6615d64",
+    "expected_metrics_source": "Actual bq cloud primary evaluation reported by parent agent; importer will independently archive final aggregate state."
+  },
+  "model_training_provenance_review": {
+    "status": "pending",
+    "issue": "Inherited train_v3.py full-panel feature-availability selection precedes seal-year training prefix filtering.",
+    "required_evidence": "Compare per-seal causal feature eligibility and order to the embedded feature list; if they differ, retrain under a new experiment identifier.",
+    "scope": "The M033 blend and February model-activation delay do not resolve the inherited feature-selection provenance."
+  },
+  "prepared_execution": {
+    "status": "not_started",
+    "working_directory": "round12_candidates/refinement",
+    "runner_filename": "run_m033_request_checks.py",
+    "runner_source": "scripts/run_candidate_request_checks.py",
+    "notebook_immutable": true
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "plan_id": "zr-dart-model-20261025-ct",
+  "created_at": "2026-10-25T14:09:19.195207+00:00",
+  "script_sha256": "938571dbd66251adfda544cbfb7e373f221e53e61e2f608624d62adab501eb26",
+  "component_entry": "M047",
+  "variants": [
+    "M047"
+  ],
+  "candidates": [
+    "M047"
+  ],
+  "notebooks": {
+    "M047": {
+      "file": "M047.ipynb",
+      "sha256": "93a9189875a2f80a19fe89d277dbf1106992eb02d65c486ef25d7ee63ae1655d"
+    },
+    "M008": {
+      "file": "M008.ipynb",
+      "sha256": "82adccfc4b051af6107dcb437a91f4782cb68d7727c74008c40b7bc7f516a34c"
+    },
+    "M036": {
+      "file": "M036.ipynb",
+      "sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757"
+    }
+  },
+  "parameters": {
+    "M047": {
+      "file": "M047-parameters.json",
+      "sha256": "4a7903f3c7246ddc73ae8d311edd479b9db4616eb184edbf85d6b4fc961c0292"
+    }
+  },
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "calculation_window": {
+    "start": "2024-01-01 00:00:00",
+    "end": "2025-12-30 23:59:59"
+  },
+  "windows": [
+    {
+      "id": "PRIMARY24_25",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "previously_observed_research_period"
+    },
+    {
+      "id": "H2024_1",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-06-30 23:59:59",
+      "role": "previously_observed_research_period"
+    },
+    {
+      "id": "H2024_2",
+      "start": "2024-07-01 00:00:00",
+      "end": "2024-12-31 23:59:59",
+      "role": "previously_observed_research_period"
+    },
+    {
+      "id": "H2025_1",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-06-30 23:59:59",
+      "role": "previously_observed_research_period"
+    },
+    {
+      "id": "H2025_2",
+      "start": "2025-07-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "previously_observed_research_period"
+    }
+  ],
+  "primary_first": true,
+  "baseline_cache": {
+    "file": "../round12_candidates/corrected/.component-cache/c4d1c80199d73004/base.parquet",
+    "sha256": "c664f7169f95fd10b2b65301264319695ff4ec240b93032f4baf188dabdcecb0"
+  },
+  "full_cache": {
+    "file": ".zr-successor-cache/b3be925d67f64b33/full-components.parquet",
+    "sha256": "063cf32579e865514271839415b1b95c40161d126c62898df1f45a2bdfb198dd",
+    "manifest": ".zr-successor-cache/b3be925d67f64b33/components.json",
+    "manifest_sha256": "3c84af287988518581fa9a99b355ae2b2839c697b81717c47506c8cb0eba1bc4",
+    "plan": "zr_successor_research_plan.json",
+    "plan_sha256": "2b62c5394f22f9eb5ddb4cb7983428f6e328528d41f8f32df2552dc92cf5c956"
+  },
+  "cache_directory": ".zr-dart-refit-cache",
+  "dependency_sha256": {
+    "run_zr_refit_research.py": "938571dbd66251adfda544cbfb7e373f221e53e61e2f608624d62adab501eb26",
+    "run_platform_validation.py": "264a04ccfc6638e23926ba0cc4859de7ae19cbbb071a83fe6cec05d8ef0508fa",
+    "train_zr_dart.py": "e12d89b859d50b8cab7fa2451940d0d70e86b6e2fae21708857301ff547ee12f",
+    "build_zr_dart.py": "d6b69b2c0caf5f9b1e98b51b74c150c69ffd91a8cbfbc2d8dce4e3bec370a25e",
+    "build_zr_refit_candidates.py": "8cb58d77707dc38bc83be340caddc3249ee0abd2864722c859fa919f410e3384",
+    "import_zr_dart.py": "6f97fe943ac5992307170dad40d3019ac68863043af51684dc04a60f1afb5acf",
+    "zr_refit_research_plan.json": "4dc444d87c976d5f1614d5b4f2dc105a61b13a8b8c46d8c03d5de75da878dfcc"
+  },
+  "control_reference": {
+    "plan_id": "zr-refit-models-20261025-ch",
+    "plan_sha256": "4dc444d87c976d5f1614d5b4f2dc105a61b13a8b8c46d8c03d5de75da878dfcc",
+    "candidates": [
+      "M041",
+      "M008",
+      "M036"
+    ]
+  },
+  "selection_objective": "Test fixed DART dropout boosting under the unchanged 1:1:1.5 ensemble",
+  "validation_role": "Previously observed retrospective research; public score requires an actual subsequent submission"
+}

@@ -1,0 +1,75 @@
+{
+  "plan_id": "tree-ready-checks-20261025-bo",
+  "created_at": "2026-10-25T12:09:42.392735+08:00",
+  "experiment": "M031",
+  "notebook": "M031.ipynb",
+  "notebook_sha256": "6e82d181329c005165ef9f20f8c77d3ea8233a67a319608ddfc091a8c34d042b",
+  "script_sha256": "e73af63e8e4466e44422ea7a5e357bd4c4baf809eb10bf931d788f8d01a3696b",
+  "absolute_tolerance": 1e-07,
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "requests": [
+    {
+      "id": "EARLY_MODEL_FALLBACK",
+      "start": "2023-01-03 00:00:00",
+      "end": "2023-01-06 23:59:59",
+      "prefix_end": "2023-01-04 23:59:59",
+      "suffix_start": "2023-01-05 10:00:00"
+    },
+    {
+      "id": "FIRST_AVAILABLE_MODEL",
+      "start": "2024-02-01 00:00:00",
+      "end": "2024-02-29 23:59:59",
+      "prefix_end": "2024-02-08 23:59:59",
+      "suffix_start": "2024-02-23 10:00:00"
+    },
+    {
+      "id": "YEAR_PARAMETER_TRANSITION",
+      "start": "2025-01-16 00:00:00",
+      "end": "2025-02-14 23:59:59",
+      "prefix_end": "2025-01-27 23:59:59",
+      "suffix_start": "2025-02-07 10:00:00"
+    }
+  ],
+  "scope": {
+    "start": "2021-01-01 00:00:00",
+    "end": "2025-12-30 23:59:59",
+    "comparison_components": {
+      "base": "../corrected/.component-cache/c4d1c80199d73004/base.parquet",
+      "tree": "../corrected/.component-cache/c4d1c80199d73004/tree.parquet",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    },
+    "evaluations": [
+      {
+        "case_id": "M031-PRIMARY24_25",
+        "start": "2024-01-01 00:00:00",
+        "end": "2025-12-30 23:59:59",
+        "expected_metrics": {
+          "ic_ir": 0.6954320800778622,
+          "ic_mean": 0.039295313744686894,
+          "max_drawdown": 0.1686500120671286,
+          "sharpe_ratio": 22.79424007756193,
+          "turnover": 0.7765131769475818
+        }
+      },
+      {
+        "case_id": "M031-Y2024",
+        "start": "2024-01-01 00:00:00",
+        "end": "2024-12-31 23:59:59"
+      },
+      {
+        "case_id": "M031-Y2025",
+        "start": "2025-01-01 00:00:00",
+        "end": "2025-12-30 23:59:59"
+      }
+    ]
+  },
+  "selection": {
+    "reference_plan": "tree-influence-primary-20261025-bm",
+    "reason": "IC, ICIR and Sharpe uplift with bounded component influence; retain M027 as a lower-drawdown research comparison.",
+    "parent_experiment": "M028",
+    "repair": "Numeric dtype on wholly empty early-year components; factor formula unchanged."
+  }
+}

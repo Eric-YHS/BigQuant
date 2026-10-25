@@ -1,0 +1,119 @@
+{
+  "plan_id": "zr-refit-models-20261025-ch",
+  "created_at": "2026-10-25T08:08:40.190282+00:00",
+  "script_sha256": "938571dbd66251adfda544cbfb7e373f221e53e61e2f608624d62adab501eb26",
+  "component_entry": "M041",
+  "variants": [
+    "M041",
+    "M042",
+    "M043",
+    "M044"
+  ],
+  "candidates": [
+    "M041",
+    "M042",
+    "M043",
+    "M044",
+    "M008",
+    "M036"
+  ],
+  "notebooks": {
+    "M008": {
+      "file": "M008.ipynb",
+      "sha256": "82adccfc4b051af6107dcb437a91f4782cb68d7727c74008c40b7bc7f516a34c"
+    },
+    "M036": {
+      "file": "M036.ipynb",
+      "sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757"
+    },
+    "M041": {
+      "file": "M041.ipynb",
+      "sha256": "a4e08437174471259077d3d84b41422b38ba4c23ba83bb54fe8572e7289a6f4f"
+    },
+    "M042": {
+      "file": "M042.ipynb",
+      "sha256": "e0cd62017669bec287c4ec6ddaa6f7b19c7e3a2023fed8f8019b78b9cf6d57be"
+    },
+    "M043": {
+      "file": "M043.ipynb",
+      "sha256": "0450fd8c87b7362901df10f1706c15641326fd76cb150687fae9211567eb7198"
+    },
+    "M044": {
+      "file": "M044.ipynb",
+      "sha256": "910542ffeec04d414b804d59d9ff90b2b9df38f972d6abad357b8a0f0b70e28b"
+    }
+  },
+  "parameters": {
+    "M041": {
+      "file": "M041-parameters.json",
+      "sha256": "1620e579847ed46ce82fe0e46e33115cd426bebdfb95ce3b6668bde4d15611a6"
+    },
+    "M042": {
+      "file": "M042-parameters.json",
+      "sha256": "d5b61410b565ac4554dd883b469bdea40a1f664e890039aa7c64bc4614b37fa7"
+    },
+    "M043": {
+      "file": "M043-parameters.json",
+      "sha256": "a12d05bd83082a3675a2a9ee52fce47323c09323f8d5069906361214a58750fc"
+    },
+    "M044": {
+      "file": "M044-parameters.json",
+      "sha256": "431b8c9ee78f00e8860affd85411bcc10d134fda3a2f2ad833eb31a3c2113f8b"
+    }
+  },
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "calculation_window": {
+    "start": "2024-01-01 00:00:00",
+    "end": "2025-12-30 23:59:59"
+  },
+  "windows": [
+    {
+      "id": "PRIMARY24_25",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "previously_observed_research_period"
+    },
+    {
+      "id": "H2024_1",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-06-30 23:59:59",
+      "role": "previously_observed_research_period"
+    },
+    {
+      "id": "H2024_2",
+      "start": "2024-07-01 00:00:00",
+      "end": "2024-12-31 23:59:59",
+      "role": "previously_observed_research_period"
+    },
+    {
+      "id": "H2025_1",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-06-30 23:59:59",
+      "role": "previously_observed_research_period"
+    },
+    {
+      "id": "H2025_2",
+      "start": "2025-07-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "previously_observed_research_period"
+    }
+  ],
+  "primary_first": true,
+  "baseline_cache": {
+    "file": "../round12_candidates/corrected/.component-cache/c4d1c80199d73004/base.parquet",
+    "sha256": "c664f7169f95fd10b2b65301264319695ff4ec240b93032f4baf188dabdcecb0"
+  },
+  "full_cache": {
+    "file": ".zr-successor-cache/b3be925d67f64b33/full-components.parquet",
+    "sha256": "063cf32579e865514271839415b1b95c40161d126c62898df1f45a2bdfb198dd",
+    "manifest": ".zr-successor-cache/b3be925d67f64b33/components.json",
+    "manifest_sha256": "3c84af287988518581fa9a99b355ae2b2839c697b81717c47506c8cb0eba1bc4",
+    "plan": "zr_successor_research_plan.json",
+    "plan_sha256": "2b62c5394f22f9eb5ddb4cb7983428f6e328528d41f8f32df2552dc92cf5c956"
+  },
+  "cache_directory": ".zr-refit-cache",
+  "selection_objective": "Prefer model/algorithm/feature improvements under the unchanged original 1:1:1.5 child weights",
+  "validation_role": "Previously observed retrospective research; public score requires an actual subsequent submission"
+}

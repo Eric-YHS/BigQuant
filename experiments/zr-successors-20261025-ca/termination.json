@@ -1,0 +1,5 @@
+{
+  "status": "stopped_after_structural_diagnostics",
+  "completed_cases": 20,
+  "reason": "User prioritized model, algorithm and feature improvements; stop remaining smoothing and standalone controls while retaining the completed component cache."
+}

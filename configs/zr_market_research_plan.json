@@ -1,0 +1,105 @@
+{
+  "plan_id": "zr-market-model-20261025-cl",
+  "created_at": "2026-10-25T09:09:05.322446+00:00",
+  "script_sha256": "6a36fc2f0e095966f3ca8ececa5fe20a158c657a4b4f9c4f4c730b74e4e04dbb",
+  "component_entry": "M045",
+  "variants": [
+    "M045"
+  ],
+  "candidates": [
+    "M045"
+  ],
+  "notebooks": {
+    "M045": {
+      "file": "M045.ipynb",
+      "sha256": "23805b79d27a94264f81e1b197d036097948844438877e3e3d3f26975862445c"
+    },
+    "M008": {
+      "file": "M008.ipynb",
+      "sha256": "82adccfc4b051af6107dcb437a91f4782cb68d7727c74008c40b7bc7f516a34c"
+    },
+    "M036": {
+      "file": "M036.ipynb",
+      "sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757"
+    }
+  },
+  "parameters": {
+    "M045": {
+      "file": "M045-parameters.json",
+      "sha256": "0a375302f563aadbab98c7f063bc890bbe6ced4d87fd673465b1c7cf37405778"
+    }
+  },
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "calculation_window": {
+    "start": "2024-01-01 00:00:00",
+    "end": "2025-12-30 23:59:59"
+  },
+  "windows": [
+    {
+      "id": "PRIMARY24_25",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "previously_observed_research_period"
+    },
+    {
+      "id": "H2024_1",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-06-30 23:59:59",
+      "role": "previously_observed_research_period"
+    },
+    {
+      "id": "H2024_2",
+      "start": "2024-07-01 00:00:00",
+      "end": "2024-12-31 23:59:59",
+      "role": "previously_observed_research_period"
+    },
+    {
+      "id": "H2025_1",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-06-30 23:59:59",
+      "role": "previously_observed_research_period"
+    },
+    {
+      "id": "H2025_2",
+      "start": "2025-07-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "previously_observed_research_period"
+    }
+  ],
+  "primary_first": true,
+  "baseline_cache": {
+    "file": "../round12_candidates/corrected/.component-cache/c4d1c80199d73004/base.parquet",
+    "sha256": "c664f7169f95fd10b2b65301264319695ff4ec240b93032f4baf188dabdcecb0"
+  },
+  "full_cache": {
+    "file": ".zr-successor-cache/b3be925d67f64b33/full-components.parquet",
+    "sha256": "063cf32579e865514271839415b1b95c40161d126c62898df1f45a2bdfb198dd",
+    "manifest": ".zr-successor-cache/b3be925d67f64b33/components.json",
+    "manifest_sha256": "3c84af287988518581fa9a99b355ae2b2839c697b81717c47506c8cb0eba1bc4",
+    "plan": "zr_successor_research_plan.json",
+    "plan_sha256": "2b62c5394f22f9eb5ddb4cb7983428f6e328528d41f8f32df2552dc92cf5c956"
+  },
+  "cache_directory": ".zr-market-refit-cache",
+  "dependency_sha256": {
+    "run_zr_refit_research.py": "938571dbd66251adfda544cbfb7e373f221e53e61e2f608624d62adab501eb26",
+    "run_platform_validation.py": "264a04ccfc6638e23926ba0cc4859de7ae19cbbb071a83fe6cec05d8ef0508fa",
+    "train_zr_market_state.py": "7864a1ad4a012cf37a99b4cd7c93952adcc5eb5004632e7f7b2340a6dda292a6",
+    "build_zr_market_candidate.py": "80ba86310c18232cb639a06ccfa82c395185a40408b6c9505f58f28f48b3229b",
+    "build_zr_refit_candidates.py": "8cb58d77707dc38bc83be340caddc3249ee0abd2864722c859fa919f410e3384",
+    "zr_market_state.py": "7a7c728f2d757c821e8860379883bb4595b4fa21e5a88fb4c731c86d36c362a9",
+    "zr_refit_research_plan.json": "4dc444d87c976d5f1614d5b4f2dc105a61b13a8b8c46d8c03d5de75da878dfcc"
+  },
+  "control_reference": {
+    "plan_id": "zr-refit-models-20261025-ch",
+    "plan_sha256": "4dc444d87c976d5f1614d5b4f2dc105a61b13a8b8c46d8c03d5de75da878dfcc",
+    "candidates": [
+      "M041",
+      "M008",
+      "M036"
+    ]
+  },
+  "selection_objective": "Test raw causal market-state conditioning under the unchanged 1:1:1.5 ensemble",
+  "validation_role": "Previously observed retrospective research; public score requires an actual subsequent submission"
+}

@@ -1,0 +1,179 @@
+{
+  "experiment": "M035",
+  "prepared_at_utc": "2026-10-25T05:33:07.569009+00:00",
+  "notebook": "M035.ipynb",
+  "notebook_sha256": "157aa557cdafbb344f83eba2e7e5bbd32efa7162b6ab151d312ee7d901ce5e70",
+  "source_sha256": "29bae4c09cdded5c96de75ab79f37745442a3f35e59608535f2e820f11adf6d5",
+  "metric_scope": "research_2024_2025",
+  "primary_metrics": {
+    "ic_ir": 0.7338592440402172,
+    "ic_mean": 0.040747104063169705,
+    "max_drawdown": 0.14130725423528334,
+    "sharpe_ratio": 23.990018739415483,
+    "turnover": 0.7883321264783973
+  },
+  "annual_metrics": {
+    "2024": {
+      "ic_ir": 0.7086017132939808,
+      "ic_mean": 0.04014489336514802,
+      "max_drawdown": 0.14130725423528334,
+      "sharpe_ratio": 23.147107528998244,
+      "turnover": 0.7944603083952029
+    },
+    "2025": {
+      "ic_ir": 0.7544168367014709,
+      "ic_mean": 0.041370123171941484,
+      "max_drawdown": 0.11915433815445431,
+      "sharpe_ratio": 25.046246977861877,
+      "turnover": 0.7820550494661573
+    }
+  },
+  "native_verification": {
+    "scope": {
+      "start": "2021-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "rows": 5807446,
+      "sections": 19376,
+      "min_rows_per_section": 296,
+      "yearly_coverage": [
+        {
+          "year": 2021,
+          "rows": 1165840,
+          "sections": 3888
+        },
+        {
+          "year": 2022,
+          "rows": 1160792,
+          "sections": 3872
+        },
+        {
+          "year": 2023,
+          "rows": 1161536,
+          "sections": 3872
+        },
+        {
+          "year": 2024,
+          "rows": 1160222,
+          "sections": 3872
+        },
+        {
+          "year": 2025,
+          "rows": 1159056,
+          "sections": 3872
+        }
+      ],
+      "compute_seconds": 1264.647986584343,
+      "output_columns": [
+        "date",
+        "instrument",
+        "factor"
+      ],
+      "coverage_validated": true,
+      "scored_input_comparison": {
+        "rows": 2319278,
+        "max_absolute_difference": 0,
+        "start": "2024-01-01 00:00:00",
+        "end": "2025-12-30 23:59:59",
+        "keys_equal": true
+      }
+    },
+    "requests": [
+      {
+        "request_id": "EARLY_MODEL_FALLBACK",
+        "start": "2023-01-03 00:00:00",
+        "end": "2023-01-06 23:59:59",
+        "rows": 19200,
+        "sections": 64,
+        "checks": [
+          {
+            "request": "prefix",
+            "rows": 9600,
+            "max_absolute_difference": 0
+          },
+          {
+            "request": "intraday_suffix",
+            "rows": 9300,
+            "max_absolute_difference": 0
+          }
+        ],
+        "compute_seconds": 222.2251984970644
+      },
+      {
+        "request_id": "FIRST_AVAILABLE_MODEL",
+        "start": "2024-02-01 00:00:00",
+        "end": "2024-02-29 23:59:59",
+        "rows": 72000,
+        "sections": 240,
+        "checks": [
+          {
+            "request": "prefix",
+            "rows": 28800,
+            "max_absolute_difference": 0
+          },
+          {
+            "request": "intraday_suffix",
+            "rows": 23700,
+            "max_absolute_difference": 4.440892098500626e-16
+          }
+        ],
+        "compute_seconds": 209.51049514766783
+      },
+      {
+        "request_id": "YEAR_PARAMETER_TRANSITION",
+        "start": "2025-01-16 00:00:00",
+        "end": "2025-02-14 23:59:59",
+        "rows": 76640,
+        "sections": 256,
+        "checks": [
+          {
+            "request": "prefix",
+            "rows": 38384,
+            "max_absolute_difference": 0
+          },
+          {
+            "request": "intraday_suffix",
+            "rows": 28390,
+            "max_absolute_difference": 0
+          }
+        ],
+        "compute_seconds": 229.4344841213897
+      }
+    ],
+    "process_peak_rss_mb": 7018.203125
+  },
+  "feature_availability_audit": {
+    "plan_id": "tree-feature-audit-20261025-bv",
+    "months": 60,
+    "all_prefix_lists_match": true,
+    "equivalence": {
+      "mask": "raw observed slot/instrument presence, before label validity and pool join",
+      "precision": "build_panel3 KEEP64 and float32 conversions",
+      "timestamp_units": "strict grid equality after ns canonicalization; missing slots still fail",
+      "history": "60 calendar days, floored at original 2021-01-01 start",
+      "scope": "reconstruction in current authorized account; original teammate panel unavailable",
+      "limitations": [
+        "Floating point cumulative sums restart in each chunk.",
+        "Original panel bytes and data-vintage equality are unavailable.",
+        "c_slot/adj_slot label patch is not reproduced; neither is used by base_series."
+      ]
+    }
+  },
+  "evidence": {
+    "native": {
+      "path": "experiments/current-tree-extension-checks-20261025-by/checks.json",
+      "sha256": "9a7d370af249b76c7706f61cfb2c0396263659b368835023c2f2eb5387a345de"
+    },
+    "research": {
+      "path": "experiments/current-tree-extension-20261025-bx/results.json",
+      "sha256": "ccb3f12a00653e1e0dfb40ce178a783c69c3ead60c30f21050a7763a21a59ec9"
+    },
+    "feature_audit": {
+      "path": "experiments/tree-feature-audit-20261025-bv/summary.json",
+      "sha256": "adcf551b2adde6a327a6b8876040192eb2a4d8d762f21398f25fa7a9d206838f"
+    }
+  },
+  "platform_submission_id": "1a175d42-5def-4bfd-aa14-0b2e193158b2",
+  "platform_run_status": "scored",
+  "platform_displayed_score": 0.88418,
+  "submitted_notebook_sha256": "46fba2ccc0f879d1f1d96d19cf8a33ea9c7df9a7b253a933ee3ada4c2ee86070"
+}

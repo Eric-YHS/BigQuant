@@ -1,0 +1,80 @@
+{
+  "plan_id": "zr-extra-native-20261025-cr",
+  "created_at": "2026-10-25T13:09:38.514314+00:00",
+  "experiment": "M046",
+  "blend_kind": "zr_refit",
+  "notebook": "M046.ipynb",
+  "notebook_sha256": "ca27d7a0333f26a2b35dc76f4f02f611f6557b3ff2f28720fa8e86f31565a870",
+  "script_sha256": "958ecdc1c0ce701f087a2a6c5ab7abe8fc3f6b0db06bc7bb333d63c72e70caf6",
+  "absolute_tolerance": 1e-07,
+  "dependency_sha256": {
+    "run_zr_refit_checks.py": "221ab65c31845d3d47c22352f5df585105120ea4f476783c2b0e9d8cc5f06837"
+  },
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "requests": [
+    {
+      "id": "EARLY_MODEL_FALLBACK",
+      "start": "2023-01-03 00:00:00",
+      "end": "2023-01-06 23:59:59",
+      "prefix_end": "2023-01-04 23:59:59",
+      "suffix_start": "2023-01-05 10:00:00"
+    },
+    {
+      "id": "FIRST_AVAILABLE_MODEL",
+      "start": "2024-02-01 00:00:00",
+      "end": "2024-02-29 23:59:59",
+      "prefix_end": "2024-02-08 23:59:59",
+      "suffix_start": "2024-02-23 10:00:00"
+    },
+    {
+      "id": "YEAR_PARAMETER_TRANSITION",
+      "start": "2025-01-16 00:00:00",
+      "end": "2025-02-14 23:59:59",
+      "prefix_end": "2025-01-27 23:59:59",
+      "suffix_start": "2025-02-07 10:00:00"
+    }
+  ],
+  "scope": {
+    "start": "2021-01-01 00:00:00",
+    "end": "2025-12-30 23:59:59",
+    "comparison_components": {
+      "components_sha256": "5b801c0f77f4884b4e392222140c9a43fb9a27717e67eaa75b9d87e571cd7fe7",
+      "base_sha256": "c664f7169f95fd10b2b65301264319695ff4ec240b93032f4baf188dabdcecb0",
+      "end": "2025-12-30 23:59:59",
+      "start": "2024-01-01 00:00:00",
+      "components": "/home/aiuser/work/round13_zr/.zr-extra-refit-cache/68ae601322de5bcc/M046-components.parquet",
+      "base": "/home/aiuser/work/round12_candidates/corrected/.component-cache/c4d1c80199d73004/base.parquet"
+    },
+    "evaluations": [
+      {
+        "case_id": "M046-PRIMARY24_25",
+        "start": "2024-01-01 00:00:00",
+        "end": "2025-12-30 23:59:59",
+        "expected_metrics": {
+          "ic_ir": 0.8216676994789867,
+          "ic_mean": 0.045971507519506516,
+          "max_drawdown": 0.39913928198186954,
+          "sharpe_ratio": 26.72870357782521,
+          "turnover": 0.7759294585258775
+        }
+      }
+    ]
+  },
+  "selection": {
+    "reference_plan": "zr-extra-model-20261025-co",
+    "reference_plan_sha256": "d97601067be1b0a54e4f09148c576429f009710e555be24c8baff896404c44c6",
+    "candidate": "M046",
+    "parameters_sha256": "4390905e9278925380cd1f1a61266e4ddec995ad893e958a4ba4cf702400a0a1",
+    "primary_case_id": "M046-PRIMARY24_25",
+    "research_role": "previously_observed_research_period"
+  },
+  "prepared_execution": {
+    "runner_filename": "run_zr_extra_checks.py",
+    "runner_source": "scripts/run_zr_extra_checks.py",
+    "working_directory": "/home/aiuser/work/round13_zr/extra_native_cr",
+    "notebook_immutable": true,
+    "formal_submission_policy": "prepare native research verification"
+  }
+}

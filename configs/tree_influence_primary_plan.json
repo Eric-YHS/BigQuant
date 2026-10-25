@@ -1,0 +1,31 @@
+{
+  "plan_id": "tree-influence-primary-20261025-bm",
+  "created_at": "2026-10-25T11:38:02.244771+08:00",
+  "component_entry": "M028",
+  "notebooks": {
+    "M008": "M008.ipynb",
+    "M028": "M028.ipynb",
+    "M029": "M029.ipynb",
+    "M030": "M030.ipynb"
+  },
+  "candidates": [
+    "M028",
+    "M029",
+    "M030"
+  ],
+  "windows": [
+    {
+      "id": "PRIMARY24_25",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "previously_observed_research_period"
+    }
+  ],
+  "component_cache_reuse": {
+    "notebook": "../corrected/M022.ipynb",
+    "notebook_sha256": "396ebd9666a8c0375c0cca5e04cf16f2f8b1dee4ba6b702d5e025a76e6615d64",
+    "plan": "../corrected/team_tree_components_plan.json",
+    "directory": "../corrected/.component-cache/c4d1c80199d73004"
+  },
+  "hypothesis": "Bound tree-driven changes to the causal baseline score to reduce extreme disagreements."
+}

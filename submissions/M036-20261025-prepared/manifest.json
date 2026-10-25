@@ -1,0 +1,225 @@
+{
+  "experiment": "M036",
+  "algorithm": "mature_full_v3_component_ablation",
+  "prepared_at_utc": "2026-10-25T13:25:31.674438+00:00",
+  "notebook": "M036.ipynb",
+  "notebook_sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757",
+  "source_sha256": "99954e4fb589bb1b4fc4f6fbea64f9a83d290f5468d6295648e1e3ea6b6dfa5c",
+  "metric_scope": "previously_observed_research_2024_2025",
+  "primary_metrics": {
+    "ic_ir": 0.8014760618346547,
+    "ic_mean": 0.04432811750780862,
+    "max_drawdown": 0.3106473159896256,
+    "sharpe_ratio": 27.84101124088758,
+    "turnover": 0.7412362490923666
+  },
+  "half_year_metrics": {
+    "H2024_1": {
+      "ic_ir": 0.8886149217722815,
+      "ic_mean": 0.04881866713412049,
+      "max_drawdown": 0.12994612950831164,
+      "sharpe_ratio": 31.385825807195804,
+      "turnover": 0.7561256038647343
+    },
+    "H2024_2": {
+      "ic_ir": 0.6540156968852177,
+      "ic_mean": 0.03850165957270089,
+      "max_drawdown": 0.31064709544942704,
+      "sharpe_ratio": 22.213054062093626,
+      "turnover": 0.7397698928938231
+    },
+    "H2025_1": {
+      "ic_ir": 0.7943392212353113,
+      "ic_mean": 0.04371949421403011,
+      "max_drawdown": 0.05689387216416952,
+      "sharpe_ratio": 30.30152993077835,
+      "turnover": 0.7420004045307443
+    },
+    "H2025_2": {
+      "ic_ir": 0.8851372111899114,
+      "ic_mean": 0.047576013301618245,
+      "max_drawdown": 0.10981374684286804,
+      "sharpe_ratio": 33.20945761670904,
+      "turnover": 0.7265622032288699
+    }
+  },
+  "blend": {
+    "base_weight": 1.0,
+    "component_weights": {
+      "book": 0.5,
+      "clf12": 1.0,
+      "clf25": 1.0,
+      "clf5": 1.0,
+      "gb": 1.0,
+      "lin": 0.5
+    },
+    "memory": 0.0,
+    "tree_weight": 1.0
+  },
+  "parameter_availability": "seal_year_February_1",
+  "source_team_notebook_sha256": "09b21ed188a9db11ab4e58078e9be66e4fa4bfb5fef4a2f8d596c53c7677c65a",
+  "native_verification": {
+    "scope": {
+      "start": "2021-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "rows": 5807304,
+      "sections": 19376,
+      "min_rows_per_section": 227,
+      "yearly_coverage": [
+        {
+          "year": 2021,
+          "rows": 1165840,
+          "sections": 3888
+        },
+        {
+          "year": 2022,
+          "rows": 1160792,
+          "sections": 3872
+        },
+        {
+          "year": 2023,
+          "rows": 1161536,
+          "sections": 3872
+        },
+        {
+          "year": 2024,
+          "rows": 1160080,
+          "sections": 3872
+        },
+        {
+          "year": 2025,
+          "rows": 1159056,
+          "sections": 3872
+        }
+      ],
+      "compute_seconds": 1183.4700111281127,
+      "output_columns": [
+        "date",
+        "instrument",
+        "factor"
+      ],
+      "coverage_validated": true,
+      "scored_input_comparison": {
+        "rows": 2319136,
+        "max_absolute_difference": 0,
+        "start": "2024-01-01 00:00:00",
+        "end": "2025-12-30 23:59:59",
+        "keys_equal": true
+      },
+      "comparison_components": {
+        "end": "2025-12-30 23:59:59",
+        "base_sha256": "c664f7169f95fd10b2b65301264319695ff4ec240b93032f4baf188dabdcecb0",
+        "base": "/home/aiuser/work/round12_candidates/corrected/.component-cache/c4d1c80199d73004/base.parquet",
+        "start": "2024-01-01 00:00:00",
+        "tree": "/home/aiuser/work/round13_zr/.zr-successor-cache/b3be925d67f64b33/full-components.parquet",
+        "tree_sha256": "063cf32579e865514271839415b1b95c40161d126c62898df1f45a2bdfb198dd"
+      }
+    },
+    "requests": [
+      {
+        "request_id": "EARLY_MODEL_FALLBACK",
+        "start": "2023-01-03 00:00:00",
+        "end": "2023-01-06 23:59:59",
+        "rows": 19200,
+        "sections": 64,
+        "checks": [
+          {
+            "request": "prefix",
+            "rows": 9600,
+            "max_absolute_difference": 0
+          },
+          {
+            "request": "intraday_suffix",
+            "rows": 9300,
+            "max_absolute_difference": 0
+          }
+        ],
+        "compute_seconds": 124.0574537878856
+      },
+      {
+        "request_id": "FIRST_AVAILABLE_MODEL",
+        "start": "2024-02-01 00:00:00",
+        "end": "2024-02-29 23:59:59",
+        "rows": 72000,
+        "sections": 240,
+        "checks": [
+          {
+            "request": "prefix",
+            "rows": 28800,
+            "max_absolute_difference": 0
+          },
+          {
+            "request": "intraday_suffix",
+            "rows": 23700,
+            "max_absolute_difference": 3.370895562682108e-09
+          }
+        ],
+        "compute_seconds": 203.79394434019923
+      },
+      {
+        "request_id": "YEAR_PARAMETER_TRANSITION",
+        "start": "2025-01-16 00:00:00",
+        "end": "2025-02-14 23:59:59",
+        "rows": 76640,
+        "sections": 256,
+        "checks": [
+          {
+            "request": "prefix",
+            "rows": 38384,
+            "max_absolute_difference": 0
+          },
+          {
+            "request": "intraday_suffix",
+            "rows": 28390,
+            "max_absolute_difference": 0
+          }
+        ],
+        "compute_seconds": 258.9108470128849
+      }
+    ],
+    "evaluations": [
+      {
+        "case_id": "M036-PRIMARY24_25",
+        "start": "2024-01-01 00:00:00",
+        "end": "2025-12-30 23:59:59",
+        "metrics": {
+          "ic_ir": 0.8014759451713241,
+          "ic_mean": 0.044328104898859605,
+          "max_drawdown": 0.3106473159896256,
+          "sharpe_ratio": 27.84101124088758,
+          "turnover": 0.7412362490923666
+        },
+        "rows": 2319136,
+        "sections": 7744,
+        "evaluation_seconds": 66.75791158247739
+      }
+    ],
+    "process_peak_rss_mb": 7012.76953125
+  },
+  "evidence": {
+    "research": {
+      "path": "experiments/zr-refit-models-20261025-ch/results.json",
+      "sha256": "ee031d40ba254ae54ce9208d60816081e833f6cc38f106eaa003c10f4219a718"
+    },
+    "native": {
+      "path": "experiments/zr-successor-native-checks-20261025-cp/checks.json",
+      "sha256": "26eeee9b66d1d5c2b55ef4c603071c60c0017e4d85cbb559d8e8e66de5301389"
+    },
+    "research_plan": {
+      "path": "configs/zr_refit_research_plan.json",
+      "sha256": "4dc444d87c976d5f1614d5b4f2dc105a61b13a8b8c46d8c03d5de75da878dfcc"
+    },
+    "native_plan": {
+      "path": "configs/zr_successor_native_checks_plan.json",
+      "sha256": "6dc0f00632650ea63c9df7d0de3a9d48041d81c06c7c877eb36c7dd67ad5dba5"
+    },
+    "successor_plan": {
+      "path": "configs/zr_successor_research_plan.json",
+      "sha256": "2b62c5394f22f9eb5ddb4cb7983428f6e328528d41f8f32df2552dc92cf5c956"
+    },
+    "successor_research": {
+      "path": "experiments/zr-successors-20261025-ca/results.json",
+      "sha256": "e0789894f89516eb7abf5cb1cc060aa98eb65014b9c5e41b3823fb29b9a18900"
+    }
+  }
+}

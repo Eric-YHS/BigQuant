@@ -1,0 +1,73 @@
+{
+  "plan_id": "current-slot-checks-20261025-bl",
+  "plan_sha256": "1e43dbf2ea2c9f3f1dd2dc813398e672b51f895ee7034b24795c890a0c3d28be",
+  "notebook_sha256": "b3274a0608a0657d15ee8703e9bd687a23a6fc83eea8f468c17e92370d6686fa",
+  "script_sha256": "d8137c39f0ed7a8be675dfd3eac5148bed2bd80c49ec409bd570f458d294b372",
+  "status": "complete",
+  "completed": [
+    {
+      "request_id": "PREFIX_AND_INTRADAY",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-02-29 23:59:59",
+      "rows": 177600,
+      "sections": 592,
+      "checks": [
+        {
+          "request": "prefix",
+          "rows": 105600,
+          "max_absolute_difference": 0
+        },
+        {
+          "request": "intraday_suffix",
+          "rows": 129300,
+          "max_absolute_difference": 0
+        }
+      ],
+      "compute_seconds": 269.943921148777
+    }
+  ],
+  "scope": {
+    "start": "2021-01-01 00:00:00",
+    "end": "2025-12-30 23:59:59",
+    "rows": 5807446,
+    "sections": 19376,
+    "min_rows_per_section": 296,
+    "yearly_coverage": [
+      {
+        "year": 2021,
+        "rows": 1165840,
+        "sections": 3888
+      },
+      {
+        "year": 2022,
+        "rows": 1160792,
+        "sections": 3872
+      },
+      {
+        "year": 2023,
+        "rows": 1161536,
+        "sections": 3872
+      },
+      {
+        "year": 2024,
+        "rows": 1160222,
+        "sections": 3872
+      },
+      {
+        "year": 2025,
+        "rows": 1159056,
+        "sections": 3872
+      }
+    ],
+    "compute_seconds": 1301.8403561599553,
+    "output_columns": [
+      "date",
+      "instrument",
+      "factor"
+    ],
+    "coverage_validated": true
+  },
+  "process_peak_rss_mb": 6904.05078125,
+  "started_at": "2026-10-25T03:33:13.987816+00:00",
+  "completed_at": "2026-10-25T03:59:25.812462+00:00"
+}

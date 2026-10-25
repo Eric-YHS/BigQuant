@@ -1,0 +1,28 @@
+{
+  "cache_sha256": {
+    "x": "2943a80025d5ed701de0ca60b2d7c77a3c9bb87204d93c68ee193dc4cd20d7f2",
+    "y": "ed55d6ec41777c40493b14b6da36c5c1746cf9788ae4268eb4a92dfadf91b726",
+    "origins": "6b9589376643089fbd98926d662ebe3432081ebbed7b19f2e03e8075cade12c6",
+    "endpoints": "40678cc2acb3b91e68309bbf16892a303bead6f1daae1427542f59501b42f127",
+    "risk_dates": "9a2cbc5e7e88577627c9cd6661cf4276872bbeb6f392dc73b93b5bf9da70164e"
+  },
+  "cache_shapes": {
+    "x": [
+      5786545,
+      74
+    ],
+    "y": [
+      5786545
+    ],
+    "origins": [
+      5786545
+    ],
+    "endpoints": [
+      5786545
+    ],
+    "risk_dates": [
+      5786545
+    ]
+  },
+  "cache_manifest_sha256": "4fe0760860b3939fd22e8e685ea6be531210e977e57e749c80effcda50849a8e"
+}

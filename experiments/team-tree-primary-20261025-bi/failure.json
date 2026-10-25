@@ -1,0 +1,14 @@
+{
+  "plan_id": "team-tree-primary-20261025-bi",
+  "status": "stopped_before_evaluation",
+  "reason": "component_values_were_not_assigned_to_export_matrix",
+  "affected_candidates": [
+    "M017",
+    "M018",
+    "M019",
+    "M020",
+    "M021"
+  ],
+  "replacement_plan": "team-tree-components-20261025-bj",
+  "official_submissions": 0
+}

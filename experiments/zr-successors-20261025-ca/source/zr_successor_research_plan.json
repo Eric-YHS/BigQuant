@@ -1,0 +1,94 @@
+{
+  "plan_id": "zr-successors-20261025-ca",
+  "created_at": "2026-10-25T07:14:01.998381+00:00",
+  "component_entry": "M036",
+  "candidates": [
+    "M036",
+    "M037",
+    "M038",
+    "M039",
+    "M040"
+  ],
+  "notebooks": {
+    "M008": {
+      "file": "M008.ipynb",
+      "sha256": "82adccfc4b051af6107dcb437a91f4782cb68d7727c74008c40b7bc7f516a34c"
+    },
+    "M036": {
+      "file": "M036.ipynb",
+      "sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757"
+    },
+    "M037": {
+      "file": "M037.ipynb",
+      "sha256": "74515bccc16579afaccc828543e540366e6b55b28ad536992ba4c79ee1c110e1"
+    },
+    "M038": {
+      "file": "M038.ipynb",
+      "sha256": "f72688736767d7b0cdc5fe14582b6b30b18017c74601b33eaf307ff8aca192b6"
+    },
+    "M039": {
+      "file": "M039.ipynb",
+      "sha256": "554f3a032a5520ae81c0f19f43e8c488164aeda7e6ea6734c910a8441e98b57b"
+    },
+    "M040": {
+      "file": "M040.ipynb",
+      "sha256": "63e383b69db1fd6e3c71043e4ac3d45d6df8dd4024eca85cd4a813e5fc42e9ab"
+    }
+  },
+  "source_sha256": {
+    "run_zr_successor_research.py": "12bc1df3db1632576e250e24b78ba4e32aea300c34d03df40ba3ee5850a3cb26",
+    "run_platform_validation.py": "264a04ccfc6638e23926ba0cc4859de7ae19cbbb071a83fe6cec05d8ef0508fa"
+  },
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "calculation_window": {
+    "start": "2024-01-01 00:00:00",
+    "end": "2025-12-30 23:59:59"
+  },
+  "windows": [
+    {
+      "id": "PRIMARY24_25",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "previously_observed_research_period"
+    },
+    {
+      "id": "H2024_1",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-06-30 23:59:59",
+      "role": "previously_observed_research_period"
+    },
+    {
+      "id": "H2024_2",
+      "start": "2024-07-01 00:00:00",
+      "end": "2024-12-31 23:59:59",
+      "role": "previously_observed_research_period"
+    },
+    {
+      "id": "H2025_1",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-06-30 23:59:59",
+      "role": "previously_observed_research_period"
+    },
+    {
+      "id": "H2025_2",
+      "start": "2025-07-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "previously_observed_research_period"
+    }
+  ],
+  "blas_threads": 1,
+  "primary_gate": true,
+  "baseline_cache_reuse": {
+    "notebook": "../round12_candidates/corrected/M022.ipynb",
+    "notebook_sha256": "396ebd9666a8c0375c0cca5e04cf16f2f8b1dee4ba6b702d5e025a76e6615d64",
+    "plan": "../round12_candidates/corrected/team_tree_components_plan.json",
+    "file": "../round12_candidates/corrected/.component-cache/c4d1c80199d73004/base.parquet",
+    "file_sha256": "c664f7169f95fd10b2b65301264319695ff4ec240b93032f4baf188dabdcecb0"
+  },
+  "data_boundary": "Market, component and factor rows remain inside the authorized GIFP space.",
+  "selection_objective": "Compare actual official metrics and regime consistency; no public-score proxy.",
+  "validation_role": "Retrospective research on previously observed 2024-2025 periods.",
+  "inference_policy": "No attempt to identify a private or undisclosed public evaluation window."
+}

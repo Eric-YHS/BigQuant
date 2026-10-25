@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "context": {
+    "plan_sha256": "31286ca82ba8f1e93066a27b09ba58606e9a581d6174ff38451d4a71a06a8196",
+    "script_sha256": "7864a1ad4a012cf37a99b4cd7c93952adcc5eb5004632e7f7b2340a6dda292a6",
+    "helper_sha256": "7a7c728f2d757c821e8860379883bb4595b4fa21e5a88fb4c731c86d36c362a9",
+    "datasources": {
+      "bar1m": "cpt_gifp_2026_stock_bar1m",
+      "instruments": "cpt_gifp_2026_instruments"
+    },
+    "state_sql_sha256": "dad738b6b25baf8cf1127952c1ecb419d7b828bdbc3ebebd4e4060737d567666",
+    "start": "2021-01-01",
+    "end": "2025-12-31"
+  },
+  "range": {
+    "start": "2022-11-14",
+    "end": "2022-11-18"
+  },
+  "quality": {
+    "sections": 80,
+    "start": "2022-11-14 09:45:00",
+    "end": "2022-11-18 15:00:00",
+    "min_valid_names": 123,
+    "max_valid_names": 300,
+    "below_180_sections": 1,
+    "valid_names_histogram": {
+      "123": 1,
+      "300": 79
+    },
+    "minimum_valid_names": 30,
+    "columns": [
+      "date",
+      "valid_names",
+      "market_breadth_raw",
+      "market_return_raw"
+    ],
+    "feature_names": [
+      "market_breadth_raw",
+      "market_return_raw"
+    ],
+    "storage": "float32 raw states; no cross-sectional standardization"
+  },
+  "states_sha256": "3f23ff7b8834f066e45403f932ecc8e6a4de456c9b0230c6d3b61cf0bfe39e26"
+}

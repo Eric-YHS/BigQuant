@@ -1,0 +1,32 @@
+{
+  "plan_id": "zr-refit-entry-smoke-20261025-ci",
+  "plan_sha256": "52be2cb595b6ef7ff23602eb262a1801f97a07dfb2b3e728aa4990a6c4614ed7",
+  "notebook_sha256": "a4e08437174471259077d3d84b41422b38ba4c23ba83bb54fe8572e7289a6f4f",
+  "script_sha256": "e73af63e8e4466e44422ea7a5e357bd4c4baf809eb10bf931d788f8d01a3696b",
+  "status": "complete",
+  "completed": [
+    {
+      "request_id": "REAL_ENTRY_REQUEST_SMOKE",
+      "start": "2024-02-02 00:00:00",
+      "end": "2024-02-02 23:59:59",
+      "rows": 4800,
+      "sections": 16,
+      "checks": [
+        {
+          "request": "prefix",
+          "rows": 1200,
+          "max_absolute_difference": 0
+        },
+        {
+          "request": "intraday_suffix",
+          "rows": 4500,
+          "max_absolute_difference": 0
+        }
+      ],
+      "compute_seconds": 463.08037457615137
+    }
+  ],
+  "process_peak_rss_mb": 3343.26171875,
+  "started_at": "2026-10-25T08:26:39.522412+00:00",
+  "completed_at": "2026-10-25T08:34:22.630247+00:00"
+}

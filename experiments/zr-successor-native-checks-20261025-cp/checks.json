@@ -1,0 +1,145 @@
+{
+  "plan_id": "zr-successor-native-checks-20261025-cp",
+  "plan_sha256": "6dc0f00632650ea63c9df7d0de3a9d48041d81c06c7c877eb36c7dd67ad5dba5",
+  "notebook_sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757",
+  "script_sha256": "9b58af048c405bc99022c825c1838f810bd919f07367ace85848316e532d214d",
+  "status": "complete",
+  "completed": [
+    {
+      "request_id": "EARLY_MODEL_FALLBACK",
+      "start": "2023-01-03 00:00:00",
+      "end": "2023-01-06 23:59:59",
+      "rows": 19200,
+      "sections": 64,
+      "checks": [
+        {
+          "request": "prefix",
+          "rows": 9600,
+          "max_absolute_difference": 0
+        },
+        {
+          "request": "intraday_suffix",
+          "rows": 9300,
+          "max_absolute_difference": 0
+        }
+      ],
+      "compute_seconds": 124.0574537878856
+    },
+    {
+      "request_id": "FIRST_AVAILABLE_MODEL",
+      "start": "2024-02-01 00:00:00",
+      "end": "2024-02-29 23:59:59",
+      "rows": 72000,
+      "sections": 240,
+      "checks": [
+        {
+          "request": "prefix",
+          "rows": 28800,
+          "max_absolute_difference": 0
+        },
+        {
+          "request": "intraday_suffix",
+          "rows": 23700,
+          "max_absolute_difference": 3.370895562682108e-09
+        }
+      ],
+      "compute_seconds": 203.79394434019923
+    },
+    {
+      "request_id": "YEAR_PARAMETER_TRANSITION",
+      "start": "2025-01-16 00:00:00",
+      "end": "2025-02-14 23:59:59",
+      "rows": 76640,
+      "sections": 256,
+      "checks": [
+        {
+          "request": "prefix",
+          "rows": 38384,
+          "max_absolute_difference": 0
+        },
+        {
+          "request": "intraday_suffix",
+          "rows": 28390,
+          "max_absolute_difference": 0
+        }
+      ],
+      "compute_seconds": 258.9108470128849
+    }
+  ],
+  "scope": {
+    "start": "2021-01-01 00:00:00",
+    "end": "2025-12-30 23:59:59",
+    "rows": 5807304,
+    "sections": 19376,
+    "min_rows_per_section": 227,
+    "yearly_coverage": [
+      {
+        "year": 2021,
+        "rows": 1165840,
+        "sections": 3888
+      },
+      {
+        "year": 2022,
+        "rows": 1160792,
+        "sections": 3872
+      },
+      {
+        "year": 2023,
+        "rows": 1161536,
+        "sections": 3872
+      },
+      {
+        "year": 2024,
+        "rows": 1160080,
+        "sections": 3872
+      },
+      {
+        "year": 2025,
+        "rows": 1159056,
+        "sections": 3872
+      }
+    ],
+    "compute_seconds": 1183.4700111281127,
+    "output_columns": [
+      "date",
+      "instrument",
+      "factor"
+    ],
+    "coverage_validated": true,
+    "scored_input_comparison": {
+      "rows": 2319136,
+      "max_absolute_difference": 0,
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "keys_equal": true
+    },
+    "comparison_components": {
+      "end": "2025-12-30 23:59:59",
+      "base_sha256": "c664f7169f95fd10b2b65301264319695ff4ec240b93032f4baf188dabdcecb0",
+      "base": "/home/aiuser/work/round12_candidates/corrected/.component-cache/c4d1c80199d73004/base.parquet",
+      "start": "2024-01-01 00:00:00",
+      "tree": "/home/aiuser/work/round13_zr/.zr-successor-cache/b3be925d67f64b33/full-components.parquet",
+      "tree_sha256": "063cf32579e865514271839415b1b95c40161d126c62898df1f45a2bdfb198dd"
+    }
+  },
+  "evaluations": [
+    {
+      "case_id": "M036-PRIMARY24_25",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "metrics": {
+        "ic_ir": 0.8014759451713241,
+        "ic_mean": 0.044328104898859605,
+        "max_drawdown": 0.3106473159896256,
+        "sharpe_ratio": 27.84101124088758,
+        "turnover": 0.7412362490923666
+      },
+      "rows": 2319136,
+      "sections": 7744,
+      "evaluation_seconds": 66.75791158247739
+    }
+  ],
+  "process_peak_rss_mb": 7012.76953125,
+  "started_at": "2026-10-25T12:53:55.577956+00:00",
+  "completed_at": "2026-10-25T13:24:36.046510+00:00"
+}

@@ -1,0 +1,39 @@
+{
+  "plan_id": "zr-market-state-fit-20261025-ck",
+  "created_at": "2026-10-25T08:55:47.237683+00:00",
+  "script_sha256": "7864a1ad4a012cf37a99b4cd7c93952adcc5eb5004632e7f7b2340a6dda292a6",
+  "market_helper": {
+    "path": "zr_market_state.py",
+    "sha256": "7a7c728f2d757c821e8860379883bb4595b4fa21e5a88fb4c731c86d36c362a9"
+  },
+  "baseline_model": {
+    "path": "v2_clipped_parameters.json",
+    "sha256": "1620e579847ed46ce82fe0e46e33115cd426bebdfb95ce3b6668bde4d15611a6"
+  },
+  "baseline_trainer": {
+    "path": "train_zr_v2_sealed_v2.py",
+    "sha256": "85234c49f008b54fca0bc0e8bb5c4473d259fa3b8b920140589ee9b88b559786"
+  },
+  "cache_directory": ".v2-clipped-training-cache",
+  "cache_sha256": {
+    "x": "2943a80025d5ed701de0ca60b2d7c77a3c9bb87204d93c68ee193dc4cd20d7f2",
+    "y": "ed55d6ec41777c40493b14b6da36c5c1746cf9788ae4268eb4a92dfadf91b726",
+    "origins": "6b9589376643089fbd98926d662ebe3432081ebbed7b19f2e03e8075cade12c6",
+    "endpoints": "40678cc2acb3b91e68309bbf16892a303bead6f1daae1427542f59501b42f127",
+    "risk_dates": "9a2cbc5e7e88577627c9cd6661cf4276872bbeb6f392dc73b93b5bf9da70164e"
+  },
+  "cache_manifest_sha256": "4fe0760860b3939fd22e8e685ea6be531210e977e57e749c80effcda50849a8e",
+  "state_cache_directory": ".market-state-training-cache",
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m",
+    "instruments": "cpt_gifp_2026_instruments"
+  },
+  "start": "2021-01-01",
+  "end": "2025-12-31",
+  "sql_check": {
+    "start": "2022-11-14",
+    "end": "2022-11-18"
+  },
+  "output": "market_state_parameters.json",
+  "num_threads": 2
+}

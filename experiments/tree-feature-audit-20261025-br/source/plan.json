@@ -1,0 +1,28 @@
+{
+  "plan_id": "tree-feature-audit-20261025-br",
+  "created_at": "2026-10-25T12:27:43.906562+08:00",
+  "start": "2021-01-01",
+  "end": "2025-12-31",
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "candidate": "M031.ipynb",
+  "feature_source": "feat.py",
+  "script": "audit_tree_feature_availability.py",
+  "warmup_calendar_days": 60,
+  "threshold": 0.9,
+  "threshold_direction": "strictly_greater",
+  "original_constructed_feature_count": 136,
+  "actual_model_feature_count": 135,
+  "suspected_excluded_feature": "abuy_l5",
+  "mask": "observed raw slot/instrument presence before labels and stock pool output join",
+  "training_precision": "build_panel3 KEEP64 conversion",
+  "export": "monthly and year-prefix aggregate counts/rates/list comparisons only",
+  "equivalence_limitations": [
+    "Reconstructed in current authorized account; original teammate panel bytes unavailable.",
+    "60-day chunks restart floating point cumulative sums.",
+    "Original training c_slot/adj_slot label patch omitted because base_series does not use these columns."
+  ],
+  "command": "python audit_tree_feature_availability.py --bar1m cpt_gifp_2026_stock_bar1m --candidate M031.ipynb --feature-source feat.py --output tree_feature_availability_summary.json",
+  "resources": "CPU; run sequentially with other heavy tasks"
+}

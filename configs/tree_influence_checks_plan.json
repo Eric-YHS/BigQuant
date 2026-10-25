@@ -1,0 +1,42 @@
+{
+  "plan_id": "tree-influence-checks-20261025-bn",
+  "created_at": "2026-10-25T11:50:34.097232+08:00",
+  "experiment": "M028",
+  "notebook": "M028.ipynb",
+  "notebook_sha256": "5f2245d0c2f3a911e0e5813f8c44fbd4c1fb296243b20a5ef454a077af3e8f57",
+  "script_sha256": "54ff40785c992594e35f870c6a06a090a8b3452eb3840e0a5052899cb5acbac4",
+  "absolute_tolerance": 1e-07,
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "requests": [
+    {
+      "id": "FIRST_AVAILABLE_MODEL",
+      "start": "2024-02-01 00:00:00",
+      "end": "2024-02-29 23:59:59",
+      "prefix_end": "2024-02-08 23:59:59",
+      "suffix_start": "2024-02-23 10:00:00"
+    },
+    {
+      "id": "YEAR_PARAMETER_TRANSITION",
+      "start": "2025-01-16 00:00:00",
+      "end": "2025-02-14 23:59:59",
+      "prefix_end": "2025-01-27 23:59:59",
+      "suffix_start": "2025-02-07 10:00:00"
+    }
+  ],
+  "scope": {
+    "start": "2021-01-01 00:00:00",
+    "end": "2025-12-30 23:59:59",
+    "comparison_components": {
+      "base": "../corrected/.component-cache/c4d1c80199d73004/base.parquet",
+      "tree": "../corrected/.component-cache/c4d1c80199d73004/tree.parquet",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    }
+  },
+  "selection": {
+    "reference_plan": "tree-influence-primary-20261025-bm",
+    "reason": "IC, ICIR and Sharpe uplift with bounded component influence; retain M027 as a lower-drawdown research comparison."
+  }
+}

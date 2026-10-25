@@ -1,0 +1,8 @@
+{
+  "zr_successor_native_checks_plan.json": "6dc0f00632650ea63c9df7d0de3a9d48041d81c06c7c877eb36c7dd67ad5dba5",
+  "run_zr_successor_checks.py": "9b58af048c405bc99022c825c1838f810bd919f07367ace85848316e532d214d",
+  "run_platform_validation.py": "264a04ccfc6638e23926ba0cc4859de7ae19cbbb071a83fe6cec05d8ef0508fa",
+  "M036.ipynb": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757",
+  "parent-run_zr_refit_checks.py": "221ab65c31845d3d47c22352f5df585105120ea4f476783c2b0e9d8cc5f06837",
+  "research-selection.json": "f4b8677a80abed376e9c1f67adf981f45ddf46fe426b96ef2c4d6046d78947c8"
+}

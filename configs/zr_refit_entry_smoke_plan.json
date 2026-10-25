@@ -1,0 +1,25 @@
+{
+  "plan_id": "zr-refit-entry-smoke-20261025-ci",
+  "created_at": "2026-10-25T08:24:39.030425+00:00",
+  "experiment": "M041",
+  "notebook": "M041.ipynb",
+  "notebook_sha256": "a4e08437174471259077d3d84b41422b38ba4c23ba83bb54fe8572e7289a6f4f",
+  "script_sha256": "e73af63e8e4466e44422ea7a5e357bd4c4baf809eb10bf931d788f8d01a3696b",
+  "absolute_tolerance": 1e-07,
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "requests": [
+    {
+      "id": "REAL_ENTRY_REQUEST_SMOKE",
+      "start": "2024-02-02 00:00:00",
+      "end": "2024-02-02 23:59:59",
+      "prefix_end": "2024-02-02 10:30:00",
+      "suffix_start": "2024-02-02 10:00:00"
+    }
+  ],
+  "prepared_execution": {
+    "runner_filename": "run_candidate_request_checks.py"
+  },
+  "role": "Actual authorized entrypoint and request consistency smoke; full native checks follow selection"
+}

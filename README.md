@@ -4,9 +4,11 @@
 
 比赛入口：[比赛详情](https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c) · [GIFP 空间](https://gifp.bigquant.com/)
 
-2026-10-24 13:05，M008 官方公榜综合分为 **0.90993**，团队排名 **第 2**，已达到 0.90 研究目标。代码、正式指标与达标证据见 [研究目标](docs/RESEARCH_TARGET.md)。
+当前最佳版本为 [M036.ipynb](submissions/M036-20261025-prepared/M036.ipynb)。2026-10-25 22:08 读取到正式公榜综合分 **0.89839**，IC **0.036098**、ICIR **0.672688**、夏普 **20.006926**、换手 **0.714865**、最大回撤 **0.145713**。提交编号、源码摘要和完整指标见 [M036 正式记录](experiments/M036-public-submission.json)，使用方法见 [M036 说明](docs/M036.md)。百分位综合分随有效提交更新，各次观测分别保存。
 
-2026-10-25 首份提交已准备为 [M016.ipynb](submissions/first-20261025/M016.ipynb)。在 2024-01-01 至 2025-12-30 的配对研究中，IC、ICIR、夏普提高，换手和最大回撤降低。文件、完整检查和提交步骤见 [首份说明](docs/FIRST_SUBMISSION_20261025.md)，研究过程见 [第十一轮](docs/ELEVENTH_ROUND.md)。
+2026-10-25 15:00，[M035.ipynb](submissions/M035-20261025-prepared/M035.ipynb) 首次公榜评分为 0.88418，五项均弱于 zr 最强版本。15:01 团队凭既有版本以 0.90169 排第 1。研究区间结果及原生五年检查见[第十二轮结果](docs/ROUND12_RESULTS.md)，正式反馈见[候选说明](docs/FIRST_SUBMISSION_20261025.md)。
+
+第十三轮完成七套方案的 35 项比较，[M042 Huber](submissions/M042-20261025-prepared/M042.ipynb) 正式综合分为 **0.85746**。第十四轮继续比较随机阈值树、截面排序与 DART 算法，研究窗口、实际指标和运行检查见[第十四轮记录](docs/FOURTEENTH_ROUND.md)。
 
 共享仓库：[Eric-YHS/BigQuant](https://github.com/Eric-YHS/BigQuant)。队友提交因子与成绩的步骤见 [协作说明](CONTRIBUTING.md)，团队候选集中保存在 [team_factors](team_factors/README.md)。
 
@@ -32,7 +34,7 @@ python scripts/build_year_candidate.py parameters/slot_year/parameters.json
 
 第一版采用前三档订单簿不平衡度的 15 分钟均值，作为研究比较基准。B004 使用最近三个 15 分钟窗口的反向盘口状态；M008 将 48 个短窗特征的分时点预测与 B004 排名组合，并按预测日期选用已封存的历史参数。两者排除 11:30、15:00 的源 Bar，当前表现和平台运行状态见 [进度](docs/STATUS.md)。
 
-达标入口为 `notebooks/candidates/M008/factor.ipynb`，正式提交的冻结副本位于 `submissions/M008-20261024-124521/`。B004 为反向订单簿压力；F007 为报价条件下的队列变化，F011 为反向平均每笔委托量失衡。每个候选目录包含一个可独立运行的入口 Notebook，历史版本与结果按实验编号保存。
+0.90 目标的达标入口为 `notebooks/candidates/M008/factor.ipynb`，正式提交的冻结副本位于 `submissions/M008-20261024-124521/`。B004 为反向订单簿压力；F007 为报价条件下的队列变化，F011 为反向平均每笔委托量失衡。每个候选目录包含一个可独立运行的入口 Notebook，历史版本与结果按实验编号保存。
 
 ## 项目资料
 
@@ -53,6 +55,10 @@ python scripts/build_year_candidate.py parameters/slot_year/parameters.json
 | [第十轮研究](docs/TENTH_ROUND.md) | 按年封存成熟历史参数、收盘前报价与受限历史检验 |
 | [第十一轮研究](docs/ELEVENTH_ROUND.md) | 历史风险残差拟合、盘口状态与明日首份选择 |
 | [首份候选对照](docs/ROUND11_RESULTS.md) | 五项指标、主区间门槛与年度结果 |
+| [第十二轮研究](docs/TWELFTH_ROUND.md) | 按综合分比较当前响应与成熟树修正 |
+| [第十二轮结果](docs/ROUND12_RESULTS.md) | 固定区间五项指标、年度比较与原生检查 |
+| [第十三轮研究](docs/THIRTEENTH_ROUND.md) | Huber、排序、成交碎片化与市场状态模型 |
+| [第十三轮选择](docs/ROUND13_SELECTION.md) | 七套方案、35 项实际评测及风险取舍 |
 | [模型年度比较](docs/CPU_COMPARISON.md) | 同年度官方指标、训练月数与历史窗口证据 |
 | [长区间与统计诊断](docs/CPU_SCOPE_DIAGNOSTICS.md) | M002 五年单次调用、资源记录和分块区间 |
 | [实验目录](docs/EXPERIMENTS.md) | 固定版本、年度评测数量与公榜记录 |

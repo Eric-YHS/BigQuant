@@ -1,0 +1,2009 @@
+{
+  "plan_id": "zr-market-state-fit-20261025-ck",
+  "status": "complete",
+  "model_sha256": "0a375302f563aadbab98c7f063bc890bbe6ced4d87fd673465b1c7cf37405778",
+  "plan_sha256": "31286ca82ba8f1e93066a27b09ba58606e9a581d6174ff38451d4a71a06a8196",
+  "importer_sha256": "7a1457717f797780da7f5605f297c176baed4bc2a4041beb94a76105e699eb42",
+  "validation_dependency_sha256": "640fcc9431724e4721969044b4b036cfa893fd710e810f4c5d6af8fd92400d6b",
+  "features": [
+    "obi1",
+    "obi5",
+    "obi10",
+    "obi5_last",
+    "obi1_last",
+    "obi5_vw",
+    "onoi",
+    "onoi1",
+    "lnsz",
+    "micro",
+    "tdir_a",
+    "tdir_avg",
+    "tick_a",
+    "spr",
+    "spr_last",
+    "spr_max",
+    "agap",
+    "bgap",
+    "ret_slot",
+    "ret_prev",
+    "ret_day",
+    "gap",
+    "ret_1d",
+    "vwap_dev",
+    "rv",
+    "rskew",
+    "rkurt",
+    "rv_asym",
+    "amihud",
+    "ln_a",
+    "avg_size",
+    "depth_rel",
+    "depth_asym",
+    "jump",
+    "hl_range",
+    "close_pos",
+    "ret_l1",
+    "ret_l3",
+    "ret_l5",
+    "ret_l10",
+    "ret_f10",
+    "dev_l5",
+    "dev_f5",
+    "share_l5",
+    "ofi_n",
+    "d_obi",
+    "d_dep",
+    "mid_ret",
+    "abuy",
+    "buy_r",
+    "sell_r",
+    "lastpos",
+    "avgpos",
+    "max_size_rel",
+    "im20",
+    "im50",
+    "im100",
+    "im20_last",
+    "im50_last",
+    "im100_last",
+    "lim50_last",
+    "dep50_last",
+    "obi5_l5",
+    "obi1_l5",
+    "onoi_l5",
+    "micro_l5",
+    "im50_l5",
+    "spr_l5",
+    "dep50_rel",
+    "ofi_l5n",
+    "dev_l2",
+    "a_surge",
+    "dn_surge",
+    "market_breadth_raw",
+    "market_return_raw"
+  ],
+  "feature_count": 75,
+  "params": {
+    "objective": "regression",
+    "learning_rate": 0.1,
+    "num_leaves": 15,
+    "min_data_in_leaf": 5000,
+    "feature_fraction": 0.7,
+    "bagging_fraction": 0.5,
+    "bagging_freq": 1,
+    "lambda_l2": 20.0,
+    "verbose": -1,
+    "seed": 7,
+    "deterministic": true,
+    "force_row_wise": true,
+    "num_threads": 2
+  },
+  "num_boost_round": 120,
+  "linear_ridge": 50.0,
+  "component_weights": {
+    "lin": 1.0,
+    "gb": 1.0
+  },
+  "provenance": {
+    "plan_sha256": "31286ca82ba8f1e93066a27b09ba58606e9a581d6174ff38451d4a71a06a8196",
+    "script_sha256": "7864a1ad4a012cf37a99b4cd7c93952adcc5eb5004632e7f7b2340a6dda292a6",
+    "market_helper_sha256": "7a7c728f2d757c821e8860379883bb4595b4fa21e5a88fb4c731c86d36c362a9",
+    "baseline_model_sha256": "1620e579847ed46ce82fe0e46e33115cd426bebdfb95ce3b6668bde4d15611a6",
+    "baseline_trainer_sha256": "85234c49f008b54fca0bc0e8bb5c4473d259fa3b8b920140589ee9b88b559786",
+    "causal_training": {
+      "plan_sha256": "8ed34dcd7abab9e04318550f4a409e992ead4b948e179cf95474015c9f0006a1",
+      "script_sha256": "85234c49f008b54fca0bc0e8bb5c4473d259fa3b8b920140589ee9b88b559786",
+      "sources": {
+        "strict": {
+          "path": "M031.ipynb",
+          "sha256": "6e82d181329c005165ef9f20f8c77d3ea8233a67a319608ddfc091a8c34d042b"
+        },
+        "v2": {
+          "path": "v2.ipynb",
+          "sha256": "37436433ea9dcff99cc346dc1251738a9c85298516b0be56685fa81cd710a6bc"
+        },
+        "features": {
+          "path": "feat.py",
+          "sha256": "0a5c85ed7850b7755670eae1dc93dc4ce05d5be332d64325e3bda0d8ccd59bc1"
+        },
+        "audit_helper": {
+          "path": "audit_tree_feature_availability.py",
+          "sha256": "2dc2f82a4547780068b494b702028a15e7698cc588a6ed97929f5ecdea0ee164"
+        }
+      },
+      "features": [
+        "obi1",
+        "obi5",
+        "obi10",
+        "obi5_last",
+        "obi1_last",
+        "obi5_vw",
+        "onoi",
+        "onoi1",
+        "lnsz",
+        "micro",
+        "tdir_a",
+        "tdir_avg",
+        "tick_a",
+        "spr",
+        "spr_last",
+        "spr_max",
+        "agap",
+        "bgap",
+        "ret_slot",
+        "ret_prev",
+        "ret_day",
+        "gap",
+        "ret_1d",
+        "vwap_dev",
+        "rv",
+        "rskew",
+        "rkurt",
+        "rv_asym",
+        "amihud",
+        "ln_a",
+        "avg_size",
+        "depth_rel",
+        "depth_asym",
+        "jump",
+        "hl_range",
+        "close_pos",
+        "ret_l1",
+        "ret_l3",
+        "ret_l5",
+        "ret_l10",
+        "ret_f10",
+        "dev_l5",
+        "dev_f5",
+        "share_l5",
+        "ofi_n",
+        "d_obi",
+        "d_dep",
+        "mid_ret",
+        "abuy",
+        "buy_r",
+        "sell_r",
+        "lastpos",
+        "avgpos",
+        "max_size_rel",
+        "im20",
+        "im50",
+        "im100",
+        "im20_last",
+        "im50_last",
+        "im100_last",
+        "lim50_last",
+        "dep50_last",
+        "obi5_l5",
+        "obi1_l5",
+        "onoi_l5",
+        "micro_l5",
+        "im50_l5",
+        "spr_l5",
+        "dep50_rel",
+        "ofi_l5n",
+        "dev_l2",
+        "a_surge",
+        "dn_surge"
+      ],
+      "target": "next market day same exact slot close*adjust_factor",
+      "label_endpoint_condition": "origin < seal_Jan1 and endpoint < seal_Jan1",
+      "activation": "seal_year_February_1",
+      "exposure_table": "cpt_gifp_2026_exposure",
+      "exposure_lag_market_days": 2,
+      "original_v2_exposure_lag_market_days": 1,
+      "missing_risk_policy": "drop rows lacking dated complete risk controls",
+      "feature_list_selection": "frozen original73 a priori; no data-availability selection",
+      "target_standardization": "original target float32 boundary; both residual normalization passes clipped at 3",
+      "early_dates": "no model before first 2024-02-01; caller supplies frozen causal fallback"
+    },
+    "cache_sha256": {
+      "x": "2943a80025d5ed701de0ca60b2d7c77a3c9bb87204d93c68ee193dc4cd20d7f2",
+      "y": "ed55d6ec41777c40493b14b6da36c5c1746cf9788ae4268eb4a92dfadf91b726",
+      "origins": "6b9589376643089fbd98926d662ebe3432081ebbed7b19f2e03e8075cade12c6",
+      "endpoints": "40678cc2acb3b91e68309bbf16892a303bead6f1daae1427542f59501b42f127",
+      "risk_dates": "9a2cbc5e7e88577627c9cd6661cf4276872bbeb6f392dc73b93b5bf9da70164e"
+    },
+    "cache_manifest_sha256": "4fe0760860b3939fd22e8e685ea6be531210e977e57e749c80effcda50849a8e",
+    "state_context": {
+      "plan_sha256": "31286ca82ba8f1e93066a27b09ba58606e9a581d6174ff38451d4a71a06a8196",
+      "script_sha256": "7864a1ad4a012cf37a99b4cd7c93952adcc5eb5004632e7f7b2340a6dda292a6",
+      "helper_sha256": "7a7c728f2d757c821e8860379883bb4595b4fa21e5a88fb4c731c86d36c362a9",
+      "datasources": {
+        "bar1m": "cpt_gifp_2026_stock_bar1m",
+        "instruments": "cpt_gifp_2026_instruments"
+      },
+      "state_sql_sha256": "dad738b6b25baf8cf1127952c1ecb419d7b828bdbc3ebebd4e4060737d567666",
+      "start": "2021-01-01",
+      "end": "2025-12-31"
+    },
+    "state_manifest_sha256": "71492b0e074d0b39cf35ef175bf91b06bbcabcd5c974f0e2f21b93c23ee92ac8",
+    "state_month_quality": [
+      {
+        "month": "202101",
+        "sha256": "c93cac5813de69bd0e8bdcd6b18bf2e9b64f96cef40027a688e99411cdf5451c",
+        "quality": {
+          "sections": 320,
+          "start": "2021-01-04 09:45:00",
+          "end": "2021-01-29 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 320
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202102",
+        "sha256": "ac2e0be8b97026c4fdbb7c1b9cc2f5e7715de158df1143f6ee5af95ea55cd61a",
+        "quality": {
+          "sections": 240,
+          "start": "2021-02-01 09:45:00",
+          "end": "2021-02-26 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 240
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202103",
+        "sha256": "4393c85381f08634bd9a3ce2e55a700433bbeca340c43aa9db321ee12eed31e9",
+        "quality": {
+          "sections": 368,
+          "start": "2021-03-01 09:45:00",
+          "end": "2021-03-31 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 368
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202104",
+        "sha256": "179e0a83c8a03121db76231f48299c2597c02174fc826e2a78ade289cdabd417",
+        "quality": {
+          "sections": 336,
+          "start": "2021-04-01 09:45:00",
+          "end": "2021-04-30 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 336
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202105",
+        "sha256": "7616a55f64ad4f66c10b11f80d7bd6eb806a3d9b4d6d5c7afd6ff06d6c72b396",
+        "quality": {
+          "sections": 288,
+          "start": "2021-05-06 09:45:00",
+          "end": "2021-05-31 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 288
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202106",
+        "sha256": "d43f1dda283ed9ec9da907a014d33232c0ec1c9222cc001940ae3ea67cc2b869",
+        "quality": {
+          "sections": 336,
+          "start": "2021-06-01 09:45:00",
+          "end": "2021-06-30 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 336
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202107",
+        "sha256": "af08fccbb40a55343ae0c8c58f35feea74e2af749ebe6510092097806c273679",
+        "quality": {
+          "sections": 352,
+          "start": "2021-07-01 09:45:00",
+          "end": "2021-07-30 15:00:00",
+          "min_valid_names": 299,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "299": 96,
+            "300": 256
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202108",
+        "sha256": "b903f8b0bddad400f452cdc639397799560ff719013d43fcef6c9b9101e1df1c",
+        "quality": {
+          "sections": 352,
+          "start": "2021-08-02 09:45:00",
+          "end": "2021-08-31 15:00:00",
+          "min_valid_names": 299,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "299": 32,
+            "300": 320
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202109",
+        "sha256": "2056b9400b0ef6ea07e55e0620fc877010781b06385d485c8d1d60c1020efd5c",
+        "quality": {
+          "sections": 320,
+          "start": "2021-09-01 09:45:00",
+          "end": "2021-09-30 15:00:00",
+          "min_valid_names": 299,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "299": 80,
+            "300": 240
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202110",
+        "sha256": "4629898b1aa68c0f78421cee68a11ae2e2f55558424d856abfdedcac439dd977",
+        "quality": {
+          "sections": 256,
+          "start": "2021-10-08 09:45:00",
+          "end": "2021-10-29 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 256
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202111",
+        "sha256": "91e38383c8192ee6686fe83b1b4e9523f35d2fcd2613074adf23661ecd29eff0",
+        "quality": {
+          "sections": 352,
+          "start": "2021-11-01 09:45:00",
+          "end": "2021-11-30 15:00:00",
+          "min_valid_names": 298,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "298": 32,
+            "299": 48,
+            "300": 272
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202112",
+        "sha256": "b5709613c3eae377cc88a108cd9c87984e44ff7a2ebd6f546d0ec895a85e66a1",
+        "quality": {
+          "sections": 368,
+          "start": "2021-12-01 09:45:00",
+          "end": "2021-12-31 15:00:00",
+          "min_valid_names": 298,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "298": 16,
+            "299": 208,
+            "300": 144
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202201",
+        "sha256": "0878c87f6958e1e0c2251a63dd9ebb88d7bf6c38c998568ea32c5269b7627020",
+        "quality": {
+          "sections": 304,
+          "start": "2022-01-04 09:45:00",
+          "end": "2022-01-28 15:00:00",
+          "min_valid_names": 299,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "299": 96,
+            "300": 208
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202202",
+        "sha256": "36dc5e61b62d05e08c99acb51eb59a58ef7a0d0d5d48bfd705004a4cffb5d704",
+        "quality": {
+          "sections": 256,
+          "start": "2022-02-07 09:45:00",
+          "end": "2022-02-28 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 256
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202203",
+        "sha256": "93b296782e7c07097c16d0dcb86b6f980a5e23207eb2aee44bedf6f08f099b44",
+        "quality": {
+          "sections": 368,
+          "start": "2022-03-01 09:45:00",
+          "end": "2022-03-31 15:00:00",
+          "min_valid_names": 299,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "299": 32,
+            "300": 336
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202204",
+        "sha256": "f3e169f2fc89928fd6bde236cb79dacc1f45dcd4adbbc19e30bdfcb61ddac4a4",
+        "quality": {
+          "sections": 304,
+          "start": "2022-04-01 09:45:00",
+          "end": "2022-04-29 15:00:00",
+          "min_valid_names": 298,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "298": 16,
+            "299": 160,
+            "300": 128
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202205",
+        "sha256": "751fd738735fb1ab058db66217600806d3865e1cf92ffb24f93be18d76c995f2",
+        "quality": {
+          "sections": 304,
+          "start": "2022-05-05 09:45:00",
+          "end": "2022-05-31 15:00:00",
+          "min_valid_names": 299,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "299": 32,
+            "300": 272
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202206",
+        "sha256": "7bf6abda471370355bd5918717b2ea4f265bde825120154f1c839faac0746452",
+        "quality": {
+          "sections": 336,
+          "start": "2022-06-01 09:45:00",
+          "end": "2022-06-30 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 336
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202207",
+        "sha256": "fc0c411a90a7c970c4d533008df93ea0600cedafcbaaaaa23e25024065b43ed7",
+        "quality": {
+          "sections": 336,
+          "start": "2022-07-01 09:45:00",
+          "end": "2022-07-29 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 336
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202208",
+        "sha256": "9a2c9ae061b9c751db98c5e9ef488641bdba628106fae5ccede7e2afbfb687dc",
+        "quality": {
+          "sections": 368,
+          "start": "2022-08-01 09:45:00",
+          "end": "2022-08-31 15:00:00",
+          "min_valid_names": 299,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "299": 288,
+            "300": 80
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202209",
+        "sha256": "cafe7ad8bc8c7c2dfabb1327ca00d1e124dcb90d3ca39b5bf45ac55f72b8ce5c",
+        "quality": {
+          "sections": 336,
+          "start": "2022-09-01 09:45:00",
+          "end": "2022-09-30 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 336
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202210",
+        "sha256": "d742448c57b8892f5d3727dead89215e622a1edbb6efd1e422f95aaf2571c26b",
+        "quality": {
+          "sections": 256,
+          "start": "2022-10-10 09:45:00",
+          "end": "2022-10-31 15:00:00",
+          "min_valid_names": 299,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "299": 16,
+            "300": 240
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202211",
+        "sha256": "ecfa1c5fb9203671ca1dd574c25056aa13cd6e6727b602b3d07ebba962fba7b2",
+        "quality": {
+          "sections": 352,
+          "start": "2022-11-01 09:45:00",
+          "end": "2022-11-30 15:00:00",
+          "min_valid_names": 123,
+          "max_valid_names": 300,
+          "below_180_sections": 1,
+          "valid_names_histogram": {
+            "123": 1,
+            "300": 351
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202212",
+        "sha256": "c2c6d6ca965e80919a0a9aefe48038aa8d8bf50b7811df964b8a06154e0c21e1",
+        "quality": {
+          "sections": 352,
+          "start": "2022-12-01 09:45:00",
+          "end": "2022-12-30 15:00:00",
+          "min_valid_names": 299,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "299": 160,
+            "300": 192
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202301",
+        "sha256": "847f57c079d3c6f73472ab262ebc9bba4f236e3e54f871620b9753a262a89576",
+        "quality": {
+          "sections": 256,
+          "start": "2023-01-03 09:45:00",
+          "end": "2023-01-31 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 256
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202302",
+        "sha256": "66393f70556fb573c1e7c69718e254e14edffd6dbc1263061682218dded5da68",
+        "quality": {
+          "sections": 320,
+          "start": "2023-02-01 09:45:00",
+          "end": "2023-02-28 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 320
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202303",
+        "sha256": "aca40917079ee715c7343ea55a4e7f74818cbcdfa1365b02ed9ee2a0f57afe49",
+        "quality": {
+          "sections": 368,
+          "start": "2023-03-01 09:45:00",
+          "end": "2023-03-31 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 368
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202304",
+        "sha256": "75e2973f00c368ed0e310d4cb34b1a854c38eb0061ac778602f01ab26b64f214",
+        "quality": {
+          "sections": 304,
+          "start": "2023-04-03 09:45:00",
+          "end": "2023-04-28 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 304
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202305",
+        "sha256": "c723e4be4d8ec8e342d9436d70b4446acccc72b09dab27d7e7574963899d446d",
+        "quality": {
+          "sections": 320,
+          "start": "2023-05-04 09:45:00",
+          "end": "2023-05-31 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 320
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202306",
+        "sha256": "e91fdbe7024d5ebe0ca7a088ead832c8432726b643841166c5fdf826d36344ae",
+        "quality": {
+          "sections": 320,
+          "start": "2023-06-01 09:45:00",
+          "end": "2023-06-30 15:00:00",
+          "min_valid_names": 299,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "299": 64,
+            "300": 256
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202307",
+        "sha256": "fd04654e00575ef115481498eaff53605839b6ecdcf8689ebfa91b803edf8478",
+        "quality": {
+          "sections": 336,
+          "start": "2023-07-03 09:45:00",
+          "end": "2023-07-31 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 336
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202308",
+        "sha256": "1109bb5ed85943e8c8e139913c2662004f802460fda5d27ca1fe0b7940f0fb5a",
+        "quality": {
+          "sections": 368,
+          "start": "2023-08-01 09:45:00",
+          "end": "2023-08-31 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 368
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202309",
+        "sha256": "c294f1b47878083e4a1e5373e5ca1234a32a8ba6cdd656d0d1861e3240d59b4b",
+        "quality": {
+          "sections": 320,
+          "start": "2023-09-01 09:45:00",
+          "end": "2023-09-28 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 320
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202310",
+        "sha256": "11a31eeddbf1ed2e8db5746285586c87800a083ec59a862afd8ce36c46ff3d8e",
+        "quality": {
+          "sections": 272,
+          "start": "2023-10-09 09:45:00",
+          "end": "2023-10-31 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 272
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202311",
+        "sha256": "d666b7155345d3e62b916b336db939166f4d4534e2780e402d8823b98b8d4164",
+        "quality": {
+          "sections": 352,
+          "start": "2023-11-01 09:45:00",
+          "end": "2023-11-30 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 352
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202312",
+        "sha256": "3d7d65e6739243ce2cd753f3abf28194dcac6c686365a0d5575e89680b88ae92",
+        "quality": {
+          "sections": 336,
+          "start": "2023-12-01 09:45:00",
+          "end": "2023-12-29 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 336
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202401",
+        "sha256": "f60999cd0817fa406dfc54df17b81870e25698fd00955e6440e132a96efecbe5",
+        "quality": {
+          "sections": 352,
+          "start": "2024-01-02 09:45:00",
+          "end": "2024-01-31 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 352
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202402",
+        "sha256": "ecb0948445f6f2186c2489843e3255e80a055c07308e16d7d1c0395df67f7b3e",
+        "quality": {
+          "sections": 240,
+          "start": "2024-02-01 09:45:00",
+          "end": "2024-02-29 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 240
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202403",
+        "sha256": "1129dc093b246e6a466f47fe21905d293b49433ae26c05e335ea55480bd96321",
+        "quality": {
+          "sections": 336,
+          "start": "2024-03-01 09:45:00",
+          "end": "2024-03-29 15:00:00",
+          "min_valid_names": 299,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "299": 80,
+            "300": 256
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202404",
+        "sha256": "17cc7db411e6f849191fa20cb62d14077c048cce86eb3cd381f0328f80acdc22",
+        "quality": {
+          "sections": 320,
+          "start": "2024-04-01 09:45:00",
+          "end": "2024-04-30 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 320
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202405",
+        "sha256": "5d1a14490c18c8361c06a023a6d368bd01a72d3aac003fed5ec231d475ebfdc1",
+        "quality": {
+          "sections": 320,
+          "start": "2024-05-06 09:45:00",
+          "end": "2024-05-31 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 320
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202406",
+        "sha256": "a1f104f520585cda1a7d580c06c82965dd11b74125ad7fb32653cf3bac547995",
+        "quality": {
+          "sections": 304,
+          "start": "2024-06-03 09:45:00",
+          "end": "2024-06-28 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 304
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202407",
+        "sha256": "0e6bf10797cfcf9826a2de8d45d52a15b8c5b4be5f675a1a44b98977ed3a5c81",
+        "quality": {
+          "sections": 368,
+          "start": "2024-07-01 09:45:00",
+          "end": "2024-07-31 15:00:00",
+          "min_valid_names": 299,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "299": 144,
+            "300": 224
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202408",
+        "sha256": "d8bb6593c674f93121c448c3714492eb25e809153e54a074be356a0128dc313f",
+        "quality": {
+          "sections": 352,
+          "start": "2024-08-01 09:45:00",
+          "end": "2024-08-30 15:00:00",
+          "min_valid_names": 299,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "299": 128,
+            "300": 224
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202409",
+        "sha256": "c8cc8bf8a08d84105b8bdea05663cb0311754dd20250178b4a78e038c44bf397",
+        "quality": {
+          "sections": 304,
+          "start": "2024-09-02 09:45:00",
+          "end": "2024-09-30 15:00:00",
+          "min_valid_names": 227,
+          "max_valid_names": 299,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "227": 3,
+            "296": 112,
+            "297": 32,
+            "298": 141,
+            "299": 16
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202410",
+        "sha256": "6aef3c6d36d707f4c72b6ee3a00db2bd52e2a37013c61c8b30b7d42bbe8f39c0",
+        "quality": {
+          "sections": 288,
+          "start": "2024-10-08 09:45:00",
+          "end": "2024-10-31 15:00:00",
+          "min_valid_names": 298,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "298": 32,
+            "300": 256
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202411",
+        "sha256": "af2bc5ef668d188d8fa4c1a34cff92627de5c5f4f00e5efe67354251e6959a27",
+        "quality": {
+          "sections": 336,
+          "start": "2024-11-01 09:45:00",
+          "end": "2024-11-29 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 336
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202412",
+        "sha256": "1bf6f56e0fd21684ab27955dec6324c77595fcfb3e6d1ccca29e13725e7cf29d",
+        "quality": {
+          "sections": 352,
+          "start": "2024-12-02 09:45:00",
+          "end": "2024-12-31 15:00:00",
+          "min_valid_names": 299,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "299": 112,
+            "300": 240
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202501",
+        "sha256": "23581df58e5e88d0bbacad895af9a89676b8d747b5b8d05a2cc81cb63fbebc5c",
+        "quality": {
+          "sections": 288,
+          "start": "2025-01-02 09:45:00",
+          "end": "2025-01-27 15:00:00",
+          "min_valid_names": 299,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "299": 128,
+            "300": 160
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202502",
+        "sha256": "ccf7defdc7caeca3e03b33a1d128b506ec1d87d0e8504a43eb8ab1d34de69083",
+        "quality": {
+          "sections": 288,
+          "start": "2025-02-05 09:45:00",
+          "end": "2025-02-28 15:00:00",
+          "min_valid_names": 298,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "298": 112,
+            "299": 160,
+            "300": 16
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202503",
+        "sha256": "5183278e18c0cf8916f0ec4836d0c2e19be1c12358ffbd92686eea5062479a45",
+        "quality": {
+          "sections": 336,
+          "start": "2025-03-03 09:45:00",
+          "end": "2025-03-31 15:00:00",
+          "min_valid_names": 298,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "298": 112,
+            "299": 128,
+            "300": 96
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202504",
+        "sha256": "c52742b625b88642ac7bdb30a2cd9116a42cdd8762b6dac885cbbeae4d04debb",
+        "quality": {
+          "sections": 336,
+          "start": "2025-04-01 09:45:00",
+          "end": "2025-04-30 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 336
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202505",
+        "sha256": "e146191f6cac0b2fec7cbb400b832edd45fc9cb43fdce254a221ba89dcdf0556",
+        "quality": {
+          "sections": 304,
+          "start": "2025-05-06 09:45:00",
+          "end": "2025-05-30 15:00:00",
+          "min_valid_names": 298,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "298": 80,
+            "300": 224
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202506",
+        "sha256": "26946029d4271d121815e36cbf1f721f29e1d409c565208de4deb01c5485ec6a",
+        "quality": {
+          "sections": 320,
+          "start": "2025-06-03 09:45:00",
+          "end": "2025-06-30 15:00:00",
+          "min_valid_names": 298,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "298": 80,
+            "300": 240
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202507",
+        "sha256": "7c8c30d6b7caf53d3cd92d7ff492785a1264ea970baa852fed63a72f15ca4a9d",
+        "quality": {
+          "sections": 368,
+          "start": "2025-07-01 09:45:00",
+          "end": "2025-07-31 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 368
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202508",
+        "sha256": "06e436519a62dae963dc959ce676709f4e836c8e5405ac4477831ce2e6848d0f",
+        "quality": {
+          "sections": 336,
+          "start": "2025-08-01 09:45:00",
+          "end": "2025-08-29 15:00:00",
+          "min_valid_names": 297,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "297": 32,
+            "298": 32,
+            "299": 256,
+            "300": 16
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202509",
+        "sha256": "785e83d220e3536992269fe0b3472045664955aa881ff6e4b90f6a23edf99bed",
+        "quality": {
+          "sections": 352,
+          "start": "2025-09-01 09:45:00",
+          "end": "2025-09-30 15:00:00",
+          "min_valid_names": 298,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "298": 64,
+            "299": 32,
+            "300": 256
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202510",
+        "sha256": "67c14695bb52207c904487cd830eb4801debe45927680936247e1cbaa7575d78",
+        "quality": {
+          "sections": 272,
+          "start": "2025-10-09 09:45:00",
+          "end": "2025-10-31 15:00:00",
+          "min_valid_names": 300,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "300": 272
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202511",
+        "sha256": "e82a18986f67b23ef2bcbb2a1f3cc12702f2e6641694bd44a48bf06b3c00c523",
+        "quality": {
+          "sections": 320,
+          "start": "2025-11-03 09:45:00",
+          "end": "2025-11-28 15:00:00",
+          "min_valid_names": 298,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "298": 112,
+            "300": 208
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      },
+      {
+        "month": "202512",
+        "sha256": "75c89a4b798fa1fc3e1c542760325d5d2b8509c6bd21255ad5519bae187cf721",
+        "quality": {
+          "sections": 368,
+          "start": "2025-12-01 09:45:00",
+          "end": "2025-12-31 15:00:00",
+          "min_valid_names": 298,
+          "max_valid_names": 300,
+          "below_180_sections": 0,
+          "valid_names_histogram": {
+            "298": 240,
+            "299": 112,
+            "300": 16
+          },
+          "minimum_valid_names": 30,
+          "columns": [
+            "date",
+            "valid_names",
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "feature_names": [
+            "market_breadth_raw",
+            "market_return_raw"
+          ],
+          "storage": "float32 raw states; no cross-sectional standardization"
+        }
+      }
+    ],
+    "extended_x_sha256": "76b378dfee6616aa7ed1264899b5427cd83e58b8911b4754cc27d9b80c17d6df",
+    "raw_state_features": [
+      "market_breadth_raw",
+      "market_return_raw"
+    ],
+    "state_normalization": "raw float32; bypass stock cross-sectional zscore",
+    "linear_component": "original73 copied exactly; both raw state coefficients fixed zero",
+    "state_lookup": "origin timestamp; no label or endpoint used to construct states"
+  },
+  "seals": [
+    {
+      "cutoff": "2024-01-01 00:00:00",
+      "training_rows": 3465923,
+      "latest_endpoint": "2023-12-29 15:00:00",
+      "slot_training_rows": [
+        216735,
+        216735,
+        216735,
+        216381,
+        216381,
+        216186,
+        216735,
+        216735,
+        216737,
+        216737,
+        216737,
+        216737,
+        216737,
+        216737,
+        216737,
+        216141
+      ],
+      "available_from": "2024-02-01 00:00:00",
+      "latest_origin": "2023-12-28 15:00:00",
+      "seal": 2024,
+      "tree_export_max_absolute_difference": 0.0,
+      "latest_risk_source": "2023-12-26 00:00:00",
+      "tree_count": 120,
+      "feature_count": 75
+    },
+    {
+      "cutoff": "2025-01-01 00:00:00",
+      "training_rows": 4624123,
+      "latest_endpoint": "2024-12-31 15:00:00",
+      "slot_training_rows": [
+        289158,
+        289158,
+        289158,
+        288662,
+        288662,
+        288467,
+        289016,
+        289158,
+        289160,
+        289160,
+        289160,
+        289160,
+        289160,
+        289160,
+        289160,
+        288564
+      ],
+      "available_from": "2025-02-01 00:00:00",
+      "latest_origin": "2024-12-30 15:00:00",
+      "seal": 2025,
+      "tree_export_max_absolute_difference": 0.0,
+      "latest_risk_source": "2024-12-26 00:00:00",
+      "tree_count": 120,
+      "feature_count": 75
+    },
+    {
+      "cutoff": "2026-01-01 00:00:00",
+      "training_rows": 5786545,
+      "latest_endpoint": "2025-12-31 15:00:00",
+      "slot_training_rows": [
+        361823,
+        361823,
+        361823,
+        361327,
+        361327,
+        361132,
+        361681,
+        361823,
+        361825,
+        361825,
+        361825,
+        361825,
+        361825,
+        361607,
+        361825,
+        361229
+      ],
+      "available_from": "2026-02-01 00:00:00",
+      "latest_origin": "2025-12-30 15:00:00",
+      "seal": 2026,
+      "tree_export_max_absolute_difference": 0.0,
+      "latest_risk_source": "2025-12-26 00:00:00",
+      "tree_count": 120,
+      "feature_count": 75
+    }
+  ],
+  "aggregate_state_sha256": "44bfac3e97bc62300d19892f684d88bfbab59dc3baf75781fd8b0da81f960c38",
+  "short_sql_check_sha256": "fcf447f00aab250be8c5c37d103a00e41979498890e3d010e6a5ec29359f4b9c",
+  "state_quality_months": 60,
+  "baseline_model_sha256": "1620e579847ed46ce82fe0e46e33115cd426bebdfb95ce3b6668bde4d15611a6"
+}

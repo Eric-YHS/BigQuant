@@ -1,0 +1,50 @@
+{
+  "plan_id": "current-tree-primary-20261025-bq",
+  "created_at": "2026-10-25T12:25:00+08:00",
+  "component_entry": "M033",
+  "notebooks": {
+    "M033": "M033.ipynb"
+  },
+  "candidates": [
+    "M033"
+  ],
+  "notebook_sha256": "360e06c8a70dd31c0474a3e25416d37131af99fa4c96f2572bbb7315a899be6a",
+  "script_sha256": "c0fad77238c9fd562a6c178fadf76b370134f60c8c704234d3ea5e6c69451bbc",
+  "current_base_parent_notebook": "M027.ipynb",
+  "current_base_parent_sha256": "b3274a0608a0657d15ee8703e9bd687a23a6fc83eea8f468c17e92370d6686fa",
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "calculation_window": {
+    "start": "2024-01-01 00:00:00",
+    "end": "2025-12-30 23:59:59"
+  },
+  "windows": [
+    {
+      "id": "PRIMARY24_25",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "previously_observed_research_period"
+    },
+    {
+      "id": "Y2024",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-12-31 23:59:59",
+      "role": "previously_observed_research_period"
+    },
+    {
+      "id": "Y2025",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "previously_observed_research_period"
+    }
+  ],
+  "tree_cache_reuse": {
+    "notebook": "../corrected/M022.ipynb",
+    "notebook_sha256": "396ebd9666a8c0375c0cca5e04cf16f2f8b1dee4ba6b702d5e025a76e6615d64",
+    "plan": "../corrected/team_tree_components_plan.json",
+    "file": "../corrected/.component-cache/c4d1c80199d73004/tree.parquet",
+    "file_sha256": "e921b43db052ea1284e85ffdbe9e8a222eb2ab6e4c59ecfbabe4b7674c038f42"
+  },
+  "hypothesis": "Change M029 base to current-response M027, retaining the 0.125-standard-deviation tree correction cap."
+}

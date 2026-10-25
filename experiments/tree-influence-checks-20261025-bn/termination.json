@@ -1,0 +1,8 @@
+{
+  "plan_id": "tree-influence-checks-20261025-bn",
+  "status": "stopped_before_completion",
+  "observed_on": "2026-10-25",
+  "reason": "Superseded by the M031 empty-component dtype repair and its independent registered native checks.",
+  "replacement_plan": "tree-ready-checks-20261025-bo",
+  "completed_request_checks": 0
+}
