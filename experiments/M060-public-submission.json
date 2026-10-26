@@ -1,0 +1,97 @@
+{
+  "experiment": "M060",
+  "submission_id": "4eb902bc-6f32-4481-a51d-a8391ec56a5c",
+  "submission_file_id": "ae3bd9758cf5428eab2e0ec3e29c163f",
+  "created_at": "2026-10-26T23:50:37.918908+08:00",
+  "observed_at": "2026-10-26T15:50:38.088Z",
+  "source": "competition_submission_records_api",
+  "submitted_file": "M060.ipynb",
+  "source_url": "https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c?activeKey=submissions",
+  "local_notebook_sha256": "8f3dbd53ed702d09fb574773bdf0188a2264d56e262bc36d37146a3d9b17530d",
+  "submitted_notebook_sha256": "bec454d63a7d6baa31aed53dbc4ff47197ca2c45acd34aa71bccba7d5f03e0ae",
+  "source_sha256": "597c92794dcb2fe249c389c6590b61acba5c8de269c969d020d944a004e34e2e",
+  "submitted_json_equals_prepared": true,
+  "submitted_source_equals_prepared": true,
+  "displayed_public_score": null,
+  "metrics": {},
+  "score_status": "pending",
+  "private_candidate_selected": false,
+  "own_created_today": 5,
+  "remaining_daily_opportunities": 0,
+  "file_verification": {
+    "observed_at": "2026-10-26T15:51:15.692Z",
+    "source_equal": true,
+    "parsed_json_equal_via_identical_cloud_file": true,
+    "canonical_json_sha256": "cc95bfef27141fceec6c8bbfa5bf646fa79910be9d9ab025040f115b3e93325b",
+    "saved_api_file_sha256": "bec454d63a7d6baa31aed53dbc4ff47197ca2c45acd34aa71bccba7d5f03e0ae",
+    "cloud_api_file_sha256": "bec454d63a7d6baa31aed53dbc4ff47197ca2c45acd34aa71bccba7d5f03e0ae"
+  },
+  "score_observations": [
+    {
+      "observed_at": "2026-10-26T15:50:38.088Z",
+      "displayed_score": null
+    }
+  ],
+  "research_comparison": {
+    "scope": "previously_observed_research_2024_2025",
+    "primary_metrics": {
+      "ic_ir": 0.8124325829968988,
+      "ic_mean": 0.04451938228443671,
+      "max_drawdown": 0.3058111584667572,
+      "sharpe_ratio": 28.347211642681074,
+      "turnover": 0.7393748137515372
+    },
+    "control_experiment": "M036",
+    "control_primary_metrics": {
+      "ic_ir": 0.8014759101578128,
+      "ic_mean": 0.0443280938583653,
+      "max_drawdown": 0.3106473159896256,
+      "sharpe_ratio": 27.84101124088758,
+      "turnover": 0.7412362490923666
+    },
+    "comparison": "All five retrospective primary metrics improve over M036; official metrics are pending."
+  },
+  "native_validation": {
+    "plan_id": "native-m060-20261026-eq",
+    "validation_kind": "actual_complete_native_five_year_call",
+    "rows": 5807304,
+    "sections": 19376,
+    "yearly_coverage": [
+      {
+        "year": 2021,
+        "rows": 1165840,
+        "sections": 3888
+      },
+      {
+        "year": 2022,
+        "rows": 1160792,
+        "sections": 3872
+      },
+      {
+        "year": 2023,
+        "rows": 1161536,
+        "sections": 3872
+      },
+      {
+        "year": 2024,
+        "rows": 1160080,
+        "sections": 3872
+      },
+      {
+        "year": 2025,
+        "rows": 1159056,
+        "sections": 3872
+      }
+    ],
+    "compute_seconds": 2866.3265424631536,
+    "process_peak_rss_mb": 7722.82421875,
+    "scored_input_comparison": {
+      "rows": 2319136,
+      "max_absolute_difference": 5.412011283567608e-09,
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "keys_equal": true
+    },
+    "captured_manifest_sha256": "4daf8d36ffc8f8c125092d73a1e6c066ac3d7d53c0cc8d076c5598d67c86c55a"
+  }
+}

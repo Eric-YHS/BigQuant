@@ -1,0 +1,251 @@
+{
+  "candidate": "M060",
+  "status": "ready",
+  "prepared_at": "2026-10-26T15:49:07.384225+00:00",
+  "notebook_sha256": "8f3dbd53ed702d09fb574773bdf0188a2264d56e262bc36d37146a3d9b17530d",
+  "source_sha256": "597c92794dcb2fe249c389c6590b61acba5c8de269c969d020d944a004e34e2e",
+  "research_plan_id": "all-rank-m060-20261026-ep",
+  "native_plan_id": "native-m060-20261026-eq",
+  "research_metrics": {
+    "M036-PRIMARY24_25": {
+      "ic_ir": 0.8014759101578128,
+      "ic_mean": 0.0443280938583653,
+      "max_drawdown": 0.3106473159896256,
+      "sharpe_ratio": 27.84101124088758,
+      "turnover": 0.7412362490923666
+    },
+    "M060-PRIMARY24_25": {
+      "ic_ir": 0.8124325829968988,
+      "ic_mean": 0.04451938228443671,
+      "max_drawdown": 0.3058111584667572,
+      "sharpe_ratio": 28.347211642681074,
+      "turnover": 0.7393748137515372
+    },
+    "M036-H2024_1": {
+      "ic_ir": 0.8886154064606132,
+      "ic_mean": 0.04881871761788539,
+      "max_drawdown": 0.12994612950831164,
+      "sharpe_ratio": 31.385825807195804,
+      "turnover": 0.7561256038647343
+    },
+    "M060-H2024_1": {
+      "ic_ir": 0.887194527400413,
+      "ic_mean": 0.046822264702296085,
+      "max_drawdown": 0.10083791112708884,
+      "sharpe_ratio": 34.14377710739138,
+      "turnover": 0.7472850241545893
+    },
+    "M036-H2024_2": {
+      "ic_ir": 0.6540156968852177,
+      "ic_mean": 0.03850165957270089,
+      "max_drawdown": 0.31064709544942704,
+      "sharpe_ratio": 22.213054062093626,
+      "turnover": 0.7397698928938231
+    },
+    "M060-H2024_2": {
+      "ic_ir": 0.6647404870481521,
+      "ic_mean": 0.03926807958326693,
+      "max_drawdown": 0.3058113158685519,
+      "sharpe_ratio": 22.950847374151856,
+      "turnover": 0.7403575911706689
+    },
+    "M036-H2025_1": {
+      "ic_ir": 0.7943391339834961,
+      "ic_mean": 0.043719483342770815,
+      "max_drawdown": 0.05689387216416952,
+      "sharpe_ratio": 30.30152993077835,
+      "turnover": 0.7420004045307443
+    },
+    "M060-H2025_1": {
+      "ic_ir": 0.8145675550557281,
+      "ic_mean": 0.044776442105848364,
+      "max_drawdown": 0.06056567034040816,
+      "sharpe_ratio": 29.566559408478874,
+      "turnover": 0.7417880258899676
+    },
+    "M036-H2025_2": {
+      "ic_ir": 0.8851372111899114,
+      "ic_mean": 0.047576013301618245,
+      "max_drawdown": 0.10981374684286804,
+      "sharpe_ratio": 33.20945761670904,
+      "turnover": 0.7265622032288699
+    },
+    "M060-H2025_2": {
+      "ic_ir": 0.9027985348098593,
+      "ic_mean": 0.04871101709491569,
+      "max_drawdown": 0.10404624051088718,
+      "sharpe_ratio": 33.12705880072633,
+      "turnover": 0.7273314339981006
+    }
+  },
+  "native_scope": {
+    "start": "2021-01-01 00:00:00",
+    "end": "2025-12-30 23:59:59",
+    "rows": 5807304,
+    "sections": 19376,
+    "min_rows_per_section": 227,
+    "yearly_coverage": [
+      {
+        "year": 2021,
+        "rows": 1165840,
+        "sections": 3888
+      },
+      {
+        "year": 2022,
+        "rows": 1160792,
+        "sections": 3872
+      },
+      {
+        "year": 2023,
+        "rows": 1161536,
+        "sections": 3872
+      },
+      {
+        "year": 2024,
+        "rows": 1160080,
+        "sections": 3872
+      },
+      {
+        "year": 2025,
+        "rows": 1159056,
+        "sections": 3872
+      }
+    ],
+    "compute_seconds": 2866.3265424631536,
+    "output_columns": [
+      "date",
+      "instrument",
+      "factor"
+    ],
+    "coverage_validated": true,
+    "scored_input_comparison": {
+      "rows": 2319136,
+      "max_absolute_difference": 5.412011283567608e-09,
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "keys_equal": true
+    },
+    "comparison_components": {
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "factor": "../all-rank-m060-20261026-ep-M060-factor.parquet",
+      "factor_sha256": "e1a4cc116dea7d40eaa968150fcdaf3f9cbb60d76be0dfc74782ae4edf40ec61",
+      "research_plan": "../all_rank_m060_ep_plan.json",
+      "research_plan_sha256": "7160d111c02a2080d9f610ee64c264ecea96566e73c9ae164ec8a95fef928685",
+      "research_state": "../all-rank-m060-20261026-ep.state.json",
+      "research_state_sha256": "c4df1e770aed86be0871b0a2fd03f10c5a942bdfa661284dd704e35aa3a3fa19"
+    }
+  },
+  "native_process_peak_rss_mb": 7722.82421875,
+  "native_capture": {
+    "manifest_file": ".native-m060-capture/native-m060-20261026-eq/manifest.json",
+    "manifest_sha256": "4daf8d36ffc8f8c125092d73a1e6c066ac3d7d53c0cc8d076c5598d67c86c55a",
+    "manifest": {
+      "capture_kind": "actual_complete_native_m060_calls",
+      "plan_id": "native-m060-20261026-eq",
+      "plan_sha256": "d6be3ecdbd0421b0cd975bbe2d5c4b8665472c24ec4851498354feaac8746ddf",
+      "script_sha256": "f40c42210afb1ac83ea90c5f04604dde460299361d1912b325c1db0c23c32925",
+      "notebook_sha256": "8f3dbd53ed702d09fb574773bdf0188a2264d56e262bc36d37146a3d9b17530d",
+      "notebook_source_sha256": "597c92794dcb2fe249c389c6590b61acba5c8de269c969d020d944a004e34e2e",
+      "datasources": {
+        "bar1m": "cpt_gifp_2026_stock_bar1m"
+      },
+      "scope": {
+        "start": "2021-01-01 00:00:00",
+        "end": "2025-12-30 23:59:59"
+      },
+      "native_state_hash_role": "complete_validation_state_before_capture_link",
+      "native_validation_state_sha256": "e83079f7396bb3520b0d4f0972662f1746a013594a5b1608c40dc39022c014e1",
+      "files": {
+        "base": {
+          "file": ".native-m060-capture/native-m060-20261026-eq/base.parquet",
+          "sha256": "15df20f59df53889c23ddc2e1050a8e39d2cf47c0a3bfcd540b2c54f0433e558",
+          "rows": 5807304,
+          "sections": 19376,
+          "output_columns": [
+            "date",
+            "instrument",
+            "factor"
+          ],
+          "first_date": "2021-01-04 09:45:00",
+          "last_date": "2025-12-30 15:00:00",
+          "source_callable": "_base_main",
+          "call_start": "2021-01-01 00:00:00",
+          "call_end": "2025-12-30 23:59:59"
+        },
+        "components": {
+          "file": ".native-m060-capture/native-m060-20261026-eq/components.parquet",
+          "sha256": "716d49412b4ee2899f57c44cf7ab9153105aa49b66a895a616db76efdb985645",
+          "rows": 4554807,
+          "sections": 15184,
+          "output_columns": [
+            "date",
+            "instrument",
+            "factor",
+            "c_lin",
+            "c_gb",
+            "c_clf5",
+            "c_clf12",
+            "c_clf25",
+            "c_book"
+          ],
+          "first_date": "2022-02-07 09:45:00",
+          "last_date": "2025-12-30 15:00:00",
+          "source_callable": "tree_components_main",
+          "call_start": "2021-01-01 00:00:00",
+          "call_end": "2025-12-30 23:59:59"
+        },
+        "factor": {
+          "file": ".native-m060-capture/native-m060-20261026-eq/factor.parquet",
+          "sha256": "cae6286034bebaa11abf4b4480562c7c6d28a5e9190a2df7c20540f791ef8f93",
+          "rows": 5807304,
+          "sections": 19376,
+          "output_columns": [
+            "date",
+            "instrument",
+            "factor"
+          ],
+          "first_date": "2021-01-04 09:45:00",
+          "last_date": "2025-12-30 15:00:00",
+          "source_callable": "main",
+          "call_start": "2021-01-01 00:00:00",
+          "call_end": "2025-12-30 23:59:59"
+        }
+      }
+    }
+  },
+  "evidence": [
+    {
+      "path": "configs/all_rank_m060_ep_plan.json",
+      "sha256": "7160d111c02a2080d9f610ee64c264ecea96566e73c9ae164ec8a95fef928685"
+    },
+    {
+      "path": "configs/native_m060_eq_plan.json",
+      "sha256": "d6be3ecdbd0421b0cd975bbe2d5c4b8665472c24ec4851498354feaac8746ddf"
+    },
+    {
+      "path": "experiments/all-rank-m060-20261026-ep/results.json",
+      "sha256": "cba0aad8152a20fb6ae7c15d720af0b9fc776dfee22d52eb4f4ae1726526d94b"
+    },
+    {
+      "path": "experiments/all-rank-m060-20261026-ep/state.json",
+      "sha256": "c4df1e770aed86be0871b0a2fd03f10c5a942bdfa661284dd704e35aa3a3fa19"
+    },
+    {
+      "path": ".local/round15-capture-native_checks_eq-native-m060-20261026-eq.state.json",
+      "sha256": "577776a2053592b8dcfe34b141395622c8794a946397c01a87dd4d8219752a78"
+    },
+    {
+      "path": "experiments/zr-full135-all-rank-fit-20261026-em/parameters.json",
+      "sha256": "ba3c183a5c5bb4f76d22225952a4e79dbe22610bc6210a7091f5568ba676008c"
+    },
+    {
+      "path": "configs/zr_all_rank_training_plan.json",
+      "sha256": "0747cb1baa83880b3d1535228125f5413379b69818542ceb5a127266b870e767"
+    },
+    {
+      "path": "notebooks/candidates/M055/factor.ipynb",
+      "sha256": "aa13698198b11fddd754b4bc793984b016e1b553380ea375321348a060fa6644"
+    }
+  ]
+}
