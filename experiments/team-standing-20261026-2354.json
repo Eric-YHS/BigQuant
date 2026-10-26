@@ -1,0 +1,25 @@
+{
+  "observed_at": "2026-10-26T15:54:17.381Z",
+  "source_url": "https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c?activeKey=leaderboard",
+  "team": {
+    "rank": 2,
+    "name": "奶家人永不屈服",
+    "score": 0.8891,
+    "submissions": 26
+  },
+  "top": [
+    {
+      "rank": 1,
+      "name": "bqe6ltfm",
+      "score": 0.90806,
+      "submissions": 8
+    },
+    {
+      "rank": 2,
+      "name": "奶家人永不屈服",
+      "score": 0.8891,
+      "submissions": 26
+    }
+  ],
+  "gap_to_first": 0.01896
+}
