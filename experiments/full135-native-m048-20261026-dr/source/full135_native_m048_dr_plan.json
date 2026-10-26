@@ -1,0 +1,67 @@
+{
+  "plan_id": "full135-native-m048-20261026-dr",
+  "created_at": "2026-10-26T09:01:12.342139+00:00",
+  "blend_kind": "full135_successor",
+  "experiment": "M048",
+  "script_sha256": "09eb8cc6b52f868bd6e9f4ccce32efa90792f142c23a663ccb6f81b347e5e2e3",
+  "dependency_sha256": {
+    "run_zr_refit_checks.py": "221ab65c31845d3d47c22352f5df585105120ea4f476783c2b0e9d8cc5f06837"
+  },
+  "notebook": "M048.ipynb",
+  "notebook_sha256": "1e360145cad42d4c3a044524c552421fa6c6e580b397634120308f092d475b8d",
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "absolute_tolerance": 1e-07,
+  "requests": [
+    {
+      "id": "EARLY_MODEL_FALLBACK",
+      "start": "2023-01-03 00:00:00",
+      "end": "2023-01-06 23:59:59",
+      "prefix_end": "2023-01-04 23:59:59",
+      "suffix_start": "2023-01-05 10:00:00"
+    },
+    {
+      "id": "FIRST_AVAILABLE_MODEL",
+      "start": "2024-02-01 00:00:00",
+      "end": "2024-02-29 23:59:59",
+      "prefix_end": "2024-02-08 23:59:59",
+      "suffix_start": "2024-02-23 10:00:00"
+    },
+    {
+      "id": "YEAR_PARAMETER_TRANSITION",
+      "start": "2025-01-16 00:00:00",
+      "end": "2025-02-14 23:59:59",
+      "prefix_end": "2025-01-27 23:59:59",
+      "suffix_start": "2025-02-07 10:00:00"
+    }
+  ],
+  "scope": {
+    "start": "2021-01-01 00:00:00",
+    "end": "2025-12-30 23:59:59",
+    "comparison_components": {
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "factor": "../full135-research-m048-20261026-dk-M048-factor.parquet",
+      "factor_sha256": "f2853d58ceb08b2fa17ef03643d3012e3e92bc52b187ca0a2cfa3ceab80e0531",
+      "research_plan": "../full135_research_m048_plan.json",
+      "research_plan_sha256": "1a90633fc480af4c4440b8ae6200dd4173c51e92af6bc07eccad4fbab31a3364",
+      "research_state": "../full135-research-m048-20261026-dk.state.json",
+      "research_state_sha256": "6529786c2a9c8a37f517d92e7d10fc281b7fae8b89dc1b568e796e304958d5c8"
+    },
+    "evaluations": [
+      {
+        "case_id": "M048-PRIMARY24_25",
+        "start": "2024-01-01 00:00:00",
+        "end": "2025-12-30 23:59:59",
+        "expected_metrics": {
+          "ic_ir": 0.8026537323538063,
+          "ic_mean": 0.04437697364752978,
+          "max_drawdown": 0.32233000737283724,
+          "sharpe_ratio": 27.22735362585016,
+          "turnover": 0.7396820450186145
+        }
+      }
+    ]
+  }
+}

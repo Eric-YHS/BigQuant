@@ -1,0 +1,109 @@
+{
+  "plan_id": "consensus-screen-20261026-dy",
+  "created_at": "2026-10-26T10:09:26.463122+00:00",
+  "sources": {
+    "run_consensus_screen.py": "f8d4ec882b1010b3ca13acd63409e2c93107e4ad5eeea5cf0eef7bcbf43643d1",
+    "run_full135_research.py": "7c84be336153c792cc4cc6882ec609d2fbc3d2344cbf36d6d1e2a5547bd20a2b",
+    "run_platform_validation.py": "264a04ccfc6638e23926ba0cc4859de7ae19cbbb071a83fe6cec05d8ef0508fa",
+    "consensus_blend.py": "6d6268e12983b3f4b4b0db7ab4764528c5d78f87cbb254064845d69e9111bcd5"
+  },
+  "base": {
+    "file": "../round12_candidates/corrected/.component-cache/c4d1c80199d73004/base.parquet",
+    "sha256": "c664f7169f95fd10b2b65301264319695ff4ec240b93032f4baf188dabdcecb0"
+  },
+  "components": {
+    "file": "../round13_zr/.zr-successor-cache/b3be925d67f64b33/full-components.parquet",
+    "sha256": "063cf32579e865514271839415b1b95c40161d126c62898df1f45a2bdfb198dd"
+  },
+  "window": {
+    "start": "2024-01-01 00:00:00",
+    "end": "2025-12-30 23:59:59"
+  },
+  "cases": [
+    {
+      "id": "CS000",
+      "spec": {
+        "mode": "linear"
+      }
+    },
+    {
+      "id": "CS001",
+      "spec": {
+        "mode": "consensus",
+        "strength": 0.35
+      }
+    },
+    {
+      "id": "CS002",
+      "spec": {
+        "mode": "consensus",
+        "strength": 0.65
+      }
+    },
+    {
+      "id": "CS003",
+      "spec": {
+        "mode": "bounded_heads",
+        "scale": 1.0
+      }
+    },
+    {
+      "id": "CS004",
+      "spec": {
+        "mode": "bounded_heads",
+        "scale": 2.0
+      }
+    },
+    {
+      "id": "CS005",
+      "spec": {
+        "mode": "linear",
+        "weights": [
+          0.5,
+          2.0,
+          0.5,
+          0.75,
+          1.0,
+          0.5
+        ]
+      }
+    },
+    {
+      "id": "CS006",
+      "spec": {
+        "mode": "linear",
+        "weights": [
+          1.0,
+          1.5,
+          0.5,
+          0.75,
+          1.0,
+          0.5
+        ]
+      }
+    },
+    {
+      "id": "CS007",
+      "spec": {
+        "mode": "linear",
+        "memory": 0.3
+      }
+    },
+    {
+      "id": "CS008",
+      "spec": {
+        "mode": "linear",
+        "base_weight": 0.75
+      }
+    },
+    {
+      "id": "CS009",
+      "spec": {
+        "mode": "consensus",
+        "strength": 0.35,
+        "memory": 0.2
+      }
+    }
+  ],
+  "validation_role": "Retrospective algorithm screen on previously observed periods"
+}

@@ -1,0 +1,691 @@
+{
+  "plan_id": "zr-neural-correlation-fit-20261026-dm",
+  "status": "complete",
+  "model_sha256": "bc6d93ea34f8ca25724d6a5f70105ce317c8b352960dc5e2ca0bd3c54d959708",
+  "plan_sha256": "35d7e019e89dbc25029c5ba018b7647477702206ebdb097e0350070828353ddc",
+  "importer_sha256": "b36fb3c4755724ad69ce980c496a5fb845e1e3524875e535ca157412dfe410aa",
+  "features": [
+    "obi1",
+    "obi5",
+    "obi10",
+    "obi5_last",
+    "obi1_last",
+    "obi5_vw",
+    "onoi",
+    "onoi1",
+    "lnsz",
+    "micro",
+    "tdir_a",
+    "tdir_avg",
+    "tick_a",
+    "spr",
+    "spr_last",
+    "spr_max",
+    "agap",
+    "bgap",
+    "ret_slot",
+    "ret_prev",
+    "ret_day",
+    "gap",
+    "ret_1d",
+    "vwap_dev",
+    "rv",
+    "rskew",
+    "rkurt",
+    "rv_asym",
+    "amihud",
+    "ln_a",
+    "avg_size",
+    "depth_rel",
+    "depth_asym",
+    "jump",
+    "hl_range",
+    "close_pos",
+    "ret_l1",
+    "ret_l3",
+    "ret_l5",
+    "ret_l10",
+    "ret_f10",
+    "dev_l5",
+    "dev_f5",
+    "share_l5",
+    "ofi_n",
+    "d_obi",
+    "d_dep",
+    "mid_ret",
+    "abuy",
+    "buy_r",
+    "sell_r",
+    "lastpos",
+    "avgpos",
+    "max_size_rel",
+    "im20",
+    "im50",
+    "im100",
+    "im20_last",
+    "im50_last",
+    "im100_last",
+    "lim50_last",
+    "dep50_last",
+    "obi5_l5",
+    "obi1_l5",
+    "onoi_l5",
+    "micro_l5",
+    "im50_l5",
+    "spr_l5",
+    "dep50_rel",
+    "ofi_l5n",
+    "dev_l2",
+    "rm0",
+    "rm1",
+    "rm2",
+    "rm3",
+    "rm4",
+    "rm5",
+    "rm6",
+    "rm7",
+    "rm8",
+    "rm9",
+    "ams0",
+    "ob0",
+    "ams1",
+    "ob1",
+    "ams2",
+    "ob2",
+    "ams3",
+    "ob3",
+    "ams4",
+    "ob4",
+    "bss0",
+    "bss1",
+    "bss2",
+    "obif_last",
+    "obim_last",
+    "obif",
+    "rv_l5",
+    "n_act",
+    "a_surge",
+    "dn_surge",
+    "dev_l5_p1",
+    "dev_l5_p2",
+    "ret_l1_p1",
+    "ret_l1_p2",
+    "abuy_p1",
+    "abuy_p2",
+    "obi5_last_p1",
+    "obi5_last_p2",
+    "lastpos_p1",
+    "lastpos_p2",
+    "ofi_n_p1",
+    "ofi_n_p2",
+    "ret_l5_p1",
+    "ret_l5_p2",
+    "onoi1_p1",
+    "onoi1_p2",
+    "ret_2d",
+    "ret_5d",
+    "rv_5d",
+    "amt_5d",
+    "hl_5d",
+    "rv_rel",
+    "mkt_ret_day",
+    "mkt_ret_l5",
+    "mkt_ret_l1",
+    "mkt_ret_1d",
+    "mkt_a_surge",
+    "mkt_abuy",
+    "mkt_disp_l5",
+    "mkt_breadth",
+    "ret_l5_rel",
+    "ret_day_rel",
+    "ret_1d_rel",
+    "dev_l5_x_rv"
+  ],
+  "params": {
+    "hidden": [
+      64,
+      32
+    ],
+    "activation": "tanh",
+    "dropout": 0.1,
+    "epochs": 8,
+    "batch_size": 8192,
+    "learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "seed": 7,
+    "optimizer": "AdamW",
+    "objective": "mean_cross_sectional_correlation",
+    "num_threads": 2,
+    "history_months": 24,
+    "batch_sections": 16
+  },
+  "seals": [
+    {
+      "architecture": {
+        "features": 135,
+        "slots": 16,
+        "hidden": [
+          64,
+          32
+        ],
+        "activation": "tanh"
+      },
+      "epochs": [
+        {
+          "epoch": 1,
+          "rows": 2313020,
+          "training_loss": 0.95301521058902,
+          "sections": 7728,
+          "seconds": 8.855229986831546
+        },
+        {
+          "epoch": 2,
+          "rows": 2313020,
+          "training_loss": 0.945977983514221,
+          "sections": 7728,
+          "seconds": 12.325192287564278
+        },
+        {
+          "epoch": 3,
+          "rows": 2313020,
+          "training_loss": 0.9403288389091413,
+          "sections": 7728,
+          "seconds": 6.320702129043639
+        },
+        {
+          "epoch": 4,
+          "rows": 2313020,
+          "training_loss": 0.934335476369838,
+          "sections": 7728,
+          "seconds": 6.267220132984221
+        },
+        {
+          "epoch": 5,
+          "rows": 2313020,
+          "training_loss": 0.9299321288154239,
+          "sections": 7728,
+          "seconds": 5.6235141744837165
+        },
+        {
+          "epoch": 6,
+          "rows": 2313020,
+          "training_loss": 0.9263601857189313,
+          "sections": 7728,
+          "seconds": 5.87703940924257
+        },
+        {
+          "epoch": 7,
+          "rows": 2313020,
+          "training_loss": 0.9235858898725569,
+          "sections": 7728,
+          "seconds": 5.907067225314677
+        },
+        {
+          "epoch": 8,
+          "rows": 2313020,
+          "training_loss": 0.920488595098689,
+          "sections": 7728,
+          "seconds": 5.53268803562969
+        }
+      ],
+      "export_max_absolute_difference": 1.5529863139907008e-07,
+      "training_rows": 2313020,
+      "torch_version": "2.3.0+cu121",
+      "seal": 2024,
+      "cutoff": "2024-01-01 00:00:00",
+      "window_start": "2022-01-01 00:00:00",
+      "available_from": "2024-02-01 00:00:00",
+      "earliest_origin": "2022-01-04 09:45:00",
+      "latest_origin": "2023-12-28 15:00:00",
+      "latest_endpoint": "2023-12-29 15:00:00",
+      "latest_risk_source": "2023-12-26 00:00:00"
+    },
+    {
+      "architecture": {
+        "features": 135,
+        "slots": 16,
+        "hidden": [
+          64,
+          32
+        ],
+        "activation": "tanh"
+      },
+      "epochs": [
+        {
+          "epoch": 1,
+          "rows": 2313576,
+          "training_loss": 0.9588536945929439,
+          "sections": 7728,
+          "seconds": 7.601838014088571
+        },
+        {
+          "epoch": 2,
+          "rows": 2313576,
+          "training_loss": 0.9520191262721028,
+          "sections": 7728,
+          "seconds": 3.5832589277997613
+        },
+        {
+          "epoch": 3,
+          "rows": 2313576,
+          "training_loss": 0.9461279064725397,
+          "sections": 7728,
+          "seconds": 3.6823447924107313
+        },
+        {
+          "epoch": 4,
+          "rows": 2313576,
+          "training_loss": 0.9400937542411851,
+          "sections": 7728,
+          "seconds": 3.745374253951013
+        },
+        {
+          "epoch": 5,
+          "rows": 2313576,
+          "training_loss": 0.9354036926729585,
+          "sections": 7728,
+          "seconds": 3.8462789626792073
+        },
+        {
+          "epoch": 6,
+          "rows": 2313576,
+          "training_loss": 0.931224520902456,
+          "sections": 7728,
+          "seconds": 3.915447060018778
+        },
+        {
+          "epoch": 7,
+          "rows": 2313576,
+          "training_loss": 0.9283205453406703,
+          "sections": 7728,
+          "seconds": 3.747957984916866
+        },
+        {
+          "epoch": 8,
+          "rows": 2313576,
+          "training_loss": 0.9245074424684417,
+          "sections": 7728,
+          "seconds": 3.700184777379036
+        }
+      ],
+      "export_max_absolute_difference": 1.91963766660308e-07,
+      "training_rows": 2313576,
+      "torch_version": "2.3.0+cu121",
+      "seal": 2025,
+      "cutoff": "2025-01-01 00:00:00",
+      "window_start": "2023-01-01 00:00:00",
+      "available_from": "2025-02-01 00:00:00",
+      "earliest_origin": "2023-01-03 09:45:00",
+      "latest_origin": "2024-12-30 15:00:00",
+      "latest_endpoint": "2024-12-31 15:00:00",
+      "latest_risk_source": "2024-12-26 00:00:00"
+    },
+    {
+      "architecture": {
+        "features": 135,
+        "slots": 16,
+        "hidden": [
+          64,
+          32
+        ],
+        "activation": "tanh"
+      },
+      "epochs": [
+        {
+          "epoch": 1,
+          "rows": 2315822,
+          "training_loss": 0.9586281537517043,
+          "sections": 7744,
+          "seconds": 7.816887003369629
+        },
+        {
+          "epoch": 2,
+          "rows": 2315822,
+          "training_loss": 0.9496729747076665,
+          "sections": 7744,
+          "seconds": 3.799593244679272
+        },
+        {
+          "epoch": 3,
+          "rows": 2315822,
+          "training_loss": 0.9413947546777647,
+          "sections": 7744,
+          "seconds": 4.018664142116904
+        },
+        {
+          "epoch": 4,
+          "rows": 2315822,
+          "training_loss": 0.9359853874799634,
+          "sections": 7744,
+          "seconds": 3.991032081656158
+        },
+        {
+          "epoch": 5,
+          "rows": 2315822,
+          "training_loss": 0.9315238996478151,
+          "sections": 7744,
+          "seconds": 3.814867894165218
+        },
+        {
+          "epoch": 6,
+          "rows": 2315822,
+          "training_loss": 0.928069294976794,
+          "sections": 7744,
+          "seconds": 3.832550346851349
+        },
+        {
+          "epoch": 7,
+          "rows": 2315822,
+          "training_loss": 0.9254462659851579,
+          "sections": 7744,
+          "seconds": 3.907671255990863
+        },
+        {
+          "epoch": 8,
+          "rows": 2315822,
+          "training_loss": 0.9228473475649337,
+          "sections": 7744,
+          "seconds": 3.9302271464839578
+        }
+      ],
+      "export_max_absolute_difference": 2.4292122602354027e-07,
+      "training_rows": 2315822,
+      "torch_version": "2.3.0+cu121",
+      "seal": 2026,
+      "cutoff": "2026-01-01 00:00:00",
+      "window_start": "2024-01-01 00:00:00",
+      "available_from": "2026-02-01 00:00:00",
+      "earliest_origin": "2024-01-02 09:45:00",
+      "latest_origin": "2025-12-30 15:00:00",
+      "latest_endpoint": "2025-12-31 15:00:00",
+      "latest_risk_source": "2025-12-26 00:00:00"
+    }
+  ],
+  "provenance": {
+    "plan_sha256": "35d7e019e89dbc25029c5ba018b7647477702206ebdb097e0350070828353ddc",
+    "script_sha256": "7950a1a42100c37362208896a7c2a1149d5af0541a6b1a2f4afee08dc4947134",
+    "cache_manifest_sha256": "6a0b1e8b8fbc2ecda7fac83ed7e636e5d930d3841d09a4d0d92511cab76b2a9b",
+    "cache_context": {
+      "plan_id": "zr-full135-cache-20261026-cv",
+      "plan_sha256": "9a836bbaf5ac2b7d4d21a73f4faf061afd4e2ecd314dc6e992efa5a0e17e93a7",
+      "script_sha256": "d22f2a621fd11f7aaa912f50a6a6fccddf6ed4cb4efb5e8b53ac836d0037a4ac",
+      "sources": {
+        "strict": {
+          "path": "M036.ipynb",
+          "sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757"
+        },
+        "features": {
+          "path": "feat.py",
+          "sha256": "0a5c85ed7850b7755670eae1dc93dc4ce05d5be332d64325e3bda0d8ccd59bc1"
+        },
+        "audit_helper": {
+          "path": "audit_tree_feature_availability.py",
+          "sha256": "2dc2f82a4547780068b494b702028a15e7698cc588a6ed97929f5ecdea0ee164"
+        },
+        "causal_trainer": {
+          "path": "train_zr_v2_sealed_v2.py",
+          "sha256": "85234c49f008b54fca0bc0e8bb5c4473d259fa3b8b920140589ee9b88b559786"
+        }
+      },
+      "datasources": {
+        "bar1m": "cpt_gifp_2026_stock_bar1m",
+        "exposure": "cpt_gifp_2026_exposure",
+        "instruments": "cpt_gifp_2026_instruments"
+      },
+      "start": "2021-01-01",
+      "end": "2025-12-31",
+      "features": [
+        "obi1",
+        "obi5",
+        "obi10",
+        "obi5_last",
+        "obi1_last",
+        "obi5_vw",
+        "onoi",
+        "onoi1",
+        "lnsz",
+        "micro",
+        "tdir_a",
+        "tdir_avg",
+        "tick_a",
+        "spr",
+        "spr_last",
+        "spr_max",
+        "agap",
+        "bgap",
+        "ret_slot",
+        "ret_prev",
+        "ret_day",
+        "gap",
+        "ret_1d",
+        "vwap_dev",
+        "rv",
+        "rskew",
+        "rkurt",
+        "rv_asym",
+        "amihud",
+        "ln_a",
+        "avg_size",
+        "depth_rel",
+        "depth_asym",
+        "jump",
+        "hl_range",
+        "close_pos",
+        "ret_l1",
+        "ret_l3",
+        "ret_l5",
+        "ret_l10",
+        "ret_f10",
+        "dev_l5",
+        "dev_f5",
+        "share_l5",
+        "ofi_n",
+        "d_obi",
+        "d_dep",
+        "mid_ret",
+        "abuy",
+        "buy_r",
+        "sell_r",
+        "lastpos",
+        "avgpos",
+        "max_size_rel",
+        "im20",
+        "im50",
+        "im100",
+        "im20_last",
+        "im50_last",
+        "im100_last",
+        "lim50_last",
+        "dep50_last",
+        "obi5_l5",
+        "obi1_l5",
+        "onoi_l5",
+        "micro_l5",
+        "im50_l5",
+        "spr_l5",
+        "dep50_rel",
+        "ofi_l5n",
+        "dev_l2",
+        "rm0",
+        "rm1",
+        "rm2",
+        "rm3",
+        "rm4",
+        "rm5",
+        "rm6",
+        "rm7",
+        "rm8",
+        "rm9",
+        "ams0",
+        "ob0",
+        "ams1",
+        "ob1",
+        "ams2",
+        "ob2",
+        "ams3",
+        "ob3",
+        "ams4",
+        "ob4",
+        "bss0",
+        "bss1",
+        "bss2",
+        "obif_last",
+        "obim_last",
+        "obif",
+        "rv_l5",
+        "n_act",
+        "a_surge",
+        "dn_surge",
+        "dev_l5_p1",
+        "dev_l5_p2",
+        "ret_l1_p1",
+        "ret_l1_p2",
+        "abuy_p1",
+        "abuy_p2",
+        "obi5_last_p1",
+        "obi5_last_p2",
+        "lastpos_p1",
+        "lastpos_p2",
+        "ofi_n_p1",
+        "ofi_n_p2",
+        "ret_l5_p1",
+        "ret_l5_p2",
+        "onoi1_p1",
+        "onoi1_p2",
+        "ret_2d",
+        "ret_5d",
+        "rv_5d",
+        "amt_5d",
+        "hl_5d",
+        "rv_rel",
+        "mkt_ret_day",
+        "mkt_ret_l5",
+        "mkt_ret_l1",
+        "mkt_ret_1d",
+        "mkt_a_surge",
+        "mkt_abuy",
+        "mkt_disp_l5",
+        "mkt_breadth",
+        "ret_l5_rel",
+        "ret_day_rel",
+        "ret_1d_rel",
+        "dev_l5_x_rv"
+      ],
+      "features_sha256": "b9ae27490b7cf9ddeb15da25e8617c3df403b35240b6aa2b280952214818e01f",
+      "feature_precision": "build_panel3 KEEP64; B float32; zscore float64 ddof0 first clip3 only; X float32 including slot last",
+      "target": "CD standardized_target final clip both passes; lag2 dated complete risk controls; PIT origin pool before target",
+      "classifier_labels": "per-origin residual y nanpercentile p/100-p; >=hi positive first then <=lo negative; p=5,12,25",
+      "exposure_lag_market_days": 2,
+      "feature_pool": "raw observed source universe",
+      "target_pool": "official PIT pool at origin",
+      "warmup_calendar_days": 60
+    },
+    "cache_files": {
+      "x": {
+        "path": "x.npy",
+        "sha256": "ba69d18cc2137f444ef3e065258a530673771fa0f40ac489b9b7c9423b825f6b",
+        "shape": [
+          5786545,
+          136
+        ],
+        "dtype": "float32"
+      },
+      "y": {
+        "path": "y.npy",
+        "sha256": "ed55d6ec41777c40493b14b6da36c5c1746cf9788ae4268eb4a92dfadf91b726",
+        "shape": [
+          5786545
+        ],
+        "dtype": "float32"
+      },
+      "origins": {
+        "path": "origins.npy",
+        "sha256": "6b9589376643089fbd98926d662ebe3432081ebbed7b19f2e03e8075cade12c6",
+        "shape": [
+          5786545
+        ],
+        "dtype": "datetime64[ns]"
+      },
+      "endpoints": {
+        "path": "endpoints.npy",
+        "sha256": "40678cc2acb3b91e68309bbf16892a303bead6f1daae1427542f59501b42f127",
+        "shape": [
+          5786545
+        ],
+        "dtype": "datetime64[ns]"
+      },
+      "risk_dates": {
+        "path": "risk_dates.npy",
+        "sha256": "9a2cbc5e7e88577627c9cd6661cf4276872bbeb6f392dc73b93b5bf9da70164e",
+        "shape": [
+          5786545
+        ],
+        "dtype": "datetime64[ns]"
+      },
+      "instrument_id": {
+        "path": "instrument_id.npy",
+        "sha256": "03fb54931b4a57c59ea7224fe97bf1c5c5f9f1ced274783efaf299cdccc160f5",
+        "shape": [
+          5786545
+        ],
+        "dtype": "int64"
+      },
+      "instrument": {
+        "path": "instrument.npy",
+        "sha256": "d295811841c39b20d0c26d78e84babe25aeaed67d3a15859ff72237371a7c69e",
+        "shape": [
+          5786545
+        ],
+        "dtype": "<U9"
+      },
+      "cls5": {
+        "path": "cls5.npy",
+        "sha256": "94f91d16284fc16a6c17b563378cacba8c8a6f39a580ff403879516e6d6bd55d",
+        "shape": [
+          5786545
+        ],
+        "dtype": "float32"
+      },
+      "cls12": {
+        "path": "cls12.npy",
+        "sha256": "299c22d58593335f5ffe46e7ef55546c286e245e39a3adc778946a6b4adc227f",
+        "shape": [
+          5786545
+        ],
+        "dtype": "float32"
+      },
+      "cls25": {
+        "path": "cls25.npy",
+        "sha256": "bb8936656bde5aeec0a421df673bf549e02200b90416cd231705958181dc3b1b",
+        "shape": [
+          5786545
+        ],
+        "dtype": "float32"
+      }
+    },
+    "row_key_sha256": "dd9806cba3b237a27147106463f6c6d6ecdfed815dcc3a9b82cbe068fd5cdcba",
+    "full_trainer": {
+      "path": "train_zr_full135.py",
+      "sha256": "4942027b2b06e55ee2cbca2de8532634db5fc9f85cdc918f46b9d9fcc87ce054"
+    },
+    "neural_helper": {
+      "path": "neural_model.py",
+      "sha256": "be70316cf1b86b36e02464758ab865b1ee6a95d625835c089eb3acef2f1a6665"
+    },
+    "cache_plan": {
+      "path": "zr_full135_cache_plan.json",
+      "sha256": "9a836bbaf5ac2b7d4d21a73f4faf061afd4e2ecd314dc6e992efa5a0e17e93a7"
+    },
+    "cache_builder": {
+      "path": "build_zr_full135_cache.py",
+      "sha256": "d22f2a621fd11f7aaa912f50a6a6fccddf6ed4cb4efb5e8b53ac836d0037a4ac"
+    },
+    "causal_trainer": {
+      "path": "train_zr_v2_sealed_v2.py",
+      "sha256": "85234c49f008b54fca0bc0e8bb5c4473d259fa3b8b920140589ee9b88b559786"
+    },
+    "history_window": "24months",
+    "activation": "seal_year_February_1",
+    "inference_inputs": "135 ordered float32 zscores and 16-slot one-hot; NumPy float64 forward"
+  }
+}

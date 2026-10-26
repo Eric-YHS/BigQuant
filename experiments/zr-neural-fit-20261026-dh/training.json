@@ -1,0 +1,666 @@
+{
+  "plan_id": "zr-neural-fit-20261026-dh",
+  "status": "complete",
+  "model_sha256": "31645119bd68808bb44df21ce959802e6258197d2259600f61e9f9ee44cbcb12",
+  "plan_sha256": "b6393a9f599eb1a74b855b4ee91f319234cf256bd03d3f2788cfcc8bf58421b2",
+  "importer_sha256": "70b832289e26928ce25b3805aa6484aeee67a74b664e639fcf51a6dc1b8f37c1",
+  "features": [
+    "obi1",
+    "obi5",
+    "obi10",
+    "obi5_last",
+    "obi1_last",
+    "obi5_vw",
+    "onoi",
+    "onoi1",
+    "lnsz",
+    "micro",
+    "tdir_a",
+    "tdir_avg",
+    "tick_a",
+    "spr",
+    "spr_last",
+    "spr_max",
+    "agap",
+    "bgap",
+    "ret_slot",
+    "ret_prev",
+    "ret_day",
+    "gap",
+    "ret_1d",
+    "vwap_dev",
+    "rv",
+    "rskew",
+    "rkurt",
+    "rv_asym",
+    "amihud",
+    "ln_a",
+    "avg_size",
+    "depth_rel",
+    "depth_asym",
+    "jump",
+    "hl_range",
+    "close_pos",
+    "ret_l1",
+    "ret_l3",
+    "ret_l5",
+    "ret_l10",
+    "ret_f10",
+    "dev_l5",
+    "dev_f5",
+    "share_l5",
+    "ofi_n",
+    "d_obi",
+    "d_dep",
+    "mid_ret",
+    "abuy",
+    "buy_r",
+    "sell_r",
+    "lastpos",
+    "avgpos",
+    "max_size_rel",
+    "im20",
+    "im50",
+    "im100",
+    "im20_last",
+    "im50_last",
+    "im100_last",
+    "lim50_last",
+    "dep50_last",
+    "obi5_l5",
+    "obi1_l5",
+    "onoi_l5",
+    "micro_l5",
+    "im50_l5",
+    "spr_l5",
+    "dep50_rel",
+    "ofi_l5n",
+    "dev_l2",
+    "rm0",
+    "rm1",
+    "rm2",
+    "rm3",
+    "rm4",
+    "rm5",
+    "rm6",
+    "rm7",
+    "rm8",
+    "rm9",
+    "ams0",
+    "ob0",
+    "ams1",
+    "ob1",
+    "ams2",
+    "ob2",
+    "ams3",
+    "ob3",
+    "ams4",
+    "ob4",
+    "bss0",
+    "bss1",
+    "bss2",
+    "obif_last",
+    "obim_last",
+    "obif",
+    "rv_l5",
+    "n_act",
+    "a_surge",
+    "dn_surge",
+    "dev_l5_p1",
+    "dev_l5_p2",
+    "ret_l1_p1",
+    "ret_l1_p2",
+    "abuy_p1",
+    "abuy_p2",
+    "obi5_last_p1",
+    "obi5_last_p2",
+    "lastpos_p1",
+    "lastpos_p2",
+    "ofi_n_p1",
+    "ofi_n_p2",
+    "ret_l5_p1",
+    "ret_l5_p2",
+    "onoi1_p1",
+    "onoi1_p2",
+    "ret_2d",
+    "ret_5d",
+    "rv_5d",
+    "amt_5d",
+    "hl_5d",
+    "rv_rel",
+    "mkt_ret_day",
+    "mkt_ret_l5",
+    "mkt_ret_l1",
+    "mkt_ret_1d",
+    "mkt_a_surge",
+    "mkt_abuy",
+    "mkt_disp_l5",
+    "mkt_breadth",
+    "ret_l5_rel",
+    "ret_day_rel",
+    "ret_1d_rel",
+    "dev_l5_x_rv"
+  ],
+  "params": {
+    "hidden": [
+      64,
+      32
+    ],
+    "activation": "tanh",
+    "dropout": 0.1,
+    "epochs": 8,
+    "batch_size": 8192,
+    "learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "seed": 7,
+    "optimizer": "AdamW",
+    "objective": "mean_squared_error",
+    "num_threads": 2,
+    "history_months": 24
+  },
+  "seals": [
+    {
+      "architecture": {
+        "features": 135,
+        "slots": 16,
+        "hidden": [
+          64,
+          32
+        ],
+        "activation": "tanh"
+      },
+      "epochs": [
+        {
+          "epoch": 1,
+          "rows": 2313020,
+          "training_mse": 0.5547266159709804,
+          "seconds": 3.6880754129961133
+        },
+        {
+          "epoch": 2,
+          "rows": 2313020,
+          "training_mse": 0.5533079861707114,
+          "seconds": 3.896544098854065
+        },
+        {
+          "epoch": 3,
+          "rows": 2313020,
+          "training_mse": 0.5527591646074782,
+          "seconds": 3.62045381963253
+        },
+        {
+          "epoch": 4,
+          "rows": 2313020,
+          "training_mse": 0.5524452589225949,
+          "seconds": 3.2856384748592973
+        },
+        {
+          "epoch": 5,
+          "rows": 2313020,
+          "training_mse": 0.5522453702813136,
+          "seconds": 3.2536048917099833
+        },
+        {
+          "epoch": 6,
+          "rows": 2313020,
+          "training_mse": 0.552094288650482,
+          "seconds": 4.108417125418782
+        },
+        {
+          "epoch": 7,
+          "rows": 2313020,
+          "training_mse": 0.5519345498899535,
+          "seconds": 3.8051698552444577
+        },
+        {
+          "epoch": 8,
+          "rows": 2313020,
+          "training_mse": 0.551784504244963,
+          "seconds": 4.079732554033399
+        }
+      ],
+      "export_max_absolute_difference": 1.0957957824464515e-07,
+      "training_rows": 2313020,
+      "torch_version": "2.3.0+cu121",
+      "seal": 2024,
+      "cutoff": "2024-01-01 00:00:00",
+      "window_start": "2022-01-01 00:00:00",
+      "available_from": "2024-02-01 00:00:00",
+      "earliest_origin": "2022-01-04 09:45:00",
+      "latest_origin": "2023-12-28 15:00:00",
+      "latest_endpoint": "2023-12-29 15:00:00",
+      "latest_risk_source": "2023-12-26 00:00:00"
+    },
+    {
+      "architecture": {
+        "features": 135,
+        "slots": 16,
+        "hidden": [
+          64,
+          32
+        ],
+        "activation": "tanh"
+      },
+      "epochs": [
+        {
+          "epoch": 1,
+          "rows": 2313576,
+          "training_mse": 0.5412509676474389,
+          "seconds": 4.457138783298433
+        },
+        {
+          "epoch": 2,
+          "rows": 2313576,
+          "training_mse": 0.5400876653417556,
+          "seconds": 4.159105943515897
+        },
+        {
+          "epoch": 3,
+          "rows": 2313576,
+          "training_mse": 0.5397446045869877,
+          "seconds": 3.8389654587954283
+        },
+        {
+          "epoch": 4,
+          "rows": 2313576,
+          "training_mse": 0.5395009854577504,
+          "seconds": 3.5203121984377503
+        },
+        {
+          "epoch": 5,
+          "rows": 2313576,
+          "training_mse": 0.5393714521223639,
+          "seconds": 3.632975130341947
+        },
+        {
+          "epoch": 6,
+          "rows": 2313576,
+          "training_mse": 0.5391422421481175,
+          "seconds": 3.4985073236748576
+        },
+        {
+          "epoch": 7,
+          "rows": 2313576,
+          "training_mse": 0.5390274763398318,
+          "seconds": 3.896035585552454
+        },
+        {
+          "epoch": 8,
+          "rows": 2313576,
+          "training_mse": 0.5388480862023343,
+          "seconds": 3.551238901913166
+        }
+      ],
+      "export_max_absolute_difference": 7.87377203437245e-08,
+      "training_rows": 2313576,
+      "torch_version": "2.3.0+cu121",
+      "seal": 2025,
+      "cutoff": "2025-01-01 00:00:00",
+      "window_start": "2023-01-01 00:00:00",
+      "available_from": "2025-02-01 00:00:00",
+      "earliest_origin": "2023-01-03 09:45:00",
+      "latest_origin": "2024-12-30 15:00:00",
+      "latest_endpoint": "2024-12-31 15:00:00",
+      "latest_risk_source": "2024-12-26 00:00:00"
+    },
+    {
+      "architecture": {
+        "features": 135,
+        "slots": 16,
+        "hidden": [
+          64,
+          32
+        ],
+        "activation": "tanh"
+      },
+      "epochs": [
+        {
+          "epoch": 1,
+          "rows": 2315822,
+          "training_mse": 0.5551250187122445,
+          "seconds": 3.138712054118514
+        },
+        {
+          "epoch": 2,
+          "rows": 2315822,
+          "training_mse": 0.5538126921297657,
+          "seconds": 3.249911569058895
+        },
+        {
+          "epoch": 3,
+          "rows": 2315822,
+          "training_mse": 0.5533346200401724,
+          "seconds": 3.238525114953518
+        },
+        {
+          "epoch": 4,
+          "rows": 2315822,
+          "training_mse": 0.5530019792171229,
+          "seconds": 3.044780071824789
+        },
+        {
+          "epoch": 5,
+          "rows": 2315822,
+          "training_mse": 0.5528488107411803,
+          "seconds": 3.182320143096149
+        },
+        {
+          "epoch": 6,
+          "rows": 2315822,
+          "training_mse": 0.5526437848391664,
+          "seconds": 3.2861557817086577
+        },
+        {
+          "epoch": 7,
+          "rows": 2315822,
+          "training_mse": 0.5525356602940905,
+          "seconds": 3.135987512767315
+        },
+        {
+          "epoch": 8,
+          "rows": 2315822,
+          "training_mse": 0.5524085848074675,
+          "seconds": 3.2350393924862146
+        }
+      ],
+      "export_max_absolute_difference": 1.0196425820341304e-07,
+      "training_rows": 2315822,
+      "torch_version": "2.3.0+cu121",
+      "seal": 2026,
+      "cutoff": "2026-01-01 00:00:00",
+      "window_start": "2024-01-01 00:00:00",
+      "available_from": "2026-02-01 00:00:00",
+      "earliest_origin": "2024-01-02 09:45:00",
+      "latest_origin": "2025-12-30 15:00:00",
+      "latest_endpoint": "2025-12-31 15:00:00",
+      "latest_risk_source": "2025-12-26 00:00:00"
+    }
+  ],
+  "provenance": {
+    "plan_sha256": "b6393a9f599eb1a74b855b4ee91f319234cf256bd03d3f2788cfcc8bf58421b2",
+    "script_sha256": "7c67fc9e278bdb4a9b8f7ae2aa2f72f0a90ed566f98005c6840594547a959a51",
+    "cache_manifest_sha256": "6a0b1e8b8fbc2ecda7fac83ed7e636e5d930d3841d09a4d0d92511cab76b2a9b",
+    "cache_context": {
+      "plan_id": "zr-full135-cache-20261026-cv",
+      "plan_sha256": "9a836bbaf5ac2b7d4d21a73f4faf061afd4e2ecd314dc6e992efa5a0e17e93a7",
+      "script_sha256": "d22f2a621fd11f7aaa912f50a6a6fccddf6ed4cb4efb5e8b53ac836d0037a4ac",
+      "sources": {
+        "strict": {
+          "path": "M036.ipynb",
+          "sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757"
+        },
+        "features": {
+          "path": "feat.py",
+          "sha256": "0a5c85ed7850b7755670eae1dc93dc4ce05d5be332d64325e3bda0d8ccd59bc1"
+        },
+        "audit_helper": {
+          "path": "audit_tree_feature_availability.py",
+          "sha256": "2dc2f82a4547780068b494b702028a15e7698cc588a6ed97929f5ecdea0ee164"
+        },
+        "causal_trainer": {
+          "path": "train_zr_v2_sealed_v2.py",
+          "sha256": "85234c49f008b54fca0bc0e8bb5c4473d259fa3b8b920140589ee9b88b559786"
+        }
+      },
+      "datasources": {
+        "bar1m": "cpt_gifp_2026_stock_bar1m",
+        "exposure": "cpt_gifp_2026_exposure",
+        "instruments": "cpt_gifp_2026_instruments"
+      },
+      "start": "2021-01-01",
+      "end": "2025-12-31",
+      "features": [
+        "obi1",
+        "obi5",
+        "obi10",
+        "obi5_last",
+        "obi1_last",
+        "obi5_vw",
+        "onoi",
+        "onoi1",
+        "lnsz",
+        "micro",
+        "tdir_a",
+        "tdir_avg",
+        "tick_a",
+        "spr",
+        "spr_last",
+        "spr_max",
+        "agap",
+        "bgap",
+        "ret_slot",
+        "ret_prev",
+        "ret_day",
+        "gap",
+        "ret_1d",
+        "vwap_dev",
+        "rv",
+        "rskew",
+        "rkurt",
+        "rv_asym",
+        "amihud",
+        "ln_a",
+        "avg_size",
+        "depth_rel",
+        "depth_asym",
+        "jump",
+        "hl_range",
+        "close_pos",
+        "ret_l1",
+        "ret_l3",
+        "ret_l5",
+        "ret_l10",
+        "ret_f10",
+        "dev_l5",
+        "dev_f5",
+        "share_l5",
+        "ofi_n",
+        "d_obi",
+        "d_dep",
+        "mid_ret",
+        "abuy",
+        "buy_r",
+        "sell_r",
+        "lastpos",
+        "avgpos",
+        "max_size_rel",
+        "im20",
+        "im50",
+        "im100",
+        "im20_last",
+        "im50_last",
+        "im100_last",
+        "lim50_last",
+        "dep50_last",
+        "obi5_l5",
+        "obi1_l5",
+        "onoi_l5",
+        "micro_l5",
+        "im50_l5",
+        "spr_l5",
+        "dep50_rel",
+        "ofi_l5n",
+        "dev_l2",
+        "rm0",
+        "rm1",
+        "rm2",
+        "rm3",
+        "rm4",
+        "rm5",
+        "rm6",
+        "rm7",
+        "rm8",
+        "rm9",
+        "ams0",
+        "ob0",
+        "ams1",
+        "ob1",
+        "ams2",
+        "ob2",
+        "ams3",
+        "ob3",
+        "ams4",
+        "ob4",
+        "bss0",
+        "bss1",
+        "bss2",
+        "obif_last",
+        "obim_last",
+        "obif",
+        "rv_l5",
+        "n_act",
+        "a_surge",
+        "dn_surge",
+        "dev_l5_p1",
+        "dev_l5_p2",
+        "ret_l1_p1",
+        "ret_l1_p2",
+        "abuy_p1",
+        "abuy_p2",
+        "obi5_last_p1",
+        "obi5_last_p2",
+        "lastpos_p1",
+        "lastpos_p2",
+        "ofi_n_p1",
+        "ofi_n_p2",
+        "ret_l5_p1",
+        "ret_l5_p2",
+        "onoi1_p1",
+        "onoi1_p2",
+        "ret_2d",
+        "ret_5d",
+        "rv_5d",
+        "amt_5d",
+        "hl_5d",
+        "rv_rel",
+        "mkt_ret_day",
+        "mkt_ret_l5",
+        "mkt_ret_l1",
+        "mkt_ret_1d",
+        "mkt_a_surge",
+        "mkt_abuy",
+        "mkt_disp_l5",
+        "mkt_breadth",
+        "ret_l5_rel",
+        "ret_day_rel",
+        "ret_1d_rel",
+        "dev_l5_x_rv"
+      ],
+      "features_sha256": "b9ae27490b7cf9ddeb15da25e8617c3df403b35240b6aa2b280952214818e01f",
+      "feature_precision": "build_panel3 KEEP64; B float32; zscore float64 ddof0 first clip3 only; X float32 including slot last",
+      "target": "CD standardized_target final clip both passes; lag2 dated complete risk controls; PIT origin pool before target",
+      "classifier_labels": "per-origin residual y nanpercentile p/100-p; >=hi positive first then <=lo negative; p=5,12,25",
+      "exposure_lag_market_days": 2,
+      "feature_pool": "raw observed source universe",
+      "target_pool": "official PIT pool at origin",
+      "warmup_calendar_days": 60
+    },
+    "cache_files": {
+      "x": {
+        "path": "x.npy",
+        "sha256": "ba69d18cc2137f444ef3e065258a530673771fa0f40ac489b9b7c9423b825f6b",
+        "shape": [
+          5786545,
+          136
+        ],
+        "dtype": "float32"
+      },
+      "y": {
+        "path": "y.npy",
+        "sha256": "ed55d6ec41777c40493b14b6da36c5c1746cf9788ae4268eb4a92dfadf91b726",
+        "shape": [
+          5786545
+        ],
+        "dtype": "float32"
+      },
+      "origins": {
+        "path": "origins.npy",
+        "sha256": "6b9589376643089fbd98926d662ebe3432081ebbed7b19f2e03e8075cade12c6",
+        "shape": [
+          5786545
+        ],
+        "dtype": "datetime64[ns]"
+      },
+      "endpoints": {
+        "path": "endpoints.npy",
+        "sha256": "40678cc2acb3b91e68309bbf16892a303bead6f1daae1427542f59501b42f127",
+        "shape": [
+          5786545
+        ],
+        "dtype": "datetime64[ns]"
+      },
+      "risk_dates": {
+        "path": "risk_dates.npy",
+        "sha256": "9a2cbc5e7e88577627c9cd6661cf4276872bbeb6f392dc73b93b5bf9da70164e",
+        "shape": [
+          5786545
+        ],
+        "dtype": "datetime64[ns]"
+      },
+      "instrument_id": {
+        "path": "instrument_id.npy",
+        "sha256": "03fb54931b4a57c59ea7224fe97bf1c5c5f9f1ced274783efaf299cdccc160f5",
+        "shape": [
+          5786545
+        ],
+        "dtype": "int64"
+      },
+      "instrument": {
+        "path": "instrument.npy",
+        "sha256": "d295811841c39b20d0c26d78e84babe25aeaed67d3a15859ff72237371a7c69e",
+        "shape": [
+          5786545
+        ],
+        "dtype": "<U9"
+      },
+      "cls5": {
+        "path": "cls5.npy",
+        "sha256": "94f91d16284fc16a6c17b563378cacba8c8a6f39a580ff403879516e6d6bd55d",
+        "shape": [
+          5786545
+        ],
+        "dtype": "float32"
+      },
+      "cls12": {
+        "path": "cls12.npy",
+        "sha256": "299c22d58593335f5ffe46e7ef55546c286e245e39a3adc778946a6b4adc227f",
+        "shape": [
+          5786545
+        ],
+        "dtype": "float32"
+      },
+      "cls25": {
+        "path": "cls25.npy",
+        "sha256": "bb8936656bde5aeec0a421df673bf549e02200b90416cd231705958181dc3b1b",
+        "shape": [
+          5786545
+        ],
+        "dtype": "float32"
+      }
+    },
+    "row_key_sha256": "dd9806cba3b237a27147106463f6c6d6ecdfed815dcc3a9b82cbe068fd5cdcba",
+    "full_trainer": {
+      "path": "train_zr_full135.py",
+      "sha256": "4942027b2b06e55ee2cbca2de8532634db5fc9f85cdc918f46b9d9fcc87ce054"
+    },
+    "neural_helper": {
+      "path": "neural_model.py",
+      "sha256": "be70316cf1b86b36e02464758ab865b1ee6a95d625835c089eb3acef2f1a6665"
+    },
+    "cache_plan": {
+      "path": "zr_full135_cache_plan.json",
+      "sha256": "9a836bbaf5ac2b7d4d21a73f4faf061afd4e2ecd314dc6e992efa5a0e17e93a7"
+    },
+    "cache_builder": {
+      "path": "build_zr_full135_cache.py",
+      "sha256": "d22f2a621fd11f7aaa912f50a6a6fccddf6ed4cb4efb5e8b53ac836d0037a4ac"
+    },
+    "causal_trainer": {
+      "path": "train_zr_v2_sealed_v2.py",
+      "sha256": "85234c49f008b54fca0bc0e8bb5c4473d259fa3b8b920140589ee9b88b559786"
+    },
+    "history_window": "24months",
+    "activation": "seal_year_February_1",
+    "inference_inputs": "135 ordered float32 zscores and 16-slot one-hot; NumPy float64 forward"
+  }
+}

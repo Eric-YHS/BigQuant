@@ -1,0 +1,19 @@
+{
+  "plan_id": "zr-queue-cloud-features-20261026-db",
+  "created_at": "2026-10-26T07:30:10.953547+00:00",
+  "script_sha256": "24246ce42dced7eebe9e9f4adf1e2056c4b02b259414098458cf84cb231a8353",
+  "helper": {
+    "path": "queue_replenishment_cloud.py",
+    "sha256": "59aebc1f279a4178ea0e1019a4fd2b147c5e0aa585ffa8654f8346ccb6ff39b5"
+  },
+  "base_helper": {
+    "path": "queue_replenishment.py",
+    "sha256": "58fc9ff48eac12a8c8bb5c42ba36deb3beef21f040f2afdfccc6109f7f0f107f"
+  },
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "start": "2021-01-01",
+  "end": "2025-12-31",
+  "cache_directory": ".queue138-cloud-full-cache"
+}

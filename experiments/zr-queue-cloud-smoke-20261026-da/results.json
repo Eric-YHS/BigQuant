@@ -1,0 +1,44 @@
+{
+  "plan_id": "zr-queue-cloud-smoke-20261026-da",
+  "status": "complete",
+  "context": {
+    "plan_sha256": "7438a2cf2e50cdac9d71b8e014cb63e979b6e1383d3c29de0705c3111e2b129e",
+    "script_sha256": "24246ce42dced7eebe9e9f4adf1e2056c4b02b259414098458cf84cb231a8353",
+    "helper_sha256": "59aebc1f279a4178ea0e1019a4fd2b147c5e0aa585ffa8654f8346ccb6ff39b5",
+    "datasources": {
+      "bar1m": "cpt_gifp_2026_stock_bar1m"
+    },
+    "start": "2024-01-02 00:00:00",
+    "end": "2024-01-05 23:59:59.999999",
+    "features": [
+      "signed_recovery15",
+      "recovery_strength15",
+      "quote_stable_fraction15"
+    ],
+    "minimum_valid_triples": 8,
+    "source_policy": "0931..1129/1301..1459; full first day; same-session exact-minute lag",
+    "formula": "same-quote min(loss,refill) bid-minus-ask and bid-plus-ask; stable triple count/source minute count"
+  },
+  "months": [
+    {
+      "month": "202401",
+      "start": "2024-01-02 00:00:00",
+      "end": "2024-01-05 23:59:59.999999",
+      "sha256": "05d35512ff033f8fd6a0575118238c650bb53d73c3c9956a97f17d9300d1e9fe",
+      "quality": {
+        "rows": 19200,
+        "sections": 64,
+        "finite_feature_rows": 19200,
+        "missing_feature_rows": 0,
+        "source_minutes": 285599,
+        "valid_triples": 278400,
+        "quote_stable_triples": 64697,
+        "nonzero_recovery_rows": 8758,
+        "all_zero_signed_sections": 0,
+        "min_source_minutes": 13,
+        "min_valid_triples": 12
+      },
+      "compute_seconds": 2.2665959196165204
+    }
+  ]
+}

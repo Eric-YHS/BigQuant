@@ -4,13 +4,15 @@
 
 比赛入口：[比赛详情](https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c) · [GIFP 空间](https://gifp.bigquant.com/)
 
-当前最佳版本为 [M036.ipynb](submissions/M036-20261025-prepared/M036.ipynb)。2026-10-25 22:08 读取到正式公榜综合分 **0.89839**，IC **0.036098**、ICIR **0.672688**、夏普 **20.006926**、换手 **0.714865**、最大回撤 **0.145713**。提交编号、源码摘要和完整指标见 [M036 正式记录](experiments/M036-public-submission.json)，使用方法见 [M036 说明](docs/M036.md)。百分位综合分随有效提交更新，各次观测分别保存。
+当前最佳版本为 [M036.ipynb](submissions/M036-20261025-prepared/M036.ipynb)。2026-10-25 22:08 读取到正式公榜综合分 **0.89839**，IC **0.036098**、ICIR **0.672688**、夏普 **20.006926**、换手 **0.714865**、最大回撤 **0.145713**。提交编号、源码摘要和完整指标见 [M036 正式记录](experiments/M036-public-submission.json)，使用方法见 [M036 说明](docs/M036.md)。百分位综合分随有效提交更新，各次观测分别保存。2026-10-26 18:40 刷新后为 **0.89307**，五项原始指标保持一致，见[当前分数观测](experiments/M036-public-observation-20261026-1840.json)。
 
 2026-10-25 的 5 次提交均已完成评分，22:40 刷新后 M036 为 **0.89574**，团队排 **第 1**。五份同一时刻的分数与五项指标见 [当天提交结果](docs/DAILY_20261025.md)，0.92 目标继续作为后续研究方向。
 
 2026-10-25 15:00，[M035.ipynb](submissions/M035-20261025-prepared/M035.ipynb) 首次公榜评分为 0.88418，五项均弱于 zr 最强版本。15:01 团队凭既有版本以 0.90169 排第 1。研究区间结果及原生五年检查见[第十二轮结果](docs/ROUND12_RESULTS.md)，正式反馈见[候选说明](docs/FIRST_SUBMISSION_20261025.md)。
 
 第十三轮完成七套方案的 35 项比较，[M042 Huber](submissions/M042-20261025-prepared/M042.ipynb) 正式综合分为 **0.85746**。第十四轮继续比较随机阈值树、截面排序与 DART 算法，研究窗口、实际指标和运行检查见[第十四轮记录](docs/FOURTEENTH_ROUND.md)。
+
+第十五轮完成六种完整特征模型及早期模型覆盖的对照。M055 在 2022—2023 年四个半年均提高 IC、ICIR、夏普并降低换手，最大回撤上升，完整调用检查正在进行。方案、训练边界与实际指标见[第十五轮](docs/FIFTEENTH_ROUND.md)及[研究结果](docs/ROUND15_RESULTS.md)。
 
 共享仓库：[Eric-YHS/BigQuant](https://github.com/Eric-YHS/BigQuant)。队友提交因子与成绩的步骤见 [协作说明](CONTRIBUTING.md)，团队候选集中保存在 [team_factors](team_factors/README.md)。
 

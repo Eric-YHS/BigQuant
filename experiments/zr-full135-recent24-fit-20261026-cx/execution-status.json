@@ -1,0 +1,5 @@
+{
+  "plan_id": "zr-full135-recent24-fit-20261026-cx",
+  "status": "failed_input_verification",
+  "detail": "Manifest bytes differed before fitting; replaced by DG with the original cloud fingerprint."
+}

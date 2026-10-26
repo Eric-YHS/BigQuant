@@ -1,0 +1,8 @@
+{
+  "plan_id": "early-coverage-m056-20261026-eb",
+  "initial_launch_status": "failed_before_state_and_evaluation",
+  "initial_runner": "run_early_coverage_research.py",
+  "correct_runner": "run_2021_coverage_research.py",
+  "cause": "The launch command selected the two-year runner; its scope guard rejected the one-year plan.",
+  "restart_guard": "Original process ended; no research state exists; original plan and source bytes unchanged."
+}

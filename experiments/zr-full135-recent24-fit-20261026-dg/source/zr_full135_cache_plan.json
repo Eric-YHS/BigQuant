@@ -1,0 +1,35 @@
+{
+  "plan_id": "zr-full135-cache-20261026-cv",
+  "created_at": "2026-10-26T06:49:42.194524+00:00",
+  "script_sha256": "d22f2a621fd11f7aaa912f50a6a6fccddf6ed4cb4efb5e8b53ac836d0037a4ac",
+  "start": "2021-01-01",
+  "end": "2025-12-31",
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m",
+    "exposure": "cpt_gifp_2026_exposure",
+    "instruments": "cpt_gifp_2026_instruments"
+  },
+  "sources": {
+    "strict": {
+      "path": "M036.ipynb",
+      "sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757"
+    },
+    "features": {
+      "path": "feat.py",
+      "sha256": "0a5c85ed7850b7755670eae1dc93dc4ce05d5be332d64325e3bda0d8ccd59bc1"
+    },
+    "audit_helper": {
+      "path": "audit_tree_feature_availability.py",
+      "sha256": "2dc2f82a4547780068b494b702028a15e7698cc588a6ed97929f5ecdea0ee164"
+    },
+    "causal_trainer": {
+      "path": "train_zr_v2_sealed_v2.py",
+      "sha256": "85234c49f008b54fca0bc0e8bb5c4473d259fa3b8b920140589ee9b88b559786"
+    }
+  },
+  "cache_directory": ".full135-training-cache",
+  "smoke": {
+    "start": "2024-01-01",
+    "end": "2024-01-31"
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "plan_id": "full135-research-m050-20261026-dq",
+  "plan_sha256": "e7d8116c3557ece3bdd06ff176bbf353977cddea88621a6760972810bbce69cf",
+  "status": "complete",
+  "pid": 16089,
+  "process_created": 1793003289.91,
+  "started_at": "2026-10-26T08:28:12.830298+00:00",
+  "completed": [
+    {
+      "case_id": "M036-PRIMARY24_25",
+      "experiment": "M036",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.8014760268211132,
+        "ic_mean": 0.044328106467314325,
+        "max_drawdown": 0.3106473159896256,
+        "sharpe_ratio": 27.84101124088758,
+        "turnover": 0.7412362490923666
+      },
+      "rows": 2319136,
+      "sections": 7744,
+      "notebook_sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757",
+      "evaluation_seconds": 128.8836932517588,
+      "completed_at": "2026-10-26T08:49:33.357616+00:00"
+    },
+    {
+      "case_id": "M050-PRIMARY24_25",
+      "experiment": "M050",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.7868466509186842,
+        "ic_mean": 0.043228405460107235,
+        "max_drawdown": 0.3542593631997878,
+        "sharpe_ratio": 27.325992894591007,
+        "turnover": 0.7489012914625802
+      },
+      "rows": 2319136,
+      "sections": 7744,
+      "notebook_sha256": "24f51833526c37c1fd4f0672db8537895853263a00effc8230c3ab255234e34f",
+      "evaluation_seconds": 115.07654077652842,
+      "completed_at": "2026-10-26T08:51:28.677206+00:00"
+    },
+    {
+      "case_id": "M036-H2024_1",
+      "experiment": "M036",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-06-30 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.8886154064606132,
+        "ic_mean": 0.04881871761788539,
+        "max_drawdown": 0.12994612950831164,
+        "sharpe_ratio": 31.385825807195804,
+        "turnover": 0.7561256038647343
+      },
+      "rows": 561520,
+      "sections": 1872,
+      "notebook_sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757",
+      "evaluation_seconds": 28.410903281532228,
+      "completed_at": "2026-10-26T08:51:57.238291+00:00"
+    },
+    {
+      "case_id": "M050-H2024_1",
+      "experiment": "M050",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-06-30 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.8815486008443583,
+        "ic_mean": 0.048234709511103785,
+        "max_drawdown": 0.12994612950831164,
+        "sharpe_ratio": 30.672740786989884,
+        "turnover": 0.7624541062801933
+      },
+      "rows": 561520,
+      "sections": 1872,
+      "notebook_sha256": "24f51833526c37c1fd4f0672db8537895853263a00effc8230c3ab255234e34f",
+      "evaluation_seconds": 27.526213525794446,
+      "completed_at": "2026-10-26T08:52:24.911683+00:00"
+    },
+    {
+      "case_id": "M036-H2024_2",
+      "experiment": "M036",
+      "start": "2024-07-01 00:00:00",
+      "end": "2024-12-31 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.6540156968852177,
+        "ic_mean": 0.03850165957270089,
+        "max_drawdown": 0.31064709544942704,
+        "sharpe_ratio": 22.213054062093626,
+        "turnover": 0.7397698928938231
+      },
+      "rows": 598560,
+      "sections": 2000,
+      "notebook_sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757",
+      "evaluation_seconds": 31.883728147484362,
+      "completed_at": "2026-10-26T08:52:56.942023+00:00"
+    },
+    {
+      "case_id": "M050-H2024_2",
+      "experiment": "M050",
+      "start": "2024-07-01 00:00:00",
+      "end": "2024-12-31 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.640818491824223,
+        "ic_mean": 0.03737950856197429,
+        "max_drawdown": 0.3542593981035095,
+        "sharpe_ratio": 22.186652085643484,
+        "turnover": 0.7474572471919271
+      },
+      "rows": 598560,
+      "sections": 2000,
+      "notebook_sha256": "24f51833526c37c1fd4f0672db8537895853263a00effc8230c3ab255234e34f",
+      "evaluation_seconds": 28.616175747476518,
+      "completed_at": "2026-10-26T08:53:25.704027+00:00"
+    },
+    {
+      "case_id": "M036-H2025_1",
+      "experiment": "M036",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-06-30 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.7943392212353113,
+        "ic_mean": 0.04371949421403011,
+        "max_drawdown": 0.05689387216416952,
+        "sharpe_ratio": 30.30152993077835,
+        "turnover": 0.7420004045307443
+      },
+      "rows": 560416,
+      "sections": 1872,
+      "notebook_sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757",
+      "evaluation_seconds": 30.102034067735076,
+      "completed_at": "2026-10-26T08:53:55.930756+00:00"
+    },
+    {
+      "case_id": "M050-H2025_1",
+      "experiment": "M050",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-06-30 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.7827120384886731,
+        "ic_mean": 0.042605326791078486,
+        "max_drawdown": 0.0782558381411288,
+        "sharpe_ratio": 29.023603779817687,
+        "turnover": 0.7514057443365696
+      },
+      "rows": 560416,
+      "sections": 1872,
+      "notebook_sha256": "24f51833526c37c1fd4f0672db8537895853263a00effc8230c3ab255234e34f",
+      "evaluation_seconds": 28.621743115596473,
+      "completed_at": "2026-10-26T08:54:24.704951+00:00"
+    },
+    {
+      "case_id": "M036-H2025_2",
+      "experiment": "M036",
+      "start": "2025-07-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.8851372111899114,
+        "ic_mean": 0.047576013301618245,
+        "max_drawdown": 0.10981374684286804,
+        "sharpe_ratio": 33.20945761670904,
+        "turnover": 0.7265622032288699
+      },
+      "rows": 598640,
+      "sections": 2000,
+      "notebook_sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757",
+      "evaluation_seconds": 29.583886803127825,
+      "completed_at": "2026-10-26T08:54:54.433490+00:00"
+    },
+    {
+      "case_id": "M050-H2025_2",
+      "experiment": "M050",
+      "start": "2025-07-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.8590455486440401,
+        "ic_mean": 0.04607901605164888,
+        "max_drawdown": 0.11309451886112531,
+        "sharpe_ratio": 32.716374402783316,
+        "turnover": 0.7338081671415005
+      },
+      "rows": 598640,
+      "sections": 2000,
+      "notebook_sha256": "24f51833526c37c1fd4f0672db8537895853263a00effc8230c3ab255234e34f",
+      "evaluation_seconds": 29.507059022784233,
+      "completed_at": "2026-10-26T08:55:24.085871+00:00"
+    }
+  ],
+  "factor_caches": {
+    "M050": {
+      "file": "full135-research-m050-20261026-dq-M050-factor.parquet",
+      "sha256": "e6e8c7a85847f3db5a009f92e705aa7c7546bed6e7e0c5a0832e73d1472b0aad",
+      "rows": 2319136,
+      "sections": 7744,
+      "notebook_sha256": "24f51833526c37c1fd4f0672db8537895853263a00effc8230c3ab255234e34f",
+      "base_cache": {
+        "file": "../round12_candidates/corrected/.component-cache/c4d1c80199d73004/base.parquet",
+        "sha256": "c664f7169f95fd10b2b65301264319695ff4ec240b93032f4baf188dabdcecb0"
+      }
+    },
+    "M036": {
+      "file": "full135-research-m050-20261026-dq-M036-factor.parquet",
+      "sha256": "83bddbbb59a41e0f6b204a483a563348ac014460079a31a18845982a22c808bd",
+      "rows": 2319136,
+      "sections": 7744,
+      "notebook_sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757",
+      "base_cache": {
+        "file": "../round12_candidates/corrected/.component-cache/c4d1c80199d73004/base.parquet",
+        "sha256": "c664f7169f95fd10b2b65301264319695ff4ec240b93032f4baf188dabdcecb0"
+      }
+    }
+  },
+  "phase": "complete",
+  "updated_at": "2026-10-26T08:54:54.532673+00:00",
+  "candidate_compute_seconds": 1081.9932230766863,
+  "current_case": null,
+  "completed_at": "2026-10-26T08:55:24.187104+00:00",
+  "process_peak_rss_mib": 5952.85546875
+}

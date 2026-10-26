@@ -1,0 +1,74 @@
+{
+  "plan_id": "full135-research-m052-20261026-dn",
+  "created_at": "2026-10-26T07:56:24.229664+00:00",
+  "candidate": "M052",
+  "sources": {
+    "run_full135_research.py": "7c84be336153c792cc4cc6882ec609d2fbc3d2344cbf36d6d1e2a5547bd20a2b",
+    "run_platform_validation.py": "264a04ccfc6638e23926ba0cc4859de7ae19cbbb071a83fe6cec05d8ef0508fa",
+    "run_neural_ic_research.py": "427a575c916dfc8366a2557ac4bf88c11871cece08aae9f75103da0a57997091"
+  },
+  "candidate_notebook": {
+    "file": "M052.ipynb",
+    "sha256": "fd9e41050b1d9796c2cea80097ff5bf7ef4dd610e078566ad6cde69b4ad64063"
+  },
+  "control_notebook": {
+    "file": "M036.ipynb",
+    "sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757"
+  },
+  "baseline_notebook": {
+    "file": "M008.ipynb",
+    "sha256": "82adccfc4b051af6107dcb437a91f4782cb68d7727c74008c40b7bc7f516a34c"
+  },
+  "base_cache": {
+    "file": "../round12_candidates/corrected/.component-cache/c4d1c80199d73004/base.parquet",
+    "sha256": "c664f7169f95fd10b2b65301264319695ff4ec240b93032f4baf188dabdcecb0"
+  },
+  "control_cache": {
+    "file": "../round13_zr/.zr-successor-cache/b3be925d67f64b33/full-components.parquet",
+    "sha256": "063cf32579e865514271839415b1b95c40161d126c62898df1f45a2bdfb198dd"
+  },
+  "control_cache_manifest": {
+    "file": "../round13_zr/.zr-successor-cache/b3be925d67f64b33/components.json",
+    "sha256": "3c84af287988518581fa9a99b355ae2b2839c697b81717c47506c8cb0eba1bc4"
+  },
+  "control_cache_plan": {
+    "file": "../round13_zr/zr_successor_research_plan.json",
+    "sha256": "2b62c5394f22f9eb5ddb4cb7983428f6e328528d41f8f32df2552dc92cf5c956"
+  },
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "calculation_window": {
+    "start": "2024-01-01 00:00:00",
+    "end": "2025-12-30 23:59:59"
+  },
+  "windows": [
+    {
+      "id": "PRIMARY24_25",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    },
+    {
+      "id": "H2024_1",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-06-30 23:59:59"
+    },
+    {
+      "id": "H2024_2",
+      "start": "2024-07-01 00:00:00",
+      "end": "2024-12-31 23:59:59"
+    },
+    {
+      "id": "H2025_1",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-06-30 23:59:59"
+    },
+    {
+      "id": "H2025_2",
+      "start": "2025-07-01 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    }
+  ],
+  "objective": "Fixed model and algorithm comparison with actual official metrics",
+  "validation_role": "Previously observed retrospective research"
+}

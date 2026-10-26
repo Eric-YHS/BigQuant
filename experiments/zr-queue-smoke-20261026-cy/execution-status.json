@@ -1,0 +1,5 @@
+{
+  "plan_id": "zr-queue-smoke-20261026-cy",
+  "status": "failed_query",
+  "detail": "BigDB optimizer rejected a NULL comparison; DA uses vectorized source-equivalent minute logic."
+}

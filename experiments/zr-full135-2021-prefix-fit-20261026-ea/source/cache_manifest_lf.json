@@ -1,0 +1,2224 @@
+{
+  "context": {
+    "plan_id": "zr-full135-cache-20261026-cv",
+    "plan_sha256": "9a836bbaf5ac2b7d4d21a73f4faf061afd4e2ecd314dc6e992efa5a0e17e93a7",
+    "script_sha256": "d22f2a621fd11f7aaa912f50a6a6fccddf6ed4cb4efb5e8b53ac836d0037a4ac",
+    "sources": {
+      "strict": {
+        "path": "M036.ipynb",
+        "sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757"
+      },
+      "features": {
+        "path": "feat.py",
+        "sha256": "0a5c85ed7850b7755670eae1dc93dc4ce05d5be332d64325e3bda0d8ccd59bc1"
+      },
+      "audit_helper": {
+        "path": "audit_tree_feature_availability.py",
+        "sha256": "2dc2f82a4547780068b494b702028a15e7698cc588a6ed97929f5ecdea0ee164"
+      },
+      "causal_trainer": {
+        "path": "train_zr_v2_sealed_v2.py",
+        "sha256": "85234c49f008b54fca0bc0e8bb5c4473d259fa3b8b920140589ee9b88b559786"
+      }
+    },
+    "datasources": {
+      "bar1m": "cpt_gifp_2026_stock_bar1m",
+      "exposure": "cpt_gifp_2026_exposure",
+      "instruments": "cpt_gifp_2026_instruments"
+    },
+    "start": "2021-01-01",
+    "end": "2025-12-31",
+    "features": [
+      "obi1",
+      "obi5",
+      "obi10",
+      "obi5_last",
+      "obi1_last",
+      "obi5_vw",
+      "onoi",
+      "onoi1",
+      "lnsz",
+      "micro",
+      "tdir_a",
+      "tdir_avg",
+      "tick_a",
+      "spr",
+      "spr_last",
+      "spr_max",
+      "agap",
+      "bgap",
+      "ret_slot",
+      "ret_prev",
+      "ret_day",
+      "gap",
+      "ret_1d",
+      "vwap_dev",
+      "rv",
+      "rskew",
+      "rkurt",
+      "rv_asym",
+      "amihud",
+      "ln_a",
+      "avg_size",
+      "depth_rel",
+      "depth_asym",
+      "jump",
+      "hl_range",
+      "close_pos",
+      "ret_l1",
+      "ret_l3",
+      "ret_l5",
+      "ret_l10",
+      "ret_f10",
+      "dev_l5",
+      "dev_f5",
+      "share_l5",
+      "ofi_n",
+      "d_obi",
+      "d_dep",
+      "mid_ret",
+      "abuy",
+      "buy_r",
+      "sell_r",
+      "lastpos",
+      "avgpos",
+      "max_size_rel",
+      "im20",
+      "im50",
+      "im100",
+      "im20_last",
+      "im50_last",
+      "im100_last",
+      "lim50_last",
+      "dep50_last",
+      "obi5_l5",
+      "obi1_l5",
+      "onoi_l5",
+      "micro_l5",
+      "im50_l5",
+      "spr_l5",
+      "dep50_rel",
+      "ofi_l5n",
+      "dev_l2",
+      "rm0",
+      "rm1",
+      "rm2",
+      "rm3",
+      "rm4",
+      "rm5",
+      "rm6",
+      "rm7",
+      "rm8",
+      "rm9",
+      "ams0",
+      "ob0",
+      "ams1",
+      "ob1",
+      "ams2",
+      "ob2",
+      "ams3",
+      "ob3",
+      "ams4",
+      "ob4",
+      "bss0",
+      "bss1",
+      "bss2",
+      "obif_last",
+      "obim_last",
+      "obif",
+      "rv_l5",
+      "n_act",
+      "a_surge",
+      "dn_surge",
+      "dev_l5_p1",
+      "dev_l5_p2",
+      "ret_l1_p1",
+      "ret_l1_p2",
+      "abuy_p1",
+      "abuy_p2",
+      "obi5_last_p1",
+      "obi5_last_p2",
+      "lastpos_p1",
+      "lastpos_p2",
+      "ofi_n_p1",
+      "ofi_n_p2",
+      "ret_l5_p1",
+      "ret_l5_p2",
+      "onoi1_p1",
+      "onoi1_p2",
+      "ret_2d",
+      "ret_5d",
+      "rv_5d",
+      "amt_5d",
+      "hl_5d",
+      "rv_rel",
+      "mkt_ret_day",
+      "mkt_ret_l5",
+      "mkt_ret_l1",
+      "mkt_ret_1d",
+      "mkt_a_surge",
+      "mkt_abuy",
+      "mkt_disp_l5",
+      "mkt_breadth",
+      "ret_l5_rel",
+      "ret_day_rel",
+      "ret_1d_rel",
+      "dev_l5_x_rv"
+    ],
+    "features_sha256": "b9ae27490b7cf9ddeb15da25e8617c3df403b35240b6aa2b280952214818e01f",
+    "feature_precision": "build_panel3 KEEP64; B float32; zscore float64 ddof0 first clip3 only; X float32 including slot last",
+    "target": "CD standardized_target final clip both passes; lag2 dated complete risk controls; PIT origin pool before target",
+    "classifier_labels": "per-origin residual y nanpercentile p/100-p; >=hi positive first then <=lo negative; p=5,12,25",
+    "exposure_lag_market_days": 2,
+    "feature_pool": "raw observed source universe",
+    "target_pool": "official PIT pool at origin",
+    "warmup_calendar_days": 60
+  },
+  "status": "complete",
+  "months": [
+    {
+      "month": "202101",
+      "rows": 86400,
+      "sections": 288,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 96000,
+      "pit_present_rows": 96000,
+      "earliest_origin": "2021-01-06 09:45:00",
+      "latest_origin": "2021-01-29 15:00:00",
+      "latest_endpoint": "2021-02-01 15:00:00",
+      "latest_risk_source": "2021-01-27 00:00:00",
+      "row_key_sha256": "d614d1d9eac5daa633e252846b60c46a94b04bac680fbeffcd05edea5323613c",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 8640,
+          "positive_rows": 4320,
+          "negative_rows": 4320
+        },
+        "cls12": {
+          "training_rows": 20736,
+          "positive_rows": 10368,
+          "negative_rows": 10368
+        },
+        "cls25": {
+          "training_rows": 43200,
+          "positive_rows": 21600,
+          "negative_rows": 21600
+        }
+      },
+      "sha256": "3f9a1b4580ffd33ca4862bfca78f6884fbc343767552a94af1deb1dcfb8f7bf5"
+    },
+    {
+      "month": "202102",
+      "rows": 72000,
+      "sections": 240,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 72000,
+      "pit_present_rows": 72000,
+      "earliest_origin": "2021-02-01 09:45:00",
+      "latest_origin": "2021-02-26 15:00:00",
+      "latest_endpoint": "2021-03-01 15:00:00",
+      "latest_risk_source": "2021-02-24 00:00:00",
+      "row_key_sha256": "5f5a965354ea9f6bf9bef88147e501cc900bf0f90282182678a1c920ce7338a5",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 7200,
+          "positive_rows": 3600,
+          "negative_rows": 3600
+        },
+        "cls12": {
+          "training_rows": 17280,
+          "positive_rows": 8640,
+          "negative_rows": 8640
+        },
+        "cls25": {
+          "training_rows": 36000,
+          "positive_rows": 18000,
+          "negative_rows": 18000
+        }
+      },
+      "sha256": "cde118841e700d94ccffa7982e772d23d6a47e973096f16aa2f3460af3a184d3"
+    },
+    {
+      "month": "202103",
+      "rows": 110400,
+      "sections": 368,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 110400,
+      "pit_present_rows": 110400,
+      "earliest_origin": "2021-03-01 09:45:00",
+      "latest_origin": "2021-03-31 15:00:00",
+      "latest_endpoint": "2021-04-01 15:00:00",
+      "latest_risk_source": "2021-03-29 00:00:00",
+      "row_key_sha256": "376ab86e7d4b03ee4ebc897b29d9d71ccc50b627a9020f14da31fc4e0823dac5",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 11040,
+          "positive_rows": 5520,
+          "negative_rows": 5520
+        },
+        "cls12": {
+          "training_rows": 26496,
+          "positive_rows": 13248,
+          "negative_rows": 13248
+        },
+        "cls25": {
+          "training_rows": 55200,
+          "positive_rows": 27600,
+          "negative_rows": 27600
+        }
+      },
+      "sha256": "c7db1289abb956bafc0dbce1e726e2e8c951590a4c625dc5c9fbbcca8699e881"
+    },
+    {
+      "month": "202104",
+      "rows": 100800,
+      "sections": 336,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 100800,
+      "pit_present_rows": 100800,
+      "earliest_origin": "2021-04-01 09:45:00",
+      "latest_origin": "2021-04-30 15:00:00",
+      "latest_endpoint": "2021-05-06 15:00:00",
+      "latest_risk_source": "2021-04-28 00:00:00",
+      "row_key_sha256": "7b046fedb5b05c6badc61f0fd0976146056696549047c1b00ae5f50dea35a545",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10080,
+          "positive_rows": 5040,
+          "negative_rows": 5040
+        },
+        "cls12": {
+          "training_rows": 24192,
+          "positive_rows": 12096,
+          "negative_rows": 12096
+        },
+        "cls25": {
+          "training_rows": 50400,
+          "positive_rows": 25200,
+          "negative_rows": 25200
+        }
+      },
+      "sha256": "a7e86cc77f2d1a0b4eb2d5200a201d68a15bc6922b81bca66d221c2ccd96c39b"
+    },
+    {
+      "month": "202105",
+      "rows": 86400,
+      "sections": 288,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 86400,
+      "pit_present_rows": 86400,
+      "earliest_origin": "2021-05-06 09:45:00",
+      "latest_origin": "2021-05-31 15:00:00",
+      "latest_endpoint": "2021-06-01 15:00:00",
+      "latest_risk_source": "2021-05-27 00:00:00",
+      "row_key_sha256": "c0a332ece1d2109253852d810c1ebd688860623ddefec0bca11402d04d8b6719",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 8640,
+          "positive_rows": 4320,
+          "negative_rows": 4320
+        },
+        "cls12": {
+          "training_rows": 20736,
+          "positive_rows": 10368,
+          "negative_rows": 10368
+        },
+        "cls25": {
+          "training_rows": 43200,
+          "positive_rows": 21600,
+          "negative_rows": 21600
+        }
+      },
+      "sha256": "acdb295467140682c80ed30338d382f418ed2e55fdfe8144edf59c56725dddc6"
+    },
+    {
+      "month": "202106",
+      "rows": 99725,
+      "sections": 335,
+      "min_rows_per_section": 275,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 100800,
+      "pit_present_rows": 100800,
+      "earliest_origin": "2021-06-01 09:45:00",
+      "latest_origin": "2021-06-30 15:00:00",
+      "latest_endpoint": "2021-07-01 15:00:00",
+      "latest_risk_source": "2021-06-28 00:00:00",
+      "row_key_sha256": "f0ba64b9b338ef987ed8055ee3d59bb21bd308f49f27ee367216eecede5956d7",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 9988,
+          "positive_rows": 4994,
+          "negative_rows": 4994
+        },
+        "cls12": {
+          "training_rows": 23934,
+          "positive_rows": 11967,
+          "negative_rows": 11967
+        },
+        "cls25": {
+          "training_rows": 49878,
+          "positive_rows": 24939,
+          "negative_rows": 24939
+        }
+      },
+      "sha256": "169b7d252a28aa4bad46c718c43c4165086c53e3e83551595d794f42378adeae"
+    },
+    {
+      "month": "202107",
+      "rows": 104798,
+      "sections": 351,
+      "min_rows_per_section": 274,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 105600,
+      "pit_present_rows": 105600,
+      "earliest_origin": "2021-07-01 09:45:00",
+      "latest_origin": "2021-07-30 15:00:00",
+      "latest_endpoint": "2021-08-02 15:00:00",
+      "latest_risk_source": "2021-07-28 00:00:00",
+      "row_key_sha256": "b364add97036d704f559bf0ee37872e78fbbb8034dc8ca944663a13931122c11",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10500,
+          "positive_rows": 5250,
+          "negative_rows": 5250
+        },
+        "cls12": {
+          "training_rows": 25182,
+          "positive_rows": 12591,
+          "negative_rows": 12591
+        },
+        "cls25": {
+          "training_rows": 52470,
+          "positive_rows": 26235,
+          "negative_rows": 26235
+        }
+      },
+      "sha256": "da3b86796e9274f1f44d9a1d3db108c4912b36abd300ca0ed4545eed617fee40"
+    },
+    {
+      "month": "202108",
+      "rows": 105568,
+      "sections": 352,
+      "min_rows_per_section": 299,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 105600,
+      "pit_present_rows": 105600,
+      "earliest_origin": "2021-08-02 09:45:00",
+      "latest_origin": "2021-08-31 15:00:00",
+      "latest_endpoint": "2021-09-01 15:00:00",
+      "latest_risk_source": "2021-08-27 00:00:00",
+      "row_key_sha256": "23af081ac4ece249bfb680436e87110a47066f1365cf66b1689b50602390eedc",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10560,
+          "positive_rows": 5280,
+          "negative_rows": 5280
+        },
+        "cls12": {
+          "training_rows": 25344,
+          "positive_rows": 12672,
+          "negative_rows": 12672
+        },
+        "cls25": {
+          "training_rows": 52800,
+          "positive_rows": 26400,
+          "negative_rows": 26400
+        }
+      },
+      "sha256": "cfe673170ecb692720724259af61147543833e3831bd18f6015bfcd1d396df12"
+    },
+    {
+      "month": "202109",
+      "rows": 95904,
+      "sections": 320,
+      "min_rows_per_section": 299,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 96000,
+      "pit_present_rows": 96000,
+      "earliest_origin": "2021-09-01 09:45:00",
+      "latest_origin": "2021-09-30 15:00:00",
+      "latest_endpoint": "2021-10-08 15:00:00",
+      "latest_risk_source": "2021-09-28 00:00:00",
+      "row_key_sha256": "a63f1eb77b117dcf48068f03b50783f1e86ed9c37c090a14fb0f1ca462521e18",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 9600,
+          "positive_rows": 4800,
+          "negative_rows": 4800
+        },
+        "cls12": {
+          "training_rows": 23040,
+          "positive_rows": 11520,
+          "negative_rows": 11520
+        },
+        "cls25": {
+          "training_rows": 48000,
+          "positive_rows": 24000,
+          "negative_rows": 24000
+        }
+      },
+      "sha256": "da8148130875191ba5a35cbc9e8a2587df7fa935e0b92edef73ac4e366c248a9"
+    },
+    {
+      "month": "202110",
+      "rows": 76800,
+      "sections": 256,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 76800,
+      "pit_present_rows": 76800,
+      "earliest_origin": "2021-10-08 09:45:00",
+      "latest_origin": "2021-10-29 15:00:00",
+      "latest_endpoint": "2021-11-01 15:00:00",
+      "latest_risk_source": "2021-10-27 00:00:00",
+      "row_key_sha256": "3b7e1f0c9a787e84b20414195a546936c1e003d8739f3c2a1f41ea2fa1e9ceec",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 7680,
+          "positive_rows": 3840,
+          "negative_rows": 3840
+        },
+        "cls12": {
+          "training_rows": 18432,
+          "positive_rows": 9216,
+          "negative_rows": 9216
+        },
+        "cls25": {
+          "training_rows": 38400,
+          "positive_rows": 19200,
+          "negative_rows": 19200
+        }
+      },
+      "sha256": "c9b39a07fdf9998cb11aef8c81e2505a53d0f85bec21c40cfb73a3149da58257"
+    },
+    {
+      "month": "202111",
+      "rows": 104860,
+      "sections": 350,
+      "min_rows_per_section": 298,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 105600,
+      "pit_present_rows": 105600,
+      "earliest_origin": "2021-11-01 09:45:00",
+      "latest_origin": "2021-11-30 14:45:00",
+      "latest_endpoint": "2021-12-01 14:45:00",
+      "latest_risk_source": "2021-11-26 00:00:00",
+      "row_key_sha256": "16d9cf9b103e962cb05da331918a9e20a69a1a7201c6d76203989f9cc7c49884",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10500,
+          "positive_rows": 5250,
+          "negative_rows": 5250
+        },
+        "cls12": {
+          "training_rows": 25200,
+          "positive_rows": 12600,
+          "negative_rows": 12600
+        },
+        "cls25": {
+          "training_rows": 52500,
+          "positive_rows": 26250,
+          "negative_rows": 26250
+        }
+      },
+      "sha256": "c0d3b4a8cb8a2e47ea2ab6b83db10f976650f2465c81167b2b97f7d4bf47b15e"
+    },
+    {
+      "month": "202112",
+      "rows": 109248,
+      "sections": 368,
+      "min_rows_per_section": 272,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 110400,
+      "pit_present_rows": 110400,
+      "earliest_origin": "2021-12-01 09:45:00",
+      "latest_origin": "2021-12-31 15:00:00",
+      "latest_endpoint": "2022-01-04 15:00:00",
+      "latest_risk_source": "2021-12-29 00:00:00",
+      "row_key_sha256": "7f2295a03d7f91a6ea1e052362dbc8140e4f953ac12498cce35e66fd4445f7d1",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10976,
+          "positive_rows": 5488,
+          "negative_rows": 5488
+        },
+        "cls12": {
+          "training_rows": 26304,
+          "positive_rows": 13152,
+          "negative_rows": 13152
+        },
+        "cls25": {
+          "training_rows": 54752,
+          "positive_rows": 27376,
+          "negative_rows": 27376
+        }
+      },
+      "sha256": "bb4429d39a5483a15f2eb89cd8732b75a5d66afa58697231be4e240f2a47b06b"
+    },
+    {
+      "month": "202201",
+      "rows": 90640,
+      "sections": 304,
+      "min_rows_per_section": 272,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 91200,
+      "pit_present_rows": 91200,
+      "earliest_origin": "2022-01-04 09:45:00",
+      "latest_origin": "2022-01-28 15:00:00",
+      "latest_endpoint": "2022-02-07 15:00:00",
+      "latest_risk_source": "2022-01-26 00:00:00",
+      "row_key_sha256": "f84b9ac2466d8f2ef82bdaee7f697811404d708f3788e48237851965819a2119",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 9088,
+          "positive_rows": 4544,
+          "negative_rows": 4544
+        },
+        "cls12": {
+          "training_rows": 21792,
+          "positive_rows": 10896,
+          "negative_rows": 10896
+        },
+        "cls25": {
+          "training_rows": 45376,
+          "positive_rows": 22688,
+          "negative_rows": 22688
+        }
+      },
+      "sha256": "b7689f11adb6f14a6ac107318a96ba45bde4ed1a394dc5012a32f014637390fb"
+    },
+    {
+      "month": "202202",
+      "rows": 76800,
+      "sections": 256,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 76800,
+      "pit_present_rows": 76800,
+      "earliest_origin": "2022-02-07 09:45:00",
+      "latest_origin": "2022-02-28 15:00:00",
+      "latest_endpoint": "2022-03-01 15:00:00",
+      "latest_risk_source": "2022-02-24 00:00:00",
+      "row_key_sha256": "16bcf207c3475f4e22322b3c868e28468a7a513366162231115b29962deb5250",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 7680,
+          "positive_rows": 3840,
+          "negative_rows": 3840
+        },
+        "cls12": {
+          "training_rows": 18432,
+          "positive_rows": 9216,
+          "negative_rows": 9216
+        },
+        "cls25": {
+          "training_rows": 38400,
+          "positive_rows": 19200,
+          "negative_rows": 19200
+        }
+      },
+      "sha256": "6f96a8d0bb4199c2435e73b3995d322762431c271ed5671628ebebabe890850d"
+    },
+    {
+      "month": "202203",
+      "rows": 110352,
+      "sections": 368,
+      "min_rows_per_section": 299,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 110400,
+      "pit_present_rows": 110400,
+      "earliest_origin": "2022-03-01 09:45:00",
+      "latest_origin": "2022-03-31 15:00:00",
+      "latest_endpoint": "2022-04-01 15:00:00",
+      "latest_risk_source": "2022-03-29 00:00:00",
+      "row_key_sha256": "1dfe8cbf35b3318a596eb9f2749a2cc5958374b9835e0e4ce9c92ce89453742c",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 11040,
+          "positive_rows": 5520,
+          "negative_rows": 5520
+        },
+        "cls12": {
+          "training_rows": 26496,
+          "positive_rows": 13248,
+          "negative_rows": 13248
+        },
+        "cls25": {
+          "training_rows": 55200,
+          "positive_rows": 27600,
+          "negative_rows": 27600
+        }
+      },
+      "sha256": "88fb7eedd4fc84a5c5dbe79df341c6c1648e0309053077e6a730f03002c7b0ae"
+    },
+    {
+      "month": "202204",
+      "rows": 90960,
+      "sections": 304,
+      "min_rows_per_section": 298,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 91200,
+      "pit_present_rows": 91200,
+      "earliest_origin": "2022-04-01 09:45:00",
+      "latest_origin": "2022-04-29 15:00:00",
+      "latest_endpoint": "2022-05-05 15:00:00",
+      "latest_risk_source": "2022-04-27 00:00:00",
+      "row_key_sha256": "3e132ed866da75ac7e058ce566d17f577675c697e273e8384bf63065839c2cc3",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 9120,
+          "positive_rows": 4560,
+          "negative_rows": 4560
+        },
+        "cls12": {
+          "training_rows": 21888,
+          "positive_rows": 10944,
+          "negative_rows": 10944
+        },
+        "cls25": {
+          "training_rows": 45600,
+          "positive_rows": 22800,
+          "negative_rows": 22800
+        }
+      },
+      "sha256": "c5e6367c03a979c93a4cb2e991a3b83f2d087338fb666815cda97fa2d3c085fe"
+    },
+    {
+      "month": "202205",
+      "rows": 91152,
+      "sections": 304,
+      "min_rows_per_section": 299,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 91200,
+      "pit_present_rows": 91200,
+      "earliest_origin": "2022-05-05 09:45:00",
+      "latest_origin": "2022-05-31 15:00:00",
+      "latest_endpoint": "2022-06-01 15:00:00",
+      "latest_risk_source": "2022-05-27 00:00:00",
+      "row_key_sha256": "cffcd7d5e6b65a8318381d50ca745cda9ef0a5fcf4789431188b871d0c1ba932",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 9120,
+          "positive_rows": 4560,
+          "negative_rows": 4560
+        },
+        "cls12": {
+          "training_rows": 21888,
+          "positive_rows": 10944,
+          "negative_rows": 10944
+        },
+        "cls25": {
+          "training_rows": 45600,
+          "positive_rows": 22800,
+          "negative_rows": 22800
+        }
+      },
+      "sha256": "41ebcd22a8b75dc3e796c62e3993eef732cba19d943960d227a6d4ab77829c15"
+    },
+    {
+      "month": "202206",
+      "rows": 99904,
+      "sections": 336,
+      "min_rows_per_section": 272,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 100800,
+      "pit_present_rows": 100800,
+      "earliest_origin": "2022-06-01 09:45:00",
+      "latest_origin": "2022-06-30 15:00:00",
+      "latest_endpoint": "2022-07-01 15:00:00",
+      "latest_risk_source": "2022-06-28 00:00:00",
+      "row_key_sha256": "982a51190ff0dea3f549689dbd70dcd6147616cfc364124d3c20c4199af5260d",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10016,
+          "positive_rows": 5008,
+          "negative_rows": 5008
+        },
+        "cls12": {
+          "training_rows": 24000,
+          "positive_rows": 12000,
+          "negative_rows": 12000
+        },
+        "cls25": {
+          "training_rows": 49952,
+          "positive_rows": 24976,
+          "negative_rows": 24976
+        }
+      },
+      "sha256": "040eb47b0fc6bfc1ffcc7be24aaa5635b33872ccead56509b315675981715be1"
+    },
+    {
+      "month": "202207",
+      "rows": 100336,
+      "sections": 336,
+      "min_rows_per_section": 272,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 100800,
+      "pit_present_rows": 100800,
+      "earliest_origin": "2022-07-01 09:45:00",
+      "latest_origin": "2022-07-29 15:00:00",
+      "latest_endpoint": "2022-08-01 15:00:00",
+      "latest_risk_source": "2022-07-27 00:00:00",
+      "row_key_sha256": "83e579312eb6ab03ce6402bfca0d9745a575de6179e36d5e5e8e8f83ef511c68",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10048,
+          "positive_rows": 5024,
+          "negative_rows": 5024
+        },
+        "cls12": {
+          "training_rows": 24096,
+          "positive_rows": 12048,
+          "negative_rows": 12048
+        },
+        "cls25": {
+          "training_rows": 50176,
+          "positive_rows": 25088,
+          "negative_rows": 25088
+        }
+      },
+      "sha256": "80c5b1f3a5c13741076e40fb6e63cd9ccd64790da4f1f0b05640b353360447dd"
+    },
+    {
+      "month": "202208",
+      "rows": 110096,
+      "sections": 368,
+      "min_rows_per_section": 298,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 110400,
+      "pit_present_rows": 110400,
+      "earliest_origin": "2022-08-01 09:45:00",
+      "latest_origin": "2022-08-31 15:00:00",
+      "latest_endpoint": "2022-09-01 15:00:00",
+      "latest_risk_source": "2022-08-29 00:00:00",
+      "row_key_sha256": "b68ec09e59429542a68d5905adb7b9936f0de9875874af9fab557b4636affe56",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 11040,
+          "positive_rows": 5520,
+          "negative_rows": 5520
+        },
+        "cls12": {
+          "training_rows": 26496,
+          "positive_rows": 13248,
+          "negative_rows": 13248
+        },
+        "cls25": {
+          "training_rows": 55200,
+          "positive_rows": 27600,
+          "negative_rows": 27600
+        }
+      },
+      "sha256": "cd17cc5478a59ff302c0324d3e563a3f6dda1794e0f2ee240a06d4dc622a93af"
+    },
+    {
+      "month": "202209",
+      "rows": 100800,
+      "sections": 336,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 100800,
+      "pit_present_rows": 100800,
+      "earliest_origin": "2022-09-01 09:45:00",
+      "latest_origin": "2022-09-30 15:00:00",
+      "latest_endpoint": "2022-10-10 15:00:00",
+      "latest_risk_source": "2022-09-28 00:00:00",
+      "row_key_sha256": "010dd674af6d927c5ab6dd25e950d4fa3e8e1d981fa89f9bceae3931a0d75bce",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10080,
+          "positive_rows": 5040,
+          "negative_rows": 5040
+        },
+        "cls12": {
+          "training_rows": 24192,
+          "positive_rows": 12096,
+          "negative_rows": 12096
+        },
+        "cls25": {
+          "training_rows": 50400,
+          "positive_rows": 25200,
+          "negative_rows": 25200
+        }
+      },
+      "sha256": "10ef57799242e040a06cee96ebf013e4bd064fcb4bf524f9fe23e9e49e041fb7"
+    },
+    {
+      "month": "202210",
+      "rows": 76768,
+      "sections": 256,
+      "min_rows_per_section": 299,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 76800,
+      "pit_present_rows": 76800,
+      "earliest_origin": "2022-10-10 09:45:00",
+      "latest_origin": "2022-10-31 15:00:00",
+      "latest_endpoint": "2022-11-01 15:00:00",
+      "latest_risk_source": "2022-10-27 00:00:00",
+      "row_key_sha256": "9e32495925753f6cf83bec46449c59ac06c416838eb892492cc86e6e1c087c33",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 7680,
+          "positive_rows": 3840,
+          "negative_rows": 3840
+        },
+        "cls12": {
+          "training_rows": 18432,
+          "positive_rows": 9216,
+          "negative_rows": 9216
+        },
+        "cls25": {
+          "training_rows": 38400,
+          "positive_rows": 19200,
+          "negative_rows": 19200
+        }
+      },
+      "sha256": "6f0a45e004e977d25054adcc381c7f4c79e8130fe3d4cf3639246ac13e91e3de"
+    },
+    {
+      "month": "202211",
+      "rows": 104892,
+      "sections": 352,
+      "min_rows_per_section": 123,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 105423,
+      "pit_present_rows": 105423,
+      "earliest_origin": "2022-11-01 09:45:00",
+      "latest_origin": "2022-11-30 15:00:00",
+      "latest_endpoint": "2022-12-01 15:00:00",
+      "latest_risk_source": "2022-11-28 00:00:00",
+      "row_key_sha256": "9d80c721504574d14a23e1e9f3ec18a4a3c601bc797ffafed07870bc0f3f1ae1",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10496,
+          "positive_rows": 5248,
+          "negative_rows": 5248
+        },
+        "cls12": {
+          "training_rows": 25176,
+          "positive_rows": 12588,
+          "negative_rows": 12588
+        },
+        "cls25": {
+          "training_rows": 52448,
+          "positive_rows": 26224,
+          "negative_rows": 26224
+        }
+      },
+      "sha256": "87d582f42c1d421b3fb3b61c7a8287b469b04564c3ee222f01f26b570e04ccdb"
+    },
+    {
+      "month": "202212",
+      "rows": 104944,
+      "sections": 352,
+      "min_rows_per_section": 285,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 105600,
+      "pit_present_rows": 105600,
+      "earliest_origin": "2022-12-01 09:45:00",
+      "latest_origin": "2022-12-30 15:00:00",
+      "latest_endpoint": "2023-01-03 15:00:00",
+      "latest_risk_source": "2022-12-28 00:00:00",
+      "row_key_sha256": "8f6ed91979e5fa63b2dafca7ecca29b729d3e4468130e700f05ea9dab1176ece",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10560,
+          "positive_rows": 5280,
+          "negative_rows": 5280
+        },
+        "cls12": {
+          "training_rows": 25280,
+          "positive_rows": 12640,
+          "negative_rows": 12640
+        },
+        "cls25": {
+          "training_rows": 52608,
+          "positive_rows": 26304,
+          "negative_rows": 26304
+        }
+      },
+      "sha256": "5646cd4c6da6f67a1ee203fcde031dafc6dd63d82d5dcdffba49c3be2f69746c"
+    },
+    {
+      "month": "202301",
+      "rows": 76560,
+      "sections": 256,
+      "min_rows_per_section": 285,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 76800,
+      "pit_present_rows": 76800,
+      "earliest_origin": "2023-01-03 09:45:00",
+      "latest_origin": "2023-01-31 15:00:00",
+      "latest_endpoint": "2023-02-01 15:00:00",
+      "latest_risk_source": "2023-01-20 00:00:00",
+      "row_key_sha256": "bacf61658dd112253ed4f1a111125a983cb237e14b8341f02394e88086feb20f",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 7680,
+          "positive_rows": 3840,
+          "negative_rows": 3840
+        },
+        "cls12": {
+          "training_rows": 18400,
+          "positive_rows": 9200,
+          "negative_rows": 9200
+        },
+        "cls25": {
+          "training_rows": 38304,
+          "positive_rows": 19152,
+          "negative_rows": 19152
+        }
+      },
+      "sha256": "8d9fa7c5ac2082c5729b1a4d3ae4a4cbcf8c82f1110c78380c2044177d5cf861"
+    },
+    {
+      "month": "202302",
+      "rows": 96000,
+      "sections": 320,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 96000,
+      "pit_present_rows": 96000,
+      "earliest_origin": "2023-02-01 09:45:00",
+      "latest_origin": "2023-02-28 15:00:00",
+      "latest_endpoint": "2023-03-01 15:00:00",
+      "latest_risk_source": "2023-02-24 00:00:00",
+      "row_key_sha256": "7b3f569e04e36fe651684f8ebcc5cf27f8bc0e3842216fd55a8b0e3a9fda9954",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 9600,
+          "positive_rows": 4800,
+          "negative_rows": 4800
+        },
+        "cls12": {
+          "training_rows": 23040,
+          "positive_rows": 11520,
+          "negative_rows": 11520
+        },
+        "cls25": {
+          "training_rows": 48000,
+          "positive_rows": 24000,
+          "negative_rows": 24000
+        }
+      },
+      "sha256": "2d2b2af47568d28b64c9730340b4751f0fdf2d71f08cdbd86edc2080f24fa321"
+    },
+    {
+      "month": "202303",
+      "rows": 110400,
+      "sections": 368,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 110400,
+      "pit_present_rows": 110400,
+      "earliest_origin": "2023-03-01 09:45:00",
+      "latest_origin": "2023-03-31 15:00:00",
+      "latest_endpoint": "2023-04-03 15:00:00",
+      "latest_risk_source": "2023-03-29 00:00:00",
+      "row_key_sha256": "d7cecfa26d77a7e308188a18c6c499b0596dedef2109a92d731f4ad41381af1f",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 11040,
+          "positive_rows": 5520,
+          "negative_rows": 5520
+        },
+        "cls12": {
+          "training_rows": 26496,
+          "positive_rows": 13248,
+          "negative_rows": 13248
+        },
+        "cls25": {
+          "training_rows": 55200,
+          "positive_rows": 27600,
+          "negative_rows": 27600
+        }
+      },
+      "sha256": "cb0a09323a75e47053927901424432025706ea1fc3749f9294c845e5891630fb"
+    },
+    {
+      "month": "202304",
+      "rows": 91200,
+      "sections": 304,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 91200,
+      "pit_present_rows": 91200,
+      "earliest_origin": "2023-04-03 09:45:00",
+      "latest_origin": "2023-04-28 15:00:00",
+      "latest_endpoint": "2023-05-04 15:00:00",
+      "latest_risk_source": "2023-04-26 00:00:00",
+      "row_key_sha256": "99b1cdeb5e94e69648fe8d0304d548dc346730b47705e016ca88aaf98b2c318d",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 9120,
+          "positive_rows": 4560,
+          "negative_rows": 4560
+        },
+        "cls12": {
+          "training_rows": 21888,
+          "positive_rows": 10944,
+          "negative_rows": 10944
+        },
+        "cls25": {
+          "training_rows": 45600,
+          "positive_rows": 22800,
+          "negative_rows": 22800
+        }
+      },
+      "sha256": "083bec4a2cdbad40ccb59e1f12a5999ffad7e824bbc067ddec209855a5ed12a3"
+    },
+    {
+      "month": "202305",
+      "rows": 96000,
+      "sections": 320,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 96000,
+      "pit_present_rows": 96000,
+      "earliest_origin": "2023-05-04 09:45:00",
+      "latest_origin": "2023-05-31 15:00:00",
+      "latest_endpoint": "2023-06-01 15:00:00",
+      "latest_risk_source": "2023-05-29 00:00:00",
+      "row_key_sha256": "38801ae7f2cda134d00bc85a0e306f6b2462469fa454771ea8b3e6615e5ee94a",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 9600,
+          "positive_rows": 4800,
+          "negative_rows": 4800
+        },
+        "cls12": {
+          "training_rows": 23040,
+          "positive_rows": 11520,
+          "negative_rows": 11520
+        },
+        "cls25": {
+          "training_rows": 48000,
+          "positive_rows": 24000,
+          "negative_rows": 24000
+        }
+      },
+      "sha256": "aefb15e1fb3ff7123135bcab11eee1794ea5c68e6117e9e8a1848c3b6eee9218"
+    },
+    {
+      "month": "202306",
+      "rows": 95632,
+      "sections": 320,
+      "min_rows_per_section": 291,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 96000,
+      "pit_present_rows": 96000,
+      "earliest_origin": "2023-06-01 09:45:00",
+      "latest_origin": "2023-06-30 15:00:00",
+      "latest_endpoint": "2023-07-03 15:00:00",
+      "latest_risk_source": "2023-06-28 00:00:00",
+      "row_key_sha256": "72852553f32823bec913f59e038f2a768e73fda36df5884f890339465ff31dae",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 9600,
+          "positive_rows": 4800,
+          "negative_rows": 4800
+        },
+        "cls12": {
+          "training_rows": 22976,
+          "positive_rows": 11488,
+          "negative_rows": 11488
+        },
+        "cls25": {
+          "training_rows": 47872,
+          "positive_rows": 23936,
+          "negative_rows": 23936
+        }
+      },
+      "sha256": "a36e2babed78fd4fafb66fef32058c41223cda8aecc793cce5a65153fababe15"
+    },
+    {
+      "month": "202307",
+      "rows": 100656,
+      "sections": 336,
+      "min_rows_per_section": 291,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 100800,
+      "pit_present_rows": 100800,
+      "earliest_origin": "2023-07-03 09:45:00",
+      "latest_origin": "2023-07-31 15:00:00",
+      "latest_endpoint": "2023-08-01 15:00:00",
+      "latest_risk_source": "2023-07-27 00:00:00",
+      "row_key_sha256": "aa63b039bb40d9581923c5e69e3c6faf9d127e437accec3cded1d08a5f923422",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10080,
+          "positive_rows": 5040,
+          "negative_rows": 5040
+        },
+        "cls12": {
+          "training_rows": 24160,
+          "positive_rows": 12080,
+          "negative_rows": 12080
+        },
+        "cls25": {
+          "training_rows": 50336,
+          "positive_rows": 25168,
+          "negative_rows": 25168
+        }
+      },
+      "sha256": "d7ad61329af35c5677eb0c429be2bec38cc8b8eeb1771b3c118890d9e1adfea4"
+    },
+    {
+      "month": "202308",
+      "rows": 110400,
+      "sections": 368,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 110400,
+      "pit_present_rows": 110400,
+      "earliest_origin": "2023-08-01 09:45:00",
+      "latest_origin": "2023-08-31 15:00:00",
+      "latest_endpoint": "2023-09-01 15:00:00",
+      "latest_risk_source": "2023-08-29 00:00:00",
+      "row_key_sha256": "7394ec487142bd718bfaa3968906152c10f0c3ebd1e57d193d1827b68a339d33",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 11040,
+          "positive_rows": 5520,
+          "negative_rows": 5520
+        },
+        "cls12": {
+          "training_rows": 26496,
+          "positive_rows": 13248,
+          "negative_rows": 13248
+        },
+        "cls25": {
+          "training_rows": 55200,
+          "positive_rows": 27600,
+          "negative_rows": 27600
+        }
+      },
+      "sha256": "f336ea4071492eef5e152f1df3746846e667cb76e144eb84c5cb3c9d8937d7fa"
+    },
+    {
+      "month": "202309",
+      "rows": 96000,
+      "sections": 320,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 96000,
+      "pit_present_rows": 96000,
+      "earliest_origin": "2023-09-01 09:45:00",
+      "latest_origin": "2023-09-28 15:00:00",
+      "latest_endpoint": "2023-10-09 15:00:00",
+      "latest_risk_source": "2023-09-26 00:00:00",
+      "row_key_sha256": "5bb02b462a5110736696ef50b264c46b45de0326f5f679a23a9473fe9572db13",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 9600,
+          "positive_rows": 4800,
+          "negative_rows": 4800
+        },
+        "cls12": {
+          "training_rows": 23040,
+          "positive_rows": 11520,
+          "negative_rows": 11520
+        },
+        "cls25": {
+          "training_rows": 48000,
+          "positive_rows": 24000,
+          "negative_rows": 24000
+        }
+      },
+      "sha256": "bd91382dcf932272d0b162d32dcae7551cc8ba1ded04aba7a1930e844c86fa71"
+    },
+    {
+      "month": "202310",
+      "rows": 81600,
+      "sections": 272,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 81600,
+      "pit_present_rows": 81600,
+      "earliest_origin": "2023-10-09 09:45:00",
+      "latest_origin": "2023-10-31 15:00:00",
+      "latest_endpoint": "2023-11-01 15:00:00",
+      "latest_risk_source": "2023-10-27 00:00:00",
+      "row_key_sha256": "dd791b78da7aeb4b8b24cc6e32ac53c2bf4908917f772968aca4ec0dae38a7c2",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 8160,
+          "positive_rows": 4080,
+          "negative_rows": 4080
+        },
+        "cls12": {
+          "training_rows": 19584,
+          "positive_rows": 9792,
+          "negative_rows": 9792
+        },
+        "cls25": {
+          "training_rows": 40800,
+          "positive_rows": 20400,
+          "negative_rows": 20400
+        }
+      },
+      "sha256": "ae76890636b7828a565e9ffaeae7d9bbec7efb5a279ed790d2af5a4c420eb02d"
+    },
+    {
+      "month": "202311",
+      "rows": 105600,
+      "sections": 352,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 105600,
+      "pit_present_rows": 105600,
+      "earliest_origin": "2023-11-01 09:45:00",
+      "latest_origin": "2023-11-30 15:00:00",
+      "latest_endpoint": "2023-12-01 15:00:00",
+      "latest_risk_source": "2023-11-28 00:00:00",
+      "row_key_sha256": "2a5f2af259f82a288718eed6992d436650071cb2ad81f3125f9ae888a451ed88",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10560,
+          "positive_rows": 5280,
+          "negative_rows": 5280
+        },
+        "cls12": {
+          "training_rows": 25344,
+          "positive_rows": 12672,
+          "negative_rows": 12672
+        },
+        "cls25": {
+          "training_rows": 52800,
+          "positive_rows": 26400,
+          "negative_rows": 26400
+        }
+      },
+      "sha256": "ae04bfbf3ec6725d4925ee71f7a370b3308ca85743597c4f59be44f33025a0bb"
+    },
+    {
+      "month": "202312",
+      "rows": 100128,
+      "sections": 336,
+      "min_rows_per_section": 286,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 100800,
+      "pit_present_rows": 100800,
+      "earliest_origin": "2023-12-01 09:45:00",
+      "latest_origin": "2023-12-29 15:00:00",
+      "latest_endpoint": "2024-01-02 15:00:00",
+      "latest_risk_source": "2023-12-27 00:00:00",
+      "row_key_sha256": "55618cb451a8659e26e181771e70950068455825eb860ed9fc3acdaef73c9853",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10080,
+          "positive_rows": 5040,
+          "negative_rows": 5040
+        },
+        "cls12": {
+          "training_rows": 24096,
+          "positive_rows": 12048,
+          "negative_rows": 12048
+        },
+        "cls25": {
+          "training_rows": 50112,
+          "positive_rows": 25056,
+          "negative_rows": 25056
+        }
+      },
+      "sha256": "70521a466d765f00f8ba1e6f47a99c106b1a620d2b049b5499860f4ff58d33f8"
+    },
+    {
+      "month": "202401",
+      "rows": 105600,
+      "sections": 352,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 105600,
+      "pit_present_rows": 105600,
+      "earliest_origin": "2024-01-02 09:45:00",
+      "latest_origin": "2024-01-31 15:00:00",
+      "latest_endpoint": "2024-02-01 15:00:00",
+      "latest_risk_source": "2024-01-29 00:00:00",
+      "row_key_sha256": "0955185e0c9ecab9fbf59b0069952db8b024457d5aadd8f1539e0ffdfb33f0b6",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10560,
+          "positive_rows": 5280,
+          "negative_rows": 5280
+        },
+        "cls12": {
+          "training_rows": 25344,
+          "positive_rows": 12672,
+          "negative_rows": 12672
+        },
+        "cls25": {
+          "training_rows": 52800,
+          "positive_rows": 26400,
+          "negative_rows": 26400
+        }
+      },
+      "sha256": "4b308fbb9ecc8260dd317b4696a546b194461d4aa341c49d6cd6d81d2f745e4d"
+    },
+    {
+      "month": "202402",
+      "rows": 72000,
+      "sections": 240,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 72000,
+      "pit_present_rows": 72000,
+      "earliest_origin": "2024-02-01 09:45:00",
+      "latest_origin": "2024-02-29 15:00:00",
+      "latest_endpoint": "2024-03-01 15:00:00",
+      "latest_risk_source": "2024-02-27 00:00:00",
+      "row_key_sha256": "659ff0447a1b38f98080a2f81a827344956a4b9ee9fffab2b099861ed98629b3",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 7200,
+          "positive_rows": 3600,
+          "negative_rows": 3600
+        },
+        "cls12": {
+          "training_rows": 17280,
+          "positive_rows": 8640,
+          "negative_rows": 8640
+        },
+        "cls25": {
+          "training_rows": 36000,
+          "positive_rows": 18000,
+          "negative_rows": 18000
+        }
+      },
+      "sha256": "453b084edadab7a7ab921559faee35ab678d7dcb64c56f5c9d5fa349836e0c91"
+    },
+    {
+      "month": "202403",
+      "rows": 100704,
+      "sections": 336,
+      "min_rows_per_section": 299,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 100800,
+      "pit_present_rows": 100800,
+      "earliest_origin": "2024-03-01 09:45:00",
+      "latest_origin": "2024-03-29 15:00:00",
+      "latest_endpoint": "2024-04-01 15:00:00",
+      "latest_risk_source": "2024-03-27 00:00:00",
+      "row_key_sha256": "ea1b8c067c7744916bfc4f502bb1304e380e89801d28a8f7cbc3bfec5f300f48",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10080,
+          "positive_rows": 5040,
+          "negative_rows": 5040
+        },
+        "cls12": {
+          "training_rows": 24192,
+          "positive_rows": 12096,
+          "negative_rows": 12096
+        },
+        "cls25": {
+          "training_rows": 50400,
+          "positive_rows": 25200,
+          "negative_rows": 25200
+        }
+      },
+      "sha256": "04a85227cd2a60f87c733203b1c8c3fdec6f5a768162e1c8793cff17caf675cb"
+    },
+    {
+      "month": "202404",
+      "rows": 96000,
+      "sections": 320,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 96000,
+      "pit_present_rows": 96000,
+      "earliest_origin": "2024-04-01 09:45:00",
+      "latest_origin": "2024-04-30 15:00:00",
+      "latest_endpoint": "2024-05-06 15:00:00",
+      "latest_risk_source": "2024-04-26 00:00:00",
+      "row_key_sha256": "292f7d456e5c6dc84d522036eb83703a9a3a3b1bda366da0c13da3a4f5a7859c",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 9600,
+          "positive_rows": 4800,
+          "negative_rows": 4800
+        },
+        "cls12": {
+          "training_rows": 23040,
+          "positive_rows": 11520,
+          "negative_rows": 11520
+        },
+        "cls25": {
+          "training_rows": 48000,
+          "positive_rows": 24000,
+          "negative_rows": 24000
+        }
+      },
+      "sha256": "1899bd05d0c87be3a28ca4fd990ae7ae1e9779d459c71b14476de563cf1d1edb"
+    },
+    {
+      "month": "202405",
+      "rows": 96000,
+      "sections": 320,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 96000,
+      "pit_present_rows": 96000,
+      "earliest_origin": "2024-05-06 09:45:00",
+      "latest_origin": "2024-05-31 15:00:00",
+      "latest_endpoint": "2024-06-03 15:00:00",
+      "latest_risk_source": "2024-05-29 00:00:00",
+      "row_key_sha256": "5ca1f1f6e34b976aec785f1c6b3608abc1316df9285be2a6e7de24fbe7924720",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 9600,
+          "positive_rows": 4800,
+          "negative_rows": 4800
+        },
+        "cls12": {
+          "training_rows": 23040,
+          "positive_rows": 11520,
+          "negative_rows": 11520
+        },
+        "cls25": {
+          "training_rows": 48000,
+          "positive_rows": 24000,
+          "negative_rows": 24000
+        }
+      },
+      "sha256": "9cb3fc2bdc051305e3244a0cdcc48de5ca092e117db2f00009f33e3c8b806bb7"
+    },
+    {
+      "month": "202406",
+      "rows": 90624,
+      "sections": 304,
+      "min_rows_per_section": 288,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 91200,
+      "pit_present_rows": 91200,
+      "earliest_origin": "2024-06-03 09:45:00",
+      "latest_origin": "2024-06-28 15:00:00",
+      "latest_endpoint": "2024-07-01 15:00:00",
+      "latest_risk_source": "2024-06-26 00:00:00",
+      "row_key_sha256": "a8863697cedfed637ca98b9082858108d81f6c2acbe4c6c6b616c1ec8a1e3728",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 9120,
+          "positive_rows": 4560,
+          "negative_rows": 4560
+        },
+        "cls12": {
+          "training_rows": 21792,
+          "positive_rows": 10896,
+          "negative_rows": 10896
+        },
+        "cls25": {
+          "training_rows": 45312,
+          "positive_rows": 22656,
+          "negative_rows": 22656
+        }
+      },
+      "sha256": "bec9fb54e5b9d2d38f1431d57f9b803bf64c2a53fba87812374a9e0ee1fb5487"
+    },
+    {
+      "month": "202407",
+      "rows": 110240,
+      "sections": 368,
+      "min_rows_per_section": 299,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 110400,
+      "pit_present_rows": 110400,
+      "earliest_origin": "2024-07-01 09:45:00",
+      "latest_origin": "2024-07-31 15:00:00",
+      "latest_endpoint": "2024-08-01 15:00:00",
+      "latest_risk_source": "2024-07-29 00:00:00",
+      "row_key_sha256": "6386e591108492c7609fa0a9846695d9d540cf89332ed880f424c6046b75c909",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 11040,
+          "positive_rows": 5520,
+          "negative_rows": 5520
+        },
+        "cls12": {
+          "training_rows": 26496,
+          "positive_rows": 13248,
+          "negative_rows": 13248
+        },
+        "cls25": {
+          "training_rows": 55200,
+          "positive_rows": 27600,
+          "negative_rows": 27600
+        }
+      },
+      "sha256": "c41a92de1a7bc655842f19c96be430d649730cf46aa74107462725ef447cc7a4"
+    },
+    {
+      "month": "202408",
+      "rows": 105456,
+      "sections": 352,
+      "min_rows_per_section": 299,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 105600,
+      "pit_present_rows": 105600,
+      "earliest_origin": "2024-08-01 09:45:00",
+      "latest_origin": "2024-08-30 15:00:00",
+      "latest_endpoint": "2024-09-02 15:00:00",
+      "latest_risk_source": "2024-08-28 00:00:00",
+      "row_key_sha256": "761a2a1e8590384b9a65603a644b7a1dcba24450c66f0389e85e7ed968f78e76",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10560,
+          "positive_rows": 5280,
+          "negative_rows": 5280
+        },
+        "cls12": {
+          "training_rows": 25344,
+          "positive_rows": 12672,
+          "negative_rows": 12672
+        },
+        "cls25": {
+          "training_rows": 52800,
+          "positive_rows": 26400,
+          "negative_rows": 26400
+        }
+      },
+      "sha256": "cab47e7d8eed72941aee2bb38def5705179fb7553998675cbec98f39e6daeab1"
+    },
+    {
+      "month": "202409",
+      "rows": 89720,
+      "sections": 304,
+      "min_rows_per_section": 227,
+      "max_rows_per_section": 298,
+      "raw_present_rows": 90984,
+      "pit_present_rows": 90984,
+      "earliest_origin": "2024-09-02 09:45:00",
+      "latest_origin": "2024-09-30 15:00:00",
+      "latest_endpoint": "2024-10-08 15:00:00",
+      "latest_risk_source": "2024-09-26 00:00:00",
+      "row_key_sha256": "050308aa8c02d62e62e07f73dcaf575bff825e0c40485fa08d093704c6f06d5a",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 9072,
+          "positive_rows": 4536,
+          "negative_rows": 4536
+        },
+        "cls12": {
+          "training_rows": 21760,
+          "positive_rows": 10880,
+          "negative_rows": 10880
+        },
+        "cls25": {
+          "training_rows": 45056,
+          "positive_rows": 22528,
+          "negative_rows": 22528
+        }
+      },
+      "sha256": "e41cc361394a076c892d26bfe75a04d7094431c740eb20827e51acb6b460d98c"
+    },
+    {
+      "month": "202410",
+      "rows": 86336,
+      "sections": 288,
+      "min_rows_per_section": 298,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 86400,
+      "pit_present_rows": 86400,
+      "earliest_origin": "2024-10-08 09:45:00",
+      "latest_origin": "2024-10-31 15:00:00",
+      "latest_endpoint": "2024-11-01 15:00:00",
+      "latest_risk_source": "2024-10-29 00:00:00",
+      "row_key_sha256": "9fb3dc734af439a0778a92cb0ab049e22d25eb5781dcb09d593bc44ac7e9f735",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 8640,
+          "positive_rows": 4320,
+          "negative_rows": 4320
+        },
+        "cls12": {
+          "training_rows": 20736,
+          "positive_rows": 10368,
+          "negative_rows": 10368
+        },
+        "cls25": {
+          "training_rows": 43200,
+          "positive_rows": 21600,
+          "negative_rows": 21600
+        }
+      },
+      "sha256": "a7da48eb960954e6b550686de0804e136436307760f5f39f4f7795a3f69a7e5c"
+    },
+    {
+      "month": "202411",
+      "rows": 100800,
+      "sections": 336,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 100800,
+      "pit_present_rows": 100800,
+      "earliest_origin": "2024-11-01 09:45:00",
+      "latest_origin": "2024-11-29 15:00:00",
+      "latest_endpoint": "2024-12-02 15:00:00",
+      "latest_risk_source": "2024-11-27 00:00:00",
+      "row_key_sha256": "3a6eb43d902eee75a993f3db79da2018a9fad61e556272b901fcc948525f0a68",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10080,
+          "positive_rows": 5040,
+          "negative_rows": 5040
+        },
+        "cls12": {
+          "training_rows": 24192,
+          "positive_rows": 12096,
+          "negative_rows": 12096
+        },
+        "cls25": {
+          "training_rows": 50400,
+          "positive_rows": 25200,
+          "negative_rows": 25200
+        }
+      },
+      "sha256": "47f20699850e1c3baa10dbb46b360d5c64928a3770ec3312fdb8b078cc4bd05e"
+    },
+    {
+      "month": "202412",
+      "rows": 104704,
+      "sections": 352,
+      "min_rows_per_section": 284,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 105600,
+      "pit_present_rows": 105600,
+      "earliest_origin": "2024-12-02 09:45:00",
+      "latest_origin": "2024-12-31 15:00:00",
+      "latest_endpoint": "2025-01-02 15:00:00",
+      "latest_risk_source": "2024-12-27 00:00:00",
+      "row_key_sha256": "e6fa37540b1b669d58bf09147abed2a3b419ade2cd2ec52b324011486a3ac77a",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10560,
+          "positive_rows": 5280,
+          "negative_rows": 5280
+        },
+        "cls12": {
+          "training_rows": 25152,
+          "positive_rows": 12576,
+          "negative_rows": 12576
+        },
+        "cls25": {
+          "training_rows": 52416,
+          "positive_rows": 26208,
+          "negative_rows": 26208
+        }
+      },
+      "sha256": "1ebb4975601f067af18cd6e906f63c111b271101a8f769898e50e4d2f6e76aa7"
+    },
+    {
+      "month": "202501",
+      "rows": 86256,
+      "sections": 288,
+      "min_rows_per_section": 299,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 86400,
+      "pit_present_rows": 86400,
+      "earliest_origin": "2025-01-02 09:45:00",
+      "latest_origin": "2025-01-27 15:00:00",
+      "latest_endpoint": "2025-02-05 15:00:00",
+      "latest_risk_source": "2025-01-23 00:00:00",
+      "row_key_sha256": "301ae4d5b1d989acc9745ae0ac586aabe513cd30b34a974f74d285e7898c0cb0",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 8640,
+          "positive_rows": 4320,
+          "negative_rows": 4320
+        },
+        "cls12": {
+          "training_rows": 20736,
+          "positive_rows": 10368,
+          "negative_rows": 10368
+        },
+        "cls25": {
+          "training_rows": 43200,
+          "positive_rows": 21600,
+          "negative_rows": 21600
+        }
+      },
+      "sha256": "cc15ce981d092ad244bea2f5033ec7d20f6e9c78395ac7d691a65a33b5b26bfb"
+    },
+    {
+      "month": "202502",
+      "rows": 85968,
+      "sections": 288,
+      "min_rows_per_section": 298,
+      "max_rows_per_section": 299,
+      "raw_present_rows": 86400,
+      "pit_present_rows": 86400,
+      "earliest_origin": "2025-02-05 09:45:00",
+      "latest_origin": "2025-02-28 15:00:00",
+      "latest_endpoint": "2025-03-03 15:00:00",
+      "latest_risk_source": "2025-02-26 00:00:00",
+      "row_key_sha256": "2d91522d140847d2b565416bd91f962c4ec40ccd127f9a1b5e1b34ae0fba3fbc",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 8640,
+          "positive_rows": 4320,
+          "negative_rows": 4320
+        },
+        "cls12": {
+          "training_rows": 20736,
+          "positive_rows": 10368,
+          "negative_rows": 10368
+        },
+        "cls25": {
+          "training_rows": 43200,
+          "positive_rows": 21600,
+          "negative_rows": 21600
+        }
+      },
+      "sha256": "ebe6ed44821212d31dee1aff70f72526cb1568494dca769bf1dfa4ba1568adcb"
+    },
+    {
+      "month": "202503",
+      "rows": 100384,
+      "sections": 336,
+      "min_rows_per_section": 298,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 100800,
+      "pit_present_rows": 100800,
+      "earliest_origin": "2025-03-03 09:45:00",
+      "latest_origin": "2025-03-31 15:00:00",
+      "latest_endpoint": "2025-04-01 15:00:00",
+      "latest_risk_source": "2025-03-27 00:00:00",
+      "row_key_sha256": "7f36a3e14b18b5f8e523d10af07f875a3e501aa4ff2cea9f544950bab9d14809",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10080,
+          "positive_rows": 5040,
+          "negative_rows": 5040
+        },
+        "cls12": {
+          "training_rows": 24192,
+          "positive_rows": 12096,
+          "negative_rows": 12096
+        },
+        "cls25": {
+          "training_rows": 50400,
+          "positive_rows": 25200,
+          "negative_rows": 25200
+        }
+      },
+      "sha256": "8e0f137ed83099e32a7ee155848bce095325c370d8d30243478b50808b079df1"
+    },
+    {
+      "month": "202504",
+      "rows": 100800,
+      "sections": 336,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 100800,
+      "pit_present_rows": 100800,
+      "earliest_origin": "2025-04-01 09:45:00",
+      "latest_origin": "2025-04-30 15:00:00",
+      "latest_endpoint": "2025-05-06 15:00:00",
+      "latest_risk_source": "2025-04-28 00:00:00",
+      "row_key_sha256": "e9491a60976f18eebb4d0270d4f704940c9161d8b54536525c1b1b18efc921ca",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10080,
+          "positive_rows": 5040,
+          "negative_rows": 5040
+        },
+        "cls12": {
+          "training_rows": 24192,
+          "positive_rows": 12096,
+          "negative_rows": 12096
+        },
+        "cls25": {
+          "training_rows": 50400,
+          "positive_rows": 25200,
+          "negative_rows": 25200
+        }
+      },
+      "sha256": "dd32cdac77e0c2de16056a50c6343a953cdaf8f549dff57e57a8441abc362ae2"
+    },
+    {
+      "month": "202505",
+      "rows": 90790,
+      "sections": 304,
+      "min_rows_per_section": 191,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 91200,
+      "pit_present_rows": 91200,
+      "earliest_origin": "2025-05-06 09:45:00",
+      "latest_origin": "2025-05-30 15:00:00",
+      "latest_endpoint": "2025-06-03 15:00:00",
+      "latest_risk_source": "2025-05-28 00:00:00",
+      "row_key_sha256": "2e76a41d2c7af27dd92bbc7d897f26c06a7d8ed6b4730f4786057e889a4a59aa",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 9100,
+          "positive_rows": 4550,
+          "negative_rows": 4550
+        },
+        "cls12": {
+          "training_rows": 21836,
+          "positive_rows": 10918,
+          "negative_rows": 10918
+        },
+        "cls25": {
+          "training_rows": 45492,
+          "positive_rows": 22746,
+          "negative_rows": 22746
+        }
+      },
+      "sha256": "61d21e6a3b123946a70c1b53b9486697010a87789a42f7b5a440be9bf834f6f3"
+    },
+    {
+      "month": "202506",
+      "rows": 95504,
+      "sections": 320,
+      "min_rows_per_section": 293,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 96000,
+      "pit_present_rows": 96000,
+      "earliest_origin": "2025-06-03 09:45:00",
+      "latest_origin": "2025-06-30 15:00:00",
+      "latest_endpoint": "2025-07-01 15:00:00",
+      "latest_risk_source": "2025-06-26 00:00:00",
+      "row_key_sha256": "e7d11d08b4390f9a4295ec6aae0f5b8779186d8fab3698f13861366c25b31a2c",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 9600,
+          "positive_rows": 4800,
+          "negative_rows": 4800
+        },
+        "cls12": {
+          "training_rows": 23040,
+          "positive_rows": 11520,
+          "negative_rows": 11520
+        },
+        "cls25": {
+          "training_rows": 47904,
+          "positive_rows": 23952,
+          "negative_rows": 23952
+        }
+      },
+      "sha256": "0272dd9b4c1568e8efca09d27849ba4a95ab8d16ca18d58ea0d280b5dc30e138"
+    },
+    {
+      "month": "202507",
+      "rows": 110400,
+      "sections": 368,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 110400,
+      "pit_present_rows": 110400,
+      "earliest_origin": "2025-07-01 09:45:00",
+      "latest_origin": "2025-07-31 15:00:00",
+      "latest_endpoint": "2025-08-01 15:00:00",
+      "latest_risk_source": "2025-07-29 00:00:00",
+      "row_key_sha256": "b928b00f4cd2949c6bdcd35b4fd271c197f36d83e9e116e44337be9ef3003a22",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 11040,
+          "positive_rows": 5520,
+          "negative_rows": 5520
+        },
+        "cls12": {
+          "training_rows": 26496,
+          "positive_rows": 13248,
+          "negative_rows": 13248
+        },
+        "cls25": {
+          "training_rows": 55200,
+          "positive_rows": 27600,
+          "negative_rows": 27600
+        }
+      },
+      "sha256": "a88adbfab79d064cee076240708deaf8e3f6e8a9c8cb1e8e1cb922f9d4ca9fe6"
+    },
+    {
+      "month": "202508",
+      "rows": 100304,
+      "sections": 336,
+      "min_rows_per_section": 297,
+      "max_rows_per_section": 299,
+      "raw_present_rows": 100800,
+      "pit_present_rows": 100800,
+      "earliest_origin": "2025-08-01 09:45:00",
+      "latest_origin": "2025-08-29 15:00:00",
+      "latest_endpoint": "2025-09-01 15:00:00",
+      "latest_risk_source": "2025-08-27 00:00:00",
+      "row_key_sha256": "6f1ba030701a6c86451ad2e098e703cfe13f0516375e51d05862514239d70732",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10080,
+          "positive_rows": 5040,
+          "negative_rows": 5040
+        },
+        "cls12": {
+          "training_rows": 24192,
+          "positive_rows": 12096,
+          "negative_rows": 12096
+        },
+        "cls25": {
+          "training_rows": 50400,
+          "positive_rows": 25200,
+          "negative_rows": 25200
+        }
+      },
+      "sha256": "97e8ded092f9a926284a960e2efdce4247a6eaf6c5f55ed0b06410c22835cc3d"
+    },
+    {
+      "month": "202509",
+      "rows": 105408,
+      "sections": 352,
+      "min_rows_per_section": 298,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 105600,
+      "pit_present_rows": 105600,
+      "earliest_origin": "2025-09-01 09:45:00",
+      "latest_origin": "2025-09-30 15:00:00",
+      "latest_endpoint": "2025-10-09 15:00:00",
+      "latest_risk_source": "2025-09-26 00:00:00",
+      "row_key_sha256": "d9c57f23e2413e13745fa435520226e6400aefca377e3a5176107f1e62fb36b9",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10560,
+          "positive_rows": 5280,
+          "negative_rows": 5280
+        },
+        "cls12": {
+          "training_rows": 25344,
+          "positive_rows": 12672,
+          "negative_rows": 12672
+        },
+        "cls25": {
+          "training_rows": 52800,
+          "positive_rows": 26400,
+          "negative_rows": 26400
+        }
+      },
+      "sha256": "5aa2e7e26a96d0a2f899d78c8271c3d234fac59f312fee2fac90dec8ea3c67ee"
+    },
+    {
+      "month": "202510",
+      "rows": 81600,
+      "sections": 272,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 81600,
+      "pit_present_rows": 81600,
+      "earliest_origin": "2025-10-09 09:45:00",
+      "latest_origin": "2025-10-31 15:00:00",
+      "latest_endpoint": "2025-11-03 15:00:00",
+      "latest_risk_source": "2025-10-29 00:00:00",
+      "row_key_sha256": "b7cf3ce3d59cd65a046087f3d46ccd3045e36f057d74b8e70f5f547514919b77",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 8160,
+          "positive_rows": 4080,
+          "negative_rows": 4080
+        },
+        "cls12": {
+          "training_rows": 19584,
+          "positive_rows": 9792,
+          "negative_rows": 9792
+        },
+        "cls25": {
+          "training_rows": 40800,
+          "positive_rows": 20400,
+          "negative_rows": 20400
+        }
+      },
+      "sha256": "b6865f26a0767a0c0455f79b9ded35896b91ec0780b08a8a4027d9bfbbc3f57f"
+    },
+    {
+      "month": "202511",
+      "rows": 95744,
+      "sections": 320,
+      "min_rows_per_section": 298,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 96000,
+      "pit_present_rows": 96000,
+      "earliest_origin": "2025-11-03 09:45:00",
+      "latest_origin": "2025-11-28 15:00:00",
+      "latest_endpoint": "2025-12-01 15:00:00",
+      "latest_risk_source": "2025-11-26 00:00:00",
+      "row_key_sha256": "ff16d4a10e53930db133a92e82e961ace19fb6e129f13d46edd7617647b96c1f",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 9600,
+          "positive_rows": 4800,
+          "negative_rows": 4800
+        },
+        "cls12": {
+          "training_rows": 23040,
+          "positive_rows": 11520,
+          "negative_rows": 11520
+        },
+        "cls25": {
+          "training_rows": 48000,
+          "positive_rows": 24000,
+          "negative_rows": 24000
+        }
+      },
+      "sha256": "99d09dab452b3c8a69ba8472e519839700ab040729fcc7d14f3d201e61da8c08"
+    },
+    {
+      "month": "202512",
+      "rows": 104480,
+      "sections": 352,
+      "min_rows_per_section": 287,
+      "max_rows_per_section": 299,
+      "raw_present_rows": 110400,
+      "pit_present_rows": 110400,
+      "earliest_origin": "2025-12-01 09:45:00",
+      "latest_origin": "2025-12-30 15:00:00",
+      "latest_endpoint": "2025-12-31 15:00:00",
+      "latest_risk_source": "2025-12-26 00:00:00",
+      "row_key_sha256": "fb5e8936b8a611ba3a12401d6ea169f1fc2953051acab99ab52b3b7b9ab0c820",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10560,
+          "positive_rows": 5280,
+          "negative_rows": 5280
+        },
+        "cls12": {
+          "training_rows": 25248,
+          "positive_rows": 12624,
+          "negative_rows": 12624
+        },
+        "cls25": {
+          "training_rows": 52512,
+          "positive_rows": 26256,
+          "negative_rows": 26256
+        }
+      },
+      "sha256": "1998b8ac06cac94eaba268bc95558936a3f3a570cdbcd8a8b6fb3dd7780f7a0d"
+    }
+  ],
+  "files": {
+    "x": {
+      "path": "x.npy",
+      "sha256": "ba69d18cc2137f444ef3e065258a530673771fa0f40ac489b9b7c9423b825f6b",
+      "shape": [
+        5786545,
+        136
+      ],
+      "dtype": "float32"
+    },
+    "y": {
+      "path": "y.npy",
+      "sha256": "ed55d6ec41777c40493b14b6da36c5c1746cf9788ae4268eb4a92dfadf91b726",
+      "shape": [
+        5786545
+      ],
+      "dtype": "float32"
+    },
+    "origins": {
+      "path": "origins.npy",
+      "sha256": "6b9589376643089fbd98926d662ebe3432081ebbed7b19f2e03e8075cade12c6",
+      "shape": [
+        5786545
+      ],
+      "dtype": "datetime64[ns]"
+    },
+    "endpoints": {
+      "path": "endpoints.npy",
+      "sha256": "40678cc2acb3b91e68309bbf16892a303bead6f1daae1427542f59501b42f127",
+      "shape": [
+        5786545
+      ],
+      "dtype": "datetime64[ns]"
+    },
+    "risk_dates": {
+      "path": "risk_dates.npy",
+      "sha256": "9a2cbc5e7e88577627c9cd6661cf4276872bbeb6f392dc73b93b5bf9da70164e",
+      "shape": [
+        5786545
+      ],
+      "dtype": "datetime64[ns]"
+    },
+    "instrument_id": {
+      "path": "instrument_id.npy",
+      "sha256": "03fb54931b4a57c59ea7224fe97bf1c5c5f9f1ced274783efaf299cdccc160f5",
+      "shape": [
+        5786545
+      ],
+      "dtype": "int64"
+    },
+    "instrument": {
+      "path": "instrument.npy",
+      "sha256": "d295811841c39b20d0c26d78e84babe25aeaed67d3a15859ff72237371a7c69e",
+      "shape": [
+        5786545
+      ],
+      "dtype": "<U9"
+    },
+    "cls5": {
+      "path": "cls5.npy",
+      "sha256": "94f91d16284fc16a6c17b563378cacba8c8a6f39a580ff403879516e6d6bd55d",
+      "shape": [
+        5786545
+      ],
+      "dtype": "float32"
+    },
+    "cls12": {
+      "path": "cls12.npy",
+      "sha256": "299c22d58593335f5ffe46e7ef55546c286e245e39a3adc778946a6b4adc227f",
+      "shape": [
+        5786545
+      ],
+      "dtype": "float32"
+    },
+    "cls25": {
+      "path": "cls25.npy",
+      "sha256": "bb8936656bde5aeec0a421df673bf549e02200b90416cd231705958181dc3b1b",
+      "shape": [
+        5786545
+      ],
+      "dtype": "float32"
+    }
+  },
+  "smoke": {
+    "status": "complete",
+    "scope": {
+      "start": "2024-01-01",
+      "end": "2024-01-31"
+    },
+    "sha256": "4b308fbb9ecc8260dd317b4696a546b194461d4aa341c49d6cd6d81d2f745e4d",
+    "quality": {
+      "month": "202401",
+      "rows": 105600,
+      "sections": 352,
+      "min_rows_per_section": 300,
+      "max_rows_per_section": 300,
+      "raw_present_rows": 105600,
+      "pit_present_rows": 105600,
+      "earliest_origin": "2024-01-02 09:45:00",
+      "latest_origin": "2024-01-31 15:00:00",
+      "latest_endpoint": "2024-02-01 15:00:00",
+      "latest_risk_source": "2024-01-29 00:00:00",
+      "row_key_sha256": "0955185e0c9ecab9fbf59b0069952db8b024457d5aadd8f1539e0ffdfb33f0b6",
+      "classifiers": {
+        "cls5": {
+          "training_rows": 10560,
+          "positive_rows": 5280,
+          "negative_rows": 5280
+        },
+        "cls12": {
+          "training_rows": 25344,
+          "positive_rows": 12672,
+          "negative_rows": 12672
+        },
+        "cls25": {
+          "training_rows": 52800,
+          "positive_rows": 26400,
+          "negative_rows": 26400
+        }
+      }
+    }
+  },
+  "rows": 5786545,
+  "row_key_sha256": "dd9806cba3b237a27147106463f6c6d6ecdfed815dcc3a9b82cbe068fd5cdcba"
+}

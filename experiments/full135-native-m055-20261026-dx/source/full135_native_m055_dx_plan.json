@@ -1,0 +1,78 @@
+{
+  "plan_id": "full135-native-m055-20261026-dx",
+  "created_at": "2026-10-26T10:05:58.530105+00:00",
+  "blend_kind": "full135_successor",
+  "experiment": "M055",
+  "script_sha256": "d9a066064fb145e32e4e435b05f304a672d9f01558d55deafa236d2e6475decd",
+  "early_dependency_sha256": {
+    "run_full135_checks.py": "09eb8cc6b52f868bd6e9f4ccce32efa90792f142c23a663ccb6f81b347e5e2e3"
+  },
+  "dependency_sha256": {
+    "run_zr_refit_checks.py": "221ab65c31845d3d47c22352f5df585105120ea4f476783c2b0e9d8cc5f06837"
+  },
+  "notebook": "M055.ipynb",
+  "notebook_sha256": "aa13698198b11fddd754b4bc793984b016e1b553380ea375321348a060fa6644",
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "absolute_tolerance": 1e-07,
+  "requests": [
+    {
+      "id": "PRE_MODEL_2021",
+      "start": "2021-01-04 00:00:00",
+      "end": "2021-01-08 23:59:59",
+      "prefix_end": "2021-01-05 23:59:59",
+      "suffix_start": "2021-01-07 10:00:00"
+    },
+    {
+      "id": "FIRST_EARLY_MODEL_2022",
+      "start": "2022-02-01 00:00:00",
+      "end": "2022-02-28 23:59:59",
+      "prefix_end": "2022-02-10 23:59:59",
+      "suffix_start": "2022-02-23 10:00:00"
+    },
+    {
+      "id": "EARLY_TO_ORIGINAL_2024",
+      "start": "2024-01-16 00:00:00",
+      "end": "2024-02-14 23:59:59",
+      "prefix_end": "2024-01-31 23:59:59",
+      "suffix_start": "2024-02-07 10:00:00"
+    }
+  ],
+  "scope": {
+    "start": "2021-01-01 00:00:00",
+    "end": "2025-12-30 23:59:59",
+    "comparison_components": {
+      "start": "2022-01-01 00:00:00",
+      "end": "2023-12-31 23:59:59",
+      "factor": "../early-coverage-m055-20261026-dw-M055-factor.parquet",
+      "factor_sha256": "4a9e1b9c77571abdef960f764155048855424768f081701f2721a9f6023a2abb",
+      "research_plan": "../early_coverage_m055_plan.json",
+      "research_plan_sha256": "98c3add8e31ad4fb7762067ca9d3ac7e66cd68010f25edeabd50c3a9a767e7e7",
+      "research_state": "../early-coverage-m055-20261026-dw.state.json",
+      "research_state_sha256": "42906b12e4242cb3113df77d814a79e3a6a0e3565251f1f6da243a4362d90b62"
+    },
+    "evaluations": [
+      {
+        "case_id": "M055-PRIMARY22_23",
+        "start": "2022-01-01 00:00:00",
+        "end": "2023-12-31 23:59:59",
+        "expected_metrics": {
+          "ic_ir": 0.8655176423636033,
+          "ic_mean": 0.046441346430560256,
+          "max_drawdown": 0.14701397633035762,
+          "sharpe_ratio": 32.00173645438253,
+          "turnover": 0.7293250747543785
+        }
+      }
+    ],
+    "late_control": {
+      "start": "2024-02-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "notebook": "M036.ipynb",
+      "notebook_sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757",
+      "factor": "../full135-research-m048-20261026-dk-M036-factor.parquet",
+      "factor_sha256": "83bddbbb59a41e0f6b204a483a563348ac014460079a31a18845982a22c808bd"
+    }
+  }
+}

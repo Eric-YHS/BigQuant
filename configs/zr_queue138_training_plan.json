@@ -1,0 +1,34 @@
+{
+  "plan_id": "zr-queue138-fit-20261026-dc",
+  "created_at": "2026-10-26T07:59:02.195788+00:00",
+  "script_sha256": "86b0d1c1ab6dd2aaf52c25ef5d95c3a194fe4987a274bad2be20948ef9ee3c65",
+  "history_window": "24months",
+  "num_threads": 2,
+  "cache_directory": ".queue138-training-cache",
+  "cache_manifest_sha256": "8774e7bad7b882e5565fb1265acef5054fcd9a5b2ba4b57b4e7b43c997925fa7",
+  "cache_plan": {
+    "path": "zr_full135_cache_plan.json",
+    "sha256": "9a836bbaf5ac2b7d4d21a73f4faf061afd4e2ecd314dc6e992efa5a0e17e93a7"
+  },
+  "cache_builder": {
+    "path": "build_zr_full135_cache.py",
+    "sha256": "d22f2a621fd11f7aaa912f50a6a6fccddf6ed4cb4efb5e8b53ac836d0037a4ac"
+  },
+  "causal_trainer": {
+    "path": "train_zr_v2_sealed_v2.py",
+    "sha256": "85234c49f008b54fca0bc0e8bb5c4473d259fa3b8b920140589ee9b88b559786"
+  },
+  "output": "queue138_parameters.json",
+  "base_training_plan": {
+    "path": "zr_full135_recent24_training_v2_plan.json",
+    "sha256": "3f1470cde99859c9172a39b431133cd67a192f867eb460bccbf756edc6f6e849"
+  },
+  "augmentation_plan": {
+    "path": "zr_queue138_cache_plan.json",
+    "sha256": "2d9f0a6a8f6d7a7a9978a2e911442c32baa9b14d31abb595def5a278b9a55b25"
+  },
+  "full_trainer": {
+    "path": "train_zr_full135.py",
+    "sha256": "4942027b2b06e55ee2cbca2de8532634db5fc9f85cdc918f46b9d9fcc87ce054"
+  }
+}

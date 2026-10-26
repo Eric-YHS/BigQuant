@@ -1,0 +1,7 @@
+{
+  "status": "corrected_local_transport",
+  "cloud_manifest_sha256": "6a0b1e8b8fbc2ecda7fac83ed7e636e5d930d3841d09a4d0d92511cab76b2a9b",
+  "initial_local_sha256": "efe6afe218d5cf4d925c9f7fd68bef40ed4c2eeeb6170a0408bff24ddb1a8303",
+  "json_content_equal": true,
+  "cause": "Windows text output converted LF to CRLF; re-export preserves exact UTF-8 bytes"
+}
