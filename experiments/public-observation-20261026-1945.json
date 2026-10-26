@@ -1,0 +1,35 @@
+{
+  "observed_at": "2026-10-26T11:45:10.015Z",
+  "own_total": 16,
+  "own_created_today": 1,
+  "reference": {
+    "submission_id": "12c461aa-1928-4b0e-8c89-12432c700a12",
+    "created_at": "2026-10-25T21:26:26.819781+08:00",
+    "score": "0.88585",
+    "metrics": {
+      "ic_ir": 0.6726881992857051,
+      "ic_mean": 0.03609786444777267,
+      "turnover": 0.7148648648648649,
+      "max_drawdown": 0.14571319706449104,
+      "sharpe_ratio": 20.00692573918539
+    },
+    "selected_for_private": false,
+    "error_message": null
+  },
+  "today": [
+    {
+      "submission_id": "e06ba429-54fc-43bd-a196-258a3f9fc056",
+      "created_at": "2026-10-26T19:36:23.766645+08:00",
+      "score": "0.88878",
+      "metrics": {
+        "ic_ir": 0.6726882035375981,
+        "ic_mean": 0.03609786519853469,
+        "turnover": 0.7148648648648649,
+        "max_drawdown": 0.14571319706449104,
+        "sharpe_ratio": 20.00692573918539
+      },
+      "selected_for_private": false,
+      "error_message": null
+    }
+  ]
+}

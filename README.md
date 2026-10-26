@@ -12,7 +12,7 @@
 
 第十三轮完成七套方案的 35 项比较，[M042 Huber](submissions/M042-20261025-prepared/M042.ipynb) 正式综合分为 **0.85746**。第十四轮继续比较随机阈值树、截面排序与 DART 算法，研究窗口、实际指标和运行检查见[第十四轮记录](docs/FOURTEENTH_ROUND.md)。
 
-第十五轮完成六种完整特征模型及早期模型覆盖的对照。M055 在 2022—2023 年四个半年均提高 IC、ICIR、夏普并降低换手，最大回撤上升，完整调用检查正在进行。方案、训练边界与实际指标见[第十五轮](docs/FIFTEENTH_ROUND.md)及[研究结果](docs/ROUND15_RESULTS.md)。
+第十五轮完成七种完整特征模型及早期模型覆盖的对照。M055 在 2022—2023 年四个半年均提高 IC、ICIR、夏普并降低换手，最大回撤上升；原生五年覆盖和请求一致性检查通过，2026-10-26 19:36 已正式提交，19:45 综合分为 **0.88878**，同刻 M036 为 0.88585，五项正式指标基本相同。当日已创建 1 份，剩余 4 次，见 [M055 正式记录](experiments/M055-public-submission.json)。方案、训练边界与实际指标见[第十五轮](docs/FIFTEENTH_ROUND.md)及[研究结果](docs/ROUND15_RESULTS.md)。
 
 共享仓库：[Eric-YHS/BigQuant](https://github.com/Eric-YHS/BigQuant)。队友提交因子与成绩的步骤见 [协作说明](CONTRIBUTING.md)，团队候选集中保存在 [team_factors](team_factors/README.md)。
 

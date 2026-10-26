@@ -1,0 +1,59 @@
+{
+  "plan_id": "early-coverage-m056-20261026-ej",
+  "created_at": "2026-10-26T11:11:47.160526+00:00",
+  "candidate": "M056",
+  "sources": {
+    "run_2021_coverage_research.py": "c061551a45702d983d67ca6494160843d804bb50426bdd988f15505e62797454",
+    "run_early_coverage_research.py": "61a2fcac93f83d4b36f16e3e58ad3e61a43a498015ad735e2c7d820ee9a6e472",
+    "run_full135_research.py": "7c84be336153c792cc4cc6882ec609d2fbc3d2344cbf36d6d1e2a5547bd20a2b",
+    "run_platform_validation.py": "264a04ccfc6638e23926ba0cc4859de7ae19cbbb071a83fe6cec05d8ef0508fa"
+  },
+  "candidate_notebook": {
+    "file": "M056.ipynb",
+    "sha256": "76beb3469ef556c2f1b82d225da9fd50e9e5a4b74b6e2d652b771321c0bb5ff7"
+  },
+  "control_notebook": {
+    "file": "M036.ipynb",
+    "sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757"
+  },
+  "baseline_notebook": {
+    "file": "M008.ipynb",
+    "sha256": "82adccfc4b051af6107dcb437a91f4782cb68d7727c74008c40b7bc7f516a34c"
+  },
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "calculation_window": {
+    "start": "2021-01-01 00:00:00",
+    "end": "2021-12-31 23:59:59"
+  },
+  "windows": [
+    {
+      "id": "PRIMARY21",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-12-31 23:59:59"
+    },
+    {
+      "id": "H2021_1",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-06-30 23:59:59"
+    },
+    {
+      "id": "H2021_2",
+      "start": "2021-07-01 00:00:00",
+      "end": "2021-12-31 23:59:59"
+    }
+  ],
+  "base_cache": {
+    "directory": ".early-coverage-base-cache/0ca03a6b813c774c",
+    "context": {
+      "notebook_sha256": "82adccfc4b051af6107dcb437a91f4782cb68d7727c74008c40b7bc7f516a34c",
+      "datasources": {
+        "bar1m": "cpt_gifp_2026_stock_bar1m"
+      },
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-12-31 23:59:59"
+    }
+  },
+  "validation_role": "Previously observed retrospective 2022/2023 research; each annual head fitted only on its mature past"
+}

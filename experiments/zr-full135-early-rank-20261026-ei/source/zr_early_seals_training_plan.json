@@ -1,0 +1,26 @@
+{
+  "plan_id": "zr-full135-early-seals-fit-20261026-dv",
+  "created_at": "2026-10-26T08:52:14.506070+00:00",
+  "script_sha256": "6455d8394f2712f0b028bfadd84357e9a233c43472a400b2eb14ec14ee2cafb8",
+  "history_window": "all_history",
+  "num_threads": 2,
+  "cache_directory": ".full135-training-cache",
+  "cache_manifest_sha256": "6a0b1e8b8fbc2ecda7fac83ed7e636e5d930d3841d09a4d0d92511cab76b2a9b",
+  "cache_plan": {
+    "path": "zr_full135_cache_plan.json",
+    "sha256": "9a836bbaf5ac2b7d4d21a73f4faf061afd4e2ecd314dc6e992efa5a0e17e93a7"
+  },
+  "cache_builder": {
+    "path": "build_zr_full135_cache.py",
+    "sha256": "d22f2a621fd11f7aaa912f50a6a6fccddf6ed4cb4efb5e8b53ac836d0037a4ac"
+  },
+  "causal_trainer": {
+    "path": "train_zr_v2_sealed_v2.py",
+    "sha256": "85234c49f008b54fca0bc0e8bb5c4473d259fa3b8b920140589ee9b88b559786"
+  },
+  "output": "early_seal_parameters.json",
+  "feature_eligibility_audit": {
+    "path": "early_seal_feature_audit.json",
+    "sha256": "b0e7ac807b57298ba9192f89bcd2dc019bc5ca167087dd79483dcd0dd501c0ed"
+  }
+}

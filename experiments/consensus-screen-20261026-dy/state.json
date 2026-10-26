@@ -1,0 +1,207 @@
+{
+  "plan_id": "consensus-screen-20261026-dy",
+  "plan_sha256": "cd07c3e818b63b92c8a1bc36becb4b52f4b39b945875114e7331751daccb945e",
+  "status": "complete",
+  "pid": 26409,
+  "process_created": 1793009409.37,
+  "started_at": "2026-10-26T10:10:12.781988+00:00",
+  "completed": [
+    {
+      "case_id": "CS000",
+      "spec": {
+        "mode": "linear"
+      },
+      "metrics": {
+        "ic_ir": 0.8014759101578128,
+        "ic_mean": 0.0443280938583653,
+        "max_drawdown": 0.3106473159896256,
+        "sharpe_ratio": 27.84101124088758,
+        "turnover": 0.7412362490923666
+      },
+      "rows": 2319136,
+      "sections": 7744,
+      "evaluation_seconds": 174.80683013331145,
+      "completed_at": "2026-10-26T10:13:13.914457+00:00"
+    },
+    {
+      "case_id": "CS001",
+      "spec": {
+        "mode": "consensus",
+        "strength": 0.35
+      },
+      "metrics": {
+        "ic_ir": 0.8011265841259169,
+        "ic_mean": 0.044322055074499586,
+        "max_drawdown": 0.3129220366598642,
+        "sharpe_ratio": 27.72295142583432,
+        "turnover": 0.7410311134615142
+      },
+      "rows": 2319136,
+      "sections": 7744,
+      "evaluation_seconds": 147.5935680847615,
+      "completed_at": "2026-10-26T10:15:44.250330+00:00"
+    },
+    {
+      "case_id": "CS002",
+      "spec": {
+        "mode": "consensus",
+        "strength": 0.65
+      },
+      "metrics": {
+        "ic_ir": 0.799919588854386,
+        "ic_mean": 0.04425129888295825,
+        "max_drawdown": 0.3281142713315739,
+        "sharpe_ratio": 27.734899007448114,
+        "turnover": 0.7408800161170501
+      },
+      "rows": 2319136,
+      "sections": 7744,
+      "evaluation_seconds": 157.00198037270457,
+      "completed_at": "2026-10-26T10:18:26.531824+00:00"
+    },
+    {
+      "case_id": "CS003",
+      "spec": {
+        "mode": "bounded_heads",
+        "scale": 1.0
+      },
+      "metrics": {
+        "ic_ir": 0.7994730592540688,
+        "ic_mean": 0.04397779938571054,
+        "max_drawdown": 0.1539994003240902,
+        "sharpe_ratio": 26.760975167595284,
+        "turnover": 0.7560854455482945
+      },
+      "rows": 2319136,
+      "sections": 7744,
+      "evaluation_seconds": 174.05702012777328,
+      "completed_at": "2026-10-26T10:21:26.501792+00:00"
+    },
+    {
+      "case_id": "CS004",
+      "spec": {
+        "mode": "bounded_heads",
+        "scale": 2.0
+      },
+      "metrics": {
+        "ic_ir": 0.8030336795688563,
+        "ic_mean": 0.04431993346305263,
+        "max_drawdown": 0.2542801904828488,
+        "sharpe_ratio": 27.227101197352592,
+        "turnover": 0.7477757211750337
+      },
+      "rows": 2319136,
+      "sections": 7744,
+      "evaluation_seconds": 180.59541689790785,
+      "completed_at": "2026-10-26T10:24:32.021279+00:00"
+    },
+    {
+      "case_id": "CS005",
+      "spec": {
+        "mode": "linear",
+        "weights": [
+          0.5,
+          2.0,
+          0.5,
+          0.75,
+          1.0,
+          0.5
+        ]
+      },
+      "metrics": {
+        "ic_ir": 0.8110173561041535,
+        "ic_mean": 0.04497406639607763,
+        "max_drawdown": 0.32932235860800674,
+        "sharpe_ratio": 27.573410470158002,
+        "turnover": 0.7479446564004416
+      },
+      "rows": 2319136,
+      "sections": 7744,
+      "evaluation_seconds": 151.55696742143482,
+      "completed_at": "2026-10-26T10:27:06.546054+00:00"
+    },
+    {
+      "case_id": "CS006",
+      "spec": {
+        "mode": "linear",
+        "weights": [
+          1.0,
+          1.5,
+          0.5,
+          0.75,
+          1.0,
+          0.5
+        ]
+      },
+      "metrics": {
+        "ic_ir": 0.8097304655116487,
+        "ic_mean": 0.04490168856512374,
+        "max_drawdown": 0.313226985470366,
+        "sharpe_ratio": 27.414009059887565,
+        "turnover": 0.754842774818788
+      },
+      "rows": 2319136,
+      "sections": 7744,
+      "evaluation_seconds": 178.7262818934396,
+      "completed_at": "2026-10-26T10:30:09.333248+00:00"
+    },
+    {
+      "case_id": "CS007",
+      "spec": {
+        "mode": "linear",
+        "memory": 0.3
+      },
+      "metrics": {
+        "ic_ir": 0.7566330521158054,
+        "ic_mean": 0.042708502765991724,
+        "max_drawdown": 0.3598906779804306,
+        "sharpe_ratio": 25.813759433781286,
+        "turnover": 0.5917067494344341
+      },
+      "rows": 2319136,
+      "sections": 7744,
+      "evaluation_seconds": 161.52239159308374,
+      "completed_at": "2026-10-26T10:32:58.213613+00:00"
+    },
+    {
+      "case_id": "CS008",
+      "spec": {
+        "mode": "linear",
+        "base_weight": 0.75
+      },
+      "metrics": {
+        "ic_ir": 0.8117601323030886,
+        "ic_mean": 0.04489945679187658,
+        "max_drawdown": 0.3490902274396942,
+        "sharpe_ratio": 27.89235076481426,
+        "turnover": 0.7319435525503972
+      },
+      "rows": 2319136,
+      "sections": 7744,
+      "evaluation_seconds": 258.02966475486755,
+      "completed_at": "2026-10-26T10:37:19.605917+00:00"
+    },
+    {
+      "case_id": "CS009",
+      "spec": {
+        "mode": "consensus",
+        "strength": 0.35,
+        "memory": 0.2
+      },
+      "metrics": {
+        "ic_ir": 0.7814942456298489,
+        "ic_mean": 0.04386499774696666,
+        "max_drawdown": 0.37944140358652867,
+        "sharpe_ratio": 26.72537389207602,
+        "turnover": 0.6431924350596205
+      },
+      "rows": 2319136,
+      "sections": 7744,
+      "evaluation_seconds": 383.58231499698013,
+      "completed_at": "2026-10-26T10:50:06.630006+00:00"
+    }
+  ],
+  "current_case": "CS009",
+  "phase": "complete",
+  "completed_at": "2026-10-26T10:50:06.820198+00:00"
+}

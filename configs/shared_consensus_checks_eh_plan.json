@@ -1,0 +1,41 @@
+{
+  "plan_id": "shared-consensus-checks-20261026-eh",
+  "sources": {
+    "run_shared_consensus_research.py": "7a1593f9e850587adc68dabfb44e0ef30cf42ebff5ee183693b95205ba67ba2d",
+    "run_shared_m055_capture.py": "ed992f0b630f2d781249f064ba315ac9ab4f08320c3159f3a164fa36c3c3b488",
+    "run_full135_research.py": "7c84be336153c792cc4cc6882ec609d2fbc3d2344cbf36d6d1e2a5547bd20a2b",
+    "run_platform_validation.py": "264a04ccfc6638e23926ba0cc4859de7ae19cbbb071a83fe6cec05d8ef0508fa",
+    "run_zr_refit_checks.py": "221ab65c31845d3d47c22352f5df585105120ea4f476783c2b0e9d8cc5f06837",
+    "run_shared_consensus_checks.py": "ece388291c36333daae2bf28d89c0d8dfb663d0dc6bded12c0a6986c57020bd9"
+  },
+  "validation_kind": "actual_short_native_requests_plus_shared_kernel_five_year_replay",
+  "research_plan": {
+    "file": "shared_consensus_research_eg_plan.json",
+    "sha256": "ee12d5f491ab54a5e402c29f32ab70ec91a21091d81e0c217e44780885c370bd"
+  },
+  "research_state": "shared-consensus-research-20261026-eg.state.json",
+  "requests": [
+    {
+      "id": "PRE_MODEL_2021",
+      "start": "2021-01-04 00:00:00",
+      "end": "2021-01-08 23:59:59",
+      "prefix_end": "2021-01-05 23:59:59",
+      "suffix_start": "2021-01-07 10:00:00"
+    },
+    {
+      "id": "FIRST_EARLY_MODEL_2022",
+      "start": "2022-02-01 00:00:00",
+      "end": "2022-02-10 23:59:59",
+      "prefix_end": "2022-02-04 23:59:59",
+      "suffix_start": "2022-02-08 10:00:00"
+    },
+    {
+      "id": "EARLY_TO_ORIGINAL_2024",
+      "start": "2024-01-26 00:00:00",
+      "end": "2024-02-08 23:59:59",
+      "prefix_end": "2024-01-31 23:59:59",
+      "suffix_start": "2024-02-07 10:00:00"
+    }
+  ],
+  "absolute_tolerance": 1e-07
+}

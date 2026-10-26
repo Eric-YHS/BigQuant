@@ -121,7 +121,7 @@ def verify_comparison(comparison, spec, rows, tolerance):
 
 
 def prepare(candidate, research_plan_path, checks_plan_path, native_state_path):
-    research_plan_path, checks_plan_path, native_state_path = map(Path,[research_plan_path,checks_plan_path,native_state_path])
+    research_plan_path, checks_plan_path, native_state_path = [Path(p).resolve() for p in [research_plan_path,checks_plan_path,native_state_path]]
     plan, checks = read(research_plan_path), read(checks_plan_path)
     folder = ROOT/'experiments'/plan['plan_id']
     research = read(folder/'results.json')

@@ -1,0 +1,164 @@
+{
+  "plan_id": "early-coverage-m056-20261026-ej",
+  "status": "complete",
+  "plan_sha256": "dc95ce31e64cfd80b6e6367c92e54f2eb3e34bfb36e06c4df6b1a179f1f5b763",
+  "state_sha256": "b9df74a078f3dcb730bd1e0f2f3ab554c73857301418bc9232ef05e1a0980e11",
+  "importer_sha256": "23fe1150fd60d6e5113ac8da0b003aac19ddaa351b71466eea60a7797cde44ae",
+  "candidate": "M056",
+  "completed": [
+    {
+      "case_id": "M036-PRIMARY21",
+      "experiment": "M036",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-12-31 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.5092962425173597,
+        "ic_mean": 0.02854331168064292,
+        "max_drawdown": 0.10238348692180832,
+        "sharpe_ratio": 20.45743401743473,
+        "turnover": 0.776511466296039
+      },
+      "rows": 1165840,
+      "sections": 3888,
+      "notebook_sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757",
+      "evaluation_seconds": 53.486714873462915,
+      "completed_at": "2026-10-26T11:39:26.812847+00:00"
+    },
+    {
+      "case_id": "M056-PRIMARY21",
+      "experiment": "M056",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-12-31 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.6288962092024639,
+        "ic_mean": 0.03577023844319835,
+        "max_drawdown": 0.10278722300508802,
+        "sharpe_ratio": 25.05078531131201,
+        "turnover": 0.7302177438035673
+      },
+      "rows": 1165840,
+      "sections": 3888,
+      "notebook_sha256": "76beb3469ef556c2f1b82d225da9fd50e9e5a4b74b6e2d652b771321c0bb5ff7",
+      "evaluation_seconds": 61.75488860346377,
+      "completed_at": "2026-10-26T11:40:28.806065+00:00"
+    },
+    {
+      "case_id": "M036-H2021_1",
+      "experiment": "M036",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-06-30 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.4712952956245731,
+        "ic_mean": 0.027295962756346895,
+        "max_drawdown": 0.10238348692180832,
+        "sharpe_ratio": 16.939464049833866,
+        "turnover": 0.7810960960960961
+      },
+      "rows": 566400,
+      "sections": 1888,
+      "notebook_sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757",
+      "evaluation_seconds": 28.02065338473767,
+      "completed_at": "2026-10-26T11:40:56.980182+00:00"
+    },
+    {
+      "case_id": "M056-H2021_1",
+      "experiment": "M056",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-06-30 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.4702498365736429,
+        "ic_mean": 0.027103244135661883,
+        "max_drawdown": 0.10238348692180832,
+        "sharpe_ratio": 16.742491955737297,
+        "turnover": 0.7764114114114113
+      },
+      "rows": 566400,
+      "sections": 1888,
+      "notebook_sha256": "76beb3469ef556c2f1b82d225da9fd50e9e5a4b74b6e2d652b771321c0bb5ff7",
+      "evaluation_seconds": 27.456786622293293,
+      "completed_at": "2026-10-26T11:41:24.621182+00:00"
+    },
+    {
+      "case_id": "M036-H2021_2",
+      "experiment": "M036",
+      "start": "2021-07-01 00:00:00",
+      "end": "2021-12-31 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.5347855006403809,
+        "ic_mean": 0.029326376965036604,
+        "max_drawdown": 0.08927514613211662,
+        "sharpe_ratio": 22.565839334789548,
+        "turnover": 0.7736331070889895
+      },
+      "rows": 599440,
+      "sections": 2000,
+      "notebook_sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757",
+      "evaluation_seconds": 34.987715353257954,
+      "completed_at": "2026-10-26T11:41:59.774878+00:00"
+    },
+    {
+      "case_id": "M056-H2021_2",
+      "experiment": "M056",
+      "start": "2021-07-01 00:00:00",
+      "end": "2021-12-31 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.7395173430559298,
+        "ic_mean": 0.04121123593000809,
+        "max_drawdown": 0.10278734300981385,
+        "sharpe_ratio": 30.05623800879669,
+        "turnover": 0.7012160633484162
+      },
+      "rows": 599440,
+      "sections": 2000,
+      "notebook_sha256": "76beb3469ef556c2f1b82d225da9fd50e9e5a4b74b6e2d652b771321c0bb5ff7",
+      "evaluation_seconds": 32.56810450460762,
+      "completed_at": "2026-10-26T11:42:32.521638+00:00"
+    }
+  ],
+  "factor_cache_provenance": {
+    "M036": {
+      "file": "early-coverage-m056-20261026-ej-M036-factor.parquet",
+      "sha256": "62f5d91af4a8eda9d28e3d1c64f03e528274c7761f496a56e768117219ebc50e",
+      "rows": 1165840,
+      "sections": 3888,
+      "notebook_sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757",
+      "base_cache": {
+        "directory": ".early-coverage-base-cache/0ca03a6b813c774c",
+        "context": {
+          "notebook_sha256": "82adccfc4b051af6107dcb437a91f4782cb68d7727c74008c40b7bc7f516a34c",
+          "datasources": {
+            "bar1m": "cpt_gifp_2026_stock_bar1m"
+          },
+          "start": "2021-01-01 00:00:00",
+          "end": "2021-12-31 23:59:59"
+        }
+      }
+    },
+    "M056": {
+      "file": "early-coverage-m056-20261026-ej-M056-factor.parquet",
+      "sha256": "862cf133200cbafdcd0b65b47fd711dcbbc066f96b4a5207b7a3e0b201e32d25",
+      "rows": 1165840,
+      "sections": 3888,
+      "notebook_sha256": "76beb3469ef556c2f1b82d225da9fd50e9e5a4b74b6e2d652b771321c0bb5ff7",
+      "base_cache": {
+        "directory": ".early-coverage-base-cache/0ca03a6b813c774c",
+        "context": {
+          "notebook_sha256": "82adccfc4b051af6107dcb437a91f4782cb68d7727c74008c40b7bc7f516a34c",
+          "datasources": {
+            "bar1m": "cpt_gifp_2026_stock_bar1m"
+          },
+          "start": "2021-01-01 00:00:00",
+          "end": "2021-12-31 23:59:59"
+        }
+      }
+    }
+  },
+  "process_peak_rss_mib": 6470.50390625,
+  "validation_role": "Previously observed retrospective 2022/2023 research; each annual head fitted only on its mature past"
+}

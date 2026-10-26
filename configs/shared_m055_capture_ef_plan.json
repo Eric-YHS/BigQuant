@@ -1,0 +1,87 @@
+{
+  "plan_id": "shared-m055-capture-20261026-ef",
+  "validation_kind": "shared_kernel_replay",
+  "scope": {
+    "start": "2021-01-01 00:00:00",
+    "end": "2025-12-30 23:59:59"
+  },
+  "capture_window": {
+    "start": "2022-02-01 00:00:00",
+    "end": "2024-01-31 23:59:59"
+  },
+  "late_window": {
+    "start": "2024-02-01 00:00:00",
+    "end": "2025-12-30 23:59:59"
+  },
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "sources": {
+    "run_shared_m055_capture.py": "ed992f0b630f2d781249f064ba315ac9ab4f08320c3159f3a164fa36c3c3b488",
+    "run_full135_research.py": "7c84be336153c792cc4cc6882ec609d2fbc3d2344cbf36d6d1e2a5547bd20a2b",
+    "run_platform_validation.py": "264a04ccfc6638e23926ba0cc4859de7ae19cbbb071a83fe6cec05d8ef0508fa",
+    "run_zr_refit_checks.py": "221ab65c31845d3d47c22352f5df585105120ea4f476783c2b0e9d8cc5f06837"
+  },
+  "parent_notebook": {
+    "file": "M055.ipynb",
+    "sha256": "aa13698198b11fddd754b4bc793984b016e1b553380ea375321348a060fa6644"
+  },
+  "baseline_notebook": {
+    "file": "M008.ipynb",
+    "sha256": "82adccfc4b051af6107dcb437a91f4782cb68d7727c74008c40b7bc7f516a34c"
+  },
+  "control_notebook": {
+    "file": "M036.ipynb",
+    "sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757"
+  },
+  "native_parent": {
+    "plan": {
+      "file": "native_checks_dx/full135_native_m055_dx_plan.json",
+      "sha256": "3a8c69bbbf1bb1f6f87b60791ac996125d81ac790dfc88d375cc156c06dcf56b"
+    },
+    "state": "native_checks_dx/full135-native-m055-20261026-dx.state.json"
+  },
+  "base_parts": [
+    {
+      "file": ".early-coverage-base-cache/0ca03a6b813c774c/base.parquet",
+      "sha256": "85dbb3ea42bb83dad92e161ce6044b89df841841465e5024b6c0890f7d5126db",
+      "manifest": ".early-coverage-base-cache/0ca03a6b813c774c/manifest.json",
+      "start": "2021-01-01 00:00:00",
+      "end": "2021-12-31 23:59:59"
+    },
+    {
+      "file": ".early-coverage-base-cache/7b73e3c0b933870f/base.parquet",
+      "sha256": "0a0976285e195f55f6423346c82b6d0a65ad6c7e459de4cf87892749e536767e",
+      "manifest": ".early-coverage-base-cache/7b73e3c0b933870f/manifest.json",
+      "start": "2022-01-01 00:00:00",
+      "end": "2023-12-31 23:59:59"
+    },
+    {
+      "file": "../round12_candidates/corrected/.component-cache/c4d1c80199d73004/base.parquet",
+      "sha256": "c664f7169f95fd10b2b65301264319695ff4ec240b93032f4baf188dabdcecb0",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    }
+  ],
+  "late_components": {
+    "file": "../round13_zr/.zr-successor-cache/b3be925d67f64b33/full-components.parquet",
+    "sha256": "063cf32579e865514271839415b1b95c40161d126c62898df1f45a2bdfb198dd"
+  },
+  "late_manifest": {
+    "file": "../round13_zr/.zr-successor-cache/b3be925d67f64b33/components.json",
+    "sha256": "3c84af287988518581fa9a99b355ae2b2839c697b81717c47506c8cb0eba1bc4"
+  },
+  "late_plan": {
+    "file": "../round13_zr/zr_successor_research_plan.json",
+    "sha256": "2b62c5394f22f9eb5ddb4cb7983428f6e328528d41f8f32df2552dc92cf5c956"
+  },
+  "early_scored": {
+    "file": "early-coverage-m055-20261026-dw-M055-factor.parquet",
+    "sha256": "4a9e1b9c77571abdef960f764155048855424768f081701f2721a9f6023a2abb"
+  },
+  "late_scored": {
+    "file": "full135-research-m048-20261026-dk-M036-factor.parquet",
+    "sha256": "83bddbbb59a41e0f6b204a483a563348ac014460079a31a18845982a22c808bd"
+  },
+  "output_directory": ".shared-m055-cache/shared-m055-capture-20261026-ef"
+}

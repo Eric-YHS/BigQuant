@@ -1,0 +1,15 @@
+{
+  "plan_id": "early-coverage-m056-20261026-eb",
+  "status": "interrupted_process_ended",
+  "last_phase": "compute_M056",
+  "completed_evaluations": 0,
+  "process_id": 28930,
+  "observation": {
+    "observed_at": "2026-10-26T11:04:53.524786+00:00",
+    "container_oom_events": 1,
+    "container_oom_kills": 1,
+    "process_alive": false
+  },
+  "recovery_plan_id": "early-coverage-m056-20261026-ej",
+  "recovery": "Reuse the source-verified completed 2021 reference cache; start candidate evaluation after M055 native execution completes."
+}
