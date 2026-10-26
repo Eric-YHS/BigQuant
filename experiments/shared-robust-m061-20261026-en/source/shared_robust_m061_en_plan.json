@@ -1,0 +1,76 @@
+{
+  "plan_id": "shared-robust-m061-20261026-en",
+  "candidate": "M061",
+  "design": {
+    "center": "median of six current standardized opinions",
+    "mad_multiplier": 1.4826,
+    "radius_multiplier": 1.5,
+    "minimum_radius": 0.5,
+    "weights": [
+      0.5,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.5
+    ],
+    "cross_sectional_standardization_passes": 2,
+    "cross_sectional_clip": 3.0,
+    "base_weight": 1.0
+  },
+  "validation_kind": "shared_kernel_replay",
+  "capture_plan": {
+    "file": "shared_m055_capture_ef_plan.json",
+    "sha256": "b9b5b8ebcb4c37e2d867e7282352fc62f792825fe8fe6dedbe7d2cae1da3a8cb"
+  },
+  "capture_state": "shared-m055-capture-20261026-ef.state.json",
+  "candidate_notebook": {
+    "file": "M061.ipynb",
+    "sha256": "5ce3937073bd31c40188c2dc1052d9e20c12cb13135d8e913ae0b4f2a1db2c8d"
+  },
+  "combination_helper": {
+    "file": "robust_opinion_blend.py",
+    "sha256": "e9c1138e5b388d3022448d41c9a50097c07eba765a6e4e0f6eb6b96578e3955d"
+  },
+  "sources": {
+    "run_shared_robust_research.py": "421e15a6bc9f869e40d6218f355bdc3c2907b303f57ea9ea25d6663a11a1e4cd",
+    "shared_robust_m061.py": "f3ba43cb47b366c3b88cff10e60e05de144480b5c27290ad53fc2060693f9ba5",
+    "run_shared_m055_capture.py": "ed992f0b630f2d781249f064ba315ac9ab4f08320c3159f3a164fa36c3c3b488",
+    "run_shared_consensus_research.py": "7a1593f9e850587adc68dabfb44e0ef30cf42ebff5ee183693b95205ba67ba2d",
+    "run_full135_research.py": "7c84be336153c792cc4cc6882ec609d2fbc3d2344cbf36d6d1e2a5547bd20a2b",
+    "run_platform_validation.py": "264a04ccfc6638e23926ba0cc4859de7ae19cbbb071a83fe6cec05d8ef0508fa",
+    "run_zr_refit_checks.py": "221ab65c31845d3d47c22352f5df585105120ea4f476783c2b0e9d8cc5f06837"
+  },
+  "windows": [
+    {
+      "id": "PRIMARY24_25",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    },
+    {
+      "id": "H2024_1",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-06-30 23:59:59"
+    },
+    {
+      "id": "H2024_2",
+      "start": "2024-07-01 00:00:00",
+      "end": "2024-12-31 23:59:59"
+    },
+    {
+      "id": "H2025_1",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-06-30 23:59:59"
+    },
+    {
+      "id": "H2025_2",
+      "start": "2025-07-01 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    }
+  ],
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "early_primary": null,
+  "validation_role": "Retrospective paired comparison through exact packaged main and common validated market kernels"
+}

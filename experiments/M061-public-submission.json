@@ -1,0 +1,89 @@
+{
+  "experiment": "M061",
+  "submission_id": "ed070d08-32e4-4028-8e31-9ecaf4178d0e",
+  "submission_file_id": "f931f47176ef4489b35c3741adf02a91",
+  "created_at": "2026-10-26T21:03:21.434627+08:00",
+  "observed_at": "2026-10-26T14:37:29.701Z",
+  "source": "competition_submission_records_api",
+  "submitted_file": "M061.ipynb",
+  "source_url": "https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c?activeKey=submissions",
+  "local_notebook_sha256": "5ce3937073bd31c40188c2dc1052d9e20c12cb13135d8e913ae0b4f2a1db2c8d",
+  "submitted_notebook_sha256": "a21af3925e8e559022338eb4c48b7bd1ad54e429930beac7af129053112b2a3c",
+  "source_sha256": "295a0f8d78d48b8a4edcec39764d0db3ffcbc17ebb4d5e6ac80d20995a8c33de",
+  "submitted_json_equals_prepared": true,
+  "submitted_source_equals_prepared": true,
+  "displayed_public_score": 0.86068,
+  "metrics": {
+    "ic_ir": 0.667721818921306,
+    "ic_mean": 0.035898232960822264,
+    "turnover": 0.7191291291291291,
+    "max_drawdown": 0.1701939342329516,
+    "sharpe_ratio": 19.763298002063912
+  },
+  "score_status": "scored",
+  "private_candidate_selected": false,
+  "own_created_today": 2,
+  "remaining_daily_opportunities": 3,
+  "file_verification": {
+    "observed_at": "2026-10-26T13:03:57.552Z",
+    "source_equal": true,
+    "parsed_json_equal_via_identical_cloud_file": true,
+    "canonical_json_sha256": "6b87f679e1d471f64e3aef3f5b42760955318c5f3f7db5e6263b25492e70213b",
+    "saved_api_file_sha256": "a21af3925e8e559022338eb4c48b7bd1ad54e429930beac7af129053112b2a3c",
+    "cloud_api_file_sha256": "a21af3925e8e559022338eb4c48b7bd1ad54e429930beac7af129053112b2a3c"
+  },
+  "score_observations": [
+    {
+      "observed_at": "2026-10-26T13:03:21.521Z",
+      "displayed_score": null
+    },
+    {
+      "observed_at": "2026-10-26T14:37:29.701Z",
+      "displayed_score": 0.86068
+    }
+  ],
+  "research_comparison": {
+    "scope": "previously_observed_research_2024_2025",
+    "primary_metrics": {
+      "ic_ir": 0.8094471216774316,
+      "ic_mean": 0.04420748482810665,
+      "max_drawdown": 0.30867265682690836,
+      "sharpe_ratio": 28.175047262077026,
+      "turnover": 0.744364908481178
+    },
+    "validation_kind": "actual_short_native_requests_plus_shared_kernel_five_year_replay",
+    "native_request_plan_id": "native-m061-20261026-ew"
+  },
+  "same_time_reference": {
+    "submission_id": "12c461aa-1928-4b0e-8c89-12432c700a12",
+    "created_at": "2026-10-25T21:26:26.819781+08:00",
+    "score": "0.88641",
+    "metrics": {
+      "ic_ir": 0.6726881992857051,
+      "ic_mean": 0.03609786444777267,
+      "turnover": 0.7148648648648649,
+      "max_drawdown": 0.14571319706449104,
+      "sharpe_ratio": 20.00692573918539
+    },
+    "selected_for_private": false,
+    "error_message": null
+  },
+  "same_time_other_submissions": [
+    {
+      "experiment": "M055",
+      "submission_id": "e06ba429-54fc-43bd-a196-258a3f9fc056",
+      "created_at": "2026-10-26T19:36:23.766645+08:00",
+      "score": "0.88932",
+      "metrics": {
+        "ic_ir": 0.6726882035375981,
+        "ic_mean": 0.03609786519853469,
+        "turnover": 0.7148648648648649,
+        "max_drawdown": 0.14571319706449104,
+        "sharpe_ratio": 20.00692573918539
+      },
+      "selected_for_private": false,
+      "error_message": null
+    }
+  ],
+  "comparison": "All five official metrics are weaker than M036 and M055 at the same observation."
+}

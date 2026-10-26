@@ -1,0 +1,47 @@
+{
+  "experiment": "M063",
+  "submission_id": "5e158faf-0862-4f7a-ac9d-3c1ee391f44e",
+  "submission_file_id": "6737d5b6693f4dc894cd5ed5ae37c17c",
+  "created_at": "2026-10-26T22:56:22.136770+08:00",
+  "observed_at": "2026-10-26T14:56:22.311Z",
+  "source": "competition_submission_records_api",
+  "submitted_file": "M063.ipynb",
+  "source_url": "https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c?activeKey=submissions",
+  "local_notebook_sha256": "84097b8e060246215dd0a9005d702a0e50f0bab529dcb8127683d5ae86432ace",
+  "submitted_notebook_sha256": "371e925f98163feb6490aacdd0e6c564278df36a11d60ab82459c282c4093d44",
+  "source_sha256": "9afd66ca375581e77281a3caee99a5514dd51c8f40dc7e8a615ba8d8faefaa98",
+  "submitted_json_equals_prepared": true,
+  "submitted_source_equals_prepared": true,
+  "displayed_public_score": null,
+  "metrics": {},
+  "score_status": "pending",
+  "private_candidate_selected": false,
+  "own_created_today": 4,
+  "remaining_daily_opportunities": 1,
+  "file_verification": {
+    "observed_at": "2026-10-26T14:56:42.479Z",
+    "source_equal": true,
+    "parsed_json_equal_via_identical_cloud_file": true,
+    "canonical_json_sha256": "023d0852d9cb0d202be302f70ce9bb1ee593c2e452b1ec7c19f48984a335ab03",
+    "saved_api_file_sha256": "371e925f98163feb6490aacdd0e6c564278df36a11d60ab82459c282c4093d44",
+    "cloud_api_file_sha256": "371e925f98163feb6490aacdd0e6c564278df36a11d60ab82459c282c4093d44"
+  },
+  "score_observations": [
+    {
+      "observed_at": "2026-10-26T14:56:22.311Z",
+      "displayed_score": null
+    }
+  ],
+  "research_comparison": {
+    "scope": "previously_observed_research_2024_2025",
+    "primary_metrics": {
+      "ic_ir": 0.801734858127442,
+      "ic_mean": 0.04352932729725672,
+      "max_drawdown": 0.12269209610338327,
+      "sharpe_ratio": 27.652985523037906,
+      "turnover": 0.7604363145678825
+    },
+    "validation_kind": "actual_short_native_requests_plus_shared_kernel_five_year_replay",
+    "native_request_plan_id": "native-m063-20261026-ex"
+  }
+}

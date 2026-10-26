@@ -1,0 +1,53 @@
+{
+  "plan_id": "native-meta-m064-20261026-fa",
+  "candidate": "M064",
+  "validation_kind": "actual_short_native_requests_plus_shared_kernel_five_year_replay",
+  "research_plan": {
+    "file": "shared_meta_m064_ez_plan.json",
+    "sha256": "94dbc2a7c8b460606af666c6501ec5b0b8a749f7251bcccf1deb36fec2e7c5f3"
+  },
+  "research_state": "shared-meta-m064-20261026-ez.state.json",
+  "requests": [
+    {
+      "id": "PARENT_FALLBACK_2023",
+      "start": "2023-01-03 00:00:00",
+      "end": "2023-01-06 23:59:59",
+      "prefix_end": "2023-01-04 23:59:59",
+      "suffix_start": "2023-01-05 10:00:00"
+    },
+    {
+      "id": "FIRST_META_MODEL_2024",
+      "start": "2024-02-01 00:00:00",
+      "end": "2024-02-08 23:59:59",
+      "prefix_end": "2024-02-05 23:59:59",
+      "suffix_start": "2024-02-07 10:00:00"
+    },
+    {
+      "id": "YEAR_META_TRANSITION_2025",
+      "start": "2025-01-26 00:00:00",
+      "end": "2025-02-14 23:59:59",
+      "prefix_end": "2025-01-27 23:59:59",
+      "suffix_start": "2025-02-07 10:00:00"
+    }
+  ],
+  "absolute_tolerance": 1e-07,
+  "sources": {
+    "run_shared_meta_research.py": "5f25dec12248042e22ac55876b857d7c2ce6843ea13edc4be75277fba9f4c1ea",
+    "shared_meta_m064.py": "6bc52311cac77a4176bee5125b5441a3e4b979efe92d24c73906ef57f34b2284",
+    "run_shared_robust_research.py": "421e15a6bc9f869e40d6218f355bdc3c2907b303f57ea9ea25d6663a11a1e4cd",
+    "shared_robust_m061.py": "f3ba43cb47b366c3b88cff10e60e05de144480b5c27290ad53fc2060693f9ba5",
+    "run_shared_m055_capture.py": "ed992f0b630f2d781249f064ba315ac9ab4f08320c3159f3a164fa36c3c3b488",
+    "run_shared_consensus_research.py": "7a1593f9e850587adc68dabfb44e0ef30cf42ebff5ee183693b95205ba67ba2d",
+    "run_full135_research.py": "7c84be336153c792cc4cc6882ec609d2fbc3d2344cbf36d6d1e2a5547bd20a2b",
+    "run_platform_validation.py": "264a04ccfc6638e23926ba0cc4859de7ae19cbbb071a83fe6cec05d8ef0508fa",
+    "run_zr_refit_checks.py": "221ab65c31845d3d47c22352f5df585105120ea4f476783c2b0e9d8cc5f06837",
+    "build_meta_stack_candidate.py": "1ccf63462ed8973ee446a17f24bb6d5d688e7f560fc25180f46a75e1176eab82",
+    "import_zr_meta_stack.py": "ffe99013daa38c8c4c9094b7fdd3f39392a10cdda3f7b8e50ea39ca8448316fc",
+    "train_zr_meta_stack.py": "2de608a2bd01e52a2e7633952d7cd09f1ed2ba0b9de2c71668301af165b8f043",
+    "build_round3_candidates.py": "eeac8ea52b739c0b9ff6f12d80cce9de2d37f7bd14254928060ed0e66f4c21a8",
+    "build_zr_full135.py": "cef4c61890c6523483d4fa233f0ef6727cd3010245355c7fa581094d25f9974a",
+    "import_zr_refit_parameters.py": "640fcc9431724e4721969044b4b036cfa893fd710e810f4c5d6af8fd92400d6b",
+    "run_shared_meta_checks.py": "7b0a78aa211a0bbe8b91f71f56561a80292a786dcf8d7fc1e6b9c0c73da0ba7f",
+    "run_shared_robust_checks.py": "2b938dd899f91a37bcc0d110e8dc6835c89b659858cec4dba849385c7a976789"
+  }
+}

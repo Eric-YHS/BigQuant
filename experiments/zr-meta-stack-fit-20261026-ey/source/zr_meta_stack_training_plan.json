@@ -1,0 +1,52 @@
+{
+  "plan_id": "zr-meta-stack-fit-20261026-ey",
+  "created_at": "2026-10-26T12:43:48.536654+00:00",
+  "script_sha256": "2de608a2bd01e52a2e7633952d7cd09f1ed2ba0b9de2c71668301af165b8f043",
+  "history_window": "all_history",
+  "num_threads": 2,
+  "cache_directory": ".full135-training-cache",
+  "cache_manifest_sha256": "6a0b1e8b8fbc2ecda7fac83ed7e636e5d930d3841d09a4d0d92511cab76b2a9b",
+  "cache_plan": {
+    "path": "zr_full135_cache_plan.json",
+    "sha256": "9a836bbaf5ac2b7d4d21a73f4faf061afd4e2ecd314dc6e992efa5a0e17e93a7"
+  },
+  "cache_builder": {
+    "path": "build_zr_full135_cache.py",
+    "sha256": "d22f2a621fd11f7aaa912f50a6a6fccddf6ed4cb4efb5e8b53ac836d0037a4ac"
+  },
+  "causal_trainer": {
+    "path": "train_zr_v2_sealed_v2.py",
+    "sha256": "85234c49f008b54fca0bc0e8bb5c4473d259fa3b8b920140589ee9b88b559786"
+  },
+  "output": "meta_stack_parameters.json",
+  "full135_trainer": {
+    "path": "train_zr_full135.py",
+    "sha256": "4942027b2b06e55ee2cbca2de8532634db5fc9f85cdc918f46b9d9fcc87ce054"
+  },
+  "capture_plan": {
+    "path": "shared_m055_capture_ef_plan.json",
+    "sha256": "b9b5b8ebcb4c37e2d867e7282352fc62f792825fe8fe6dedbe7d2cae1da3a8cb"
+  },
+  "capture_state": {
+    "path": "shared_m055_capture_ef_state.json",
+    "sha256": "4423839f66d08513122edfc7dff5925bf9be0639a1ba41f299c2e905bf257b2a"
+  },
+  "feature_helper": {
+    "path": "meta_stack.py",
+    "sha256": "1da1bed4cb9b4b20c47249f1faa6d2d671fb6b3ca30108719d31e099dcc8c76c"
+  },
+  "opinion_files": {
+    "base": {
+      "file": ".shared-m055-cache/shared-m055-capture-20261026-ef/base.parquet",
+      "sha256": "1220a1a7a148fbd8a077a19d5daa852b356a3682d215816ecadf11d71c23c8bc",
+      "rows": 5807304,
+      "sections": 19376
+    },
+    "components": {
+      "file": ".shared-m055-cache/shared-m055-capture-20261026-ef/components.parquet",
+      "sha256": "6ca7baae2a955818697a830fa835d409920e8abe4ffd64e53aeab75c3642f144",
+      "rows": 4554807,
+      "sections": 15184
+    }
+  }
+}

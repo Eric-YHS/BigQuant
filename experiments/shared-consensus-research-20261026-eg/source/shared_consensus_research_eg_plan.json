@@ -1,0 +1,86 @@
+{
+  "plan_id": "shared-consensus-research-20261026-eg",
+  "validation_kind": "shared_kernel_replay",
+  "capture_plan": {
+    "file": "shared_m055_capture_ef_plan.json",
+    "sha256": "b9b5b8ebcb4c37e2d867e7282352fc62f792825fe8fe6dedbe7d2cae1da3a8cb"
+  },
+  "capture_state": "shared-m055-capture-20261026-ef.state.json",
+  "sources": {
+    "run_shared_consensus_research.py": "7a1593f9e850587adc68dabfb44e0ef30cf42ebff5ee183693b95205ba67ba2d",
+    "run_shared_m055_capture.py": "ed992f0b630f2d781249f064ba315ac9ab4f08320c3159f3a164fa36c3c3b488",
+    "run_full135_research.py": "7c84be336153c792cc4cc6882ec609d2fbc3d2344cbf36d6d1e2a5547bd20a2b",
+    "run_platform_validation.py": "264a04ccfc6638e23926ba0cc4859de7ae19cbbb071a83fe6cec05d8ef0508fa",
+    "run_zr_refit_checks.py": "221ab65c31845d3d47c22352f5df585105120ea4f476783c2b0e9d8cc5f06837"
+  },
+  "combination_helper": {
+    "file": "consensus_blend.py",
+    "sha256": "6d6268e12983b3f4b4b0db7ab4764528c5d78f87cbb254064845d69e9111bcd5"
+  },
+  "candidates": {
+    "M057": {
+      "file": "M057.ipynb",
+      "sha256": "319471f14745a71d61c88c2fd499f53375d329bf718a2a998be706fdbd937e6c"
+    },
+    "M058": {
+      "file": "M058.ipynb",
+      "sha256": "8a4179ea4369ed5ed4d836dd32c90967bd0132639297366e0577b2c2eec50b89"
+    }
+  },
+  "windows": [
+    {
+      "id": "PRIMARY22_23",
+      "start": "2022-01-01 00:00:00",
+      "end": "2023-12-31 23:59:59"
+    },
+    {
+      "id": "PRIMARY24_25",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    },
+    {
+      "id": "H2022_1",
+      "start": "2022-01-01 00:00:00",
+      "end": "2022-06-30 23:59:59"
+    },
+    {
+      "id": "H2022_2",
+      "start": "2022-07-01 00:00:00",
+      "end": "2022-12-31 23:59:59"
+    },
+    {
+      "id": "H2023_1",
+      "start": "2023-01-01 00:00:00",
+      "end": "2023-06-30 23:59:59"
+    },
+    {
+      "id": "H2023_2",
+      "start": "2023-07-01 00:00:00",
+      "end": "2023-12-31 23:59:59"
+    },
+    {
+      "id": "H2024_1",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-06-30 23:59:59"
+    },
+    {
+      "id": "H2024_2",
+      "start": "2024-07-01 00:00:00",
+      "end": "2024-12-31 23:59:59"
+    },
+    {
+      "id": "H2025_1",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-06-30 23:59:59"
+    },
+    {
+      "id": "H2025_2",
+      "start": "2025-07-01 00:00:00",
+      "end": "2025-12-30 23:59:59"
+    }
+  ],
+  "datasources": {
+    "bar1m": "cpt_gifp_2026_stock_bar1m"
+  },
+  "validation_role": "Previously observed retrospective research through exact packaged main callbacks"
+}

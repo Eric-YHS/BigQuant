@@ -1,0 +1,97 @@
+{
+  "plan_id": "shared-m055-capture-20261026-ef",
+  "plan_sha256": "b9b5b8ebcb4c37e2d867e7282352fc62f792825fe8fe6dedbe7d2cae1da3a8cb",
+  "status": "complete",
+  "pid": 33291,
+  "process_created": 1793014396.37,
+  "started_at": "2026-10-26T11:42:50.084669+00:00",
+  "native_parent": {
+    "plan_sha256": "3a8c69bbbf1bb1f6f87b60791ac996125d81ac790dfc88d375cc156c06dcf56b",
+    "state_sha256": "0b68676781ee637a0944aa6ff126e54ee679be6c0bfec099e031708688113f99",
+    "notebook_sha256": "aa13698198b11fddd754b4bc793984b016e1b553380ea375321348a060fa6644",
+    "requests": 3,
+    "sections": 19376,
+    "validation_kind": "actual_parent_native_five_year_call"
+  },
+  "validation_kind": "shared_kernel_replay",
+  "completed": [],
+  "phase": "complete",
+  "updated_at": "2026-10-26T11:58:40.034158+00:00",
+  "component_capture_seconds": 944.9687496069819,
+  "comparisons": [
+    {
+      "label": "early_scored",
+      "start": "2022-01-01 00:00:00",
+      "end": "2023-12-31 23:59:59",
+      "keys_equal": true,
+      "rows": 2322328,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "label": "late_scored",
+      "start": "2024-02-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "keys_equal": true,
+      "rows": 2213536,
+      "max_absolute_difference": 0.0
+    }
+  ],
+  "coverage": {
+    "rows": 5807304,
+    "sections": 19376,
+    "output_columns": [
+      "date",
+      "instrument",
+      "factor"
+    ],
+    "coverage_validated": true,
+    "yearly_coverage": [
+      {
+        "year": 2021,
+        "rows": 1165840,
+        "sections": 3888
+      },
+      {
+        "year": 2022,
+        "rows": 1160792,
+        "sections": 3872
+      },
+      {
+        "year": 2023,
+        "rows": 1161536,
+        "sections": 3872
+      },
+      {
+        "year": 2024,
+        "rows": 1160080,
+        "sections": 3872
+      },
+      {
+        "year": 2025,
+        "rows": 1159056,
+        "sections": 3872
+      }
+    ]
+  },
+  "files": {
+    "base": {
+      "file": ".shared-m055-cache/shared-m055-capture-20261026-ef/base.parquet",
+      "sha256": "1220a1a7a148fbd8a077a19d5daa852b356a3682d215816ecadf11d71c23c8bc",
+      "rows": 5807304,
+      "sections": 19376
+    },
+    "components": {
+      "file": ".shared-m055-cache/shared-m055-capture-20261026-ef/components.parquet",
+      "sha256": "6ca7baae2a955818697a830fa835d409920e8abe4ffd64e53aeab75c3642f144",
+      "rows": 4554807,
+      "sections": 15184
+    },
+    "M055": {
+      "file": ".shared-m055-cache/shared-m055-capture-20261026-ef/M055.parquet",
+      "sha256": "ea4779502285d299cf66343fd1e17542cb98f0b8ed6992399b67e1d50fd269a4",
+      "rows": 5807304,
+      "sections": 19376
+    }
+  },
+  "completed_at": "2026-10-26T12:00:30.963195+00:00"
+}

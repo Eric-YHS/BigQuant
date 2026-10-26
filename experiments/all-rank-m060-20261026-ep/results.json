@@ -1,0 +1,226 @@
+{
+  "plan_id": "all-rank-m060-20261026-ep",
+  "status": "complete",
+  "plan_sha256": "7160d111c02a2080d9f610ee64c264ecea96566e73c9ae164ec8a95fef928685",
+  "state_sha256": "c4df1e770aed86be0871b0a2fd03f10c5a942bdfa661284dd704e35aa3a3fa19",
+  "importer_sha256": "8bd74af5d2182d8b295a330ebbe3080ff1cb44eede459a79bc26f6f288ef9a1c",
+  "candidate": "M060",
+  "completed": [
+    {
+      "case_id": "M036-PRIMARY24_25",
+      "experiment": "M036",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.8014759101578128,
+        "ic_mean": 0.0443280938583653,
+        "max_drawdown": 0.3106473159896256,
+        "sharpe_ratio": 27.84101124088758,
+        "turnover": 0.7412362490923666
+      },
+      "rows": 2319136,
+      "sections": 7744,
+      "notebook_sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757",
+      "evaluation_seconds": 121.73960780911148,
+      "completed_at": "2026-10-26T13:14:41.635071+00:00"
+    },
+    {
+      "case_id": "M060-PRIMARY24_25",
+      "experiment": "M060",
+      "start": "2024-01-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.8124325829968988,
+        "ic_mean": 0.04451938228443671,
+        "max_drawdown": 0.3058111584667572,
+        "sharpe_ratio": 28.347211642681074,
+        "turnover": 0.7393748137515372
+      },
+      "rows": 2319136,
+      "sections": 7744,
+      "notebook_sha256": "8f3dbd53ed702d09fb574773bdf0188a2264d56e262bc36d37146a3d9b17530d",
+      "evaluation_seconds": 117.19086451455951,
+      "completed_at": "2026-10-26T13:16:39.031737+00:00"
+    },
+    {
+      "case_id": "M036-H2024_1",
+      "experiment": "M036",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-06-30 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.8886154064606132,
+        "ic_mean": 0.04881871761788539,
+        "max_drawdown": 0.12994612950831164,
+        "sharpe_ratio": 31.385825807195804,
+        "turnover": 0.7561256038647343
+      },
+      "rows": 561520,
+      "sections": 1872,
+      "notebook_sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757",
+      "evaluation_seconds": 31.279078698717058,
+      "completed_at": "2026-10-26T13:17:10.451741+00:00"
+    },
+    {
+      "case_id": "M060-H2024_1",
+      "experiment": "M060",
+      "start": "2024-01-01 00:00:00",
+      "end": "2024-06-30 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.887194527400413,
+        "ic_mean": 0.046822264702296085,
+        "max_drawdown": 0.10083791112708884,
+        "sharpe_ratio": 34.14377710739138,
+        "turnover": 0.7472850241545893
+      },
+      "rows": 561520,
+      "sections": 1872,
+      "notebook_sha256": "8f3dbd53ed702d09fb574773bdf0188a2264d56e262bc36d37146a3d9b17530d",
+      "evaluation_seconds": 27.41897585708648,
+      "completed_at": "2026-10-26T13:17:38.027033+00:00"
+    },
+    {
+      "case_id": "M036-H2024_2",
+      "experiment": "M036",
+      "start": "2024-07-01 00:00:00",
+      "end": "2024-12-31 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.6540156968852177,
+        "ic_mean": 0.03850165957270089,
+        "max_drawdown": 0.31064709544942704,
+        "sharpe_ratio": 22.213054062093626,
+        "turnover": 0.7397698928938231
+      },
+      "rows": 598560,
+      "sections": 2000,
+      "notebook_sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757",
+      "evaluation_seconds": 30.631135103292763,
+      "completed_at": "2026-10-26T13:18:08.833388+00:00"
+    },
+    {
+      "case_id": "M060-H2024_2",
+      "experiment": "M060",
+      "start": "2024-07-01 00:00:00",
+      "end": "2024-12-31 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.6647404870481521,
+        "ic_mean": 0.03926807958326693,
+        "max_drawdown": 0.3058113158685519,
+        "sharpe_ratio": 22.950847374151856,
+        "turnover": 0.7403575911706689
+      },
+      "rows": 598560,
+      "sections": 2000,
+      "notebook_sha256": "8f3dbd53ed702d09fb574773bdf0188a2264d56e262bc36d37146a3d9b17530d",
+      "evaluation_seconds": 32.15373875107616,
+      "completed_at": "2026-10-26T13:18:41.110114+00:00"
+    },
+    {
+      "case_id": "M036-H2025_1",
+      "experiment": "M036",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-06-30 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.7943391339834961,
+        "ic_mean": 0.043719483342770815,
+        "max_drawdown": 0.05689387216416952,
+        "sharpe_ratio": 30.30152993077835,
+        "turnover": 0.7420004045307443
+      },
+      "rows": 560416,
+      "sections": 1872,
+      "notebook_sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757",
+      "evaluation_seconds": 29.313351563178003,
+      "completed_at": "2026-10-26T13:19:10.631662+00:00"
+    },
+    {
+      "case_id": "M060-H2025_1",
+      "experiment": "M060",
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-06-30 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.8145675550557281,
+        "ic_mean": 0.044776442105848364,
+        "max_drawdown": 0.06056567034040816,
+        "sharpe_ratio": 29.566559408478874,
+        "turnover": 0.7417880258899676
+      },
+      "rows": 560416,
+      "sections": 1872,
+      "notebook_sha256": "8f3dbd53ed702d09fb574773bdf0188a2264d56e262bc36d37146a3d9b17530d",
+      "evaluation_seconds": 35.17921011708677,
+      "completed_at": "2026-10-26T13:19:45.960162+00:00"
+    },
+    {
+      "case_id": "M036-H2025_2",
+      "experiment": "M036",
+      "start": "2025-07-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.8851372111899114,
+        "ic_mean": 0.047576013301618245,
+        "max_drawdown": 0.10981374684286804,
+        "sharpe_ratio": 33.20945761670904,
+        "turnover": 0.7265622032288699
+      },
+      "rows": 598640,
+      "sections": 2000,
+      "notebook_sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757",
+      "evaluation_seconds": 35.55577459279448,
+      "completed_at": "2026-10-26T13:20:21.718284+00:00"
+    },
+    {
+      "case_id": "M060-H2025_2",
+      "experiment": "M060",
+      "start": "2025-07-01 00:00:00",
+      "end": "2025-12-30 23:59:59",
+      "role": "previously_observed_research_period",
+      "metrics": {
+        "ic_ir": 0.9027985348098593,
+        "ic_mean": 0.04871101709491569,
+        "max_drawdown": 0.10404624051088718,
+        "sharpe_ratio": 33.12705880072633,
+        "turnover": 0.7273314339981006
+      },
+      "rows": 598640,
+      "sections": 2000,
+      "notebook_sha256": "8f3dbd53ed702d09fb574773bdf0188a2264d56e262bc36d37146a3d9b17530d",
+      "evaluation_seconds": 37.120295129716396,
+      "completed_at": "2026-10-26T13:20:59.034082+00:00"
+    }
+  ],
+  "factor_cache_provenance": {
+    "M060": {
+      "file": "all-rank-m060-20261026-ep-M060-factor.parquet",
+      "sha256": "e1a4cc116dea7d40eaa968150fcdaf3f9cbb60d76be0dfc74782ae4edf40ec61",
+      "rows": 2319136,
+      "sections": 7744,
+      "notebook_sha256": "8f3dbd53ed702d09fb574773bdf0188a2264d56e262bc36d37146a3d9b17530d",
+      "base_cache": {
+        "file": "../round12_candidates/corrected/.component-cache/c4d1c80199d73004/base.parquet",
+        "sha256": "c664f7169f95fd10b2b65301264319695ff4ec240b93032f4baf188dabdcecb0"
+      }
+    },
+    "M036": {
+      "file": "full135-research-m048-20261026-dk-M036-factor.parquet",
+      "sha256": "83bddbbb59a41e0f6b204a483a563348ac014460079a31a18845982a22c808bd",
+      "rows": 2319136,
+      "sections": 7744,
+      "notebook_sha256": "73b1985ad00463fdd5795b9a496ff26400744d0c7c83858f7e49857dee075757",
+      "base_cache": {
+        "file": "../round12_candidates/corrected/.component-cache/c4d1c80199d73004/base.parquet",
+        "sha256": "c664f7169f95fd10b2b65301264319695ff4ec240b93032f4baf188dabdcecb0"
+      }
+    }
+  },
+  "process_peak_rss_mib": 7649.2734375,
+  "validation_role": "Previously observed retrospective 2024/2025; annual LambdaRank versus exact M036 scored input"
+}

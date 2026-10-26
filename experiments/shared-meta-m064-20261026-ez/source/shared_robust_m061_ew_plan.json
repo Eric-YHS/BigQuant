@@ -1,0 +1,51 @@
+{
+  "plan_id": "native-m061-20261026-ew",
+  "candidate": "M061",
+  "validation_kind": "actual_short_native_requests_plus_shared_kernel_five_year_replay",
+  "sources": {
+    "run_shared_robust_research.py": "421e15a6bc9f869e40d6218f355bdc3c2907b303f57ea9ea25d6663a11a1e4cd",
+    "shared_robust_m061.py": "f3ba43cb47b366c3b88cff10e60e05de144480b5c27290ad53fc2060693f9ba5",
+    "run_shared_m055_capture.py": "ed992f0b630f2d781249f064ba315ac9ab4f08320c3159f3a164fa36c3c3b488",
+    "run_shared_consensus_research.py": "7a1593f9e850587adc68dabfb44e0ef30cf42ebff5ee183693b95205ba67ba2d",
+    "run_full135_research.py": "7c84be336153c792cc4cc6882ec609d2fbc3d2344cbf36d6d1e2a5547bd20a2b",
+    "run_platform_validation.py": "264a04ccfc6638e23926ba0cc4859de7ae19cbbb071a83fe6cec05d8ef0508fa",
+    "run_zr_refit_checks.py": "221ab65c31845d3d47c22352f5df585105120ea4f476783c2b0e9d8cc5f06837",
+    "run_shared_robust_checks.py": "2b938dd899f91a37bcc0d110e8dc6835c89b659858cec4dba849385c7a976789",
+    "run_shared_robust_checks_ew.py": "c639f27244074bc916be2d90c26194bfb2c160ed7c7ce97756783a6680f1669e",
+    "shared_request_recovery.py": "94e66bf2e11f588817c916e65022068b441a9c2fb54c8884ffc015f4ce49acac"
+  },
+  "research_plan": {
+    "file": "shared_robust_m061_en_plan.json",
+    "sha256": "b703876d54010592cf8379539f502b8164a12c70c27cde63699d6bd4ede43928"
+  },
+  "research_state": "shared-robust-m061-20261026-en.state.json",
+  "requests": [
+    {
+      "id": "PRE_MODEL_2021",
+      "start": "2021-01-04 00:00:00",
+      "end": "2021-01-08 23:59:59",
+      "prefix_end": "2021-01-05 23:59:59",
+      "suffix_start": "2021-01-07 10:00:00"
+    },
+    {
+      "id": "FIRST_EARLY_MODEL_2022",
+      "start": "2022-02-07 00:00:00",
+      "end": "2022-02-18 23:59:59",
+      "prefix_end": "2022-02-10 23:59:59",
+      "suffix_start": "2022-02-15 10:00:00"
+    },
+    {
+      "id": "EARLY_TO_ORIGINAL_2024",
+      "start": "2024-01-26 00:00:00",
+      "end": "2024-02-08 23:59:59",
+      "prefix_end": "2024-01-31 23:59:59",
+      "suffix_start": "2024-02-07 10:00:00"
+    }
+  ],
+  "absolute_tolerance": 1e-07,
+  "boundary_recovery": {
+    "original_plan_sha256": "f2b7c76de4d81184540abd84b8c9ddabfbb9c0dcac99064ad2bf54018717b5be",
+    "original_plan_id": "native-m061-20261026-eo",
+    "reason": "The original early prefix falls entirely inside the 2022 Spring Festival exchange closure"
+  }
+}

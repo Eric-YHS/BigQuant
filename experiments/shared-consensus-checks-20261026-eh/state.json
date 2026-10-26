@@ -1,0 +1,105 @@
+{
+  "plan_id": "shared-consensus-checks-20261026-eh",
+  "plan_sha256": "1a467164400d9dc878135d243b36940dfc4a914547d761fb19f49c2b3396ac50",
+  "status": "failed",
+  "started_at": "2026-10-26T12:19:45.103336+00:00",
+  "pid": 33291,
+  "process_created": 1793014396.37,
+  "validation_kind": "actual_short_native_requests_plus_shared_kernel_five_year_replay",
+  "research_state_sha256": "871e2696d57f461322480d576cf617cd937f398071a3320b53af003d007a16a5",
+  "source_proofs": {
+    "M057": {
+      "complete_parent_source_equal": true,
+      "parent_source_sha256": "d76e4fa9cf18fc842db39408454f229849e1745e9b33c6c2c4db7690052896f4",
+      "combination_function_ast_sha256": "f7aa2cd0a113dcffab89ed1ca553c11b5c8496ecc2be8d926ac00e6b76cf3c36",
+      "actual_packaged_main_used": true,
+      "spec": {
+        "mode": "bounded_heads",
+        "scale": 1.0
+      }
+    },
+    "M058": {
+      "complete_parent_source_equal": true,
+      "parent_source_sha256": "d76e4fa9cf18fc842db39408454f229849e1745e9b33c6c2c4db7690052896f4",
+      "combination_function_ast_sha256": "f7aa2cd0a113dcffab89ed1ca553c11b5c8496ecc2be8d926ac00e6b76cf3c36",
+      "actual_packaged_main_used": true,
+      "spec": {
+        "mode": "bounded_heads",
+        "scale": 2.0
+      }
+    }
+  },
+  "candidates": {
+    "M057": {
+      "notebook_sha256": "319471f14745a71d61c88c2fd499f53375d329bf718a2a998be706fdbd937e6c",
+      "scored_factor": {
+        "file": "shared-consensus-research-20261026-eg-M057-factor.parquet",
+        "sha256": "be8f07d7abbee8008da129abad96f38c890c9e5449762bc87b003d969f1fa130",
+        "rows": 5807304,
+        "sections": 19376,
+        "notebook_sha256": "319471f14745a71d61c88c2fd499f53375d329bf718a2a998be706fdbd937e6c",
+        "coverage_validated": true,
+        "yearly_coverage": [
+          {
+            "year": 2021,
+            "rows": 1165840,
+            "sections": 3888
+          },
+          {
+            "year": 2022,
+            "rows": 1160792,
+            "sections": 3872
+          },
+          {
+            "year": 2023,
+            "rows": 1161536,
+            "sections": 3872
+          },
+          {
+            "year": 2024,
+            "rows": 1160080,
+            "sections": 3872
+          },
+          {
+            "year": 2025,
+            "rows": 1159056,
+            "sections": 3872
+          }
+        ]
+      },
+      "requests": [
+        {
+          "request_id": "PRE_MODEL_2021",
+          "start": "2021-01-04 00:00:00",
+          "end": "2021-01-08 23:59:59",
+          "rows": 24000,
+          "sections": 80,
+          "coverage_validated": true,
+          "scored_input_comparison": {
+            "rows": 24000,
+            "max_absolute_difference": 0.0
+          },
+          "checks": [
+            {
+              "request": "prefix",
+              "rows": 9600,
+              "max_absolute_difference": 0.0
+            },
+            {
+              "request": "intraday_suffix",
+              "rows": 9300,
+              "max_absolute_difference": 0.0
+            }
+          ],
+          "compute_seconds": 17.883195696398616
+        }
+      ],
+      "full_scope_validation_kind": "shared_kernel_replay"
+    }
+  },
+  "phase": "actual_native_request",
+  "current_candidate": "M057",
+  "current_request": "FIRST_EARLY_MODEL_2022",
+  "error_type": "ValueError",
+  "error": "No expected evaluation rows"
+}
