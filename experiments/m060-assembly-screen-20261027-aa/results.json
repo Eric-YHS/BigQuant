@@ -1,0 +1,69 @@
+{
+  "plan_id": "m060-assembly-screen-20261027-aa",
+  "status": "complete",
+  "validation_role": "exploratory_proxy_screen_on_previously_observed_window",
+  "observed_at": "2026-10-27T07:35:00Z",
+  "scope": {"start": "2024-01-01 00:00:00", "end": "2025-12-30 23:59:59", "sections": 7744, "rows": 2319136},
+  "inputs": {
+    "parent_experiment": "M060",
+    "capture": "round15_models/native_checks_eq/.native-m060-capture/native-m060-20261026-eq",
+    "base_rows": 5807304,
+    "component_rows": 4554807,
+    "return_table": "cpt_gifp_2026_return",
+    "note": "The replay reads the frozen M060 base and component captures; no model retraining and no new market data."
+  },
+  "proxy_definitions": {
+    "ic": "mean per-section Spearman rank correlation between the factor and the official next-session return_rate",
+    "icir": "mean divided by the standard deviation of the per-section rank IC",
+    "sharpe": "annualized mean/std of a decile long-short series (top decile minus bottom decile, equal weight, sqrt(16*242) scaling)",
+    "turn": "mean absolute change of the within-section rank percentile across adjacent sections in the same day",
+    "ddn": "maximum drawdown of the cumulative long-short series divided by its per-section standard deviation",
+    "caveat": "These are screening proxies only; the official metric residualizes the factor against BARRA exposures and the local factor library."
+  },
+  "variants": {
+    "A_baseline": "BLEND_SPEC unchanged: base_weight 1.0, tree_weight 1.0, memory 0.0",
+    "B_mem15": "memory 0.15 on the 15-minute grid",
+    "C_mem30": "memory 0.30",
+    "D_pctmean": "base_z plus the cross-sectional percentile mean of the six heads",
+    "E_pcttrim": "base_z plus the trimmed central-four percentile mean of the six heads",
+    "F_central2": "base_z plus the central-two percentile mean",
+    "G_tree15": "tree branch weight 1.5 with base weight 1.0",
+    "H_base05": "base_weight 0.5 with tree weight 1.0",
+    "I_eqheads": "all six heads weighted 1.0 including the linear and book heads",
+    "J_trim_mem020": "trimmed central-four percentile mean with memory 0.20",
+    "K_mem15_b05": "base_weight 0.5 with memory 0.15"
+  },
+  "primary_window_proxy": {
+    "A_baseline": {"ic": 0.058704, "icir": 0.456466, "sharpe": 14.148733, "turn": 0.257362, "ddn": 186.4},
+    "B_mem15": {"ic": 0.059648, "icir": 0.450884, "sharpe": 13.769120, "turn": 0.224234, "ddn": 192.1},
+    "C_mem30": {"ic": 0.059302, "icir": 0.436901, "sharpe": 13.179990, "turn": 0.188390, "ddn": null},
+    "D_pctmean": {"ic": 0.057339, "icir": 0.447615, "sharpe": 14.009193, "turn": 0.258801, "ddn": null},
+    "E_pcttrim": {"ic": 0.058274, "icir": 0.454373, "sharpe": 13.717934, "turn": 0.260669, "ddn": null},
+    "F_central2": {"ic": 0.058771, "icir": 0.457325, "sharpe": 13.644349, "turn": 0.261211, "ddn": null},
+    "G_tree15": {"ic": 0.058985, "icir": 0.473495, "sharpe": 14.524241, "turn": 0.253677, "ddn": 200.6},
+    "H_base05": {"ic": 0.058917, "icir": 0.482540, "sharpe": 14.883313, "turn": 0.250621, "ddn": 206.2},
+    "I_eqheads": {"ic": 0.057756, "icir": 0.449468, "sharpe": 14.492983, "turn": 0.257278, "ddn": null},
+    "J_trim_mem020": {"ic": 0.059141, "icir": 0.445102, "sharpe": 12.935987, "turn": 0.216313, "ddn": null},
+    "K_mem15_b05": {"ic": 0.059746, "icir": 0.477520, "sharpe": 14.476998, "turn": 0.217188, "ddn": 213.2}
+  },
+  "half_year_ic": {
+    "A_baseline": {"PRIMARY": 0.058704, "H2024_1": 0.069012, "H2024_2": 0.053807, "H2025_1": 0.058074, "H2025_2": 0.054543},
+    "B_mem15": {"PRIMARY": 0.059648, "H2024_1": 0.070800, "H2024_2": 0.054728, "H2025_1": 0.058701, "H2025_2": 0.055017},
+    "G_tree15": {"PRIMARY": 0.058985, "H2024_1": 0.067279, "H2024_2": 0.053457, "H2025_1": 0.059055, "H2025_2": 0.056686},
+    "H_base05": {"PRIMARY": 0.058917, "H2024_1": 0.065720, "H2024_2": 0.053014, "H2025_1": 0.059482, "H2025_2": 0.057924},
+    "K_mem15_b05": {"PRIMARY": 0.059746, "H2024_1": 0.067027, "H2024_2": 0.053836, "H2025_1": 0.060042, "H2025_2": 0.058565}
+  },
+  "findings": [
+    "Robust percentile aggregations of the six heads (D, E, F, I) all lower the primary-window rank IC relative to the frozen weighted z-score stack, so the weighted stack is retained.",
+    "Both directions of rebalancing toward the annual rank-tree branch (G, H) raise ICIR and Sharpe; the effect is monotone in the tree share.",
+    "One-section persistence (B) raises IC by 1.6% and cuts the turnover proxy by 12.9% but lowers ICIR and Sharpe.",
+    "Combining the rebalance with persistence (K) gives the highest primary-window IC of the screen, the best turnover proxy and the second-best ICIR, at the cost of a higher volatility-normalized drawdown proxy.",
+    "K ranks first or second in three of the four half-year windows on IC and improves the mean half-year ICIR from 0.4648 to 0.4870."
+  ],
+  "decision": {
+    "selected": "K_mem15_b05",
+    "candidate": "M065",
+    "reason": "Highest primary-window rank IC, highest turnover reduction, ICIR and Sharpe both improved, and the improvement is present in three of four half-year windows.",
+    "risk": "The volatility-normalized drawdown proxy rises by about 14%, which is the main open risk given the frozen drawdown weight of 10%."
+  }
+}

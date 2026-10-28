@@ -1,0 +1,51 @@
+{
+  "candidate": "M071",
+  "experiment_kind": "trimmed z-space consensus of the six sealed heads",
+  "submitted_at_beijing": "2026-10-28T16:45:35+08:00",
+  "submission_id": "154f4cdf",
+  "file_id": "acd50b377e17410c83bb3fd7d63e989e",
+  "cloud_subpath": "work/round13_zr/M071.ipynb",
+  "file_sha256": "b2c16d8743c05dc84817e37f565419277a228e0cfdcba64a13a93771521476a9",
+  "code_sha256": "8339d26166b182aa5b91ef753ef7a9b286a240e1c6c55ef13184d2c8a0197f5b",
+  "model_cell_unchanged": true,
+  "assembly": "base_z + 1.5 * mean(middle four of the six per-head cross-sectional z scores, extremes dropped)",
+  "official_metrics": {
+    "ic_mean": 0.03645701116991992,
+    "ic_ir": 0.6770567817650326,
+    "sharpe_ratio": 20.10398811780796,
+    "turnover": 0.7125725725725726,
+    "max_drawdown": 0.16256706697972934
+  },
+  "official_public_score": null,
+  "score_status": "metrics_published_score_pending",
+  "metrics_observed_at_beijing": "2026-10-28T17:20:00+08:00",
+  "relative_to_M069_same_window": {
+    "ic_mean": 0.0105,
+    "ic_ir": 0.0002,
+    "sharpe_ratio": -0.0513,
+    "turnover": -0.0250,
+    "max_drawdown": 0.6958
+  },
+  "local_screen_before_submission": {
+    "window": "2024-01-01..2025-12-30",
+    "ic": 0.04421859188398594,
+    "icir_day": 0.49580200003483127,
+    "sharpe_section": 14.943420794820776,
+    "turnover": 0.5488631375894528,
+    "m069_reference": {"ic": 0.041146138294174295, "icir_day": 0.46831727136306484,
+                        "sharpe_section": 13.744805252492956, "turnover": 0.5360149634583206}
+  },
+  "validation": {
+    "replay_rows": 5807304,
+    "replay_sections": 19376,
+    "yearly_rows": [1165840, 1160792, 1161536, 1160080, 1159056],
+    "boundary_requests": [
+      {"id": "PRE_MODEL_2021", "rows": 24000, "sections": 80, "max_abs_diff": 0.0},
+      {"id": "FIRST_EARLY_MODEL_2022", "rows": 19200, "sections": 64, "max_abs_diff": 1.0591164834039546e-08},
+      {"id": "EARLY_TO_ORIGINAL_2024", "rows": 48000, "sections": 160, "max_abs_diff": 5.912499823068629e-09}
+    ],
+    "intraday_suffix": {"rows": 4768, "sections": 16, "max_abs_diff": 3.1414744139368622e-09},
+    "scored_input": {"rows": 2319136, "sections": 7744, "max_abs_diff": 0.0}
+  },
+  "conclusion": "z 空间剔除极端两票把本地 IC 抬到 0.0442（比 M069 的百分位口径高 7.5%），但官方回撤从 0.0959 退回到 0.1626、夏普降到 20.10。说明 M069 的低回撤来自百分位（排名）空间的聚合本身，而不是剔除极端意见；排名分量一旦换成 z 空间，回撤立刻回到树模型水平（与 M067 的 0.1624 几乎相同）。后续应沿「加大排名分量」方向推进，而不是在 z 空间做聚合。"
+}

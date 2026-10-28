@@ -1,0 +1,121 @@
+{
+  "experiment": "M068",
+  "submission_id": "dfa04015-712f-4cd4-95db-559f49b28e98",
+  "submission_file_id": "35ed4677c04f4b299d4a3a51fb88ad95",
+  "created_at": "2026-10-27T17:00:19.060262+08:00",
+  "observed_at": "2026-10-27T09:00:31.947Z",
+  "source": "competition_submission_records_api",
+  "submitted_file": "M068.ipynb",
+  "source_url": "https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c?activeKey=submissions",
+  "prepared_notebook_path": "submissions/M068-20261027-prepared/M068.ipynb",
+  "prepared_notebook_sha256": "176b47f92bb6340b0ff0b32dddffacb25a63636b131a471779ee8dd8ebb6580e",
+  "submitted_file_sha256": "c76c77978bafc9c211a45d685750142744c5094adad4f9b62cbfbd6b1a2b9656",
+  "source_sha256": "936b987a4f9f0008c7ec716e201461956909c588db4e3cf6ca4f5e755a3bdfc5",
+  "parent_experiment": "M060",
+  "previous_candidate": "M067",
+  "design_change": {
+    "scope": "assembly only",
+    "blend_spec_before": {
+      "base_weight": 1.0,
+      "tree_weight": 1.5,
+      "memory": 0.0
+    },
+    "blend_spec_after": {
+      "base_weight": 1.0,
+      "tree_weight": 2.0,
+      "memory": 0.0
+    },
+    "rationale": "M067 at tree_weight 1.5 beat M060 by 0.00905 at the same clock with four of five official metrics improving, so the same axis was extended by another half step."
+  },
+  "native_validation": {
+    "replay_rows": 5807304,
+    "replay_sections": 19376,
+    "boundary_requests": {
+      "PRE_MODEL_2021": {
+        "rows": 24000,
+        "max_absolute_difference": 0.0
+      },
+      "FIRST_EARLY_MODEL_2022": {
+        "rows": 19200,
+        "max_absolute_difference": 8e-09
+      },
+      "EARLY_TO_ORIGINAL_2024": {
+        "rows": 48000,
+        "max_absolute_difference": 7.153996950393093e-09
+      }
+    },
+    "intraday_single_day": {
+      "rows": 4768,
+      "sections": 16,
+      "max_absolute_difference": 3.6754181920173323e-09
+    },
+    "scored_input_comparison": {
+      "rows": 2319136,
+      "sections": 7744,
+      "max_absolute_difference": 3.552713678800501e-15
+    },
+    "validation_seconds": 1041.0
+  },
+  "local_official_module": {
+    "window": "2024-01-01..2025-12-30",
+    "rows": 2319136,
+    "sections": 7744,
+    "metrics": {
+      "ic_mean": 0.04550496909870195,
+      "ic_ir": 0.8273519198859466,
+      "sharpe_ratio": 28.607529829611817,
+      "turnover": 0.7170661302710938,
+      "max_drawdown": 0.377823649205806
+    },
+    "evaluation_seconds": 649.5
+  },
+  "local_relative_change_vs_M060": {
+    "ic_mean": 0.0221,
+    "ic_ir": 0.0184,
+    "sharpe_ratio": 0.0092,
+    "turnover": -0.0302,
+    "max_drawdown": 0.2355
+  },
+  "local_relative_change_vs_M067": {
+    "ic_mean": 0.0061,
+    "ic_ir": 0.0033,
+    "sharpe_ratio": -0.0031,
+    "turnover": -0.0126,
+    "max_drawdown": 0.0181
+  },
+  "score_status": "scored",
+  "official_public_score": 0.85975,
+  "notes": [
+    "IC, ICIR and turnover keep improving with the tree weight while the local Sharpe curve has flattened and turned slightly negative against M067.",
+    "Local drawdown keeps rising with the tree weight, but M067 proved that this local drawdown change does not carry over to the official window."
+  ],
+  "score_observed_at": "2026-10-27T17:13:34+08:00",
+  "official_metrics": {
+    "ic_mean": 0.03669108379588291,
+    "ic_ir": 0.6767110211770092,
+    "sharpe_ratio": 19.964016320247204,
+    "turnover": 0.6946046046046047,
+    "max_drawdown": 0.165226378953246
+  },
+  "same_clock_reference": {
+    "M060": 0.85763,
+    "M067": 0.86737,
+    "M066": 0.81186,
+    "observed_at": "2026-10-27T17:13:34+08:00"
+  },
+  "official_relative_change_vs_M060": {
+    "ic_mean": 0.00951707395286916,
+    "ic_ir": -0.0011451125811560159,
+    "sharpe_ratio": -0.012090106505331821,
+    "turnover": -0.03016114830395944,
+    "max_drawdown": 0.039280412861978364
+  },
+  "official_relative_change_vs_M067": {
+    "ic_mean": 0.0015323084163352263,
+    "ic_ir": -0.0039929535455035525,
+    "sharpe_ratio": -0.045969751359444144,
+    "turnover": -0.012579153326218284,
+    "max_drawdown": 0.017255746090485857
+  },
+  "conclusion": "tree_weight 2.0 scores 0.85975, i.e. +0.00212 over M060 but -0.00762 below M067. Together with M066 (base removed) the four measured points are t=0: 0.81186, t=1.0: 0.85763, t=1.5: 0.86737, t=2.0: 0.85975, so the official optimum sits at about tree_weight 1.5 and the axis is now bracketed from both sides."
+}

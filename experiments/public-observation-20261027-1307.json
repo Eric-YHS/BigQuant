@@ -1,0 +1,61 @@
+{
+  "observed_at": "2026-10-27T05:07:32.621004Z",
+  "observed_at_beijing": "2026-10-27T13:07:32.621004+08:00",
+  "source": "competition_submission_records_api",
+  "source_url": "https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c?activeKey=submissions",
+  "own_total": 20,
+  "own_created_today": 0,
+  "remaining_daily_opportunities": 5,
+  "private_candidate_slots": "1/2",
+  "reference_best": {
+    "version": "M055",
+    "submission_id": "e06ba429-54fc-43bd-a196-258a3f9fc056",
+    "created_at": "2026-10-26T19:36:23.766645+08:00",
+    "score": "0.86996",
+    "metrics": {
+      "ic_mean": 0.03609786519853469,
+      "ic_ir": 0.6726882035375981,
+      "sharpe_ratio": 20.00692573918539,
+      "turnover": 0.7148648648648649,
+      "max_drawdown": 0.14571319706449104
+    }
+  },
+  "yesterday_final_submission": {
+    "version": "M060",
+    "submission_id": "4eb902bc-6f32-4481-a51d-a8391ec56a5c",
+    "created_at": "2026-10-26T23:50:37.918908+08:00",
+    "score_status": "scored",
+    "score": "0.86652",
+    "metrics": {
+      "ic_mean": 0.036345,
+      "ic_ir": 0.677487,
+      "sharpe_ratio": 20.208337,
+      "turnover": 0.716206,
+      "max_drawdown": 0.158982
+    },
+    "comparison_vs_M055_same_clock": {
+      "delta_ic": 0.000247,
+      "delta_ic_ir": 0.0048,
+      "delta_sharpe": 0.201411,
+      "delta_turnover": 0.001341,
+      "delta_max_drawdown": 0.013269,
+      "delta_score": -0.00344,
+      "verdict": "IC, ICIR and Sharpe improved; turnover and drawdown worsened; the composite score did not improve"
+    }
+  },
+  "same_clock_table": [
+    {"version": "M055", "score": "0.86996", "ic_mean": 0.036098, "ic_ir": 0.672688, "sharpe_ratio": 20.006926, "turnover": 0.714865, "max_drawdown": 0.145713},
+    {"version": "M036", "score": "0.86738", "ic_mean": 0.03609786444777267, "ic_ir": 0.6726881992857051, "sharpe_ratio": 20.00692573918539, "turnover": 0.7148648648648649, "max_drawdown": 0.14571319706449104},
+    {"version": "M060", "score": "0.86652", "ic_mean": 0.036345, "ic_ir": 0.677487, "sharpe_ratio": 20.208337, "turnover": 0.716206, "max_drawdown": 0.158982},
+    {"version": "M063", "score": "0.86266", "ic_mean": 0.035573, "ic_ir": 0.669029, "sharpe_ratio": 21.691588, "turnover": 0.737648, "max_drawdown": 0.101842},
+    {"version": "M044", "score": "0.84979", "ic_mean": 0.03417288916644932, "ic_ir": 0.6223256548880104, "sharpe_ratio": 22.275510782539858, "turnover": 0.7641241241241241, "max_drawdown": 0.10999282525262766},
+    {"version": "M061", "score": "0.84163", "ic_mean": 0.035898232960822264, "ic_ir": 0.667721818921306, "sharpe_ratio": 19.763298002063912, "turnover": 0.7191291291291291, "max_drawdown": 0.1701939342329516},
+    {"version": "M046", "score": "0.83863", "ic_mean": 0.036192, "ic_ir": 0.643585, "sharpe_ratio": 18.936652, "turnover": 0.747487, "max_drawdown": 0.166467},
+    {"version": "M064", "score": "0.77811", "ic_mean": 0.03393946613196367, "ic_ir": 0.5799785022888018, "sharpe_ratio": 16.063688195974557, "turnover": 0.682972972972973, "max_drawdown": 0.2484764634115876}
+  ],
+  "notes": [
+    "M060 was left pending at 2026-10-26 23:58 and is now scored.",
+    "All scores in this file were read in one request pass, so they are mutually comparable at 2026-10-27 13:07 Beijing.",
+    "Absolute scores continue to drift downward for unchanged metrics as the submission pool improves, so cross-day score levels must not be compared directly."
+  ]
+}

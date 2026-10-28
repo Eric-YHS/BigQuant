@@ -1,0 +1,41 @@
+{
+  "experiment": "M069",
+  "submission_id": "dd5f2956-993b-4afa-aa3e-b41e4154e5e5",
+  "submission_file_id": "cf7623dc20044675a71a020f09a68380",
+  "created_at": "2026-10-27T17:49:14+08:00",
+  "observed_at": "2026-10-27T10:05:10Z",
+  "source": "competition_submission_records_api",
+  "submitted_file": "M069.ipynb",
+  "source_url": "https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c?activeKey=submissions",
+  "prepared_notebook_path": "submissions/M069-20261027-prepared/M069.ipynb",
+  "prepared_notebook_sha256": "667756490082b8033933a283d653fd853665360a477dde14ec45871b71508f5f",
+  "submitted_file_sha256": "607edb5fd53fe22388af5ce621b4c0074b8704b1167ab6d16c3b3ba8e6e1f831",
+  "source_sha256": "18f74d680a2017021eb111442ee03a96ccc0612c52266b65fc9b7e9b1699a5ea",
+  "parent_experiment": "M060",
+  "design_change": {
+    "scope": "assembly only, model kernel and feature seals unchanged",
+    "aggregation": "each sealed head converted to its cross-sectional percentile, then the mean of the middle four opinions (identical code to M063) replaces the weighted z-sum",
+    "tree_weight": 1.5,
+    "reference_sibling": "M063 (same pooling at tree_weight 1.0)",
+    "rationale": "M067 established that tree_weight 1.5 is the optimum of the weighted-sum family; M063 established that rank pooling cuts official drawdown by 36% and lifts Sharpe by 7% at tree_weight 1.0. M069 combines the two orthogonal wins."
+  },
+  "native_validation": {
+    "replay_rows": 5807304,
+    "replay_sections": 19376,
+    "boundary_requests": {
+      "PRE_MODEL_2021": {"rows": 24000, "max_absolute_difference": 0.0},
+      "FIRST_EARLY_MODEL_2022": {"rows": 19200, "max_absolute_difference": 0.0},
+      "EARLY_TO_ORIGINAL_2024": {"rows": 48000, "max_absolute_difference": 0.0}
+    },
+    "intraday_single_day": {"rows": 4768, "sections": 16, "max_absolute_difference": 0.0},
+    "scored_input_comparison": {"rows": 2319136, "sections": 7744, "max_absolute_difference": 0.0}
+  },
+  "official_public_score": 0.87137,
+  "score_observed_at": "2026-10-27T18:05:10+08:00",
+  "official_metrics": {"ic_mean": 0.03607911476840536, "ic_ir": 0.6769162971564496, "sharpe_ratio": 21.19194028178672, "turnover": 0.7308308308308309, "max_drawdown": 0.09585816936371672},
+  "same_clock_reference": {"M067": 0.86556, "M068": 0.85809, "observed_at": "2026-10-27T18:05:10+08:00"},
+  "score_gain_vs_same_clock_M067": 0.00581,
+  "relative_to_M060": {"ic_mean": -0.00732, "ic_ir": -0.00084, "sharpe_ratio": 0.04867, "turnover": 0.02043, "max_drawdown": -0.39705},
+  "relative_to_M067": {"ic_mean": -0.01517, "ic_ir": -0.00369, "sharpe_ratio": 0.01271, "turnover": 0.03892, "max_drawdown": -0.40983},
+  "interpretation": "Rank pooling at tree_weight 1.5 is the best configuration of the day: maximum drawdown falls 39.7% against M060 and 41.0% against M067, Sharpe rises 4.9%, and the cost is 1.5% of IC plus 2.0% of turnover. Pooling and tree weighting are additive wins: at tree 1.0 pooling was neutral (-0.0017), at tree 1.5 it is worth +0.0058 over the weighted-sum blend and +0.0133 over M060."
+}

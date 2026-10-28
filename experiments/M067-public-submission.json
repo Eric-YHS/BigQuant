@@ -1,0 +1,130 @@
+{
+  "experiment": "M067",
+  "submission_id": "f3ac9f36-2cb4-40d6-bcc9-9d4c6f6d34c6",
+  "submission_file_id": "4bdbcd23fcb64bc6b2c9bbb00cc4e2c2",
+  "created_at": "2026-10-27T16:31:18.326647+08:00",
+  "observed_at": "2026-10-27T08:31:27.829Z",
+  "source": "competition_submission_records_api",
+  "submitted_file": "M067.ipynb",
+  "source_url": "https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c?activeKey=submissions",
+  "prepared_notebook_path": "submissions/M067-20261027-prepared/M067.ipynb",
+  "prepared_notebook_sha256": "175a8bba393d32027ed600099d2041ab17771b63477d3d26d75e0433be868f14",
+  "submitted_file_sha256": "a1af0966a071a7a0f16c1303c6f27ad7c7f1611d685227a3f0a6b3e7f94e3650",
+  "source_sha256": "d149e055e744b1bfd0b07d5ba94b9706929b3a2ed310d40ddf039d6633833ae8",
+  "parent_experiment": "M060",
+  "design_change": {
+    "scope": "assembly only, frozen model kernel and feature definitions untouched",
+    "blend_spec_before": {
+      "base_weight": 1.0,
+      "tree_weight": 1.0,
+      "memory": 0.0
+    },
+    "blend_spec_after": {
+      "base_weight": 1.0,
+      "tree_weight": 1.5,
+      "memory": 0.0
+    },
+    "component_weights": {
+      "lin": 0.5,
+      "gb": 1.0,
+      "clf5": 1.0,
+      "clf12": 1.0,
+      "clf25": 1.0,
+      "book": 0.5
+    },
+    "rationale": "M066 showed that removing the linear reference is a large regression; M067 keeps the reference at weight 1.0 and only raises the six sealed heads to 1.5, which the 2025 and 2024-2025 proxies ranked as the single best remaining direction."
+  },
+  "native_validation": {
+    "replay_rows": 5807304,
+    "replay_sections": 19376,
+    "rows_by_year": {
+      "2021": 1165840,
+      "2022": 1160792,
+      "2023": 1161536,
+      "2024": 1160080,
+      "2025": 1159056
+    },
+    "boundary_requests": {
+      "PRE_MODEL_2021": {
+        "rows": 24000,
+        "max_absolute_difference": 0.0
+      },
+      "FIRST_EARLY_MODEL_2022": {
+        "rows": 19200,
+        "max_absolute_difference": 8.791579908518088e-09
+      },
+      "EARLY_TO_ORIGINAL_2024": {
+        "rows": 48000,
+        "max_absolute_difference": 5.3654978238171225e-09
+      }
+    },
+    "intraday_single_day": {
+      "rows": 4768,
+      "sections": 16,
+      "max_absolute_difference": 2.7565629778791845e-09
+    },
+    "scored_input_comparison": {
+      "rows": 2319136,
+      "sections": 7744,
+      "max_absolute_difference": 3.552713678800501e-15
+    },
+    "validation_seconds": 1329.7
+  },
+  "local_official_module": {
+    "window": "2024-01-01..2025-12-30",
+    "rows": 2319136,
+    "sections": 7744,
+    "metrics": {
+      "ic_mean": 0.04522765784029021,
+      "ic_ir": 0.824657365945138,
+      "sharpe_ratio": 28.695101583378726,
+      "turnover": 0.7262142350487081,
+      "max_drawdown": 0.37109108718512296
+    },
+    "evaluation_seconds": 836.0
+  },
+  "local_relative_change_vs_M060": {
+    "ic_mean": 0.0159,
+    "ic_ir": 0.015,
+    "sharpe_ratio": 0.0123,
+    "turnover": -0.0178,
+    "max_drawdown": 0.2134
+  },
+  "score_status": "scored",
+  "official_public_score": 0.87198,
+  "notes": [
+    "All structural checks passed before submission: five-year coverage, three real boundary requests, single-day intraday suffix, and a scored-input recomputation that matches the submitted notebook to 3.6e-15.",
+    "The rule proxy expected a 6.7% drawdown increase; the local official module shows 21.3%, so the proxy understates drawdown changes by roughly 3x for this family.",
+    "Four of five metrics improve locally; the open question is whether the drawdown cost outweighs the IC, ICIR and Sharpe gains in the official scoring pool."
+  ],
+  "score_observed_at": "2026-10-27T16:44:32+08:00",
+  "official_metrics": {
+    "ic_mean": 0.0366349477571027,
+    "ic_ir": 0.6794239293646658,
+    "sharpe_ratio": 20.92597834156192,
+    "turnover": 0.7034534534534534,
+    "max_drawdown": 0.16242363789857517
+  },
+  "same_clock_reference": {
+    "version": "M060",
+    "public_score": 0.86293,
+    "metrics": {
+      "ic_mean": 0.0363451839920004,
+      "ic_ir": 0.677486819857996,
+      "sharpe_ratio": 20.20833727013885,
+      "turnover": 0.7162062062062062,
+      "max_drawdown": 0.15898151924007142
+    },
+    "observed_at": "2026-10-27T16:44:32+08:00",
+    "note": "M060, M066 and M067 were read in one request pass."
+  },
+  "official_relative_change_vs_M060": {
+    "ic_mean": 0.007972549132398754,
+    "ic_ir": 0.0028592578481096975,
+    "sharpe_ratio": 0.035512128574947344,
+    "turnover": -0.017805979119205007,
+    "max_drawdown": 0.02165106155078278
+  },
+  "score_gain_vs_same_clock_best": 0.00905,
+  "interpretation": "M067 is the first candidate today that beats the standing best: +0.00905 at the same clock. Officially the tree tilt gained IC 0.80%, ICIR 0.29%, Sharpe 3.55%, cut turnover 1.78% and cost only 2.17% drawdown. The local 2024-2025 module predicted a 21.3% drawdown increase, so local drawdown is not a usable predictor for the official window; local IC and ICIR understated the IC gain (0.80% official versus 1.59% local) and the ICIR gain (0.29% official versus 1.50% local)."
+}

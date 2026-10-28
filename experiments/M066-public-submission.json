@@ -1,0 +1,236 @@
+{
+  "experiment": "M066",
+  "submission_id": "872981fe-ff91-41c9-89d4-f1d9ad679caf",
+  "submission_file_id": "13305916b7d9485bbe5bb4b67a37cfcd",
+  "created_at": "2026-10-27T15:45:43.008453+08:00",
+  "observed_at": "2026-10-27T08:00:30.000Z",
+  "source": "competition_submission_records_api",
+  "submitted_file": "M066.ipynb",
+  "source_url": "https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c?activeKey=submissions",
+  "prepared_notebook_sha256": "2d4b7fb17c934ead5c7d797623422790c619462fa168fbcecb394db25612baae",
+  "submitted_file_sha256": "930c4d7ba6a4235b3114efb57400995606ac5ae830b62d993fb6273fecb04508",
+  "source_sha256": "4e1662e13b4a869de0f0dd020f1f03130810ff1dabb4f9de8698268e6bedacd7",
+  "parent_experiment": "M060",
+  "parent_source_sha256": "597c92794dcb2fe249c389c6590b61acba5c8de269c969d020d944a004e34e2e",
+  "model_cell_unchanged": true,
+  "assembly_change": {
+    "base_weight": "1.0 -> 0.0",
+    "memory": "0.0 (unchanged)",
+    "effect": "the mature linear reference no longer contributes inside the blend; only the six sealed annual heads do, while sections without any available head still fall back to the reference"
+  },
+  "displayed_public_score": "0.82161",
+  "metrics": {
+    "ic_mean": 0.03540399151379123,
+    "ic_ir": 0.6328021006044464,
+    "sharpe_ratio": 18.726735457837332,
+    "turnover": 0.6484184184184185,
+    "max_drawdown": 0.20456545826448913
+  },
+  "score_status": "scored",
+  "private_candidate_selected": false,
+  "created_today_before_submission": 0,
+  "research_evidence": {
+    "proxy_definition": "cross-sectional Spearman IC, rank-weighted long-short Sharpe annualised by section count, mean absolute rank-percentile change as turnover, drawdown divided by P&L dispersion",
+    "windows": [
+      "2025-01-01..2025-12-30",
+      "2024-01-01..2025-12-30"
+    ],
+    "control_M060_2025": {
+      "ic": 0.056281,
+      "icir": 0.4551,
+      "sharpe": 12.798,
+      "turnover": 0.2534,
+      "ddn": 151.49
+    },
+    "M066_2025": {
+      "ic": 0.060236,
+      "icir": 0.5808,
+      "sharpe": 17.024,
+      "turnover": 0.232,
+      "ddn": 76.0
+    },
+    "relative_2025_percent": {
+      "ic": 7.0,
+      "icir": 27.6,
+      "sharpe": 33.0,
+      "turnover": -8.4,
+      "ddn": -49.8
+    },
+    "control_M060_2024_2025": {
+      "ic": 0.058871,
+      "icir": 0.4585,
+      "sharpe": 17.311,
+      "turnover": 0.2573,
+      "ddn": 208.07
+    },
+    "M066_2024_2025": {
+      "ic": 0.056262,
+      "icir": 0.4942,
+      "sharpe": 17.511,
+      "turnover": 0.2324,
+      "ddn": 266.46
+    },
+    "relative_2024_2025_percent": {
+      "ic": -4.4,
+      "icir": 7.8,
+      "sharpe": 1.2,
+      "turnover": -9.7,
+      "ddn": 28.1
+    }
+  },
+  "native_validation": {
+    "requests": [
+      {
+        "id": "PRE_MODEL_2021",
+        "rows": 24000,
+        "sections": 80,
+        "seconds": 2.8,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "id": "FIRST_EARLY_MODEL_2022",
+        "rows": 19200,
+        "sections": 64,
+        "seconds": 64.4,
+        "max_absolute_difference": 5.861053198330524e-09
+      },
+      {
+        "id": "EARLY_TO_ORIGINAL_2024",
+        "rows": 48000,
+        "sections": 160,
+        "seconds": 138.4,
+        "max_absolute_difference": 3.5769984751965467e-09
+      }
+    ],
+    "intraday_single_day": {
+      "rows": 4768,
+      "sections": 16,
+      "max_absolute_difference": 1.8377088739640612e-09
+    },
+    "rows": 5807304,
+    "sections": 19376,
+    "yearly_coverage": [
+      {
+        "year": 2021,
+        "rows": 1165840,
+        "sections": 3888
+      },
+      {
+        "year": 2022,
+        "rows": 1160792,
+        "sections": 3872
+      },
+      {
+        "year": 2023,
+        "rows": 1161536,
+        "sections": 3872
+      },
+      {
+        "year": 2024,
+        "rows": 1160080,
+        "sections": 3872
+      },
+      {
+        "year": 2025,
+        "rows": 1159056,
+        "sections": 3872
+      }
+    ],
+    "scored_input_comparison": {
+      "rows": 2319136,
+      "sections": 7744,
+      "max_absolute_difference": 1.7763568394002505e-15
+    }
+  },
+  "same_time_reference": {
+    "submission_id": "4eb902bc-6f32-4481-a51d-a8391ec56a5c",
+    "version": "M060",
+    "score": "0.86695",
+    "observed_at": "2026-10-27T07:47:46.152Z",
+    "metrics": {
+      "ic_mean": 0.0363451839920004,
+      "ic_ir": 0.677486819857996,
+      "sharpe_ratio": 20.20833727013885,
+      "turnover": 0.7162062062062062,
+      "max_drawdown": 0.15898151924007142
+    }
+  },
+  "score_interpretation": "Scored 0.82161 versus 0.86610 for M060 at the same observation: -0.0445. The pure-tree blend (base_weight 0) lost IC 2.59%, ICIR 6.59% and Sharpe 7.33%, cut turnover 9.47% but raised maximum drawdown 28.67%. Turnover and drawdown gains were real but return-side losses dominate the 40/20/20 weights, so dropping the linear base is a clear regression.",
+  "local_official_module": {
+    "window": "2024-01-01..2025-12-30",
+    "rows": 2319136,
+    "sections": 7744,
+    "metrics": {
+      "ic_mean": 0.044911260461220376,
+      "ic_ir": 0.7938402309035419,
+      "sharpe_ratio": 27.331700634148998,
+      "turnover": 0.6736648870757208,
+      "max_drawdown": 0.4057135640412899
+    },
+    "evaluation_seconds": 1020.3
+  },
+  "local_vs_official_ratio": {
+    "note": "M066/M060 relative change, local 2024-2025 versus official",
+    "ic": [
+      1.0088,
+      0.9741
+    ],
+    "ic_ir": [
+      0.9771,
+      0.9341
+    ],
+    "sharpe": [
+      0.9642,
+      0.9267
+    ],
+    "turnover": [
+      0.9112,
+      0.9053
+    ],
+    "max_drawdown": [
+      1.3267,
+      1.2867
+    ]
+  },
+  "score_observed_at": "2026-10-27T16:08:27+08:00",
+  "score_observation_note": "The -1.00000 read at 16:00:30+08:00 was a pending placeholder, not an invalid verdict. Re-reading the submission records API at 16:08:27+08:00 returned 0.82161 with identical five metrics, so official scoring completed in between and the factor is valid.",
+  "official_metrics": {
+    "ic_mean": 0.03540399151379123,
+    "ic_ir": 0.6328021006044464,
+    "sharpe_ratio": 18.726735457837332,
+    "turnover": 0.6484184184184185,
+    "max_drawdown": 0.20456545826448913
+  },
+  "official_public_score": 0.82161,
+  "comparison_at_same_observation": {
+    "reference": "M060",
+    "reference_public_score": 0.8661,
+    "reference_metrics": {
+      "ic_mean": 0.0363451839920004,
+      "ic_ir": 0.677486819857996,
+      "sharpe_ratio": 20.20833727013885,
+      "turnover": 0.7162062062062062,
+      "max_drawdown": 0.15898151924007142
+    },
+    "observed_at": "2026-10-27T16:08:27+08:00",
+    "relative_change": {
+      "ic_mean": -0.025895933789091052,
+      "ic_ir": -0.06595658829630913,
+      "sharpe_ratio": -0.0733163640578598,
+      "turnover": -0.0946484227592278,
+      "max_drawdown": 0.28672476676728254
+    },
+    "score_delta": -0.04449000000000003
+  },
+  "calibration_lesson": {
+    "local_window": "2024-01-01..2025-12-30",
+    "local_relative_change": {
+      "ic_mean": 0.008802417209653468,
+      "ic_ir": -0.02288479374469876,
+      "sharpe_ratio": -0.03582401759060738,
+      "turnover": -0.08887228162724226,
+      "max_drawdown": 0.32668005338788975
+    },
+    "conclusion": "Turnover (-8.9% local vs -9.5% official) and drawdown (+32.7% local vs +28.7% official) transfer almost one to one, but IC/ICIR/Sharpe responses are amplified about 2.5x in the official window and the IC sign can even flip (local +0.9%, official -2.6%). Any candidate whose local proxy loses IC/ICIR/Sharpe must be treated as a likely official regression regardless of how much turnover it saves."
+  }
+}

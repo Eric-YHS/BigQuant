@@ -1,0 +1,103 @@
+{
+  "candidate": "M071",
+  "started_at": "2026-10-28T08:35:23.842677+00:00",
+  "requests": [
+    {
+      "id": "PRE_MODEL_2021",
+      "start": "2021-01-04 00:00:00",
+      "end": "2021-01-08 23:59:59",
+      "rows": 24000,
+      "sections": 80,
+      "seconds": 5.8
+    },
+    {
+      "id": "FIRST_EARLY_MODEL_2022",
+      "start": "2022-02-01 00:00:00",
+      "end": "2022-02-10 23:59:59",
+      "rows": 19200,
+      "sections": 64,
+      "seconds": 120.3
+    },
+    {
+      "id": "EARLY_TO_ORIGINAL_2024",
+      "start": "2024-01-26 00:00:00",
+      "end": "2024-02-08 23:59:59",
+      "rows": 48000,
+      "sections": 160,
+      "seconds": 196.6
+    }
+  ],
+  "intraday_single_day": {
+    "rows": 4768,
+    "sections": 16
+  },
+  "replay_seconds": 18.3,
+  "replay_rows": 5807304,
+  "replay_sections": 19376,
+  "yearly": {
+    "2021": {
+      "rows": 1165840,
+      "sections": 3888
+    },
+    "2022": {
+      "rows": 1160792,
+      "sections": 3872
+    },
+    "2023": {
+      "rows": 1161536,
+      "sections": 3872
+    },
+    "2024": {
+      "rows": 1160080,
+      "sections": 3872
+    },
+    "2025": {
+      "rows": 1159056,
+      "sections": 3872
+    }
+  },
+  "min_section_rows": 227,
+  "max_section_rows": 300,
+  "request_comparisons": [
+    {
+      "id": "PRE_MODEL_2021",
+      "request_rows": 24000,
+      "replay_rows": 24000,
+      "matched": 24000,
+      "unmatched": 0,
+      "keys_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "id": "FIRST_EARLY_MODEL_2022",
+      "request_rows": 19200,
+      "replay_rows": 19200,
+      "matched": 19200,
+      "unmatched": 0,
+      "keys_equal": true,
+      "max_absolute_difference": 1.0591164834039546e-08
+    },
+    {
+      "id": "EARLY_TO_ORIGINAL_2024",
+      "request_rows": 48000,
+      "replay_rows": 48000,
+      "matched": 48000,
+      "unmatched": 0,
+      "keys_equal": true,
+      "max_absolute_difference": 5.912499823068629e-09
+    }
+  ],
+  "intraday_comparison": {
+    "matched": 4768,
+    "unmatched": 0,
+    "max_absolute_difference": 3.1414744139368622e-09
+  },
+  "primary_rows": 2319136,
+  "primary_sections": 7744,
+  "scored_input_comparison": {
+    "rows": 2319136,
+    "max_absolute_difference": 0.0,
+    "sections": 7744
+  },
+  "completed_at": "2026-10-28T08:43:53.391483+00:00"
+}
