@@ -30,23 +30,86 @@
     "native_replay_rows": 5807304,
     "native_replay_sections": 19376,
     "yearly": {
-      "2021": {"rows": 1165840, "sections": 3888},
-      "2022": {"rows": 1160792, "sections": 3872},
-      "2023": {"rows": 1161536, "sections": 3872},
-      "2024": {"rows": 1160080, "sections": 3872},
-      "2025": {"rows": 1159056, "sections": 3872}
+      "2021": {
+        "rows": 1165840,
+        "sections": 3888
+      },
+      "2022": {
+        "rows": 1160792,
+        "sections": 3872
+      },
+      "2023": {
+        "rows": 1161536,
+        "sections": 3872
+      },
+      "2024": {
+        "rows": 1160080,
+        "sections": 3872
+      },
+      "2025": {
+        "rows": 1159056,
+        "sections": 3872
+      }
     },
-    "section_rows_range": [227, 300],
-    "request_comparisons": [
-      {"id": "PRE_MODEL_2021", "rows": 24000, "sections": 80, "matched": 24000, "unmatched": 0, "keys_equal": true, "max_absolute_difference": 0.0},
-      {"id": "FIRST_EARLY_MODEL_2022", "rows": 19200, "sections": 64, "matched": 19200, "unmatched": 0, "keys_equal": true, "max_absolute_difference": 0.0},
-      {"id": "EARLY_TO_ORIGINAL_2024", "rows": 48000, "sections": 160, "matched": 48000, "unmatched": 0, "keys_equal": true, "max_absolute_difference": 0.0}
+    "section_rows_range": [
+      227,
+      300
     ],
-    "intraday_comparison": {"rows": 4768, "sections": 16, "matched": 4768, "unmatched": 0, "max_absolute_difference": 0.0},
-    "scored_input_comparison": {"rows": 2319136, "sections": 7744, "max_absolute_difference": 0.0},
+    "request_comparisons": [
+      {
+        "id": "PRE_MODEL_2021",
+        "rows": 24000,
+        "sections": 80,
+        "matched": 24000,
+        "unmatched": 0,
+        "keys_equal": true,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "id": "FIRST_EARLY_MODEL_2022",
+        "rows": 19200,
+        "sections": 64,
+        "matched": 19200,
+        "unmatched": 0,
+        "keys_equal": true,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "id": "EARLY_TO_ORIGINAL_2024",
+        "rows": 48000,
+        "sections": 160,
+        "matched": 48000,
+        "unmatched": 0,
+        "keys_equal": true,
+        "max_absolute_difference": 0.0
+      }
+    ],
+    "intraday_comparison": {
+      "rows": 4768,
+      "sections": 16,
+      "matched": 4768,
+      "unmatched": 0,
+      "max_absolute_difference": 0.0
+    },
+    "scored_input_comparison": {
+      "rows": 2319136,
+      "sections": 7744,
+      "max_absolute_difference": 0.0
+    },
     "verdict": "五年原生重放、三组真实边界请求、单日日内后缀、评分输入独立复算全部 0.0 差（本次四类比对全部严格相等，优于 M071 的 1e-8 级残差）",
     "log": "experiments/M077-20261028/m077-validation.txt",
-    "note": "评分输入复算段按本候选的 t=1.75 独立重写（M075 曾因脚本残留 t=2.5 误报，本次已按候选参数落数）"
+    "note": "评分输入复算段按本候选的 t=1.75 独立重写（M075 曾因脚本残留 t=2.5 误报，本次已按候选参数落数）",
+    "timings": {
+      "requests_seconds": [
+        28.0,
+        113.4,
+        79.2
+      ],
+      "replay_seconds": 16.8,
+      "module_evaluation_seconds": 717.4,
+      "total_seconds": 1020.5,
+      "completed_at_utc": "2026-10-28T10:58:49.214064+00:00"
+    }
   },
   "official_metrics": {
     "ic_mean": 0.03613142140251779,
@@ -62,13 +125,34 @@
     "observed_at_beijing": "2026-10-28T19:06:05+08:00",
     "note": "M077 出分后的同刻合并读数；与 18:50 的读数不可比（榜单漂移，同一 M070 在 76 分钟内从 0.87649 衰减到 0.86960）",
     "rows": [
-      {"candidate": "M070", "public_score": 0.86960},
-      {"candidate": "M077", "public_score": 0.86593},
-      {"candidate": "M073", "public_score": 0.85971},
-      {"candidate": "M071", "public_score": 0.85128},
-      {"candidate": "M075", "public_score": 0.83993}
+      {
+        "candidate": "M070",
+        "public_score": 0.8696
+      },
+      {
+        "candidate": "M077",
+        "public_score": 0.86593
+      },
+      {
+        "candidate": "M073",
+        "public_score": 0.85971
+      },
+      {
+        "candidate": "M071",
+        "public_score": 0.85128
+      },
+      {
+        "candidate": "M075",
+        "public_score": 0.83993
+      }
     ],
-    "ranking": ["M070", "M077", "M073", "M071", "M075"],
+    "ranking": [
+      "M070",
+      "M077",
+      "M073",
+      "M071",
+      "M075"
+    ],
     "ordinal_consistent_with_sharpe": false,
     "ordinal_note": "M077 夏普 21.475 高于 M070 的 21.433，但综合分低 0.00367，说明夏普不是唯一驱动项；M077 的换手（0.72758 对 0.72512）与回撤（0.10585 对 0.10115）两项同时更差，抵消了夏普与 ICIR 的小幅领先。"
   },
@@ -80,5 +164,18 @@
     "max_drawdown": 0.04645,
     "public_score_gap": -0.00367
   },
-  "conclusion": "t=1.75 没有超过 t=2.0：同刻低 0.00367。t 轴上的官方指标并不平滑——回撤在 t=1.5/1.75/2.0/2.5 上依次为 0.0959/0.1059/0.1012/0.1113，非单调，因此「从 2.0 向内插值换回撤」的推断失效。夏普在 1.75 上确实是四点最高（21.475），但由于换手与回撤同向变差，综合分反而下降。至此 t 轴的 1.5/1.75/2.0/2.5 四点全部有官方结果，t=2.0 是实测最优，且该轴已无剩余空间。"
+  "conclusion": "t=1.75 没有超过 t=2.0：同刻低 0.00367。t 轴上的官方指标并不平滑——回撤在 t=1.5/1.75/2.0/2.5 上依次为 0.0959/0.1059/0.1012/0.1113，非单调，因此「从 2.0 向内插值换回撤」的推断失效。夏普在 1.75 上确实是四点最高（21.475），但由于换手与回撤同向变差，综合分反而下降。至此 t 轴的 1.5/1.75/2.0/2.5 四点全部有官方结果，t=2.0 是实测最优，且该轴已无剩余空间。",
+  "local_module_metrics": {
+    "window": "2024-01-01 00:00:00 .. 2025-12-30 23:59:59（2319136 行 / 7744 截面）",
+    "module": "M.gifp_eval.v1(factor_data=..., show=False)",
+    "values": {
+      "ic_ir": 0.8323829327990059,
+      "ic_mean": 0.04560820819339584,
+      "max_drawdown": 0.19506544532786985,
+      "sharpe_ratio": 27.746937711707172,
+      "turnover": 0.7480907171667569
+    },
+    "scale_note": "模块的 IC 0.04561 比公榜 0.036131 高 26%，与 M067 那次对照（模块 0.045228 对公榜 0.036457，+24%）同一量级：模块指标与公榜指标不同尺度，只能用于同族内部的相对比较，不能当作公榜预测值。",
+    "file": "experiments/M077-20261028/m077-validation.json"
+  }
 }

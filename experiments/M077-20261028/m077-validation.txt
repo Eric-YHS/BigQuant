@@ -15,3 +15,5 @@ COMPARE EARLY_TO_ORIGINAL_2024 {"id": "EARLY_TO_ORIGINAL_2024", "request_rows": 
 INTRADAY_COMPARE {"matched": 4768, "unmatched": 0, "max_absolute_difference": 0.0}
 PRIMARY_INPUT 2319136 7744
 SCORED_INPUT {"rows": 2319136, "max_absolute_difference": 0.0, "sections": 7744}
+METRICS {"ic_ir": 0.8323829327990059, "ic_mean": 0.04560820819339584, "max_drawdown": 0.19506544532786985, "sharpe_ratio": 27.746937711707172, "turnover": 0.7480907171667569} 717.4
+DONE 1020.5
