@@ -1,0 +1,105 @@
+{
+  "candidate": "M070",
+  "experiment_kind": "rank-consensus blend at tree weight 2.0",
+  "submitted_at_beijing": "2026-10-28T17:29:36+08:00",
+  "submission_id": "16ada9cf-4489-49a6-b394-422e859a8658",
+  "file_id": "79310c7b05974f28950afe44265713f9",
+  "cloud_subpath": "work/round13_zr/M070.ipynb",
+  "file_sha256_lf": "8cdaf33f79bd3d51e8cb951d9d2cf01319e5418903fc8ecfe4197fbd1e65fe56",
+  "local_worktree_line_endings": "crlf",
+  "local_worktree_note": "工作区副本为 CRLF（1713 处），按 LF 归一化后与提交文件逐字节一致，SHA-256 相同",
+  "assembly": "base_z + 2.0 * z(mean(middle four of the six per-head cross-sectional percentiles))",
+  "official_metrics": {
+    "ic_mean": 0.03616830310690443,
+    "ic_ir": 0.6767632070033357,
+    "sharpe_ratio": 21.432813761448628,
+    "turnover": 0.7251151151151152,
+    "max_drawdown": 0.1011535296287206
+  },
+  "official_public_score": 0.87649,
+  "score_status": "scored",
+  "metrics_observed_at_beijing": "2026-10-28T17:50:00+08:00",
+  "previous_best": {
+    "candidate": "M069",
+    "public_score": 0.87191,
+    "metrics": {
+      "ic_mean": 0.03607911476840536,
+      "ic_ir": 0.6769162971564496,
+      "sharpe_ratio": 21.19194028178672,
+      "turnover": 0.7308308308308309,
+      "max_drawdown": 0.09585816936371672
+    },
+    "scored_at_beijing": "2026-10-27T17:49:14+08:00"
+  },
+  "relative_to_M069": {
+    "ic_mean": 0.002472,
+    "ic_ir": -0.000226,
+    "sharpe_ratio": 0.011366,
+    "turnover": -0.007821,
+    "max_drawdown": 0.055242
+  },
+  "score_gain_vs_M069": 0.00458,
+  "local_screen": {
+    "window": "2024-01-01..2025-12-30",
+    "variants": {
+      "t1": {
+        "ic": 0.04063593522113894,
+        "icir_day": 0.45215611643356096,
+        "sharpe_section": 13.465961741674734,
+        "turnover": 0.5417001442747165,
+        "dd_cum": 0.6913479681955215
+      },
+      "t1.5": {
+        "ic": 0.041146138294174295,
+        "icir_day": 0.46831727136306484,
+        "sharpe_section": 13.744805252492958,
+        "turnover": 0.5360149634583206,
+        "dd_cum": 0.7336794987368056
+      },
+      "t2": {
+        "ic": 0.041286927922938255,
+        "icir_day": 0.4761743518694739,
+        "sharpe_section": 13.854366356336884,
+        "turnover": 0.530803940943258,
+        "dd_cum": 0.7613902797252927
+      },
+      "t2.5": {
+        "ic": 0.041293630138129055,
+        "icir_day": 0.4802260284226646,
+        "sharpe_section": 13.896056336564326,
+        "turnover": 0.5265944998909085,
+        "dd_cum": 0.7795072246847532
+      },
+      "t3": {
+        "ic": 0.04125001022620616,
+        "icir_day": 0.482394092772247,
+        "sharpe_section": 13.908812290482215,
+        "turnover": 0.5232602423024634,
+        "dd_cum": 0.7920733485173543
+      },
+      "t4": {
+        "ic": 0.04112331666197718,
+        "icir_day": 0.484187506586734,
+        "sharpe_section": 13.901024392153987,
+        "turnover": 0.5184377341759023,
+        "dd_cum": 0.8079508750777231
+      },
+      "t6": {
+        "ic": 0.04089257955868476,
+        "icir_day": 0.48452599104917804,
+        "sharpe_section": 13.855930239298782,
+        "turnover": 0.512867479144411,
+        "dd_cum": 0.8239708551484575
+      },
+      "pure_pool": {
+        "ic": 0.039984782085812194,
+        "icir_day": 0.4783158528537206,
+        "sharpe_section": 13.605204412149117,
+        "turnover": 0.49971941504353135,
+        "dd_cum": 0.8548408121707871
+      }
+    },
+    "note": "dd_cum 为本地累计净值回撤代理，与官方 max_drawdown 同向；t=1.5->2.0 本地 +3.8%、官方 +5.5%"
+  },
+  "conclusion": "树权从 1.5 提到 2.0 让综合分从 0.87191 升到 0.87649（+0.00458），成为新的最佳。五项指标里 IC +0.25%、夏普 +1.14%、换手 -0.78%、ICIR 基本不变，只有回撤从 0.0959 退到 0.1012（+5.5%）。先前按「回撤权重大、会吃掉 IC/夏普收益」的估计被证伪：在这一档回撤分位上，10% 权重的回撤恶化抵不过 40% 权重 IC 与 20% 权重夏普的联合改善。本地 t 扫描显示 IC 在 t≈2.5 见顶（0.04129）、夏普在 t≈3.0 见顶（13.91）、换手随 t 单调下降、回撤代理单调上升；按 1.5->2.0 的实测弹性推算，t=2.5 只剩约 +0.001 的边际空间，t≥3 已过拐点。"
+}

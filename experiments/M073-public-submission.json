@@ -1,0 +1,95 @@
+{
+  "candidate": "M073",
+  "experiment_kind": "rank-consensus blend at tree weight 2.5",
+  "submitted_at_beijing": "2026-10-28T17:51:20+08:00",
+  "submission_id": "9556cbd4-1afc-438c-82f0-a9ce6ae4e360",
+  "file_id": "2a07a7d19bac48beb845456f74884655",
+  "cloud_subpath": "work/round13_zr/M073.ipynb",
+  "file_sha256": "6f337961f81f4570f596a60c12bf24541c4016304f59fc0cd768d132f2f7f9d4",
+  "code_sha256": "6e94cee438a4ebcbea165bdd49db7a72b85438d415f0b61d4db2fed7e9365ef5",
+  "model_cell_unchanged": true,
+  "assembly": "base_z + 2.5 * z(mean(middle four of the six per-head cross-sectional percentiles))",
+  "official_metrics": {
+    "ic_mean": 0.03615540079068408,
+    "ic_ir": 0.6749442080647946,
+    "sharpe_ratio": 20.766955044292462,
+    "turnover": 0.7197897897897898,
+    "max_drawdown": 0.1113412199035303
+  },
+  "official_public_score": 0.8653,
+  "score_status": "scored",
+  "score_observed_at_beijing": "2026-10-28T18:20:00+08:00",
+  "previous_best": {
+    "candidate": "M070",
+    "public_score": 0.87612,
+    "same_clock": true,
+    "metrics": {
+      "ic_mean": 0.03616830310690443,
+      "ic_ir": 0.6767632070033357,
+      "sharpe_ratio": 21.432813761448628,
+      "turnover": 0.7251151151151152,
+      "max_drawdown": 0.1011535296287206
+    }
+  },
+  "reference_m069": {
+    "public_score": 0.86791,
+    "same_clock": true,
+    "metrics": {
+      "ic_mean": 0.03607911476840536,
+      "ic_ir": 0.6769162971564496,
+      "sharpe_ratio": 21.19194028178672,
+      "turnover": 0.7308308308308309,
+      "max_drawdown": 0.09585816936371672
+    }
+  },
+  "relative_to_M070": {
+    "ic_mean": -0.000357,
+    "ic_ir": -0.002688,
+    "sharpe_ratio": -0.031067,
+    "turnover": -0.007344,
+    "max_drawdown": 0.100715
+  },
+  "score_gap_vs_M070_same_clock": -0.01082,
+  "validation": {
+    "replay_rows": 5807304,
+    "replay_sections": 19376,
+    "yearly_rows": [
+      1165840,
+      1160792,
+      1161536,
+      1160080,
+      1159056
+    ],
+    "boundary_requests": [
+      {
+        "id": "PRE_MODEL_2021",
+        "rows": 24000,
+        "sections": 80,
+        "max_abs_diff": 0.0
+      },
+      {
+        "id": "FIRST_EARLY_MODEL_2022",
+        "rows": 19200,
+        "sections": 64,
+        "max_abs_diff": 0.0
+      },
+      {
+        "id": "EARLY_TO_ORIGINAL_2024",
+        "rows": 48000,
+        "sections": 160,
+        "max_abs_diff": 0.0
+      }
+    ],
+    "intraday_suffix": {
+      "rows": 4768,
+      "sections": 16,
+      "max_abs_diff": 0.0
+    },
+    "scored_input": {
+      "rows": 2319136,
+      "sections": 7744,
+      "max_abs_diff": 0.0
+    }
+  },
+  "conclusion": "树权 2.0 -> 2.5 明确变差：IC 持平（-0.04%）、夏普 -3.1%、回撤 +10.1%，同一时刻综合分比 M070 低 0.0108。本地两年口径当时给出的预测是夏普 +0.4%（13.85 -> 13.90），方向错了；说明两年窗口无法预测五年口径下的夏普变化。至此树权三点（1.5 / 2.0 / 2.5）全部有官方结果，最优点锁定在 2.0，该轴关闭。"
+}
