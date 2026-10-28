@@ -1,0 +1,17 @@
+LOADED 1.2
+SLOT_FACTOR_MONTH {"cutoff": "2021-01-01 00:00:00", "feature_count": 48, "history_kind": "rolling", "prediction_rows": 24000, "slot_training_sections": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "snapshot_cutoff": null, "trained": false, "trained_slots": [], "training_days": 0, "training_rows": 0}
+REQUEST PRE_MODEL_2021 24000 80 28.0
+SLOT_FACTOR_MONTH {"cutoff": "2022-02-01 00:00:00", "feature_count": 48, "history_kind": "year_prefix", "latest_endpoint": "2021-12-31 15:00:00", "latest_origin": "2021-12-30 15:00:00", "prediction_rows": 19200, "slot_training_sections": [242, 242, 242, 242, 242, 240, 242, 242, 242, 242, 242, 242, 242, 242, 242, 240], "snapshot_cutoff": "2022-01-01 00:00:00", "trained": true, "trained_slots": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], "training_days": 242, "training_rows": 1158901}
+REQUEST FIRST_EARLY_MODEL_2022 19200 64 113.4
+SLOT_FACTOR_MONTH {"cutoff": "2024-01-01 00:00:00", "feature_count": 48, "history_kind": "year_prefix", "latest_endpoint": "2023-12-29 15:00:00", "latest_origin": "2023-12-28 15:00:00", "prediction_rows": 19200, "slot_training_sections": [726, 726, 726, 724, 724, 724, 726, 726, 726, 726, 726, 726, 726, 726, 726, 724], "snapshot_cutoff": "2024-01-01 00:00:00", "trained": true, "trained_slots": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], "training_days": 726, "training_rows": 3478789}
+SLOT_FACTOR_MONTH {"cutoff": "2024-02-01 00:00:00", "feature_count": 48, "history_kind": "year_prefix", "latest_endpoint": "2023-12-29 15:00:00", "latest_origin": "2023-12-28 15:00:00", "prediction_rows": 28800, "slot_training_sections": [726, 726, 726, 724, 724, 724, 726, 726, 726, 726, 726, 726, 726, 726, 726, 724], "snapshot_cutoff": "2024-01-01 00:00:00", "trained": true, "trained_slots": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], "training_days": 726, "training_rows": 3478789}
+REQUEST EARLY_TO_ORIGINAL_2024 48000 160 79.2
+SLOT_FACTOR_MONTH {"cutoff": "2025-06-01 00:00:00", "feature_count": 48, "history_kind": "year_prefix", "latest_endpoint": "2024-12-31 15:00:00", "latest_origin": "2024-12-30 15:00:00", "prediction_rows": 4768, "slot_training_sections": [968, 968, 968, 966, 966, 966, 968, 968, 968, 968, 968, 968, 968, 968, 968, 966], "snapshot_cutoff": "2025-01-01 00:00:00", "trained": true, "trained_slots": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], "training_days": 968, "training_rows": 4637814}
+INTRADAY {"rows": 4768, "sections": 16}
+REPLAY 5807304 19376 {"2021": {"rows": 1165840, "sections": 3888}, "2022": {"rows": 1160792, "sections": 3872}, "2023": {"rows": 1161536, "sections": 3872}, "2024": {"rows": 1160080, "sections": 3872}, "2025": {"rows": 1159056, "sections": 3872}}
+COMPARE PRE_MODEL_2021 {"id": "PRE_MODEL_2021", "request_rows": 24000, "replay_rows": 24000, "matched": 24000, "unmatched": 0, "keys_equal": true, "max_absolute_difference": 0.0}
+COMPARE FIRST_EARLY_MODEL_2022 {"id": "FIRST_EARLY_MODEL_2022", "request_rows": 19200, "replay_rows": 19200, "matched": 19200, "unmatched": 0, "keys_equal": true, "max_absolute_difference": 0.0}
+COMPARE EARLY_TO_ORIGINAL_2024 {"id": "EARLY_TO_ORIGINAL_2024", "request_rows": 48000, "replay_rows": 48000, "matched": 48000, "unmatched": 0, "keys_equal": true, "max_absolute_difference": 0.0}
+INTRADAY_COMPARE {"matched": 4768, "unmatched": 0, "max_absolute_difference": 0.0}
+PRIMARY_INPUT 2319136 7744
+SCORED_INPUT {"rows": 2319136, "max_absolute_difference": 0.0, "sections": 7744}

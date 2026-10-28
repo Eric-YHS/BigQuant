@@ -1,0 +1,84 @@
+{
+  "candidate": "M077",
+  "experiment_kind": "百分位共识（六头截面百分位 → 排序取中间四项均值 → 两遍 z-score）装配树权 t=1.75；模型核与 M060 逐字节一致",
+  "submitted_at_beijing": "2026-10-28T18:49:05+08:00",
+  "submission_id": "6c9f4722-9f5f-4d02-9513-9958a6de5d2a",
+  "file_id": "6de8c85ad25340298bdbfd721ad056c5",
+  "cloud_subpath": "work/round13_zr/M077.ipynb",
+  "local_subpath": "submissions/M077-20261028-prepared/M077.ipynb",
+  "file_sha256": "14bd1d17132d9ca66ece4068f72a20143fe85fe4859424788d86d597eb3ce223",
+  "code_sha256": "9e058706d16c63e663a82bbe718d66d33ba885f817198413adcf2922aa968192",
+  "kernel_sha256": "597c92794dcb2fe249c389c6590b61acba5c8de269c969d020d944a004e34e2e",
+  "model_cell_unchanged": true,
+  "crlf": 0,
+  "cells": 3,
+  "cloud_verification": {
+    "method": "提交脚本在点击前用平台文件 API 读回云端 Notebook，本地复算 SHA-256",
+    "file_match": true,
+    "code_match": true,
+    "already_in_records": 0
+  },
+  "assembly": {
+    "parent": "M060",
+    "tree_weight": 1.75,
+    "base_weight": 1.0,
+    "pooled_statistic": "六头各自截面百分位 (rank - 0.5) / count，按值排序后取中间四项均值",
+    "combine": "combined = base_z + 1.75 * pooled_z，再按截面 z-score",
+    "fallback": "无头截面回退 base_z"
+  },
+  "validation": {
+    "native_replay_rows": 5807304,
+    "native_replay_sections": 19376,
+    "yearly": {
+      "2021": {"rows": 1165840, "sections": 3888},
+      "2022": {"rows": 1160792, "sections": 3872},
+      "2023": {"rows": 1161536, "sections": 3872},
+      "2024": {"rows": 1160080, "sections": 3872},
+      "2025": {"rows": 1159056, "sections": 3872}
+    },
+    "section_rows_range": [227, 300],
+    "request_comparisons": [
+      {"id": "PRE_MODEL_2021", "rows": 24000, "sections": 80, "matched": 24000, "unmatched": 0, "keys_equal": true, "max_absolute_difference": 0.0},
+      {"id": "FIRST_EARLY_MODEL_2022", "rows": 19200, "sections": 64, "matched": 19200, "unmatched": 0, "keys_equal": true, "max_absolute_difference": 0.0},
+      {"id": "EARLY_TO_ORIGINAL_2024", "rows": 48000, "sections": 160, "matched": 48000, "unmatched": 0, "keys_equal": true, "max_absolute_difference": 0.0}
+    ],
+    "intraday_comparison": {"rows": 4768, "sections": 16, "matched": 4768, "unmatched": 0, "max_absolute_difference": 0.0},
+    "scored_input_comparison": {"rows": 2319136, "sections": 7744, "max_absolute_difference": 0.0},
+    "verdict": "五年原生重放、三组真实边界请求、单日日内后缀、评分输入独立复算全部 0.0 差（本次四类比对全部严格相等，优于 M071 的 1e-8 级残差）",
+    "log": "experiments/M077-20261028/m077-validation.txt",
+    "note": "评分输入复算段按本候选的 t=1.75 独立重写（M075 曾因脚本残留 t=2.5 误报，本次已按候选参数落数）"
+  },
+  "official_metrics": {
+    "ic_mean": 0.03613142140251779,
+    "ic_ir": 0.6770483088776618,
+    "sharpe_ratio": 21.47491702775992,
+    "turnover": 0.7275775775775776,
+    "max_drawdown": 0.10585462879029885
+  },
+  "official_public_score": 0.86593,
+  "score_status": "已评分（18:57:15 曾读到 -1.00000 的过渡哨兵值，19:06:05 读到正式综合分）",
+  "rationale": "官方三点（t=1.5 → 夏普 21.192、t=2.0 → 21.433、t=2.5 → 20.767）抛物线拟合顶点在 t≈1.88，t=2.0 已在峰顶；顶点内侧唯一可换的收益是回撤（插值约 0.0985 对 0.1012），夏普代价约 0.5%。按四点综合分弹性（夏普 ~0.026/单位、回撤 ~0.22/单位）估算，t=1.75 与 t=2.0 的综合分差在 ±0.003 以内，是当日最后一个窗口里风险最小的选择。",
+  "same_clock_baseline": {
+    "observed_at_beijing": "2026-10-28T19:06:05+08:00",
+    "note": "M077 出分后的同刻合并读数；与 18:50 的读数不可比（榜单漂移，同一 M070 在 76 分钟内从 0.87649 衰减到 0.86960）",
+    "rows": [
+      {"candidate": "M070", "public_score": 0.86960},
+      {"candidate": "M077", "public_score": 0.86593},
+      {"candidate": "M073", "public_score": 0.85971},
+      {"candidate": "M071", "public_score": 0.85128},
+      {"candidate": "M075", "public_score": 0.83993}
+    ],
+    "ranking": ["M070", "M077", "M073", "M071", "M075"],
+    "ordinal_consistent_with_sharpe": false,
+    "ordinal_note": "M077 夏普 21.475 高于 M070 的 21.433，但综合分低 0.00367，说明夏普不是唯一驱动项；M077 的换手（0.72758 对 0.72512）与回撤（0.10585 对 0.10115）两项同时更差，抵消了夏普与 ICIR 的小幅领先。"
+  },
+  "relative_to_M070": {
+    "ic_mean": -0.00103,
+    "ic_ir": 0.00042,
+    "sharpe_ratio": 0.00196,
+    "turnover": 0.00339,
+    "max_drawdown": 0.04645,
+    "public_score_gap": -0.00367
+  },
+  "conclusion": "t=1.75 没有超过 t=2.0：同刻低 0.00367。t 轴上的官方指标并不平滑——回撤在 t=1.5/1.75/2.0/2.5 上依次为 0.0959/0.1059/0.1012/0.1113，非单调，因此「从 2.0 向内插值换回撤」的推断失效。夏普在 1.75 上确实是四点最高（21.475），但由于换手与回撤同向变差，综合分反而下降。至此 t 轴的 1.5/1.75/2.0/2.5 四点全部有官方结果，t=2.0 是实测最优，且该轴已无剩余空间。"
+}

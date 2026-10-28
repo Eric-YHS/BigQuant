@@ -1,0 +1,26 @@
+{
+  "observed_at_beijing": "2026-10-28T19:11:00+08:00",
+  "source": "https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c?activeKey=leaderboard （团队排行榜）",
+  "note": "团队公榜分随百分位基准漂移；本表为单次读取。",
+  "rows": [
+    {"rank": 1, "team": "技能量化就是在传统量化的基础上加入技能", "public_score": 0.93700, "submissions": 12, "last_submit": "1天前"},
+    {"rank": 2, "team": "Divinesys Capital", "public_score": 0.90000, "submissions": 6, "last_submit": "10分钟前"},
+    {"rank": 3, "team": "bqe6ltfm", "public_score": 0.88315, "submissions": 9, "last_submit": "1天前"},
+    {"rank": 4, "team": "奶家人永不屈服", "public_score": 0.86960, "submissions": 35, "last_submit": "18分钟前"},
+    {"rank": 5, "team": "小奶龙爱交易", "public_score": 0.85531, "submissions": 19, "last_submit": "20分钟前"},
+    {"rank": 6, "team": "这次一定队", "public_score": 0.82930, "submissions": 10, "last_submit": "2天前"},
+    {"rank": 7, "team": "T1", "public_score": 0.82821, "submissions": 10, "last_submit": "1小时前"},
+    {"rank": 8, "team": "67", "public_score": 0.82161, "submissions": 3, "last_submit": "2小时前"}
+  ],
+  "our_team": {
+    "rank": 4,
+    "public_score": 0.86960,
+    "gap_to_third": -0.01355,
+    "gap_to_second": -0.03040,
+    "gap_to_first": -0.06740,
+    "best_submission": "M070（t=2.0 百分位共识）"
+  },
+  "change_vs_1825": {
+    "note": "18:25 时为第 3 名 0.87658；19:11 掉到第 4，原因有二：①「Divinesys Capital」以 6 次提交冲到 0.90000（10 分钟前最后提交）；②我队最佳分的百分位基准被抬高，同一天内从 0.87649 衰减到 0.86960。前 3 名之外的第 4 名意味着私榜阶段前需要实质提分，而不是继续在 t 轴微调。"
+  }
+}

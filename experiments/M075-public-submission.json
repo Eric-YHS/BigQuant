@@ -1,0 +1,150 @@
+{
+  "candidate": "M075",
+  "experiment_kind": "rank-consensus blend at tree weight 2.0 with a monotone cubic tail stretch",
+  "submitted_at_beijing": "2026-10-28T18:30:51+08:00",
+  "submission_id": "39f24d39",
+  "file_id": "1e7d0d990eb14db0a875fd09bd12371c",
+  "cloud_subpath": "work/round13_zr/M075.ipynb",
+  "file_sha256": "6c28cbc6185fb1bb2012246794fc3a1f03eac0f3e92a972c73c2ae7b05e5975a",
+  "code_sha256": "81b2a5e9076caad2ddfa4ce17efe25b719d7af77a6ac46dd6691028d9710ecc7",
+  "model_cell_unchanged": true,
+  "assembly": "base_z + 2.0 * z(mean(middle four of the six per-head cross-sectional percentiles)), then z <- z + 0.10*z**3 re-standardized with the same two-pass clip",
+  "official_metrics": {
+    "ic_mean": 0.035986,
+    "ic_ir": 0.667363,
+    "sharpe_ratio": 20.049,
+    "turnover": 0.71468,
+    "max_drawdown": 0.13728
+  },
+  "official_public_score": 0.84701,
+  "score_status": "scored",
+  "local_screen_five_year": {
+    "window": "2021-01-04..2025-12-30",
+    "sections": 19372,
+    "reference": {
+      "ic": 0.03969,
+      "icir_day": 0.529,
+      "sharpe_section": 17.46,
+      "turnover": 0.5313,
+      "dd_cum": 0.761
+    },
+    "candidate": {
+      "ic": 0.04104,
+      "icir_day": 0.54,
+      "sharpe_section": 17.99,
+      "turnover": 0.5495,
+      "dd_cum": 0.796
+    },
+    "relative": {
+      "ic": 0.034,
+      "sharpe_section": 0.03,
+      "turnover": 0.034,
+      "dd_cum": 0.046
+    },
+    "by_year_ic": {
+      "2021": [
+        0.02776,
+        0.02874
+      ],
+      "2022": [
+        0.04385,
+        0.04535
+      ],
+      "2023": [
+        0.04455,
+        0.04592
+      ],
+      "2024": [
+        0.04503,
+        0.04668
+      ],
+      "2025": [
+        0.03729,
+        0.03854
+      ]
+    },
+    "by_year_sharpe": {
+      "2021": [
+        17.32,
+        17.89
+      ],
+      "2022": [
+        24.23,
+        25.01
+      ],
+      "2023": [
+        21.95,
+        22.35
+      ],
+      "2024": [
+        13.27,
+        13.79
+      ],
+      "2025": [
+        14.89,
+        15.31
+      ]
+    },
+    "note": "每格为 [未拉伸, 拉伸]；五个年份全部同向改善，且随系数单调"
+  },
+  "validation": {
+    "replay_rows": 5807304,
+    "replay_sections": 19376,
+    "boundary_requests": [
+      {
+        "id": "PRE_MODEL_2021",
+        "rows": 24000,
+        "sections": 80,
+        "max_abs_diff": 0.0
+      },
+      {
+        "id": "FIRST_EARLY_MODEL_2022",
+        "rows": 19200,
+        "sections": 64,
+        "max_abs_diff": 0.0
+      },
+      {
+        "id": "EARLY_TO_ORIGINAL_2024",
+        "rows": 48000,
+        "sections": 160,
+        "max_abs_diff": 0.0
+      }
+    ],
+    "intraday_suffix": {
+      "rows": 4768,
+      "sections": 16,
+      "max_abs_diff": 0.0
+    },
+    "scored_input_recheck": {
+      "rows": 2319136,
+      "sections": 7744,
+      "max_abs_diff": 0.0,
+      "rank_correlation_before_after": 0.999965,
+      "share_at_clip_after": 8.15e-05
+    },
+    "validation_note": "校验脚本内置的独立复算段落仍沿用 M073 的 t=2.5 且不含拉伸，因此该段首次输出 0.679；改用 prog_recheck_m075.py（t=2.0 + 0.10 拉伸）独立复算后差值 0.0。重放自身、三组边界请求与日内后缀本来就是 0.0。"
+  },
+  "rationale": "同刻四条记录的综合分顺序与夏普顺序完全一致，与 IC 顺序完全不一致；官方 IC 在四个候选上只有 ±0.5% 的差异，IC 已不是区分项。三次方拉伸在五年窗口的每一年都提高 IC 与夏普，是把「因子值—收益」关系拉直的直接手段，代价是换手 +3.4%、回撤代理 +4.6%。",
+  "score_observed_at_beijing": "2026-10-28T19:00:00+08:00",
+  "same_clock_baseline": {
+    "candidate": "M070",
+    "public_score": 0.87537,
+    "metrics": {
+      "ic_mean": 0.036168,
+      "ic_ir": 0.676763,
+      "sharpe_ratio": 21.433,
+      "turnover": 0.72512,
+      "max_drawdown": 0.10115
+    }
+  },
+  "relative_to_M070": {
+    "ic_mean": -0.00503,
+    "ic_ir": -0.0139,
+    "sharpe_ratio": -0.06457,
+    "turnover": -0.01438,
+    "max_drawdown": 0.35719
+  },
+  "score_gap_vs_M070_same_clock": -0.02836,
+  "conclusion": "三次方尾部拉伸被官方结果否定：IC -0.50%、夏普 -6.46%、回撤 +35.7%，同一时刻综合分 0.84701，比 M070 低 0.0284，是当日最差的一份。本地五年口径给出的预测是 IC +3.4%、夏普 +3.0%、回撤 +4.6%，三项的方向或幅度全部错误（回撤被低估约 8 倍）。原因是把「官方 IC 对原值算 Pearson」当成了可以利用的线性缺口，实际上拉伸让组合高度集中，尾部权重放大后回撤先崩，而 IC 并没有因此变好。结论：本地口径（无论两年还是五年）对官方 IC/夏普/回撤都没有可靠的方向预测力，不能再据此做任何形式的因子重排或压缩；M076（同方向 c=0.20）放弃提交。",
+  "score_drift_note": "同一份提交的综合分随百分位基准漂移：19:00 读 0.84701、18:50 读 0.84719、19:06 读 0.83993。本记录的 official_public_score 保留首次读数，任何比较必须使用同一时刻的合并读数（见 experiments/public-observation-20261028-1850.json 与 -1906.json）。"
+}

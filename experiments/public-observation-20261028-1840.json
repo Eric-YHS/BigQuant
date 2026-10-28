@@ -1,0 +1,65 @@
+{
+  "observed_at_beijing": "2026-10-28T18:40:00+08:00",
+  "note": "公榜分数随榜单实时漂移，此表为单次读取，只可与同一时刻的其他读数比较",
+  "rows": [
+    {
+      "candidate": "M075",
+      "submission_id": "39f24d39",
+      "at": "2026-10-28T18:30",
+      "public_score": null,
+      "status": "评分中"
+    },
+    {
+      "candidate": "M073",
+      "submission_id": "9556cbd4",
+      "at": "2026-10-28T17:51",
+      "public_score": 0.86554,
+      "metrics": {
+        "ic_mean": 0.036155,
+        "ic_ir": 0.674944,
+        "sharpe_ratio": 20.767,
+        "turnover": 0.71979,
+        "max_drawdown": 0.11134
+      }
+    },
+    {
+      "candidate": "M070",
+      "submission_id": "16ada9cf",
+      "at": "2026-10-28T17:29",
+      "public_score": 0.87528,
+      "metrics": {
+        "ic_mean": 0.036168,
+        "ic_ir": 0.676763,
+        "sharpe_ratio": 21.433,
+        "turnover": 0.72512,
+        "max_drawdown": 0.10115
+      }
+    },
+    {
+      "candidate": "M071",
+      "submission_id": "154f4cdf",
+      "at": "2026-10-28T16:45",
+      "public_score": 0.85746,
+      "metrics": {
+        "ic_mean": 0.036457,
+        "ic_ir": 0.677057,
+        "sharpe_ratio": 20.104,
+        "turnover": 0.71257,
+        "max_drawdown": 0.16257
+      }
+    },
+    {
+      "candidate": "M069",
+      "submission_id": "dd5f2956",
+      "at": "2026-10-27T17:49",
+      "public_score": 0.86791,
+      "metrics": {
+        "ic_mean": 0.036079,
+        "ic_ir": 0.676916,
+        "sharpe_ratio": 21.192,
+        "turnover": 0.73083,
+        "max_drawdown": 0.09586
+      }
+    }
+  ]
+}

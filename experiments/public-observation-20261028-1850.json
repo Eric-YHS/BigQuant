@@ -1,0 +1,73 @@
+{
+  "observed_at_beijing": "2026-10-28T18:50:14+08:00",
+  "observed_at_utc": "2026-10-28T10:50:14Z",
+  "note": "单次读取（同刻），只可与本表内其他行比较；综合分随全体有效提交的百分位实时漂移，跨时刻不可比。",
+  "source": "GET /bigapis/alphathon/v1/submissions?order_by=-created_at&competition_id=92662faf-b674-4bfd-84b9-1940cc7a532c&page=1&size=40",
+  "today_submissions_used": 5,
+  "today_quota": 5,
+  "rows": [
+    {
+      "candidate": "M077",
+      "submission_id": "6c9f4722-9f5f-4d02-9513-9958a6de5d2a",
+      "submitted_at": "2026-10-28T18:49:05+08:00",
+      "file_id": "6de8c85ad25340298bdbfd721ad056c5",
+      "public_score": null,
+      "status": "评分中（本次读取时尚未出分）"
+    },
+    {
+      "candidate": "M075",
+      "submission_id": "39f24d39-df7c-41fa-b392-c0b2805f6970",
+      "submitted_at": "2026-10-28T18:30:51+08:00",
+      "public_score": 0.84719,
+      "metrics": {
+        "ic_mean": 0.035986,
+        "ic_ir": 0.667363,
+        "sharpe_ratio": 20.049176,
+        "turnover": 0.714685,
+        "max_drawdown": 0.137284
+      }
+    },
+    {
+      "candidate": "M073",
+      "submission_id": "9556cbd4-1afc-438c-82f0-a9ce6ae4e360",
+      "submitted_at": "2026-10-28T17:51:20+08:00",
+      "public_score": 0.86592,
+      "metrics": {
+        "ic_mean": 0.036155,
+        "ic_ir": 0.674944,
+        "sharpe_ratio": 20.766955,
+        "turnover": 0.71979,
+        "max_drawdown": 0.111341
+      }
+    },
+    {
+      "candidate": "M070",
+      "submission_id": "16ada9cf-4489-49a6-b394-422e859a8658",
+      "submitted_at": "2026-10-28T17:29:36+08:00",
+      "public_score": 0.87566,
+      "metrics": {
+        "ic_mean": 0.036168,
+        "ic_ir": 0.676763,
+        "sharpe_ratio": 21.432814,
+        "turnover": 0.725115,
+        "max_drawdown": 0.101154
+      }
+    },
+    {
+      "candidate": "M071",
+      "submission_id": "154f4cdf-27dd-4717-b039-9af8ab2c3c3b",
+      "submitted_at": "2026-10-28T16:45:35+08:00",
+      "public_score": 0.85730,
+      "metrics": {
+        "ic_mean": 0.036457,
+        "ic_ir": 0.677057,
+        "sharpe_ratio": 20.103988,
+        "turnover": 0.712573,
+        "max_drawdown": 0.162567
+      }
+    }
+  ],
+  "same_moment_ranking": ["M070 0.87566", "M073 0.86592", "M071 0.85730", "M075 0.84719"],
+  "ordering_consistent_with": "sharpe_ratio（四项同刻排序与夏普排序完全一致）",
+  "drift_note": "M070 在 18:40 读数为 0.87528、18:50 为 0.87566（+0.00038 / 10 分钟）；仅作漂移幅度证据，不用于跨时刻比较。"
+}

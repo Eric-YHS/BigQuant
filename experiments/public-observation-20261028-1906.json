@@ -1,0 +1,79 @@
+{
+  "observed_at_beijing": "2026-10-28T19:06:05+08:00",
+  "observed_at_utc": "2026-10-28T11:06:05Z",
+  "note": "单次读取（同刻），只可与本表内其他行比较；综合分随全体有效提交的百分位实时漂移，跨时刻不可比。",
+  "source": "GET /bigapis/alphathon/v1/submissions?order_by=-created_at&competition_id=92662faf-b674-4bfd-84b9-1940cc7a532c&page=1&size=40",
+  "today_submissions_used": 5,
+  "today_quota": 5,
+  "rows": [
+    {
+      "candidate": "M070",
+      "submission_id": "16ada9cf-4489-49a6-b394-422e859a8658",
+      "submitted_at": "2026-10-28T17:29:36+08:00",
+      "public_score": 0.86960,
+      "metrics": {
+        "ic_mean": 0.036168,
+        "ic_ir": 0.676763,
+        "sharpe_ratio": 21.432814,
+        "turnover": 0.725115,
+        "max_drawdown": 0.101154
+      }
+    },
+    {
+      "candidate": "M077",
+      "submission_id": "6c9f4722-9f5f-4d02-9513-9958a6de5d2a",
+      "submitted_at": "2026-10-28T18:49:05+08:00",
+      "public_score": 0.86593,
+      "metrics": {
+        "ic_mean": 0.03613142140251779,
+        "ic_ir": 0.6770483088776618,
+        "sharpe_ratio": 21.47491702775992,
+        "turnover": 0.7275775775775776,
+        "max_drawdown": 0.10585462879029885
+      }
+    },
+    {
+      "candidate": "M073",
+      "submission_id": "9556cbd4-1afc-438c-82f0-a9ce6ae4e360",
+      "submitted_at": "2026-10-28T17:51:20+08:00",
+      "public_score": 0.85971,
+      "metrics": {
+        "ic_mean": 0.036155,
+        "ic_ir": 0.674944,
+        "sharpe_ratio": 20.766955,
+        "turnover": 0.71979,
+        "max_drawdown": 0.111341
+      }
+    },
+    {
+      "candidate": "M071",
+      "submission_id": "154f4cdf-27dd-4717-b039-9af8ab2c3c3b",
+      "submitted_at": "2026-10-28T16:45:35+08:00",
+      "public_score": 0.85128,
+      "metrics": {
+        "ic_mean": 0.036457,
+        "ic_ir": 0.677057,
+        "sharpe_ratio": 20.103988,
+        "turnover": 0.712573,
+        "max_drawdown": 0.162567
+      }
+    },
+    {
+      "candidate": "M075",
+      "submission_id": "39f24d39-df7c-41fa-b392-c0b2805f6970",
+      "submitted_at": "2026-10-28T18:30:51+08:00",
+      "public_score": 0.83993,
+      "metrics": {
+        "ic_mean": 0.035986,
+        "ic_ir": 0.667363,
+        "sharpe_ratio": 20.049176,
+        "turnover": 0.714685,
+        "max_drawdown": 0.137284
+      }
+    }
+  ],
+  "same_moment_ranking": ["M070 0.86960", "M077 0.86593", "M073 0.85971", "M071 0.85128", "M075 0.83993"],
+  "ordinal_consistent_with_sharpe": false,
+  "ordinal_note": "夏普排序为 M077 > M070 > M073 > M071 > M075，与综合分排序在头部不一致：M077 夏普领先 0.2% 但换手（0.72758，五份最高）与回撤（0.10585，+4.65%）同时变差。18:50 那次四点读数与夏普同序只是巧合。",
+  "drift_note": "M070 同一天内 17:50 读 0.87649、18:40 读 0.87528、18:50 读 0.87566、18:54 读 0.87500、18:59 读 0.87353、19:06 读 0.86960，76 分钟累计 -0.0069；漂移来自他人提交抬高百分位基准，仅作漂移证据，不用于跨时刻比较。"
+}

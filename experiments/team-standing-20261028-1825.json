@@ -1,0 +1,47 @@
+{
+  "observed_at_beijing": "2026-10-28T18:25:00+08:00",
+  "source": "https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c?activeKey=leaderboard",
+  "board": [
+    {
+      "rank": 1,
+      "team": "技能量化就是在传统量化的基础上加入技能",
+      "public_score": 0.93978,
+      "submissions": 12,
+      "last_submit": "1天前"
+    },
+    {
+      "rank": 2,
+      "team": "bqe6ltfm",
+      "public_score": 0.88662,
+      "submissions": 9,
+      "last_submit": "1天前"
+    },
+    {
+      "rank": 3,
+      "team": "奶家人永不屈服",
+      "public_score": 0.87658,
+      "submissions": 33,
+      "last_submit": "25分钟前"
+    },
+    {
+      "rank": 4,
+      "team": "小奶龙爱交易",
+      "public_score": 0.84498,
+      "submissions": 16,
+      "last_submit": "27分钟前"
+    },
+    {
+      "rank": 5,
+      "team": "T1",
+      "public_score": 0.84312,
+      "submissions": 10,
+      "last_submit": "42分钟前"
+    }
+  ],
+  "our_team": {
+    "rank": 3,
+    "gap_to_second": 0.01004,
+    "gap_to_first": 0.0632
+  },
+  "private_score": "所有团队私榜分数仍为 -（未公布）"
+}
