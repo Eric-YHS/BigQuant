@@ -1,0 +1,77 @@
+{
+  "candidate": "W015",
+  "status": "scored",
+  "submitted_at_beijing": "2026-10-30T05:51:37+0800",
+  "submission_id": "4d7cc955",
+  "file_id": "d26e70e6fbb046479bdd58a78526675c",
+  "http_status": 200,
+  "cloud_subpath": "work/round13_zr/W015.ipynb",
+  "file_sha256": "1ad51690e2b2935d2c70fd03a64f3b329e11bad01fc18b665e9d8d5a538e54f2",
+  "code_sha256": "60b18dd762a9ea44e5436fde1f5805339bd0b9ca0d9e29eb1b84b649c1327c4d",
+  "file_bytes": 1663639,
+  "cells": 4,
+  "crlf": 0,
+  "parent": "M070",
+  "parent_cells_unchanged": true,
+  "lineage": "M070 三个单元逐字节不变 + 第四单元等权线性混合树头后整体中性化",
+  "weights": {
+    "base": 1.0,
+    "c_lin": 0.3333,
+    "c_gb": 0.3333,
+    "c_clf5": 0.3333,
+    "c_clf12": 0.3333,
+    "c_clf25": 0.3333,
+    "c_book": 0.3333
+  },
+  "risk_lag_market_days": 2,
+  "risk_treatment": "whole-blend orthogonal projection on [const, 10 BARRA styles, 28 industry dummies], identical to W011",
+  "contract_test": {
+    "script": ".local/vm_blend_test.py",
+    "rows": 24000,
+    "dates": 80,
+    "names_per_section": 300,
+    "finite": true,
+    "duplicates": 0,
+    "elapsed_seconds": 3.59
+  },
+  "official": {
+    "observed_at_beijing": "2026-10-30T06:05",
+    "public_score": 0.89077,
+    "ic_mean": 0.0399,
+    "ic_ir": 0.752,
+    "sharpe_ratio": 27.3799,
+    "turnover": 0.7069,
+    "max_drawdown": 0.087
+  },
+  "control_same_instant": {
+    "W011": {"public_score": 0.88563, "ic_mean": 0.0394, "ic_ir": 0.7494,
+             "sharpe_ratio": 27.7948, "turnover": 0.7266, "max_drawdown": 0.0828},
+    "W014": {"public_score": 0.84030, "ic_mean": 0.039, "ic_ir": 0.6959,
+             "sharpe_ratio": 22.3443, "turnover": 0.6768, "max_drawdown": 0.1827}
+  },
+  "delta_vs_W011": {
+    "score": 0.00514,
+    "ic_mean": 0.0005,
+    "ic_ir": 0.0026,
+    "sharpe_ratio": -0.4149,
+    "turnover": -0.01967,
+    "max_drawdown": 0.0042
+  },
+  "verdict": "accept_as_best",
+  "offline_23month": {
+    "window": "2024-02-01..2025-12-29",
+    "sections": 7376,
+    "consensus_neutral": {"ic": 0.041246, "icir": 0.7248, "sharpe": 39.9, "dd": 0.0579},
+    "blend_eq": {"ic": 0.045292, "icir": 0.7324, "sharpe": 39.9, "dd": 0.0801},
+    "offline_ic_gain_pct": 0.098,
+    "official_ic_gain_pct": 0.0127,
+    "transmission_ratio": 0.13
+  },
+  "transmission_log": [
+    {"candidate": "W008", "change": "module-residual IC weighting", "offline_ic_pct": 0.40, "official_ic_pct": -0.02},
+    {"candidate": "W011", "change": "whole-blend neutralisation", "offline_ic_pct": 0.29, "official_ic_pct": 0.089},
+    {"candidate": "W014", "change": "component neutralisation + concentrated blend", "offline_ic_pct": 0.15, "official_ic_pct": -0.01},
+    {"candidate": "W015", "change": "equal blend at M070 base ratio", "offline_ic_pct": 0.098, "official_ic_pct": 0.0127}
+  ],
+  "conclusion": "装配轴基本打穿：树内合并方式的改动在公榜只值 +1.3% IC / +0.005 综合分。要继续上分必须换 alpha 来源。"
+}
