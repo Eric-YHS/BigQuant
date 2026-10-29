@@ -1,0 +1,89 @@
+{
+  "candidate": "W011",
+  "experiment_kind": "M070 三个单元逐字节不变，追加第四个单元：每个截面把因子对 [1, 10 个 BARRA 风格, 28 个行业哑变量] 正交投影（暴露取滞后 2 个交易日的历史值），再逐截面标准化；任何异常回退到 M070 原输出",
+  "submitted_at_beijing": "2026-10-30T03:27:54+0800",
+  "submission_id": "f2388f7e-5ab3-4515-a346-46d4b6200133",
+  "file_id": "48da8a4a22c841808aa291abae47374f",
+  "cloud_subpath": "work/round13_zr/W011.ipynb",
+  "local_subpath": "submissions/W011-20261030-prepared/W011.ipynb",
+  "file_sha256": "fab61f85ebabcc32f6487f2dfa63ae3e16cbe7eabca381209ae05e7f5ace408d",
+  "code_sha256": "324fc873664e60ebaf46f53a438c27baca38b8840cc4f873a3b1fb3166698f33",
+  "parent": "M070（三个单元逐字节不变，file_sha256_lf 8cdaf33f79bd3d51e8cb951d9d2cf01319e5418903fc8ecfe4197fbd1e65fe56）",
+  "parent_cells_unchanged": true,
+  "crlf": 0,
+  "cells": 4,
+  "cloud_verification": {
+    "file_sha256_match": true,
+    "source_sha256_match": true,
+    "cells": 4,
+    "dialog_screenshot": ".local/m065-dialog-checked.png（树中仅 W011.ipynb 勾选，W008/W009/W010 未勾选）"
+  },
+  "preflight": {
+    "unit_test": ".local/vm_wrap_test.py 用合成 5 日 × 16 时点 × 300 只面板跑通第四个单元：RISK_NEUTRAL sections=80 applied=48，输出 24000×3、有限、无重复键、每截面 300 只、std 0.9984、与输入相关 0.9609，耗时 5.05 s",
+    "note": "前 2 个交易日未施加中性化（lag 映射需要窗口内更早的暴露），正式评测窗口下同理只损失开头两天"
+  },
+  "rationale": "规则页写明平台对 BARRA 风险暴露与本地因子库回归后以残差评估，但 31 条同刻读数显示公榜 IC（0.03617）≈ 原始逐截面 Pearson IC（0.03487），而模块 M.gifp_eval.v1 的 IC（0.05122）恰等于「因子与标签双边残差」口径（0.05143）。也就是说公榜看原始空间，而 M070 在原始空间里带着一个有害的风格载荷：把风格投影掉之后 IC 反而更高。",
+  "offline_evidence": {
+    "window_2025H2": {
+      "raw": {
+        "ic": 0.035136,
+        "icir": 0.2646,
+        "turnover": 0.5201,
+        "sharpe": 4.307,
+        "dd": 0.02315
+      },
+      "neutralised": {
+        "ic": 0.045251,
+        "icir": 0.7986,
+        "turnover": 0.5568,
+        "sharpe": 18.549,
+        "dd": 0.002165
+      },
+      "delta": "IC +28.8% / ICIR +202% / 夏普 +331% / 回撤 −90.6% / 换手 +7.1%"
+    },
+    "window_2022H1_2023H2": {
+      "raw": {
+        "ic": 0.044067,
+        "icir": 0.4201
+      },
+      "neutralised": {
+        "ic": 0.042232,
+        "icir": 0.7355
+      },
+      "delta": "IC −4.2% / ICIR +75.1%",
+      "reading": "IC 的增益依时期而定（2025-H2 大正、2022-2023 小负），ICIR 的增益两段都稳定为大正。公榜 IC 0.0361 更贴近 2025-H2 的 0.0349 而非 2022-2023 的 0.0441，说明公榜窗口偏近端。"
+    },
+    "scripts": [
+      ".local/vm_neutral_lab.py",
+      ".local/vm_neutral_cand.py",
+      ".local/vm_neu_ic2.py",
+      ".local/vm_smooth_lab.py"
+    ]
+  },
+  "official_metrics": {
+    "ic_mean": 0.0394,
+    "ic_ir": 0.7494,
+    "sharpe_ratio": 27.7948,
+    "turnover": 0.72657,
+    "max_drawdown": 0.0828
+  },
+  "official_public_score": 0.88559,
+  "score_status": "已评分（首读 0.88559，观测于 2026-10-30T03:57Z 前后）",
+  "same_clock_baseline": {
+    "observed_at": "2026-10-30T02:43+08:00",
+    "best_own": {
+      "candidate": "M070",
+      "score": 0.8494
+    },
+    "M077": 0.84639,
+    "W008": 0.8244,
+    "leader": {
+      "team": "Divinesys Capital",
+      "score": 0.99124
+    }
+  },
+  "conclusion": "净 +0.03619（0.84940 → 0.88559），五项里四项改善：IC +8.9%、ICIR +10.7%、夏普 +29.7%、回撤 −18.1%，换手基本不动（+0.2%）。离线 2025-H2 的 IC 增益为 +28.8%，公榜只有 +8.9%，与「公榜窗口比 2025-H2 长」一致，但方向逐项吻合，证明把目标函数从「模块残差 IC」换成「公榜原始 IC + 五项」是正确的修正。",
+  "same_clock_followup": {
+    "note": "同刻重读显示 W008 已漂移到 0.82222（原 0.82440），说明综合分仍在漂移，跨时比较无效。"
+  }
+}

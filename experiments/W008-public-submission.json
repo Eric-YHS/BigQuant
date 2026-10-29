@@ -1,0 +1,56 @@
+{
+  "candidate": "W008",
+  "experiment_kind": "M070 装配线（不走 BLEND_SPEC）内把旧集成权重 base_weight 由 1.0 降到 0.4，六头修剪百分位共识树权保持 2.0；模型核、Notebook 其余字节不变",
+  "submitted_at_beijing": "2026-10-30T02:38:18.921900+08:00",
+  "submission_id": "3cac90d9-710f-41fa-9bad-48f65e694392",
+  "file_id": "3478763f30304f4d8869ab297f2268eb",
+  "cloud_subpath": "work/round13_zr/W008.ipynb",
+  "local_subpath": "submissions/W008-20261030-prepared/W008.ipynb",
+  "file_sha256": "eb1238ab03ccf8686722fada09a35e482d3c68bf3e2e307d7aa0df3ee97c9cc7",
+  "code_sha256": "6e6e5d33847e894d64693ef65f6c9f4a17536a31dafab99ff1488af8cfa8686c",
+  "crlf": 0,
+  "cells": 2,
+  "cloud_verification": {
+    "file_size": 1658517,
+    "file_sha256_match": true,
+    "source_sha256_match": true,
+    "note": "提交前经 open → prepare → 目视核对 m065-dialog-ready.png（树中勾选 W008.ipynb、描述一致）→ confirm"
+  },
+  "official_metrics": {
+    "ic_mean": 0.03598388568495249,
+    "ic_ir": 0.6664640665328098,
+    "sharpe_ratio": 19.87005678053344,
+    "turnover": 0.7074874874874875,
+    "max_drawdown": 0.11713230049472578
+  },
+  "official_public_score": 0.8244,
+  "score_status": "已评分（02:42:46 读到 -1.00000 过渡哨兵值，02:48:28 读到正式综合分 0.82440）",
+  "same_clock_baseline": {
+    "observed_at": "2026-10-29T18:43:37Z / 2026-10-30 02:43+08:00",
+    "best_own": {"candidate": "M070", "score": 0.84924, "submission_id": "16ada9cf"},
+    "M077": 0.84622,
+    "N001": 0.72508,
+    "leader": {"team": "Divinesys Capital", "score": 0.99124},
+    "rank2": {"team": "千言万语感谢洗菜", "score": 0.93293},
+    "rank3": {"team": "技能量化就是在传统量化的基础上加入技能", "score": 0.92236}
+  },
+  "relative_to_M070": {
+    "ic_mean": -0.00012,
+    "ic_ir": -0.0105,
+    "sharpe_ratio": -1.6048,
+    "turnover": -0.0201,
+    "max_drawdown": 0.01119,
+    "public_score": -0.02484
+  },
+  "local_module_metrics": {
+    "window": "2025-07-01..2025-12-30",
+    "ic_mean": 0.05260714,
+    "ic_ir": 0.9954908,
+    "sharpe_ratio": 34.9239,
+    "turnover": 0.7232858,
+    "max_drawdown": 0.0857189,
+    "note": "同窗 M070 为 IC 0.05121702907956348 / ICIR 0.9637470895630631 / Sharpe 35.01626180321886 / TO 0.7367616334283 / DD 0.07078395736985954"
+  },
+  "conclusion": "模块语言的 IC/ICIR 提升（+2.7%/+3.3%）在公榜上完全消失：公榜 IC 持平（0.03598 对 0.0361），夏普与回撤同时变差，综合分低 0.0248。把旧集成权重从 1.0 降到 0.4 是一次负向边际实验，M070 的 1.0/2.0 配比在公榜口径下更优。结合规则页「去极值、标准化、再对 BARRA 风险暴露和本地因子库回归、以残差评估」的口径，最可能的机制是：六头共识相对旧集成携带更多风格暴露，降 base 权重放大了被中性化吸收的部分，而回撤抬升是真实的。此事把「用模块 IC 排序候选」的有效性打了个大问号，后续必须以残差 IC 为目标函数。",
+  "followup": "已启动 vm_neutral_lab.py，用 cpt_gifp_2026_exposure 的 10 个 BARRA 风格 + 28 个行业哑变量在 2025-H2 上复算 W004（=M070 逐位复现）与 W008 的原始 IC / 单边残差 IC / 双边残差 IC，检验公榜 0.0361 是否等于某个残差口径。"
+}
