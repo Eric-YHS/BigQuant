@@ -1,0 +1,123 @@
+{
+  "observed_at_utc": "2026-10-29T14:49:06.203Z",
+  "observed_at_beijing": "2026-10-29T22:49:06+08:00",
+  "note": "单次读取（同刻）。与 2026-10-28 19:06 的读数不可比：M070 从 0.86960 漂到 0.84620（-0.0234 / 27.7 小时），漂移来自他人提交抬高百分位基准。",
+  "today_submissions_used": 0,
+  "all_records": 29,
+  "rows": [
+    {
+      "candidate": "M070",
+      "submitted_at": "2026-10-28T17:29",
+      "submission_id": "16ada9cf",
+      "public_score": 0.8462,
+      "metrics": {
+        "ic_ir": 0.6768,
+        "ic_mean": 0.0362,
+        "turnover": 0.7251,
+        "max_drawdown": 0.1012,
+        "sharpe_ratio": 21.4328
+      }
+    },
+    {
+      "candidate": "M077",
+      "submitted_at": "2026-10-28T18:49",
+      "submission_id": "6c9f4722",
+      "public_score": 0.84304,
+      "metrics": {
+        "ic_ir": 0.677,
+        "ic_mean": 0.0361,
+        "turnover": 0.7276,
+        "max_drawdown": 0.1059,
+        "sharpe_ratio": 21.4749
+      }
+    },
+    {
+      "candidate": "M069",
+      "submitted_at": "2026-10-27T17:49",
+      "submission_id": "dd5f2956",
+      "public_score": 0.83766,
+      "metrics": {
+        "ic_ir": 0.6769,
+        "ic_mean": 0.0361,
+        "turnover": 0.7308,
+        "max_drawdown": 0.0959,
+        "sharpe_ratio": 21.1919
+      }
+    },
+    {
+      "candidate": "M067",
+      "submitted_at": "2026-10-27T16:31",
+      "submission_id": "f3ac9f36",
+      "public_score": 0.83734,
+      "metrics": {
+        "ic_ir": 0.6794,
+        "ic_mean": 0.0366,
+        "turnover": 0.7035,
+        "max_drawdown": 0.1624,
+        "sharpe_ratio": 20.926
+      }
+    },
+    {
+      "candidate": "M073",
+      "submitted_at": "2026-10-28T17:51",
+      "submission_id": "9556cbd4",
+      "public_score": 0.83639,
+      "metrics": {
+        "ic_ir": 0.6749,
+        "ic_mean": 0.0362,
+        "turnover": 0.7198,
+        "max_drawdown": 0.1113,
+        "sharpe_ratio": 20.767
+      }
+    },
+    {
+      "candidate": "M071",
+      "submitted_at": "2026-10-28T16:45",
+      "submission_id": "154f4cdf",
+      "public_score": 0.82595,
+      "metrics": {
+        "ic_ir": 0.6771,
+        "ic_mean": 0.0365,
+        "turnover": 0.7126,
+        "max_drawdown": 0.1626,
+        "sharpe_ratio": 20.104
+      }
+    },
+    {
+      "candidate": "M068",
+      "submitted_at": "2026-10-27T17:00",
+      "submission_id": "dfa04015",
+      "public_score": 0.82563,
+      "metrics": {
+        "ic_ir": 0.6767,
+        "ic_mean": 0.0367,
+        "turnover": 0.6946,
+        "max_drawdown": 0.1652,
+        "sharpe_ratio": 19.964
+      }
+    },
+    {
+      "candidate": "M060",
+      "submitted_at": "2026-10-26T23:50",
+      "submission_id": "4eb902bc",
+      "public_score": 0.82532,
+      "metrics": {
+        "ic_ir": 0.6775,
+        "ic_mean": 0.0363,
+        "turnover": 0.7162,
+        "max_drawdown": 0.159,
+        "sharpe_ratio": 20.2083
+      }
+    }
+  ],
+  "ranking": [
+    "M070",
+    "M077",
+    "M069",
+    "M067",
+    "M073",
+    "M071",
+    "M068",
+    "M060"
+  ]
+}

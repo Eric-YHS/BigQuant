@@ -1,0 +1,32 @@
+{
+  "observed_at_beijing": "2026-10-29T22:50:00+08:00",
+  "source": "https://bigquant.com/square/competition/92662faf-b674-4bfd-84b9-1940cc7a532c?activeKey=leaderboard （团队排行榜）",
+  "note": "单次读取。名次变化主要由他人提交驱动，我队 24 小时内未提交（今日额度 0/5 未使用）。",
+  "rows": [
+    {"rank": 1, "team": "Divinesys Capital", "public_score": 0.99082, "submissions": 6, "last_submit": "1小时前"},
+    {"rank": 2, "team": "千言万语感谢洗菜", "public_score": 0.92690, "submissions": 4, "last_submit": "5小时前"},
+    {"rank": 3, "team": "技能量化就是在传统量化的基础上加入技能", "public_score": 0.92184, "submissions": 12, "last_submit": "2天前"},
+    {"rank": 4, "team": "T1", "public_score": 0.87658, "submissions": 10, "last_submit": "3小时前"},
+    {"rank": 5, "team": "bqe6ltfm", "public_score": 0.86424, "submissions": 9, "last_submit": "2天前"},
+    {"rank": 6, "team": "奶家人永不屈服", "public_score": 0.84620, "submissions": 35, "last_submit": "1天前"},
+    {"rank": 7, "team": "小奶龙爱交易", "public_score": 0.83766, "submissions": 21, "last_submit": "11小时前"},
+    {"rank": 8, "team": "这次一定队", "public_score": 0.81551, "submissions": 10, "last_submit": "4天前"},
+    {"rank": 9, "team": "67", "public_score": 0.79177, "submissions": 10, "last_submit": "17分钟前"},
+    {"rank": 10, "team": "bqcikkpe", "public_score": 0.75411, "submissions": 8, "last_submit": "1天前"}
+  ],
+  "our_team": {
+    "rank": 6,
+    "public_score": 0.84620,
+    "best_submission": "M070（t=2.0 百分位共识）",
+    "submissions_total": 35,
+    "gap_to_first": -0.14462,
+    "gap_to_third": -0.07564
+  },
+  "movement_since_20261028_1911": {
+    "our_rank": {"from": 4, "to": 6},
+    "our_score": {"from": 0.86960, "to": 0.84620},
+    "leader": {"from": 0.93700, "to": 0.99082, "team": "Divinesys Capital", "note": "同一支队 24 小时内从 0.90000 → 0.99082，仅 6 次提交"},
+    "new_entrant": {"team": "千言万语感谢洗菜", "score": 0.92690, "submissions": 4}
+  },
+  "interpretation": "0.99 的量级不可能靠装配层微调达到：我队五份提交的官方 IC 全部落在 0.0355–0.0365，而综合分是五项在全体提交上的百分位加权，要拿 0.99 必须在多数项上接近榜首。这说明榜首在基础模型上就领先，差距是结构性的。"
+}
