@@ -26,6 +26,7 @@ import numpy as _npr
 import pandas as _pdr
 
 BLEND_WEIGHTS = __WEIGHTS__
+BLEND_WHOLE = __WHOLE__
 RISK_LAG = __LAG__
 RISK_INDUSTRY = __INDUSTRY__
 RISK_MIN_NAMES = 150
@@ -51,11 +52,15 @@ def _blend_exposure(lo, hi):
     return frame.drop_duplicates(['day', 'instrument']).reset_index(drop=True)
 
 
-def _blend_residualise(frame, exposure):
+def _blend_residualise(frame, exposure, members=None):
     frame = frame.merge(exposure, on=['day', 'instrument'], how='left')
+    if members is None:
+        columns = [a for a in BLEND_WEIGHTS if a in frame.columns and BLEND_WEIGHTS[a] != 0]
+    else:
+        columns = list(members)
     covered = (frame[RISK_STYLES].notna().all(axis=1)
-               & frame['industry_level1_code'].notna())
-    columns = [a for a in BLEND_WEIGHTS if a in frame.columns and BLEND_WEIGHTS[a] != 0]
+               & frame['industry_level1_code'].notna()
+               & frame[columns].notna().all(axis=1))
     values = frame[columns].to_numpy(float)
     residual = values.copy()
     applied = 0
@@ -98,11 +103,26 @@ def main(datasources, start_date, end_date):
     base = _base_main(datasources, start.normalize(), end)
     base = base[['date', 'instrument', 'factor']].rename(columns={'factor': 'base'})
     comp = tree_components_main(datasources, start.normalize(), end)
-    frame = comp.merge(base, on=['date', 'instrument'], how='inner')
+    frame = base.merge(comp, on=['date', 'instrument'], how='left')
     frame['day'] = _pdr.to_datetime(frame['date']).dt.normalize()
 
     lo = start.normalize() - _pdr.Timedelta(days=10 * (RISK_LAG + 1) + 30)
     exposure = _blend_exposure(lo, end)
+    if BLEND_WHOLE:
+        members = [a for a in BLEND_WEIGHTS if a in frame.columns and BLEND_WEIGHTS[a] != 0]
+        frame = _blend_z(frame, members)
+        raw = _npr.zeros(len(frame))
+        for name in members:
+            raw += float(BLEND_WEIGHTS[name]) * frame[name].to_numpy(float)
+        crude = frame[['date', 'instrument']].copy()
+        crude['day'] = _pdr.to_datetime(crude['date']).dt.normalize()
+        crude['factor'] = raw
+        parts, columns = _blend_residualise(crude, exposure, ['factor'])
+        parts = _blend_z(parts, ['factor'])
+        out = parts[['date', 'instrument', 'factor']]
+        out = out.loc[out.date.ge(start) & out.date.le(end)]
+        return out.sort_values(['date', 'instrument']).reset_index(drop=True)
+
     parts, columns = _blend_residualise(frame, exposure)
     parts = _blend_z(parts, columns)
     combined = _npr.zeros(len(parts))
@@ -127,6 +147,7 @@ def main() -> None:
     ap.add_argument('--weights', required=True)
     ap.add_argument('--lag', type=int, default=2)
     ap.add_argument('--industries', type=int, default=1)
+    ap.add_argument('--whole', type=int, default=0)
     args = ap.parse_args()
 
     weights = {}
@@ -146,6 +167,7 @@ def main() -> None:
     before = [json.dumps(c, sort_keys=True, ensure_ascii=False) for c in nb['cells']]
 
     cell = (CELL.replace('__WEIGHTS__', json.dumps(weights, ensure_ascii=False))
+                .replace('__WHOLE__', str(bool(args.whole)))
                 .replace('__LAG__', str(args.lag))
                 .replace('__INDUSTRY__', str(bool(args.industries))))
     nb['cells'].append({
@@ -183,6 +205,7 @@ def main() -> None:
         'weights': weights,
         'risk_lag_market_days': args.lag,
         'risk_industry_neutral': bool(args.industries),
+        'neutralise_whole_blend': bool(args.whole),
     }
     (out_dir / 'build.json').write_text(
         json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')

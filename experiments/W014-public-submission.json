@@ -1,0 +1,92 @@
+{
+  "candidate": "W014",
+  "status": "scored",
+  "submitted_at_beijing": "2026-10-30T04:22:29+0800",
+  "submission_id": "9c402e19",
+  "file_id": "25314180d62d4c84b147519a1a867a06",
+  "http_status": 200,
+  "cloud_subpath": "work/round13_zr/W014.ipynb",
+  "file_sha256": "4696f8687f4986ce0e6ff7fa49c409c69f1c92c091921b4037a78968c24f4835",
+  "code_sha256": "44b485f51225292f8ebd44c1084a030422477df592a00879f9469267f7bd69fd",
+  "file_bytes": 1662599,
+  "cells": 4,
+  "crlf": 0,
+  "parent": "M070",
+  "parent_cells_unchanged": true,
+  "lineage": "M070 三个单元逐字节不变 + 第四单元分量中性化线性混合",
+  "weights": {
+    "base": 0.125,
+    "c_lin": 0.07,
+    "c_gb": 0.315,
+    "c_clf5": 0.183,
+    "c_clf12": 0.055,
+    "c_clf25": 0.06,
+    "c_book": 0.009
+  },
+  "risk_lag_market_days": 2,
+  "risk_treatment": "per-component orthogonal projection on [const, 10 BARRA styles, 28 industry dummies]",
+  "contract_test": {
+    "script": ".local/vm_blend_test.py",
+    "rows": 24000,
+    "dates": 80,
+    "names_per_section": 300,
+    "finite": true,
+    "duplicates": 0,
+    "elapsed_seconds": 0.27,
+    "note": "one instrument had no tree opinion at all and was still kept in every cross-section"
+  },
+  "official": {
+    "observed_at_beijing": "2026-10-30T04:39",
+    "public_score": 0.84012,
+    "ic_mean": 0.039,
+    "ic_ir": 0.6959,
+    "sharpe_ratio": 22.3443,
+    "turnover": 0.6768,
+    "max_drawdown": 0.1827,
+    "submission_count_total": 33
+  },
+  "control_same_instant": {
+    "W011": {"public_score": 0.88563, "ic_mean": 0.0394, "ic_ir": 0.7494,
+             "sharpe_ratio": 27.7948, "turnover": 0.7266, "max_drawdown": 0.0828},
+    "M070": {"public_score": 0.84940, "ic_mean": 0.03617, "ic_ir": 0.6768,
+             "sharpe_ratio": 21.433, "turnover": 0.72512, "max_drawdown": 0.10115}
+  },
+  "delta_vs_W011": {
+    "score": -0.04551,
+    "ic_mean": -0.0004,
+    "ic_ir": -0.0535,
+    "sharpe_ratio": -5.4505,
+    "turnover": -0.04977,
+    "max_drawdown": 0.0999
+  },
+  "verdict": "reject",
+  "diagnosis": {
+    "ic": "与 W011 持平（-1%），说明分量中性化 + 线性混合确实没有丢 alpha",
+    "drawdown": "回撤 2.2 倍、夏普 -20%、换手反降 —— 典型的「加回一个黏性暴露」指纹",
+    "likely_causes": [
+      "权重集中：c_gb 0.315 是等权的 1.9 倍，有效下注数下降；23 个月面板上等权 ICIR 0.7315 vs 集中 0.6760，与公榜 ICIR -7% 同向",
+      "base 与树头的比例从 M070 的 1:2 变成约 1:5.5，base 作为不同模型族的分散作用被削弱"
+    ],
+    "offline_reproduction": "同一面板上按 P&L 口径复算：共识 0.0579 → W014 权重 0.0965（+67% 回撤），公榜是 +120%，方向与排序都被离线复现"
+  },
+  "offline_2025h2": {
+    "ic_raw_label": 0.053934,
+    "icir": 0.7873,
+    "reference_w011_lineage": {"ic": 0.04525, "icir": 0.7986},
+    "delta_vs_w011_lineage": {"ic": 0.008684, "ic_pct": 0.1919, "icir": -0.0113}
+  },
+  "offline_23month": {
+    "window": "2024-02-01..2025-12-29",
+    "sections": 7376,
+    "consensus_neutral": {"ic": 0.041246, "icir": 0.7248, "sharpe": 39.9, "dd": 0.0579},
+    "blend_half": {"ic": 0.047333, "icir": 0.677, "sharpe": 36.8, "dd": 0.0965},
+    "blend_eq": {"ic": 0.045292, "icir": 0.7324, "sharpe": 39.9, "dd": 0.0801},
+    "blend_star": {"ic": 0.048077, "icir": 0.6849, "sharpe": 36.9, "dd": 0.0849},
+    "conclusion": "混合结构在 IC 上稳定赢 15%，但集中权重把回撤推高 67%；等权是更好的折中"
+  },
+  "transmission": {
+    "offline_ic_gain_pct": 0.15,
+    "official_ic_gain_pct": -0.01,
+    "note": "离线窗口与公榜窗口不同期，增益第三次没有传导；必须直接测公榜窗口"
+  }
+}
