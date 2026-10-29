@@ -1,0 +1,98 @@
+{
+  "experiment": "R1 容量探针（模型核容量↑）",
+  "date_beijing": "2026-10-30",
+  "question": "官方 IC 17 天不动，是否因为模型容量不足（欠拟合）？",
+  "design": {
+    "paradigm": "固定装配，只替换 tree_components_main 内的 LINEAR / GBDT 两个字面量；同一窗口、同一评测模块做四份 A/B",
+    "window": "2025-07-01 00:00:00 .. 2025-12-30 23:59:59（598,640 行 / 2,000 截面）",
+    "evaluator": "M.gifp_eval.v1(factor_data=..., show=False)，平台官方模块，与公榜同代码不同窗口",
+    "baseline_capacity": "num_leaves 15 / lr 0.10 / 120 轮 / min_data_in_leaf 5000 / lambda_l2 20 / feature_fraction 0.7 / bagging 0.5",
+    "probe_capacity": "num_leaves 31 / lr 0.06 / 200 轮 / min_data_in_leaf 2000 / lambda_l2 10 / feature_fraction 0.7 / bagging 0.5"
+  },
+  "candidates": {
+    "R001": {
+      "parent": "M060（t=1.0 装配）",
+      "file_sha256": "e5863fd5f428bc1eef8bb449e8206ecc2b056107490f6ecbedff2edf854ee94e",
+      "code_sha256": "4fa2f0abb81decc89d06315dbf99ec15128f71bd7fdcdf695dea74efeebeb961",
+      "code_bytes": 3091117
+    },
+    "R002": {
+      "parent": "M070（t=2.0 装配）",
+      "file_sha256": "05b8cefc65f4c9cb9c7ef46ef796b522fbf3597319b97aee6517a540dc7552c1",
+      "code_sha256": "bb2dee7e5ecb07fd5d4056d39d7e3f3673c66c5918499cef2b83850ff278bf75",
+      "code_bytes": 3093384
+    }
+  },
+  "parameters": {
+    "path": "work/round15_models/n001_capacity_parameters.json",
+    "sha256": "9870eda40a92dda144f8ee2370b4162863ceb4460abaf617cb8c7ac592b53f9c",
+    "plan_id": "zr-capacity-20261030-aa",
+    "seals": [
+      2024,
+      2025,
+      2026
+    ],
+    "trees_per_head": 200,
+    "status": "complete, 12/12 heads exported with max|Δ|=0.0"
+  },
+  "measured": {
+    "M060": {
+      "ic_ir": 0.9028079388887906,
+      "ic_mean": 0.04871145720249174,
+      "max_drawdown": 0.10404624051088718,
+      "sharpe_ratio": 33.12705880072633,
+      "turnover": 0.7273314339981006,
+      "run_seconds": 258.9
+    },
+    "M070": {
+      "ic_ir": 0.9637470895630631,
+      "ic_mean": 0.05121702907956348,
+      "max_drawdown": 0.07078395736985954,
+      "sharpe_ratio": 35.01626180321886,
+      "turnover": 0.7367616334283,
+      "run_seconds": 253.9
+    },
+    "R001": {
+      "ic_ir": 0.8872942481744792,
+      "ic_mean": 0.04748999283333753,
+      "max_drawdown": 0.12287607577872894,
+      "sharpe_ratio": 33.81207797576933,
+      "turnover": 0.7202279202279203,
+      "run_seconds": 388.4
+    },
+    "R002": {
+      "ic_ir": 0.9418851563303972,
+      "ic_mean": 0.04921991720486904,
+      "max_drawdown": 0.08148864799554512,
+      "sharpe_ratio": 33.69902591791275,
+      "turnover": 0.7320132953466287,
+      "run_seconds": 355.4
+    }
+  },
+  "paired_deltas": {
+    "R001_vs_M060": {
+      "ic_ir": -0.01718,
+      "ic_mean": -0.02508,
+      "max_drawdown": 0.18098,
+      "sharpe_ratio": 0.02068,
+      "turnover": -0.00977
+    },
+    "R002_vs_M070": {
+      "ic_ir": -0.02268,
+      "ic_mean": -0.03899,
+      "max_drawdown": 0.15123,
+      "sharpe_ratio": -0.03762,
+      "turnover": -0.00644
+    }
+  },
+  "coverage_check": {
+    "worst_missing_all_four": 0.01,
+    "platform_limit": 0.4,
+    "note": "四份输出在测试窗口最差截面缺失率 1.0%，远低于 40% 上限，覆盖度不构成风险"
+  },
+  "conclusion": "容量 ↑ 在同构对照下让 IC 一致下降：R001 vs M060 为 -2.51%，R002 vs M070 为 -3.90%；ICIR 同步 -1.72% / -2.27%，回撤 +18.1% / +15.1%，只有换手微降 1.0% / 0.6%。两个装配层面上的方向一致，说明不是噪声。**模型不是在欠拟合，而是在当前容量附近已经偏过拟合**，继续加容量（叶数、轮数、min_data 下限、L2 下限）这条路关闭。",
+  "structural_blocker": "容量版参数只产出了 2024/2025/2026 三个 seal，而冻结内核的 SEALS 覆盖 2022–2026；row_seal 在 2022-02..2023-12 会取 2022/2023，届时 LINEAR[(2022,'lin')] 直接 KeyError。平台若按 2022-02-01 起始评测（内核 clipped_start 即 2022-02-01），R001/R002 会运行失败。因此两份候选**不提交**，只作为受控容量探针。",
+  "next": "把训练脚本参数化（scripts/train_zr_tuned.py，支持 plan 覆盖超参 + plan['seals']），下一发走「容量↓/正则↑」方向，并必须产出 5 个 seal。",
+  "builder_note": "首版 R001/R002 用「整字典替换」生成，把父本 2022/2023 两个 seal 一起抹掉，导致文件在 2022-02..2023-12 会 KeyError。构建器已改为「按 seal 叠加」：未指定的 seal 原样保留父本条目（新增 --seals/--trees-only/--linear-only）。下表哈希是修正后的可运行版本；由于 2025-H2 窗口只用到 seal 2025，而该 seal 在两版里都是容量版模型，第 4 节的实测指标对修正后的文件依然成立。",
+  "objective_caveat": "重要方法学警告：容量版参数来自 scripts/train_zr_capacity.py，它是 train_zr_full135.py 的派生（objective=binary/regression）；而 M060 的树来自 scripts/train_zr_all_rank.py（objective=lambdarank，5 级 relevance + 对称 top/reverse 双头）。所以 R001/R002 相对基准同时改了两件事：容量 与 目标函数。第 7 节的「容量↑有害」应降级为待复核假设，后续任何模型试验必须基于 train_zr_rank_tuned.py（rank 目标）来做，否则结论不可用。"
+}

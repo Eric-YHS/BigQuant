@@ -1,0 +1,112 @@
+{
+  "candidate": "N001",
+  "lineage": "N 系列（探针）；模型核与 M060 逐字节一致",
+  "experiment_kind": "装配探针 P2：最终因子做因果段内平滑 z_t <- 0.5 z_t + 0.5 z_{t-1}（同一标的上一槽），再重标准化",
+  "submitted_at_beijing": "2026-10-29T23:52:24+08:00",
+  "submission_id": "cd570afe-602d-473b-aa39-97b4aeb1a915",
+  "file_id": "d1f37611fc594bae9db6651b57d91bb7",
+  "cloud_subpath": "work/round13_zr/N001.ipynb",
+  "local_subpath": "submissions/N001-20261030-prepared/N001.ipynb",
+  "file_sha256": "46e4af454ce5674d510c59f79fb42bcf45f5fa062c6590a42cde8aad9663e312",
+  "code_sha256": "b80ddacc94cafb8c60fdbf28bcb364b14ee2dd9429e16750f5ba5da74e959522",
+  "kernel_sha256": "597c92794dcb2fe249c389c6590b61acba5c8de269c969d020d944a004e34e2e",
+  "model_cell_unchanged": true,
+  "crlf": 0,
+  "assembly": {
+    "parent": "M060",
+    "tree_weight": 2.0,
+    "base_weight": 1.0,
+    "tail_cubic": 0.0,
+    "alpha": 0.5,
+    "coverage": 1.0,
+    "combine": "percentile consensus t=2.0 -> standardize -> causal smoothing(alpha=0.5) -> standardize",
+    "builder": "scripts/build_probe_candidate.py"
+  },
+  "validation": {
+    "native_replay_rows": 5807304,
+    "native_replay_sections": 19376,
+    "yearly": {
+      "2021": {
+        "rows": 1165840,
+        "sections": 3888
+      },
+      "2022": {
+        "rows": 1160792,
+        "sections": 3872
+      },
+      "2023": {
+        "rows": 1161536,
+        "sections": 3872
+      },
+      "2024": {
+        "rows": 1160080,
+        "sections": 3872
+      },
+      "2025": {
+        "rows": 1159056,
+        "sections": 3872
+      }
+    },
+    "request_comparisons_max_abs": {
+      "PRE_MODEL_2021": 0.0,
+      "FIRST_EARLY_MODEL_2022": 1.751454193480628,
+      "EARLY_TO_ORIGINAL_2024": 2.2222235534154184
+    },
+    "intraday_max_abs": 2.05077341839753,
+    "scored_input_max_abs": 1.9004136257759465,
+    "recheck": {
+      "method": "prog_recheck_n001.py：定位每一处差异的行数与所属截面",
+      "request_FIRST_EARLY_MODEL_2022": {
+        "rows": 19200,
+        "bad_rows": 300,
+        "bad_sections": 1,
+        "first_bad": "2022-02-07 09:45"
+      },
+      "request_EARLY_TO_ORIGINAL_2024": {
+        "rows": 48000,
+        "bad_rows": 300,
+        "bad_sections": 1,
+        "first_bad": "2024-01-26 09:45"
+      },
+      "intraday": {
+        "rows": 4768,
+        "bad_rows": 298,
+        "bad_sections": 1,
+        "first_bad": "2025-06-03 09:45"
+      },
+      "scored_input": {
+        "rows": 2319136,
+        "bad_rows": 1198,
+        "bad_sections": 4,
+        "bad_dates": [
+          "2024-06-17 09:45",
+          "2024-12-16 09:45",
+          "2025-06-16 09:45",
+          "2025-12-15 09:45"
+        ],
+        "exact_share": 0.99948
+      }
+    },
+    "verdict": "全部差异都落在「平滑取前值时缺少上一槽」的边界上：每个请求/日内窗口的首个截面（无前值，回退为当期值），以及参考抓取在 4 个缺口后的首截面。除此之外 2,317,938 / 2,319,136 行（99.95%）严格相等，逻辑正确。",
+    "caveat": "这类边界差是设计本身的属性，不是 bug：官方评测只调用一次 main()，窗口首截面回退为当期值，影响 1/7744 个截面。"
+  },
+  "official_metrics": {
+    "ic_mean": 0.029255,
+    "ic_ir": 0.538112,
+    "sharpe_ratio": 14.470635,
+    "turnover": 0.49974,
+    "max_drawdown": 0.288393
+  },
+  "official_public_score": null,
+  "score_status": "已评分（00:07:36 读到 -1.00000 过渡哨兵值，正式综合分待下一次读取）",
+  "rationale": "P2 探针：平滑只改变因子的时间持续性，不引入任何新信息，因此它是测量「换手与回撤的官方弹性」的干净实验——如果官方换手下降而 IC/夏普基本不动，说明 20% 权重（换手 10% + 回撤 10%）还有可拿的空间；如果按 M075 的机制把回撤推高，则该轴关闭。",
+  "same_clock_baseline": null,
+  "relative_to_M070": {
+    "ic_mean": -0.191,
+    "ic_ir": -0.205,
+    "sharpe_ratio": -0.325,
+    "turnover": -0.311,
+    "max_drawdown": 1.85
+  },
+  "conclusion": "平滑轴被彻底否定：换手从 0.7251 降到 0.4997（-31%），但 IC -19.1%、ICIR -20.5%、夏普 -32.5%、回撤 +185%。机制解释：本模型的信息主要来自高频盘口微结构，单槽信号衰减极快，把相邻槽混在一起等于用过期信息替换当期信息——所以「降换手」不是免费的参数，而是直接毁掉信号。该结果同时说明：P3（α=0.8）不必再提交，换手/回撤这条 20% 权重的轴已封闭。"
+}
