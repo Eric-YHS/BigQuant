@@ -1,0 +1,157 @@
+{
+  "candidate": "W016",
+  "submitted_at": "2026-10-30T10:05:19+08:00",
+  "file_id": "17347e8563fc44e7957342500e0027c0",
+  "original_filename": "W016.ipynb",
+  "cloud_subpath": "work/round13_zr/W016.ipynb",
+  "cloud_file_sha256": "f49b23e6eb406e709fc9e43df98171c200c86dc1012f7c2444fd78cf6c2d45bf",
+  "prepared_code_sha256": "e4bfe61d3e865f237db439b8d21c2a5c6850b04e6956c5303f97c02fd27755ff",
+  "file_bytes": 1663556,
+  "cells": 4,
+  "parent": "M070",
+  "parent_cells_unchanged": true,
+  "weights": {
+    "c_clf25": 0.7,
+    "c_clf12": 0.2,
+    "c_gb": 0.1
+  },
+  "neutralise_whole_blend": true,
+  "risk_lag_market_days": 2,
+  "risk_industry_neutral": true,
+  "hypothesis": "trimmed_opinion_blend 去掉最高分，而信号最长的 c_clf25 正是最高分那一头；把权重集中到 c_clf25/c_clf12/c_gb 应提高 IC 与 ICIR、同时降低回撤与换手。",
+  "pre_submission_snapshot": {
+    "observed_at": "2026-10-30T10:05+08:00",
+    "our_best_before": {
+      "candidate": "W015",
+      "public_score": 0.88295,
+      "metrics": {
+        "ic_mean": 0.0399,
+        "ic_ir": 0.752,
+        "sharpe_ratio": 27.3799,
+        "turnover": 0.7069,
+        "max_drawdown": 0.087
+      }
+    },
+    "leaderboard": [
+      {
+        "rank": 1,
+        "team": "Divinesys Capital",
+        "score": 0.99205,
+        "submissions": 9
+      },
+      {
+        "rank": 2,
+        "team": "千言万语感谢洗菜",
+        "score": 0.92543,
+        "submissions": 4
+      },
+      {
+        "rank": 3,
+        "team": "技能量化就是在传统量化的基础上加入技能",
+        "score": 0.91445,
+        "submissions": 12
+      },
+      {
+        "rank": 4,
+        "team": "奶家人永不屈服",
+        "score": 0.88295,
+        "submissions": 40
+      }
+    ],
+    "note": "W015 在 05:51 记录为 0.89077、10:04 同一条提交记录显示 0.88295，全部既有候选同步下移 0.008-0.013，属于综合分的百分位漂移，不可跨时刻比较。"
+  },
+  "offline_evidence": {
+    "panel": "M043-components.parquet 2024-02-01 → 2025-12-31，7376 个截面，348 只",
+    "protocol": "各分量逐截面标准化 → 加权 → 对 [常数+10 风格+28 行业] 一次正交投影（暴露滞后 2 个交易日）→ 再标准化；秩口径 IC/ICIR、日频多空 P&L 的夏普/回撤/换手。",
+    "arms": [
+      {
+        "weights": "六头等权（W015 近似）",
+        "rank_ic": 0.046215,
+        "ic_ir": 0.858,
+        "max_dd": 0.0805,
+        "turnover": 1.064,
+        "rank_ic_h1": 0.04274,
+        "rank_ic_h2": 0.04969
+      },
+      {
+        "weights": "c_clf25 单头",
+        "rank_ic": 0.050374,
+        "ic_ir": 0.8894,
+        "max_dd": 0.0595,
+        "turnover": 1.109,
+        "rank_ic_h1": 0.044424,
+        "rank_ic_h2": 0.056324
+      },
+      {
+        "weights": "0.70/0.20/0.10（本次提交）",
+        "rank_ic": 0.05024,
+        "ic_ir": 0.8925,
+        "max_dd": 0.0621,
+        "turnover": 1.098,
+        "rank_ic_h1": 0.044617,
+        "rank_ic_h2": 0.055864
+      }
+    ],
+    "single_head_neutralised": {
+      "c_lin": [
+        0.038122,
+        0.6885
+      ],
+      "c_gb": [
+        0.042224,
+        0.7462
+      ],
+      "c_clf5": [
+        0.032592,
+        0.6088
+      ],
+      "c_clf12": [
+        0.044488,
+        0.8271
+      ],
+      "c_clf25": [
+        0.050374,
+        0.8894
+      ],
+      "c_book": [
+        -0.001884,
+        -0.0308
+      ]
+    },
+    "smoothing_grid": "EMA α 从 1.0 扫到 0.10：IC 与换手同步下降，按分数线性模型折算峰值仅在 α=0.80-0.90，增益 +0.007，判为无效轴，本次未采用。"
+  },
+  "verification": {
+    "contract_test": {
+      "rows": 24000,
+      "sections": 80,
+      "names_per_section": 300,
+      "nans": 0,
+      "dups": 0,
+      "std": 0.9984
+    },
+    "real_data_smoke": {
+      "window": "2025-12-01 → 2025-12-03",
+      "rows": 14304,
+      "sections": 48,
+      "names_per_section": 298,
+      "nans": 0,
+      "dups": 0,
+      "elapsed_seconds": 68.7,
+      "std": 0.9984
+    }
+  },
+  "result": {
+    "public_score": 0.84622,
+    "observed_at": "2026-10-30T10:14+08:00",
+    "metrics": {
+      "ic_mean": 0.0379,
+      "ic_ir": 0.6629,
+      "sharpe_ratio": 23.2106,
+      "turnover": 0.6589,
+      "max_drawdown": 0.1459
+    },
+    "verdict": "reject",
+    "diagnosis": "五项全面变差：IC -5.0%、ICIR -11.8%、夏普 -15.2%、回撤 +67.7%。离线面板（2024-02→2025-12）预测方向完全相反。根因在评估窗口：在 2022-01→2024-01 的采样面板上，等权六头 rankIC 0.05345/ICIR 0.9654，而本次提交的 0.70/0.20/0.10 只有 0.05004/0.8443、c_clf25 单头 0.04765/0.8006，两个窗口的最优权重符号相反，说明「集中到 clf25」是纯粹的 2024-2025 时段押注。",
+    "follow_up": "已确认 c_gb 是六个头里唯一不可复现的（同一日两跑逐截面秩相关 0.79，其余五个 1.0000），W014 曾给它 0.315 权重、本次给 0.10；后续装配应对 c_gb 降权或固定精度。"
+  }
+}

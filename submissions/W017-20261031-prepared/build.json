@@ -1,0 +1,24 @@
+{
+  "candidate": "W017",
+  "parent": "submissions\\M070-20261027-prepared\\M070.ipynb",
+  "parent_cells": 3,
+  "cells": 4,
+  "parent_cells_unchanged": true,
+  "parent_file_sha256_lf": "8cdaf33f79bd3d51e8cb951d9d2cf01319e5418903fc8ecfe4197fbd1e65fe56",
+  "crlf": 0,
+  "file_bytes": 1663642,
+  "code_sha256": "1ae4f3324a048afedb13a59fb0fe6c6cca365f9ab0cde5687185c3b0a36bdc32",
+  "file_sha256": "c57b780d9ed74b6795303fc3412c1fa80551a729383855c76d2aa288e13cb8c3",
+  "weights": {
+    "base": 1.1667,
+    "c_lin": 0.3333,
+    "c_gb": 0.3333,
+    "c_clf5": 0.3333,
+    "c_clf12": 0.3333,
+    "c_clf25": 0.6667,
+    "c_book": 0.3333
+  },
+  "risk_lag_market_days": 2,
+  "risk_industry_neutral": true,
+  "neutralise_whole_blend": true
+}
