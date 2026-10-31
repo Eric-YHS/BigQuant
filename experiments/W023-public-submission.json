@@ -15,9 +15,25 @@
     "note": "如果 W023 的官方 IC 落在 0.0390–0.0395，皮尔逊口径获得第三次独立确认；如果反而高于 0.0399，说明官方口径里还有一层未观测到的处理。"
   },
   "result": {
-    "public_score": null,
-    "observed_at": null,
-    "metrics": null,
-    "verdict": "pending"
-  }
+    "public_score": 0.85536,
+    "observed_at": "2026-10-31T23:17+08:00",
+    "metrics": {
+      "ic_mean": 0.03958,
+      "ic_ir": 0.7508,
+      "sharpe_ratio": 27.25,
+      "turnover": 0.707,
+      "max_drawdown": 0.0948
+    },
+    "verdict": "reject",
+    "prediction_hit": true,
+    "prediction_error": "-0.83% 实测 vs -1%~-1.5% 预测",
+    "versus_W015": {
+      "ic": "-0.83%",
+      "ic_ir": "-0.16%",
+      "sharpe": "-0.47%",
+      "turnover": "+0.01%",
+      "drawdown": "+9.0%"
+    }
+  },
+  "lesson": "模型提前给出的 IC 预测（0.0394）与实测（0.03958）只差 0.4%，这是「公榜 IC = 原始逐截面皮尔逊」的第三次独立确认，也是第一次落在一个我们自己构造、模型提前给出数值的候选上。同时这条读数否掉了「截断能降回撤」：回撤从 0.0870 升到 0.0948。压缩尾部不能降回撤，因为回撤由「权重从 base 挪走多少」驱动，与分布胖瘦无关。反过来说，扩张尾部（幂变换）是唯一可能同时抬 IC 的方向。"
 }

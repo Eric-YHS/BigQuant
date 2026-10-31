@@ -37,6 +37,7 @@ import pandas as _pdr
 BLEND_WEIGHTS = __WEIGHTS__
 BLEND_WHOLE = __WHOLE__
 CLIP = __CLIP__
+POWER = __POWER__
 RISK_LAG = __LAG__
 RISK_INDUSTRY = __INDUSTRY__
 RISK_MIN_NAMES = 150
@@ -162,6 +163,9 @@ def main(datasources, start_date, end_date):
     crude['factor'] = raw
     parts, _ = _head_residualise(crude, exposure, ['factor'])
     parts = _head_z(parts, ['factor'])
+    if POWER != 1.0:
+        _v = parts['factor'].to_numpy(float)
+        parts['factor'] = _npr.sign(_v) * _npr.abs(_v) ** float(POWER)
     if CLIP:
         parts['factor'] = parts['factor'].clip(-float(CLIP), float(CLIP))
     out = parts[['date', 'instrument', 'factor']]
@@ -198,6 +202,7 @@ def main() -> None:
     ap.add_argument('--industries', type=int, default=1)
     ap.add_argument('--whole', type=int, default=1)
     ap.add_argument('--clip', type=float, default=0.0)
+    ap.add_argument('--power', type=float, default=1.0)
     args = ap.parse_args()
 
     blend = {}
@@ -225,6 +230,7 @@ def main() -> None:
                 .replace('__LAG__', str(args.lag))
                 .replace('__INDUSTRY__', 'True' if args.industries else 'False')
                 .replace('__CLIP__', repr(args.clip))
+                .replace('__POWER__', repr(args.power))
                 .replace('__BLOB__', blob))
 
     out_dir = Path(args.out_dir)
@@ -254,6 +260,7 @@ def main() -> None:
         'risk_industry_neutral': bool(args.industries),
         'neutralise_whole_blend': bool(args.whole),
         'final_clip': args.clip,
+        'final_power': args.power,
     }
     (out_dir / 'build.json').write_text(json.dumps(record, ensure_ascii=False, indent=2) + '\n',
                                         encoding='utf-8')
