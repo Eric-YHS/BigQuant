@@ -1,0 +1,23 @@
+{
+  "candidate": "W023",
+  "submitted_at": "2026-10-31T22:56:14+08:00",
+  "file_id": "c71efd8aeb6f4ba8bc6f721c754b516b",
+  "cloud_subpath": "work/round13_zr/W023.ipynb",
+  "cloud_file_sha256": "d2bcb0cee05f46d49aad949898bbb0ce84abd21ecd87584b4b7b07b7bb0a1cc6",
+  "prepared_code_sha256": "0ec912c3b3da5d7291469c4d8d3f1f89e7f81694d37551afd8727cff6e0f3b77",
+  "change": "与 W015 逐参数相同（base 1.0 + 六个树头各 0.3333，滞后 2 日、行业中性、整体中性化），只在最后加一步把因子截断到 ±2 个截面标准差。",
+  "design_intent": "测「尾部截断」这一根轴的斜率。官方回撤在 W011→W015→W017→W018→W020 上单调上升，若截断能在 IC 基本不降的前提下压回撤，这根轴可以套用到所有后续候选。",
+  "local_prediction": {
+    "metric": "原始逐截面皮尔逊（2022-02→2025-12，15,184 截面，组件面板）",
+    "w015_unclipped": 0.044683,
+    "w015_clip2": 0.039413,
+    "predicted_official_ic": "约 0.0394，比 W015 的 0.03991 低 1%~1.5%",
+    "note": "如果 W023 的官方 IC 落在 0.0390–0.0395，皮尔逊口径获得第三次独立确认；如果反而高于 0.0399，说明官方口径里还有一层未观测到的处理。"
+  },
+  "result": {
+    "public_score": null,
+    "observed_at": null,
+    "metrics": null,
+    "verdict": "pending"
+  }
+}

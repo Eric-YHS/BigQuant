@@ -1,0 +1,23 @@
+{
+  "candidate": "W022",
+  "submitted_at": "2026-10-31T22:35:35+08:00",
+  "file_id": "2277c3544e4d42cd80a191226c8bc024",
+  "cloud_subpath": "work/round13_zr/W022.ipynb",
+  "cloud_file_sha256": "cc3a0217ed903530b85647f964e76d90c53a91c687412363e90fc20370d4871f",
+  "prepared_code_sha256": "f30accc685d41260ee2c3741ca92b67f27b4ed5802586bb8436143a5eb4c2868",
+  "change": "在 W015 装配（base 1.0 + 六个树头各 0.3333）之外并入一份「掐头去尾共识」项（逐截面按百分位排序、去掉最高最低、取中间四个的均值），共识与线性各占一半，整体一起正交化；自建头权重置 0。",
+  "result": {
+    "public_score": -2.0,
+    "observed_at": "2026-10-31T22:55+08:00",
+    "metrics": {
+      "ic_mean": 0.0,
+      "ic_ir": 0.0,
+      "sharpe_ratio": 0.0,
+      "turnover": 0.0,
+      "max_drawdown": 0.0
+    },
+    "verdict": "invalid",
+    "note": "五项指标全零、综合分 -2.00000，属于评测失败而不是低分（低分是 -1.00000 之外的正常小数）。"
+  },
+  "lesson": "build_head_candidate.py 的 consensus 分支在真实数据上跑不通。该分支是在第四单元内即时按百分位重排六个头再取中间四项均值，本地只做过构建期结构校验，没有跑过真实数据。今后任何新增装配分支必须先在云端用执行通道跑通再占用提交名额；单发成本（一次提交机会）高于一次云端冒烟的时间成本。"
+}

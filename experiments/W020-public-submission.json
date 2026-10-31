@@ -1,0 +1,30 @@
+{
+  "candidate": "W020",
+  "submitted_at": "2026-10-31T22:01:01+08:00",
+  "file_id": "9e09f260",
+  "cloud_subpath": "work/round13_zr/W020.ipynb",
+  "cloud_file_sha256": "ce6b4cbbb674f8230f10232e26ff06fcd1cad138359b2408577de3bfb73f0132",
+  "prepared_code_sha256": "e00b1ea60730018f023ce781a0a2c95669998687a8f0009704f573c2c9fc0e67",
+  "change": "六个树头回到等权（取消 c_clf25 倾斜），base 由 1.1667 降到 1.0，自建头权重 1.0；希望用「更分散 + 更小的 base 占比」压低回撤。",
+  "result": {
+    "public_score": 0.84031,
+    "observed_at": "2026-10-31T22:32+08:00",
+    "metrics": {
+      "ic_mean": 0.03977,
+      "ic_ir": 0.7271,
+      "sharpe_ratio": 24.47,
+      "turnover": 0.7106,
+      "max_drawdown": 0.1192
+    },
+    "verdict": "reject",
+    "versus_W017": {
+      "ic": "-1.2%",
+      "ic_ir": "-4.0%",
+      "sharpe": "-10.2%",
+      "turnover": "+0.1%",
+      "drawdown": "+23.7%",
+      "note": "把倾斜改回等权、同时仍然带着自建头，回撤反而从 0.0964 升到 0.1192。"
+    }
+  },
+  "lesson": "「分散化能压回撤」这个假设被直接否掉。真正的排序不是集中度，而是「非 base 成分的总量」：回撤从低到高是 W011（只有 base + 正交化，0.0828）< W015（base+六头，0.0870）< W017（base1.1667+六头带倾斜，0.0964）< W018（+自建头，0.1085）< W020（六头等权+自建头 1.0，0.1192）。冻结的 base 内核本身是整族里回撤最低的构件，任何替换它权重的动作都在加回撤。"
+}

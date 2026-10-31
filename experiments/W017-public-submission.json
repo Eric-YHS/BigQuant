@@ -1,0 +1,30 @@
+{
+  "candidate": "W017",
+  "submitted_at": "2026-10-31T21:42:39+08:00",
+  "file_id": "b77af133ef814464b831910a5859be2a",
+  "cloud_subpath": "work/round13_zr/W017.ipynb",
+  "cloud_file_sha256": "c57b780d9ed74b6795303fc3412c1fa80551a729383855c76d2aa288e13cb8c3",
+  "prepared_code_sha256": "1ae4f3324a048afedb13a59fb0fe6c6cca365f9ab0cde5687185c3b0a36bdc32",
+  "change": "只改一处：头内 c_clf25 由 1 份改为 2 份，base 仍占 1/3。",
+  "result": {
+    "public_score": 0.85636,
+    "observed_at": "2026-10-31T21:56+08:00",
+    "metrics": {
+      "ic_mean": 0.0402,
+      "ic_ir": 0.757,
+      "sharpe_ratio": 27.2414,
+      "turnover": 0.7097,
+      "max_drawdown": 0.0964
+    },
+    "verdict": "inconclusive",
+    "versus_W015": {
+      "ic": "+0.75%",
+      "ic_ir": "+0.66%",
+      "sharpe": "-0.5%",
+      "turnover": "+0.4%",
+      "drawdown": "+10.8%",
+      "note": "IC 与 ICIR 小幅改善，回撤恶化 10.8%，与两个面板预测的 -8%~-15% 方向相反。"
+    }
+  },
+  "lesson": "官方回撤随集中度单调上升：W011(最分散) 0.0828 < W015 0.0870 < W017 0.0964 < W016 0.1459 < W014 0.1827。本地面板的回撤代理无法排序，只能用集中度这一阶观测量规避。"
+}

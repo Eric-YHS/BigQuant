@@ -1,0 +1,34 @@
+{
+  "candidate": "W018",
+  "submitted_at": "2026-10-31T21:43:12+08:00",
+  "file_id": "97bc1a88",
+  "cloud_subpath": "work/round13_zr/W018.ipynb",
+  "cloud_file_sha256": "2093040d24ca004a52c65e0f80d380bd1e8f94c1de7486b6b2ee1e6a4465c9d1",
+  "prepared_code_sha256": "b3d8cb84147522f22aa319cae930a6cafbb59c621c13a7d1fab69ff635eb504d",
+  "change": "在 W017 的权重向量上追加自建头，权重 0.8167（等于六个树头的单份权重 0.3333 的 2.45 倍）；其余（base 1.1667、c_clf25 双份、滞后 2 日、行业中性、整体中性化）不变。",
+  "result": {
+    "public_score": 0.8477,
+    "observed_at": "2026-10-31T22:32+08:00",
+    "first_read": {
+      "public_score": 0.84627,
+      "observed_at": "2026-10-31T22:09+08:00"
+    },
+    "metrics": {
+      "ic_mean": 0.04012,
+      "ic_ir": 0.7372,
+      "sharpe_ratio": 24.7504,
+      "turnover": 0.7108,
+      "max_drawdown": 0.1085
+    },
+    "verdict": "reject",
+    "versus_W017": {
+      "ic": "-0.3%",
+      "ic_ir": "-2.6%",
+      "sharpe": "-9.1%",
+      "turnover": "+0.2%",
+      "drawdown": "+12.6%",
+      "note": "自建头在官方口径上既没有带来 IC，也没有带来 ICIR，只在回撤上收了一笔 12.6% 的附加费。"
+    }
+  },
+  "lesson": "自建头是按截面秩目标训练的，而公榜 IC 是原始逐截面皮尔逊。秩目标把因子压成均匀分布，正好抹掉皮尔逊最吃的尾部信息；于是它在本地秩相关口径上领先（0.0525 对 c_lin 0.0473），在公榜上却归零，剩下的是回撤买单的尾部噪声。这条线在官方口径上作废。"
+}

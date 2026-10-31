@@ -24,7 +24,8 @@ from pathlib import Path
 
 import numpy as np
 
-ASSETS = ['base', 'c_lin', 'c_gb', 'c_clf5', 'c_clf12', 'c_clf25', 'c_book', 'head']
+ASSETS = ['base', 'c_lin', 'c_gb', 'c_clf5', 'c_clf12', 'c_clf25', 'c_book', 'head', 'consensus']
+TREES = ['c_lin', 'c_gb', 'c_clf5', 'c_clf12', 'c_clf25', 'c_book']
 
 CELL = r'''# --- fresh rank-target head + component-neutral blend (appended cell) ---
 import base64 as _b64
@@ -35,6 +36,7 @@ import pandas as _pdr
 
 BLEND_WEIGHTS = __WEIGHTS__
 BLEND_WHOLE = __WHOLE__
+CLIP = __CLIP__
 RISK_LAG = __LAG__
 RISK_INDUSTRY = __INDUSTRY__
 RISK_MIN_NAMES = 150
@@ -142,6 +144,12 @@ def main(datasources, start_date, end_date):
         frame['head'] = _npr.nan
         print('HEAD_CAPTURED blocks=0 rows=0 filled=0')
     frame['day'] = _pdr.to_datetime(frame['date']).dt.normalize()
+    if 'consensus' in BLEND_WEIGHTS:
+        values = frame[TREES].astype(float)
+        grouped = values.groupby(frame['date'])
+        pct = (grouped.rank(method='average') - .5) / grouped.transform('count').replace(0, _npr.nan)
+        ordered = _npr.sort(pct.to_numpy(dtype=float), axis=1)
+        frame['consensus'] = ordered[:, 1:5].mean(axis=1)
 
     lo = start.normalize() - _pdr.Timedelta(days=10 * (RISK_LAG + 1) + 30)
     exposure = _head_exposure(lo, end)
@@ -154,6 +162,8 @@ def main(datasources, start_date, end_date):
     crude['factor'] = raw
     parts, _ = _head_residualise(crude, exposure, ['factor'])
     parts = _head_z(parts, ['factor'])
+    if CLIP:
+        parts['factor'] = parts['factor'].clip(-float(CLIP), float(CLIP))
     out = parts[['date', 'instrument', 'factor']]
     out = out.loc[out.date.ge(start) & out.date.le(end)]
     return out.sort_values(['date', 'instrument']).reset_index(drop=True)
@@ -187,6 +197,7 @@ def main() -> None:
     ap.add_argument('--lag', type=int, default=2)
     ap.add_argument('--industries', type=int, default=1)
     ap.add_argument('--whole', type=int, default=1)
+    ap.add_argument('--clip', type=float, default=0.0)
     args = ap.parse_args()
 
     blend = {}
@@ -195,8 +206,8 @@ def main() -> None:
         if key not in ASSETS:
             raise SystemExit(f'unknown asset {key}')
         blend[key] = float(value)
-    if 'head' not in blend or blend['head'] == 0:
-        raise SystemExit('head weight required')
+    if not any(value != 0 for value in blend.values()):
+        raise SystemExit('at least one nonzero weight required')
 
     parent = sorted(Path('submissions').glob(f'{args.parent}-*/{args.parent}.ipynb'))
     if not parent:
@@ -213,6 +224,7 @@ def main() -> None:
                 .replace('__WHOLE__', 'True' if args.whole else 'False')
                 .replace('__LAG__', str(args.lag))
                 .replace('__INDUSTRY__', 'True' if args.industries else 'False')
+                .replace('__CLIP__', repr(args.clip))
                 .replace('__BLOB__', blob))
 
     out_dir = Path(args.out_dir)
@@ -241,6 +253,7 @@ def main() -> None:
         'risk_lag_market_days': args.lag,
         'risk_industry_neutral': bool(args.industries),
         'neutralise_whole_blend': bool(args.whole),
+        'final_clip': args.clip,
     }
     (out_dir / 'build.json').write_text(json.dumps(record, ensure_ascii=False, indent=2) + '\n',
                                         encoding='utf-8')
