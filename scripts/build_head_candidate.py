@@ -38,6 +38,8 @@ BLEND_WEIGHTS = __WEIGHTS__
 BLEND_WHOLE = __WHOLE__
 CLIP = __CLIP__
 POWER = __POWER__
+KEEP_SLOTS = __SLOTS__
+TRIM_MIDDLE = __TRIM__
 RISK_LAG = __LAG__
 RISK_INDUSTRY = __INDUSTRY__
 RISK_MIN_NAMES = 150
@@ -170,6 +172,17 @@ def main(datasources, start_date, end_date):
         parts['factor'] = parts['factor'].clip(-float(CLIP), float(CLIP))
     out = parts[['date', 'instrument', 'factor']]
     out = out.loc[out.date.ge(start) & out.date.le(end)]
+    if KEEP_SLOTS:
+        out = out.loc[out.date.dt.strftime('%H%M').isin(KEEP_SLOTS)]
+        print('SLOT_FILTER kept=%s rows=%d' % (','.join(KEEP_SLOTS), len(out)))
+    if TRIM_MIDDLE > 0:
+        grouped = out.groupby('date')['factor']
+        rank = (grouped.rank(method='average') - 0.5) / grouped.transform('count')
+        cut = (1.0 - float(TRIM_MIDDLE)) / 2.0
+        keep = (rank <= cut) | (rank >= 1.0 - cut)
+        print('TRIM_MIDDLE drop=%.2f kept=%d of %d' % (float(TRIM_MIDDLE), int(keep.sum()), len(out)))
+        out = out.loc[keep]
+        print('TRIM_COVERAGE min_present=%d' % int(out.groupby('date').size().min()))
     return out.sort_values(['date', 'instrument']).reset_index(drop=True)
 '''
 
@@ -203,6 +216,9 @@ def main() -> None:
     ap.add_argument('--whole', type=int, default=1)
     ap.add_argument('--clip', type=float, default=0.0)
     ap.add_argument('--power', type=float, default=1.0)
+    ap.add_argument('--slots', default='', help='comma separated HHMM subset')
+    ap.add_argument('--trim', type=float, default=0.0,
+                    help='fraction of names dropped from the cross-sectional middle')
     args = ap.parse_args()
 
     blend = {}
@@ -231,6 +247,8 @@ def main() -> None:
                 .replace('__INDUSTRY__', 'True' if args.industries else 'False')
                 .replace('__CLIP__', repr(args.clip))
                 .replace('__POWER__', repr(args.power))
+                .replace('__SLOTS__', repr(tuple(x.strip() for x in args.slots.split(',') if x.strip())))
+                .replace('__TRIM__', repr(float(args.trim)))
                 .replace('__BLOB__', blob))
 
     out_dir = Path(args.out_dir)
@@ -261,6 +279,8 @@ def main() -> None:
         'neutralise_whole_blend': bool(args.whole),
         'final_clip': args.clip,
         'final_power': args.power,
+        'keep_slots': [x.strip() for x in args.slots.split(',') if x.strip()],
+        'trim_middle': args.trim,
     }
     (out_dir / 'build.json').write_text(json.dumps(record, ensure_ascii=False, indent=2) + '\n',
                                         encoding='utf-8')

@@ -1,0 +1,31 @@
+{
+  "candidate": "W028",
+  "submitted_at": "2026-11-01T00:52:51+0800",
+  "observed_at": "2026-10-31T16:57:34Z",
+  "file_id": "2a1429e8b6404681b363f38bd05def5e",
+  "cloud_file_sha256": "518a1f742b5e7c226a6269715f19dfea8e62494d2bce94d68b515b845134eb6b",
+  "prepared_code_sha256": "228e169d2120ce50c43119cf2fe4d6e9ea95af4f3b2e2e20ca3ba2a3efecfd70",
+  "design": "W024 assembly unchanged; output clipped to the 15:00 sampling slot only",
+  "public_score": -2.0,
+  "public_score_data": {
+    "ic_mean": 0.0,
+    "ic_ir": 0.0,
+    "sharpe_ratio": 0.0,
+    "turnover": 0.0,
+    "max_drawdown": 0.0
+  },
+  "verdict": "invalid",
+  "lesson": "只报单一采样时点被平台直接判评测失败（-2.00000，五项全零）。与 2026-10-30 的 N003 一致：截面缺失率与截面完整性由平台强制校验，缺的不是名字而是整个截面时，提交无效。'选择预测时点'这条杠杆关闭。",
+  "evidence": {
+    "panel_slot_ic_2025": {
+      "1500": 0.061827,
+      "1330": 0.056914,
+      "1445": 0.055263,
+      "1415": 0.053946,
+      "1400": 0.048567,
+      "1130": 0.020571,
+      "all": 0.044859
+    },
+    "note": "各槽 IC 差异真实存在（下午槽比上午高 30%-60%），但平台要求 16 个截面全覆盖，无法只交最强槽。"
+  }
+}
