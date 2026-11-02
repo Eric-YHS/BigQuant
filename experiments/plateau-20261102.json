@@ -1,0 +1,74 @@
+{
+ "id": "plateau-20261102",
+ "date": "2026-11-02",
+ "title": "The assembly is flat: +24% IC and +0.068 ICIR buy exactly zero composite score",
+ "status": "negative_result",
+ "epoch": {
+  "observed_at": "2026-11-02T16:37+0800",
+  "note": "public_score is recomputed live against a growing pool; W035 read 0.86505 at 15:47 and 0.86104 at 16:37, so all four rows below are read inside one 40-minute window"
+ },
+ "rows": [
+  {
+   "candidate": "W035",
+   "score": 0.86104,
+   "ic": 0.040693,
+   "icir": 0.791334,
+   "sharpe": 32.4993,
+   "turnover": 0.653293,
+   "dd": 0.048476,
+   "design": "tilt k=-0.9, power 1.25, no trim"
+  },
+  {
+   "candidate": "W036",
+   "score": 0.86082,
+   "ic": 0.040358,
+   "icir": 0.780374,
+   "sharpe": 33.5064,
+   "turnover": 0.634635,
+   "dd": 0.042569,
+   "design": "tilt k=-1.2"
+  },
+  {
+   "candidate": "W037",
+   "score": 0.86082,
+   "ic": 0.040967,
+   "icir": 0.783039,
+   "sharpe": 32.787,
+   "turnover": 0.657878,
+   "dd": 0.049423,
+   "design": "tilt k=-0.9, power 1.35"
+  },
+  {
+   "candidate": "W038",
+   "score": 0.86104,
+   "ic": 0.05046,
+   "icir": 0.858956,
+   "sharpe": 31.6473,
+   "turnover": 0.69031,
+   "dd": 0.051469,
+   "design": "keep outer 32.5% per section + tilt k=-0.9"
+  }
+ ],
+ "spread": {
+  "score": 0.00022,
+  "ic": "+24.0% (W035 -> W038)",
+  "icir": "+0.0676 (W035 -> W038)",
+  "turnover": "+0.037 (W035 -> W038)",
+  "sharpe": "-0.85 (W035 -> W038)"
+ },
+ "reading": [
+  "Four genuinely different points of the same family land inside 0.0002 of each other. Raising IC by a quarter and ICIR by 8.6% while paying 0.037 of turnover and 0.85 of Sharpe is exactly neutral, which means the composite's marginal exchange rate between these five metrics is very close to the slope of that move.",
+  "This also kills the 'IC has 40% weight' reading. If IC carried its nominal weight, +0.0098 of IC would have paid about +0.01 on its own. The empirical coefficient on IC is zero, matching the 28-point NNLS fit from earlier today.",
+  "The same four submissions scored 0.89 on 2026-10-30: W015 read 0.89077 then and reads 0.83268 now. The pool moved up roughly 0.06 in three days, so a flat 0.861 is a losing position, not a resting one."
+ ],
+ "what_is_left": [
+  "Turnover (0.63-0.69) and drawdown (0.043-0.051) are the only metrics where our spread across submissions is small and where a factor of two is still conceivable. Everything else has been walked to a plateau.",
+  "A turnover of 0.30 and a drawdown of 0.025 would be a qualitatively different point, not another step along the same indifference curve. That is the next test, not more tilt/power tuning."
+ ],
+ "files": [
+  "experiments/W035-public-submission.json",
+  "experiments/W036-public-submission.json",
+  "experiments/W037-public-submission.json",
+  "experiments/W038-public-submission.json"
+ ]
+}

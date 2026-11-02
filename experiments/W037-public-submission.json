@@ -1,0 +1,29 @@
+{
+ "candidate": "W037",
+ "submitted_at": "2026-11-02T16:04:16+0800",
+ "submission_id": "e1c4ce8f-f229-43e8-ac20-71f578d9cb86",
+ "file_id": "869b7a242cea4ba49ad791e72064c31c",
+ "cloud_file_sha256": "c8ed8d546da4aaae1041cb34101689329600e02ae9f27837d87c02b0804f3186",
+ "prepared_code_sha256": "c99bdabd7333de2b8a8c42243061bbec579eff8adbcbb33b08c0b1aa440b13ad",
+ "design": "W035 with tail power 1.35 (tilt back to k=-0.9)",
+ "public_score": 0.86082,
+ "public_score_data": {
+  "ic_ir": 0.7830386315097817,
+  "ic_mean": 0.04096664328559211,
+  "turnover": 0.657877877877878,
+  "max_drawdown": 0.04942282731036207,
+  "sharpe_ratio": 32.78698787905257
+ },
+ "score_epoch": {
+  "observed_at": "2026-11-02T08:24:54.048Z",
+  "note": "the board recomputes public_score against a live pool; the same submission read 0.86505 at 15:47 and 0.86104 at 16:37 (Beijing), so only readings inside one snapshot may be compared"
+ },
+ "metrics": {
+  "ic_mean": 0.040967,
+  "ic_ir": 0.783039,
+  "sharpe_ratio": 32.787,
+  "turnover": 0.657878,
+  "max_drawdown": 0.049423
+ },
+ "verdict": "power_axis_flat"
+}

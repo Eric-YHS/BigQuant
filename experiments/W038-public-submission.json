@@ -1,0 +1,29 @@
+{
+ "candidate": "W038",
+ "submitted_at": "2026-11-02T16:16:47+0800",
+ "submission_id": "1007b3e9-946e-45a7-84b0-6e3adfb98e46",
+ "file_id": "9a7ffdd5bc0e41b983c1c291d2bd2bd0",
+ "cloud_file_sha256": "1c61925e3707cf56d8e6d426de5946e16d881d5185db917c6f3669ca766d18ee",
+ "prepared_code_sha256": "8a0656b236675746a836377c33e728458ef6cb04f99bfffbcfcab2fde1a35773",
+ "design": "W029 assembly (keep outer 32.5% per section) + tilt k=-0.9",
+ "public_score": 0.86104,
+ "public_score_data": {
+  "ic_ir": 0.8589559405728424,
+  "ic_mean": 0.05045954956791136,
+  "turnover": 0.6903100775193799,
+  "max_drawdown": 0.051469081739104694,
+  "sharpe_ratio": 31.647313585483708
+ },
+ "score_epoch": {
+  "observed_at": "2026-11-02T08:24:54.048Z",
+  "note": "the board recomputes public_score against a live pool; the same submission read 0.86505 at 15:47 and 0.86104 at 16:37 (Beijing), so only readings inside one snapshot may be compared"
+ },
+ "metrics": {
+  "ic_mean": 0.05046,
+  "ic_ir": 0.858956,
+  "sharpe_ratio": 31.6473,
+  "turnover": 0.69031,
+  "max_drawdown": 0.051469
+ },
+ "verdict": "ic_and_icir_gains_are_free"
+}
