@@ -1,0 +1,19 @@
+{
+  "candidate": "W029",
+  "submitted_at": "2026-11-01T01:32:54+0800",
+  "submission_id": "1a78ab27-982c-409f-8341-036c6326ce70",
+  "observed_at": "2026-11-02T05:21:02Z",
+  "cloud_file_sha256": "3d5dc237885883e77bc0e94a68e648a009bd455ca42bed0844202ae317a13823",
+  "prepared_code_sha256": "e90fe2f341044a79c21b4fc489d7d7c712ca3768570f29bff63bcb04d75868e1",
+  "design": "W024 with trim_middle 0.35 (drop the middle 35% of each cross-section, keep both tails)",
+  "public_score": 0.83236,
+  "public_score_data": {
+    "ic_mean": 0.05121,
+    "ic_ir": 0.7836,
+    "sharpe_ratio": 26.99,
+    "turnover": 0.7397,
+    "max_drawdown": 0.1106
+  },
+  "verdict": "rejected_by_coverage_penalty",
+  "note": "IC 涨 27%（0.04030→0.05121）、ICIR 也涨，但综合分比 W024 低 0.0137。按同刻线性分数模型，W029 应得 0.960，实测 0.832，缺口 −0.128 ≈ 35% 缺失率的固定惩罚。对照组：把中段**置零**（覆盖 100%）后 IC 完全不变（0.044754→0.044865），证明裁剪带来的 IC 提升全部来自分母（两端股票未来收益离散度更小），信号本身没变强。缺失换 IC 这条路关闭。"
+}

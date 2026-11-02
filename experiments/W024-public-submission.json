@@ -1,0 +1,19 @@
+{
+  "candidate": "W024",
+  "submitted_at": "2026-11-01T00:01:15+0800",
+  "submission_id": "84012515-6a14-496d-9856-d91cf1f6e504",
+  "observed_at": "2026-11-02T05:21:02Z",
+  "cloud_file_sha256": "90f9989b0cb876d95ab7ec2ef795cb2c97d2e12e575619f7b376398eb6e5ca7d",
+  "prepared_code_sha256": "a8e6d4e9a272e91ef6d968238d06803410fcc4d00c81942952b53aca3106bde8",
+  "design": "M070 assembly; final_power 1.25; full 16-slot coverage",
+  "public_score": 0.84607,
+  "public_score_data": {
+    "ic_mean": 0.0403,
+    "ic_ir": 0.7489,
+    "sharpe_ratio": 27.84,
+    "turnover": 0.7065,
+    "max_drawdown": 0.0904
+  },
+  "verdict": "best_of_2026-11-01",
+  "note": "夜间即时读数为 0.86222，随后降到 0.86140，2026-11-02T05:21:02Z 再读到 0.84607 —— 综合分逐刻下移，过程中没有任何新提交，纯粹是榜单分母变化。三次读数只有最后一次带精确时间戳。"
+}

@@ -1,0 +1,19 @@
+{
+  "candidate": "W025",
+  "submitted_at": "2026-11-01T00:12:03+0800",
+  "submission_id": "087703c3-36a2-4e42-8a75-d49e29d6f89b",
+  "observed_at": "2026-11-02T05:21:02Z",
+  "cloud_file_sha256": "26ebdda67d03d8fbfaa53a313c22cfb46a3f7cb8b7542821be82309de8a8171b",
+  "prepared_code_sha256": "9e13174a6452716ecf53fd107d45de18b36fb90010910e3b8b10ef98a68b3ab4",
+  "design": "W024 with final_power 1.5",
+  "public_score": 0.83933,
+  "public_score_data": {
+    "ic_mean": 0.04066,
+    "ic_ir": 0.7389,
+    "sharpe_ratio": 27.45,
+    "turnover": 0.7053,
+    "max_drawdown": 0.11
+  },
+  "verdict": "worse_than_W024",
+  "note": "IC 只从 0.04030 抬到 0.04066（+0.9%），回撤从 0.0904 炸到 0.1100；幂轴上翘的收益被回撤全部吃掉。p=1.25 是当前最优点。"
+}
