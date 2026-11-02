@@ -1,0 +1,40 @@
+{
+ "title": "The platform answers HTTP 200 when the daily submission quota is gone",
+ "observed_at": "2026-11-02T17:19:32+0800",
+ "finding": {
+  "claim": "A POST to /bigapis/alphathon/v1/submissions that returns HTTP 200 with code 0 and a fresh file_id still may not create a submission record.",
+  "evidence": [
+   "W039 17:09:23 -> file_id 83244f17f35d44dc8e53dc14e11d1aa9, HTTP 200, code 0",
+   "W040 17:10:23 -> file_id 709d7eed390444faabed244f4b3b161d, HTTP 200, code 0",
+   "W041 17:10:46 -> file_id 7d589913f9d44520bf39da4e94cc387d, HTTP 200, code 0",
+   "W039 retried 17:19:32 -> file_id ca4ac31e95084502867f00ede3af8351, HTTP 200, code 0",
+   "submission list at 17:19:39 stayed at 49 rows; the newest record is still W038 at 16:16:47"
+  ],
+  "root_cause": "The daily cap is 5 submissions per Beijing calendar day. 2026-11-02 already had W031 14:41, W035 15:36, W036 15:52, W037 16:04, W038 16:16.",
+  "supporting_history": {
+   "per_day_counts": {"2026-10-23": 5, "2026-10-24": 5, "2026-10-25": 5, "2026-10-26": 5, "2026-10-27": 4, "2026-10-28": 5, "2026-10-29": 1, "2026-10-30": 5, "2026-10-31": 5, "2026-11-01": 4, "2026-11-02": 5},
+   "note": "No day ever exceeded five records; the 2026-10-23 attempt returned the explicit message 每天最多提交 5 次，今日提交次数已达上限 and the next record was created at 2026-10-24T00:00:23+08:00."
+  },
+  "consequence": "W039, W040 and W041 were built, smoked and SHA-pinned but never evaluated. They stay prepared for 2026-11-03 and consume the first slots after midnight.",
+  "guard": "task_submit.py now counts today's records before opening the dialog and refuses to submit when the count is already five; success is only declared once the record appears in the submissions list."
+ },
+ "score_snapshot": {
+  "observed_at": "2026-11-02T17:19:39Z",
+  "best_public_score": 0.85819,
+  "best_candidate": "W038",
+  "team_rank": 7,
+  "team_score": 0.85819,
+  "leader": {"team": "Divinesys Capital", "public_score": 0.99526, "submissions": 16,
+             "last_submission_time": "2026-10-31T20:13:25"},
+  "top10": [["Divinesys Capital", 0.99526, 16], ["(unnamed)", 0.96412, 5], ["(unnamed)", 0.95194, 4],
+            ["小奶龙爱交易", 0.90711, 32], ["千言万语感谢洗菜", 0.90216, 4],
+            ["技能量化就是在传统量化的基础上加入技能", 0.88621, 12], ["奶家人永不屈服", 0.85819, 55],
+            ["T1", 0.83707, 14], ["(unnamed)", 0.81681, 19], ["(unnamed)", 0.75927, 20]]
+ },
+ "same_epoch_metrics": {
+  "W038": {"ic_mean": 0.05045955, "ic_ir": 0.85895594, "turnover": 0.69031008, "max_drawdown": 0.05146908, "sharpe_ratio": 31.0, "public_score": 0.85819},
+  "W035": {"ic_mean": 0.04069323, "ic_ir": 0.79133425, "turnover": 0.65329329, "max_drawdown": 0.04847613, "sharpe_ratio": 32.0, "public_score": 0.85797},
+  "W036": {"ic_mean": 0.04035754, "ic_ir": 0.78037440, "turnover": 0.63463463, "max_drawdown": 0.04256937, "sharpe_ratio": 33.0, "public_score": 0.85776},
+  "W037": {"ic_mean": 0.04096664, "ic_ir": 0.78303863, "turnover": 0.65787788, "max_drawdown": 0.04942283, "sharpe_ratio": 32.0, "public_score": 0.85776}
+ }
+}
