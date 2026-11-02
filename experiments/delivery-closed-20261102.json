@@ -1,0 +1,90 @@
+{
+ "id": "delivery-closed-20261102",
+ "date": "2026-11-02",
+ "title": "Turnover is not separable from the alpha: every slower delivery buys churn with IC",
+ "status": "negative_result",
+ "panel": {
+  "source": "run_w035.parquet, the submitted W035 notebook run untouched over 2024-01-01..2024-12-31",
+  "rows": 1160080,
+  "sections": 3872,
+  "names": 328,
+  "metric_note": "own definitions: Pearson IC per section, long-short 15% tails for sharpe/drawdown, mean |dz| between consecutive sections for turnover",
+  "base": {
+   "ic": 0.03375,
+   "icir": 0.7361,
+   "sharpe": 32.83,
+   "turnover": 0.7724,
+   "dd": 0.0652
+  }
+ },
+ "variants": {
+  "dayma2": {
+   "ic": 0.02524,
+   "icir": 0.5561,
+   "sharpe": 24.44,
+   "turnover": 0.7513,
+   "dd": 0.111
+  },
+  "dayma3": {
+   "ic": 0.02115,
+   "icir": 0.4656,
+   "sharpe": 20.32,
+   "turnover": 0.7316,
+   "dd": 0.1208
+  },
+  "dayma5": {
+   "ic": 0.01759,
+   "icir": 0.3978,
+   "sharpe": 18.41,
+   "turnover": 0.7011,
+   "dd": 0.1336
+  },
+  "slotewma0.7": {
+   "ic": 0.03347,
+   "icir": 0.6943,
+   "sharpe": 31.43,
+   "turnover": 0.6029,
+   "dd": 0.0717
+  },
+  "slotewma0.5": {
+   "ic": 0.03203,
+   "icir": 0.6399,
+   "sharpe": 28.85,
+   "turnover": 0.4766,
+   "dd": 0.1046
+  },
+  "dailylag": {
+   "ic": 0.00671,
+   "icir": 0.1565,
+   "sharpe": 6.89,
+   "turnover": 0.0578,
+   "dd": 0.5677
+  },
+  "dailylag50": {
+   "ic": 0.02485,
+   "icir": 0.5755,
+   "sharpe": 25.22,
+   "turnover": 0.5284,
+   "dd": 0.0954
+  },
+  "slot1130fix": {
+   "ic": 0.03369,
+   "icir": 0.7409,
+   "sharpe": 32.88,
+   "turnover": 0.7255,
+   "dd": 0.0688
+  }
+ },
+ "reading": [
+  "One decision per day (yesterday's 15:00 factor served to every slot of today) is legal, causal, and cuts turnover by 93% -- and destroys 80% of the IC and multiplies drawdown by 8.7. The signal lives in the intraday change, so the churn is the alpha, not overhead.",
+  "Averaging the same slot across days does almost nothing to turnover (0.7724 -> 0.7513) because turnover is measured between consecutive sections, most of which are inside one day, while it costs a quarter of the IC.",
+  "Intraday EWMA is the only real turnover knob: alpha 0.7 takes 22% off turnover for 1% of IC, but 6% of ICIR, 4% of Sharpe and 10% more drawdown. Given that all five of our metrics are already flat against the composite (see plateau-20261102), that trade buys nothing.",
+  "The 11:30 section is the one genuinely broken slot (IC 0.0204, ICIR 0.389 against 0.0310/0.829 for 11:15). Handing it the 11:15 factor keeps the mean IC and lifts ICIR to 0.7409 while cutting turnover 6%. It is the only free move found today."
+ ],
+ "structure": {
+  "share_of_IC_variance_inside_a_day": 0.674,
+  "section_icir": 0.736,
+  "daily_icir": 1.211,
+  "note": "two thirds of the IC variance is between the 16 slots of a day; if the eval had averaged the slots first our ICIR would read 1.21 instead of 0.74. It does not, and no causal smoothing recovers the gap."
+ }
+}
