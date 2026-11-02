@@ -1,0 +1,32 @@
+{
+  "candidate": "W046",
+  "parent": "submissions\\W040-20261102-prepared\\W040.ipynb",
+  "parent_cells": 2,
+  "parent_cells_unchanged": true,
+  "crlf": 0,
+  "blend": {
+    "base": 1.0,
+    "c_lin": 0.3333,
+    "c_gb": 0.3333,
+    "c_clf5": 0.3333,
+    "c_clf12": 0.3333,
+    "c_clf25": 0.3333,
+    "c_book": 0.3333
+  },
+  "risk_lag_market_days": 2,
+  "risk_industry_neutral": true,
+  "neutralise_whole_blend": true,
+  "final_clip": 0.0,
+  "final_power": 1.25,
+  "keep_slots": [],
+  "trim_middle": 0.35,
+  "risk_tilt_k": -0.9,
+  "risk_tilt_source": "cpt_gifp_2026_return 15:00 rows, 5d std, lag 2",
+  "cells": 7,
+  "file_bytes": 1676807,
+  "code_sha256": "d311ef70a47cf0039717a7f4d35ad61bcb5bc5851b4aff52d8daf08e3efd10f8",
+  "file_sha256": "eb5790bc9e57582f533d5726ec526eb5545a1839f2e23a6ab1b349113b77a66e",
+  "repair_slot": "1130",
+  "repair_from": "1115",
+  "ewma_alpha": 0.7
+}

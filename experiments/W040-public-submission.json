@@ -1,0 +1,28 @@
+{
+ "candidate": "W040",
+ "submitted_at": "2026-11-03 00:07:49+0800",
+ "submission_id": "7bfe85dc-cd54-4dc9-85e7-4bdd244a8c55",
+ "file_id": null,
+ "cloud_file_sha256": "b5b0d08bdeee926068f2d345b24ac8fb8e5a4e06dec078a1d64db618fc4f82a8",
+ "prepared_code_sha256": "13c40e015c4b20030a254e15e33b7795dc5bdca67808114c843b06a79a5b0baa",
+ "design": "W040：在 W038 上把 11:30 截面的因子换成 11:15 的因子（11:30 是面板上唯一显著坏的槽：IC 0.0204 vs 邻槽 0.0310）。2024 面板上均值 IC 不动、ICIR +0.005、换手 -6%。",
+ "public_score": 0.87308,
+ "public_score_data": {
+  "ic_ir": 0.8688292451998991,
+  "ic_mean": 0.0505127902517652,
+  "turnover": 0.6688580799045915,
+  "max_drawdown": 0.04493837413138113,
+  "sharpe_ratio": 32.47322896607448
+ },
+ "score_epoch": {
+  "observed_at": "2026-11-02T17:48:09.578Z",
+  "note": "live pool; only readings inside one snapshot are comparable"
+ },
+ "metrics": {
+  "ic_mean": 0.050513,
+  "ic_ir": 0.868829,
+  "sharpe_ratio": 32.473229,
+  "turnover": 0.668858,
+  "max_drawdown": 0.044938
+ }
+}

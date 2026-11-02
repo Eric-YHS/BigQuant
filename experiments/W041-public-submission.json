@@ -1,0 +1,28 @@
+{
+ "candidate": "W041",
+ "submitted_at": "2026-11-03 00:08:41+0800",
+ "submission_id": "78955ddc-bf98-4acf-91fb-e332f4591cf3",
+ "file_id": null,
+ "cloud_file_sha256": "f88e415e8468499d07c5668e77a3e68a123322d89741b9ee6ff467a7dd734eac",
+ "prepared_code_sha256": "018bd1af4273f796b4f7a5b5d98c250b20395a6195ffb615fd0742c39bd952b3",
+ "design": "W041：在 W035 上做日内因果 EWMA（alpha=0.7），把换手从 0.65 压到约 0.50。这是一发判定实验：如果换手真的值 10% 权重，分数该动；如果不动，说明这条轴在当前位置已经饱和。",
+ "public_score": 0.87971,
+ "public_score_data": {
+  "ic_ir": 0.7800239769632912,
+  "ic_mean": 0.04017643061510067,
+  "turnover": 0.5124924924924925,
+  "max_drawdown": 0.05346146173312816,
+  "sharpe_ratio": 31.96882218906657
+ },
+ "score_epoch": {
+  "observed_at": "2026-11-02T17:48:09.578Z",
+  "note": "live pool; only readings inside one snapshot are comparable"
+ },
+ "metrics": {
+  "ic_mean": 0.040176,
+  "ic_ir": 0.780024,
+  "sharpe_ratio": 31.968822,
+  "turnover": 0.512492,
+  "max_drawdown": 0.053461
+ }
+}

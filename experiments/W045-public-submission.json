@@ -1,0 +1,28 @@
+{
+ "candidate": "W045",
+ "submitted_at": "2026-11-03 01:22:26+0800",
+ "submission_id": "08b3dbdf-e1da-4ba3-a65f-1cad2e8ab652",
+ "file_id": null,
+ "cloud_file_sha256": "0df42c88627bfb2b998639c8a3e7039aae3694af3dbc1c92efbd75f8b633f367",
+ "prepared_code_sha256": "82c23d640dd7593926dc2a3bfb414041b9211f05b3b8bb1f0fd24a6be4076019",
+ "design": "W045：同 W044 但 EWMA 压到 alpha=0.5，把换手再往下推一档（面板预估 0.40 附近）。用来量换手这条轴的实际斜率：W041 已经证明换手比 IC 值钱。",
+ "public_score": 0.87391,
+ "public_score_data": {
+  "ic_ir": 0.7468719001242654,
+  "ic_mean": 0.03819174435718064,
+  "turnover": 0.38184184184184183,
+  "max_drawdown": 0.07402211221521349,
+  "sharpe_ratio": 30.905454213144033
+ },
+ "score_epoch": {
+  "observed_at": "2026-11-02T17:48:09.578Z",
+  "note": "live pool; only readings inside one snapshot are comparable"
+ },
+ "metrics": {
+  "ic_mean": 0.038192,
+  "ic_ir": 0.746872,
+  "sharpe_ratio": 30.905454,
+  "turnover": 0.381842,
+  "max_drawdown": 0.074022
+ }
+}

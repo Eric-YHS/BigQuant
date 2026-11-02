@@ -1,0 +1,28 @@
+{
+ "candidate": "W044",
+ "submitted_at": "2026-11-03 01:20:50+0800",
+ "submission_id": "6b817ac8-7b13-4231-9272-91b90b549a74",
+ "file_id": null,
+ "cloud_file_sha256": "85a584eb30577fdc1a8f1654682735c6fea00755c3fac7c72167c577789277d9",
+ "prepared_code_sha256": "84646c9641ccc78f84bbe4101d17331033730e40ea4920aada77b5ac81981003",
+ "design": "W044：把两条已验证的帕累托改进合起来 —— W040 的 11:30 槽修复（IC 不动、换手 -3%、回撤 -13%）+ W041 的日内因果 EWMA(0.7)（换手 -22%）。目标是换手 0.51 附近同时拿回 W040 的回撤。",
+ "public_score": 0.87971,
+ "public_score_data": {
+  "ic_ir": 0.7770600083775023,
+  "ic_mean": 0.039945685989140674,
+  "turnover": 0.4879079079079079,
+  "max_drawdown": 0.05597057757442647,
+  "sharpe_ratio": 31.645524648614643
+ },
+ "score_epoch": {
+  "observed_at": "2026-11-02T17:48:09.578Z",
+  "note": "live pool; only readings inside one snapshot are comparable"
+ },
+ "metrics": {
+  "ic_mean": 0.039946,
+  "ic_ir": 0.77706,
+  "sharpe_ratio": 31.645525,
+  "turnover": 0.487908,
+  "max_drawdown": 0.055971
+ }
+}

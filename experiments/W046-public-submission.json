@@ -1,0 +1,45 @@
+{
+ "candidate": "W046",
+ "submitted_at": "2026-11-03 01:47:34+0800",
+ "submission_id": "ba6d8def-b95d-471d-8dbe-8399d441d11f",
+ "file_id": "ad0cdfca73c046efb720653f1cacfcc4",
+ "cloud_file_sha256": "eb5790bc9e57582f533d5726ec526eb5545a1839f2e23a6ab1b349113b77a66e",
+ "prepared_code_sha256": "d311ef70a47cf0039717a7f4d35ad61bcb5bc5851b4aff52d8daf08e3efd10f8",
+ "design": "W046：W040（trim 0.35 + 倾斜 -0.9 + 11:30 修槽）再叠日内 EWMA alpha=0.7。第一次把 W044 的低换手与 W040 的高 IC 放在同一条曲线上：换手 0.5649、IC 0.05007、ICIR 0.8511。今日第 5 发，队史新高。",
+ "public_score": 0.87835,
+ "public_score_data": {
+  "ic_ir": 0.8511474490778996,
+  "ic_mean": 0.05007241584112206,
+  "turnover": 0.5648777579010137,
+  "max_drawdown": 0.06324449507170793,
+  "sharpe_ratio": 32.780591182543034
+ },
+ "score_epoch": {
+  "observed_at": "2026-11-02T19:19:37.912Z",
+  "note": "live pool; only readings inside one snapshot are comparable. Earlier snapshot 2026-11-02T17:59:21Z read 0.87955 for the same submission."
+ },
+ "metrics": {
+  "ic_mean": 0.050072,
+  "ic_ir": 0.851147,
+  "sharpe_ratio": 32.780591,
+  "turnover": 0.564878,
+  "max_drawdown": 0.063244
+ },
+ "lab_panel": {
+  "rows": 1515684,
+  "sections": 7744,
+  "names_per_section": 195.2,
+  "ic_mean": 0.0410,
+  "ic_ir": 0.737,
+  "sharpe": 34.27,
+  "turnover": 0.5457,
+  "mdd": 0.0949,
+  "ratio_to_public": {
+   "ic_mean": 1.221,
+   "ic_ir": 1.155,
+   "sharpe": 0.945,
+   "turnover": 1.035,
+   "mdd": 0.666
+  }
+ }
+}
