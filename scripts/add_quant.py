@@ -37,7 +37,8 @@ def digest(value: bytes) -> str:
 
 
 def notebook_code(nb: dict) -> str:
-    return "".join("".join(c.get("source", [])) for c in nb["cells"] if c.get("cell_type") == "code")
+    cells = ["".join(c.get("source", [])) for c in nb["cells"] if c.get("cell_type") == "code"]
+    return "\n".join(cells)
 
 
 def main() -> None:
