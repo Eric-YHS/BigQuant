@@ -1,0 +1,36 @@
+{
+  "candidate": "W035",
+  "submitted_at": "2026-11-02T15:36:16+0800",
+  "submission_id": null,
+  "file_id": "247c8cc75dee405ea460f2daae507044",
+  "cloud_file_sha256": "82a229d4a7468cc076a2c744fbb4305cb0f4fc3234937f1efe202f9254c8fb59",
+  "prepared_code_sha256": "67721642d7200ebd950360f9065b9807dfc21216f08b0e0cd6f90d88dd987b99",
+  "design": "W024 assembly (six-head percentile consensus, 130-asset industry+style neutralisation, power 1.25) plus a trailing-volatility risk tilt with k = -0.9",
+  "smoke": {
+    "window": "2021-11-01..2021-11-10",
+    "shape": [38400, 3],
+    "sections": 128,
+    "names_min": 300,
+    "finite": true,
+    "nans": 0,
+    "dups": 0,
+    "std": 0.998345,
+    "mean": 0.0,
+    "abs_p99": 3.2872,
+    "abs_max": 6.9288
+  },
+  "panel_2024_2025": {
+    "metric_note": "own panel metrics: raw Pearson IC per section, long-short 15% tails, mean |dz| between consecutive slots",
+    "served_W024": {"ic": 0.04116, "icir": 0.327, "sharpe": 13.59, "turnover": 0.887, "dd": 2.058},
+    "tilt_k_minus_0.4": {"ic": 0.03903, "icir": 0.344, "sharpe": 15.4, "turnover": 0.869, "dd": 1.66},
+    "tilt_k_minus_0.6": {"ic": 0.03747, "icir": 0.350, "sharpe": 16.1, "turnover": 0.846, "dd": 1.44},
+    "tilt_k_minus_0.8": {"ic": 0.03576, "icir": 0.354, "sharpe": 16.6, "turnover": 0.817, "dd": 1.17},
+    "tilt_k_minus_1.0": {"ic": 0.03403, "icir": 0.356, "sharpe": 16.8, "turnover": 0.785, "dd": 1.00},
+    "tilt_k_minus_1.3": {"ic": 0.03156, "icir": 0.356, "sharpe": 16.8, "turnover": 0.736, "dd": 0.89}
+  },
+  "public_score": null,
+  "public_score_data": null,
+  "verdict": "pending",
+  "note": "The tilt is the first axis found that moves ICIR, Sharpe and drawdown simultaneously in the good direction; IC pays for it. The two score models bracket the outcome: the 37-point regression (IC coefficient 8.4) says roughly break-even, the 28-point NNLS (IC coefficient 0) says about +0.06. A weighted-percentile reading with sigma_IC about 0.018 puts the gain near +0.03. k = -0.9 sits at the ICIR maximum of the frontier.",
+  "implementation": "The slot feature frame only carries 48 columns, so rv_5d is not reachable from the assembled notebook; the exposure table's RESVOL ranks only 0.40 against realised vol and gave a much weaker tilt. The shipped proxy is one filtered query on cpt_gifp_2026_return (15:00 rows only), a 5-day rolling standard deviation shifted two days, ranked inside each section."
+}

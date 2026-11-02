@@ -1,0 +1,32 @@
+{
+  "candidate": "W033",
+  "parent": "submissions\\M070-20261027-prepared\\M070.ipynb",
+  "parent_cells": 3,
+  "cells": 5,
+  "parent_cells_unchanged": true,
+  "file_bytes": 1674660,
+  "crlf": 0,
+  "code_sha256": "0f72fe7b30b108976f20e2ec655d3eb8a5adb9d822e31dcf83e84d3e75490215",
+  "file_sha256": "701b1d9d021983cd4f8e95d4ea04f1c05c28c0e7d0daf5aa27c409a3c41c7326",
+  "blend": {
+    "base": 1.0,
+    "c_lin": 0.3333,
+    "c_gb": 0.3333,
+    "c_clf5": 0.3333,
+    "c_clf12": 0.3333,
+    "c_clf25": 0.3333,
+    "c_book": 0.3333
+  },
+  "risk_lag_market_days": 2,
+  "risk_industry_neutral": true,
+  "neutralise_whole_blend": true,
+  "final_clip": 0.0,
+  "final_power": 1.25,
+  "keep_slots": [],
+  "trim_middle": 0.0,
+  "estimator": "pooled_window_refit_v2",
+  "pooled_alpha": 0.02,
+  "parent_note": "W031 notebook body (M070 assembly + pooled cell), pooled cell replaced by v2",
+  "pooled_lookback_days": 130,
+  "pooled_refit": "quarterly_cache"
+}

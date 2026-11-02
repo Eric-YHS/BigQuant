@@ -1,0 +1,49 @@
+{
+  "candidate": "W031",
+  "submitted_at": "2026-11-02T14:41:19+0800",
+  "submission_id": "49803e18-7ea5-4f6c-9b33-65dcfba71677",
+  "file_id": "338b782d40414dfb88f396407521d600",
+  "observed_at": "2026-11-02T06:52:13Z",
+  "cloud_file_sha256": "3df5fc10b51d843ad626145ee052ee86ed04426d1835c4cee5de43da71fc7094",
+  "prepared_code_sha256": "47025110d49dc3843b38e4e3a13db24fdfd280350332c8404995e59724fbcfcc",
+  "design": "M070 assembly unchanged; replace the yearly frozen 16x130 weight table with a monthly pooled ridge refit (solve all training sections in one normal equation instead of averaging 127 daily betas); final power 1.25",
+  "smoke": {
+    "window": "2025-11-20..2025-11-26",
+    "shape": [23840, 3],
+    "sections": 80,
+    "names_min": 298,
+    "finite": true,
+    "nans": 0,
+    "dups": 0,
+    "std": 1.109984,
+    "abs_max": 5.87,
+    "elapsed_s": 159.4
+  },
+  "panel_ab_2024_2025": {
+    "sections": 7760,
+    "rows": 2323904,
+    "base": {
+      "ic": 0.04116,
+      "icir": 0.327,
+      "sharpe": 13.6,
+      "turnover": 0.887,
+      "max_drawdown": 2.06,
+      "ic_by_year": {"2024": 0.045026, "2025": 0.037286}
+    },
+    "pooled_alpha_0.02": {
+      "ic": 0.04195,
+      "icir": 0.343,
+      "sharpe": 13.7,
+      "turnover": 0.869,
+      "max_drawdown": 2.15,
+      "ic_by_year": {"2024": 0.045869, "2025": 0.038026}
+    }
+  },
+  "public_score": -2.0,
+  "public_score_data": {"ic_mean": 0.0, "ic_ir": 0.0, "sharpe_ratio": 0.0, "turnover": 0.0, "max_drawdown": 0.0},
+  "verdict": "evaluation_failed",
+  "root_cause": "KeyError: 'trained_slots'. The v1 pooled cell returned an audit without that key whenever slot_training_pairs came back empty, and predict_slot_month reads audit['trained_slots'] unconditionally. The official run starts at the first month of the history, where there is no earlier data, so it hit the empty branch immediately. Reproduced deterministically: smoke over 2021-01-04..2021-01-15 raised exactly this KeyError at cell line 568 in predict_slot_month.",
+  "second_risk": "v1 merged every feature and price row before the cutoff inside slot_training_pairs, so the training frame grows without bound across a five-year run (memory and time). v2 bounds it to the last 130 trading days and refits once per quarter with a cache.",
+  "follow_up": "W033 = the same notebook with the pooled cell replaced by scripts/patch_pooled_estimator.py (v2: safe empty-window audit, bounded lookback, quarterly cache, graceful fallback to the kernel's frozen yearly snapshot).",
+  "note": "The pooled estimator is still the right idea on the panel (IC +1.9%, ICIR +4.9%, turnover -2.0%, both years move together); only the plumbing was wrong. Lesson: every candidate must be smoked over a window that has NO training history, not only over a recent window."
+}
