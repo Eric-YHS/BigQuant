@@ -1,0 +1,154 @@
+{
+ "observed_at": "2026-11-03T16:31:46.367Z",
+ "source": "alpha/betav1/leaderboard full snapshot (531 rows), read via signed-in session",
+ "n_teams": 531,
+ "top": [
+  {
+   "rank": 1,
+   "name": null,
+   "type": "individual",
+   "school": "广州职业技术大学",
+   "score": "0.99519",
+   "n": 5,
+   "last": "2026-11-02T22:38:11.047545"
+  },
+  {
+   "rank": 2,
+   "name": "Divinesys Capital",
+   "type": "team",
+   "school": null,
+   "score": "0.99379",
+   "n": 12,
+   "last": "2026-10-31T11:52:52.621659"
+  },
+  {
+   "rank": 3,
+   "name": "小奶龙爱交易",
+   "type": "team",
+   "school": null,
+   "score": "0.91716",
+   "n": 32,
+   "last": "2026-11-02T18:16:18.198015"
+  },
+  {
+   "rank": 4,
+   "name": "千言万语感谢洗菜",
+   "type": "team",
+   "school": null,
+   "score": "0.91261",
+   "n": 7,
+   "last": "2026-11-04T00:31:01.785559"
+  },
+  {
+   "rank": 5,
+   "name": "技能量化就是在传统量化的基础上加入技能",
+   "type": "team",
+   "school": null,
+   "score": "0.90037",
+   "n": 14,
+   "last": "2026-11-03T11:16:21.412062"
+  },
+  {
+   "rank": 6,
+   "name": "奶家人永不屈服",
+   "type": "team",
+   "school": null,
+   "score": "0.87653",
+   "n": 65,
+   "last": "2026-11-04T00:17:36.594873"
+  },
+  {
+   "rank": 7,
+   "name": "T1",
+   "type": "team",
+   "school": null,
+   "score": "0.85566",
+   "n": 11,
+   "last": "2026-11-03T20:13:46.089853"
+  },
+  {
+   "rank": 8,
+   "name": null,
+   "type": "individual",
+   "school": "对外经济贸易大学",
+   "score": "0.81119",
+   "n": 19,
+   "last": "2026-11-01T21:24:19.526324"
+  },
+  {
+   "rank": 9,
+   "name": "前十组",
+   "type": "team",
+   "school": null,
+   "score": "0.78114",
+   "n": 12,
+   "last": "2026-11-03T22:49:28.367972"
+  },
+  {
+   "rank": 10,
+   "name": null,
+   "type": "individual",
+   "school": "浙江大学",
+   "score": "0.74637",
+   "n": 13,
+   "last": "2026-11-03T17:51:56.865502"
+  },
+  {
+   "rank": 11,
+   "name": "这次一定队",
+   "type": "team",
+   "school": null,
+   "score": "0.72711",
+   "n": 10,
+   "last": "2026-10-25T21:37:09.847478"
+  },
+  {
+   "rank": 12,
+   "name": "67",
+   "type": "team",
+   "school": null,
+   "score": "0.71041",
+   "n": 12,
+   "last": "2026-10-30T00:03:55.889456"
+  },
+  {
+   "rank": 13,
+   "name": "quanting",
+   "type": "team",
+   "school": null,
+   "score": "0.70192",
+   "n": 29,
+   "last": "2026-11-04T00:13:28.427002"
+  },
+  {
+   "rank": 14,
+   "name": "Alpha Architects",
+   "type": "team",
+   "school": null,
+   "score": "0.67243",
+   "n": 34,
+   "last": "2026-11-03T21:41:28.324508"
+  },
+  {
+   "rank": 15,
+   "name": "均值不回归",
+   "type": "team",
+   "school": null,
+   "score": "0.64448",
+   "n": 25,
+   "last": "2026-11-03T22:54:59.427229"
+  }
+ ],
+ "mine": [
+  {
+   "rank": 6,
+   "name": "奶家人永不屈服",
+   "type": "team",
+   "school": null,
+   "score": "0.87653",
+   "n": 65,
+   "last": "2026-11-04T00:17:36.594873"
+  }
+ ],
+ "note": "Same-instant snapshot. Individual/team composite scores are percentile based, so only readings inside one snapshot are comparable."
+}

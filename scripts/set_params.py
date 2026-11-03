@@ -20,7 +20,11 @@ def digest(value: bytes) -> str:
 
 
 def notebook_code(nb: dict) -> str:
-    return "".join("".join(c.get("source", [])) for c in nb["cells"] if c.get("cell_type") == "code")
+    # Must match the submission guard (task_submit.py VERIFY_JS) and add_quant.py:
+    # code cells joined with a newline. Joining with '' silently produced build.json
+    # hashes that no submission guard could ever match (W050, 2026-11-04).
+    cells = ["".join(c.get("source", [])) for c in nb["cells"] if c.get("cell_type") == "code"]
+    return "\n".join(cells)
 
 
 def main() -> None:

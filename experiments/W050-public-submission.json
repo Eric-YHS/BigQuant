@@ -1,0 +1,52 @@
+{
+ "candidate": "W050",
+ "submitted_at": "2026-11-04 00:17:36+0800",
+ "submission_id": "4195e59b4c9646c9ad3bc785b2420b34",
+ "file_id": "4195e59b4c9646c9ad3bc785b2420b34",
+ "cloud_file_sha256": "907a029ce08417421aac1edc0ea0d9777c92cda8182c7b3acb30610fe16dcc32",
+ "prepared_code_sha256": "5cc31e16be0cb282d86ca9c42c5ca52402172acdd1964f0eff3b890f8ff702dc",
+ "design": "W050：W046 原配只改一个参数——截面裁切 TRIM_MIDDLE 0.35→0.39（保留两端各 30.5%，覆盖率 61%）。用于在换手/回撤代价下买 IC，检验「IC 在本队位置是否还有边际价值」。",
+ "public_score": 0.87473,
+ "public_score_data": {
+  "ic_ir": 0.859280830977931,
+  "ic_mean": 0.05181439389834759,
+  "turnover": 0.5763925895739945,
+  "max_drawdown": 0.07023237649904923,
+  "sharpe_ratio": 31.76051058272974
+ },
+ "score_epoch": {
+  "observed_at": "2026-11-03T16:31:12.591Z",
+  "note": "00:26:30+0800 与 00:26:53+0800 两次读到 -1.00000 占位符（五项已出），00:31:12+0800 读到正式综合分。同一快照内 W046 读 0.87653。"
+ },
+ "metrics": {
+  "ic_mean": 0.051814,
+  "ic_ir": 0.859281,
+  "sharpe_ratio": 31.760511,
+  "turnover": 0.576393,
+  "max_drawdown": 0.070232
+ },
+ "verdict": "否定：IC 与 ICIR 双双创队史新高（0.0518 / 0.8593），综合分却比 W046 低 0.0018。",
+ "comparison_to_W046": {
+  "baseline": "W046 同快照 0.87653（IC 0.05007 / ICIR 0.8511 / 夏普 32.78 / 换手 0.56488 / 回撤 0.06324）",
+  "delta_ic": 0.001742,
+  "delta_ic_ir": 0.008133,
+  "delta_turnover": 0.011515,
+  "delta_max_drawdown": 0.006988,
+  "delta_sharpe": -1.02008,
+  "delta_score": -0.0018
+ },
+ "coverage": {
+  "kept_fraction": 0.61,
+  "smoke_rows": 11712,
+  "smoke_names": 183,
+  "valid": true,
+  "note": "贴着 max_missing 0.40 的上限但通过，平台未判覆盖率失败。"
+ },
+ "build_hash_discrepancy": {
+  "recorded_code_sha256": "c77ed1190a67add9f86bb91823ed487ae5d89d9ce704ae88c2efcef03b60dfce",
+  "actual_code_sha256_join_newline": "5cc31e16be0cb282d86ca9c42c5ca52402172acdd1964f0eff3b890f8ff702dc",
+  "cause": "scripts/set_params.py 的 notebook_code() 用 ''.join 拼接代码单元，而提交校验与 add_quant.py 用 '\\n'.join。口径不一致导致首次提交被自身的校验闸门拒绝（未发出 POST，未消耗额度）。",
+  "resolution": "逐单元格比对云端与本地：7 个单元 cell_type / source 全文 / 其余键全部一致，仅 JSON 空白不同（1676807 vs 1678827 字节）；代码与 W046 的唯一差异是 TRIM_MIDDLE 0.35→0.39。据此以实测哈希为准提交。set_params.py 已改为 '\\n'.join。"
+ },
+ "conclusion": "裁切轴在 0.35 处封闭：把 TRIM 从 0.35 推到 0.39 换来 IC +0.0017 / ICIR +0.0081，代价是换手 +0.0115、回撤 +0.0070、夏普 −1.02，净分 −0.0018。结合 W054 与 W045/W044/W041，W046 在「换手更低」「ICIR 更高」「回撤更低」三个方向上都是局部最优的顶点，用现有旋钮无法同时推进三项。"
+}

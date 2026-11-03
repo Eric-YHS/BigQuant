@@ -24,7 +24,7 @@
  "risk_tilt_source": "cpt_gifp_2026_return 15:00 rows, 5d std, lag 2",
  "cells": 6,
  "file_bytes": 1678827,
- "code_sha256": "9d6a6406daf0c49d636a722282e8c91803070ff21e7c70d131a7fc0933c9bafb",
+ "code_sha256": "c7340ca60f5ce0a503d9b5af360b5d01f1a403a382dc667d2e71d2a32468c6c5",
  "file_sha256": "6400153645fa39ca792444620c5e8abaad6c1ac1ac4f7852f72cdae7879ee4b4",
  "repair_slot": "1130",
  "repair_from": "1115",
@@ -34,5 +34,7 @@
  },
  "override_hits": {
   "TILT_K": 1
- }
+ },
+ "code_sha256_legacy_empty_join": "9d6a6406daf0c49d636a722282e8c91803070ff21e7c70d131a7fc0933c9bafb",
+ "code_sha256_note": "2026-11-04 校正：set_params.py 原用 ''.join 拼接代码单元，与提交校验/ add_quant.py 的 '\n'.join 口径不同。此处按提交校验口径重算，Notebook 字节与 file_sha256 均未改动。"
 }
