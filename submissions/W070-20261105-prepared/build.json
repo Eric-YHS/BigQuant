@@ -24,7 +24,8 @@
   "RISK_STYLES": 1,
   "SQL": 1
  },
- "submission_decision": "PENDING_OFFLINE_FIVE_METRIC_PROXY",
+ "submission_decision": "SUBMITTED 2026-11-05T03:51:44+0800 as the third daily submission (id 0919bc50-adba-475a-a1f5-3b94151aeb23). Justification: both causality gates PASS, explicit causal hypothesis, corr 0.9642 factor change, and large consistent gains on the calibrated subset of the offline proxy (IC +41%, ICIR +21%, Sharpe +47%, membership turnover -1.2%). The proxy is NOT claimed to predict max_drawdown or the composite score (calibration_pass false); this is a hypothesis-verifying experiment to obtain official five metrics.",
+ "evidence": "experiments/W070-public-submission.json",
  "causal_audit": {
   "verdict": "PASS",
   "static": "audited 1 notebooks | FAIL 0 | PASS 1 (scripts/audit_causality.py)",

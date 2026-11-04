@@ -1,0 +1,63 @@
+{
+ "observed_at": "2026-11-04T19:50:33.634Z",
+ "status": 200,
+ "total": 531,
+ "top5": [
+  {
+   "rank": 1,
+   "name": null,
+   "type": "individual",
+   "school": "广州职业技术大学",
+   "score": "0.99806",
+   "n": 6,
+   "last": "2026-11-04T21:03:01.747929"
+  },
+  {
+   "rank": 2,
+   "name": "Divinesys Capital",
+   "type": "team",
+   "school": null,
+   "score": "0.99678",
+   "n": 12,
+   "last": "2026-10-31T11:52:52.621659"
+  },
+  {
+   "rank": 3,
+   "name": null,
+   "type": "individual",
+   "school": "广州职业技术大学",
+   "score": "0.96040",
+   "n": 2,
+   "last": "2026-11-04T12:52:03.658792"
+  },
+  {
+   "rank": 4,
+   "name": "小奶龙爱交易",
+   "type": "team",
+   "school": null,
+   "score": "0.91743",
+   "n": 32,
+   "last": "2026-11-02T18:16:18.198015"
+  },
+  {
+   "rank": 5,
+   "name": "千言万语感谢洗菜",
+   "type": "team",
+   "school": null,
+   "score": "0.91638",
+   "n": 12,
+   "last": "2026-11-04T20:42:50.429791"
+  }
+ ],
+ "mine": [
+  {
+   "rank": 7,
+   "name": "奶家人永不屈服",
+   "type": "team",
+   "school": null,
+   "score": "0.87494",
+   "n": 70,
+   "last": "2026-11-05T02:56:18.668494"
+  }
+ ]
+}

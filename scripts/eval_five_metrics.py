@@ -33,6 +33,7 @@ Usage (cloud terminal, cwd ~/work):
 from __future__ import annotations
 
 import json
+import os
 import sys
 import time
 import traceback
@@ -43,7 +44,8 @@ import pandas as pd
 DATASOURCES = {"bar1m": "cpt_gifp_2026_stock_bar1m"}
 START = "2024-01-02 00:00:00"
 END = "2024-01-31 23:59:59"
-OUT = "five_metrics_proxy.json"
+# The studio files API refuses to overwrite, so each rerun gets a fresh name.
+OUT = os.environ.get("PROXY_OUT", "five_metrics_proxy.json")
 Q = 0.2
 
 
@@ -101,22 +103,38 @@ def section_ic(d):
 
 
 def pnl_stats(d):
-    pnls = []
-    for _, g in d.groupby("date", sort=True):
+    rows = []
+    for dt, g in d.groupby("date", sort=True):
         hi = g["factor"].quantile(1 - Q)
         lo = g["factor"].quantile(Q)
         up = g.loc[g["factor"] >= hi, "return_rate"]
         dn = g.loc[g["factor"] <= lo, "return_rate"]
         if len(up) >= 10 and len(dn) >= 10:
-            pnls.append(float(up.mean() - dn.mean()))
-    p = np.asarray(pnls)
+            rows.append((pd.Timestamp(dt), float(up.mean() - dn.mean())))
+    p = np.asarray([r[1] for r in rows])
     if len(p) < 2:
-        return {"sharpe": None, "mdd": None}
+        return {"sharpe": None, "mdd": None,
+                "sharpe_daily": None, "mdd_daily": None}
     cum = np.cumsum(p)
-    return {
+    out = {
         "sharpe": float(p.mean() / (p.std() + 1e-12) * np.sqrt(242 * 16)),
         "mdd": float(np.max(np.maximum.accumulate(cum) - cum)),
     }
+    # Platform portfolios are settled daily, not per 15-minute section. Aggregate
+    # the section PnL to trading days before building the equity curve. This is a
+    # modelling correction with an independent rationale (not a fit to W064->W066):
+    # per-section accumulation injects intraday noise into the drawdown path.
+    s = pd.Series(p, index=pd.DatetimeIndex([r[0] for r in rows]))
+    daily = s.groupby(s.index.normalize()).sum().to_numpy(float)
+    if len(daily) >= 2:
+        cd = np.cumsum(daily)
+        out["sharpe_daily"] = float(daily.mean() / (daily.std() + 1e-12) * np.sqrt(242))
+        out["mdd_daily"] = float(np.max(np.maximum.accumulate(cd) - cd))
+        out["daily_sections"] = int(len(daily))
+    else:
+        out["sharpe_daily"] = None
+        out["mdd_daily"] = None
+    return out
 
 
 def turnover_stats(d):

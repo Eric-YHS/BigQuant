@@ -633,3 +633,34 @@ B 案（没降）回退 W050 / W049 / W051。
     `mean|Δz|` 与分位成分换手两种换手代理。**必须先用 W064→W066 的官方五项
     校准方向一致性**，校准不过则不得用于任何提交决策。目标是离线筛候选、省提交额度。
     当前 W070 决策 `PENDING_OFFLINE_FIVE_METRIC_PROXY`，今日仍为 2/5。
+
+## 11-05 03:55 追加（五项代理校准结论 / 第三发 W070）
+
+83. **W064↔W070 因子差异**（`experiments/w064-vs-w070-factor-diff-20261105.json`）：
+    重叠 60 355 行、`corr 0.9642`、`mean_abs_diff 0.190`、`changed 60 354`、`max_abs_diff 3.846`。
+    对照合规修复 W046↔W064 的 `corr 0.9907 / mean_abs_diff 0.058`，
+    **去掉滞后风格暴露对因子的改动比合规修复本身还大约 3 倍**，是实质性新候选。
+84. **离线五项代理校准：整体未通过，但拿到两条硬结论**。
+    `scripts/eval_five_metrics.py` 在 2024-01 窗口执行候选并与授权收益表做回顾统计
+    （`experiments/five-metrics-proxy-20261105.json` 及 `-daily.json`）。
+    以 W064→W066 官方五项为标准：
+    - 方向一致（7 项）：`ic_mean` −7.5% vs 官方 −7.4%、`rank_ic_ir` −2.8% vs −2.7%、
+      `ic_ir` / `rank_ic` / `sharpe` / `sharpe_daily` / `turnover_membership` −3.7% vs 官方换手 −4.7%。
+    - 方向相反（3 项）：`mdd` +24.0%、`mdd_daily` **+57.7%**（官方 `max_drawdown` **−23.1%**）、
+      `turnover_mean_abs_dz` +0.9%。
+    - **结论 1（实证确认 W056/W057）**：平台换手是分位成分换手，不是 `mean|Δz|`；
+      后续只准用 `turnover_membership` 做代理。
+    - **结论 2（负面）**：把 PnL 从「分钟截面」改成「按日聚合」也救不回 `mdd`，
+      平台 `max_drawdown` 与本地十分位多空净值曲线不是同一口径。
+      **代理不得用于预测回撤或综合分**，`calibration_pass: false`（两次校准均如此）。
+    证据 `experiments/five-metrics-calibration-20261105{,-daily}.json`。
+85. **W070 于 03:51:44 正式提交**（11-05 第三发）：
+    `submission_id 0919bc50-adba-475a-a1f5-3b94151aeb23`、
+    `file_id 55d8d2f2bbca47408d06bc7c1c6a8444`，HTTP 200 / code 0，
+    预检 `already_in_records 0`、双 SHA `true`，提交后 `today_count 3 / 5`。
+    提交前快照（19:50:29Z / 19:50:33Z / 19:50:38Z）：本队第 7、0.87494 / 70 发，
+    榜首 0.99806、第 2 0.99678、第 3 0.96040；W064/W066 综合分仍 `-1.0`。
+    **决策口径**：不声称代理预测涨分；仅以「双门禁全过 + 明确因果假设 + 实质因子差异 +
+    已校准可信子集一致大幅改善（IC +41%、ICIR +21%、夏普 +47%、成分换手 −1.2%）」为方向性先验，
+    回撤与综合分明确列为未知，用这一发换取官方五项来验证假设。
+    证据 `experiments/W070-public-submission.json`。

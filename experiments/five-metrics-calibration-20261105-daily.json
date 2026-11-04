@@ -1,0 +1,111 @@
+{
+ "purpose": "gate the offline five-metric proxy on a known official pair",
+ "observed_at": "2026-11-05 03:49:52",
+ "window": [
+  "2024-01-02 00:00:00",
+  "2024-01-31 23:59:59"
+ ],
+ "official_delta_pct": {
+  "ic_mean": -0.07402117859430868,
+  "ic_ir": -0.02660776978133695,
+  "turnover": -0.04680254516729626,
+  "max_drawdown": -0.2312916885337147,
+  "sharpe_ratio": -0.026935282229384096
+ },
+ "checks": [
+  {
+   "proxy_key": "ic_mean",
+   "official_key": "ic_mean",
+   "proxy_delta_pct": -0.07506810156999565,
+   "official_delta_pct": -0.07402117859430868,
+   "direction_match": true
+  },
+  {
+   "proxy_key": "ic_ir",
+   "official_key": "ic_ir",
+   "proxy_delta_pct": -0.011112208532466866,
+   "official_delta_pct": -0.02660776978133695,
+   "direction_match": true
+  },
+  {
+   "proxy_key": "rank_ic",
+   "official_key": "ic_mean",
+   "proxy_delta_pct": -0.08626572663542979,
+   "official_delta_pct": -0.07402117859430868,
+   "direction_match": true
+  },
+  {
+   "proxy_key": "rank_ic_ir",
+   "official_key": "ic_ir",
+   "proxy_delta_pct": -0.027845578308058103,
+   "official_delta_pct": -0.02660776978133695,
+   "direction_match": true
+  },
+  {
+   "proxy_key": "sharpe",
+   "official_key": "sharpe_ratio",
+   "proxy_delta_pct": -0.14606396234172,
+   "official_delta_pct": -0.026935282229384096,
+   "direction_match": true
+  },
+  {
+   "proxy_key": "sharpe_daily",
+   "official_key": "sharpe_ratio",
+   "proxy_delta_pct": -0.1647714053219033,
+   "official_delta_pct": -0.026935282229384096,
+   "direction_match": true
+  },
+  {
+   "proxy_key": "mdd",
+   "official_key": "max_drawdown",
+   "proxy_delta_pct": 0.24043516893971564,
+   "official_delta_pct": -0.2312916885337147,
+   "direction_match": false
+  },
+  {
+   "proxy_key": "mdd_daily",
+   "official_key": "max_drawdown",
+   "proxy_delta_pct": 0.5768428077417209,
+   "official_delta_pct": -0.2312916885337147,
+   "direction_match": false
+  },
+  {
+   "proxy_key": "turnover_mean_abs_dz",
+   "official_key": "turnover",
+   "proxy_delta_pct": 0.009275180904902059,
+   "official_delta_pct": -0.04680254516729626,
+   "direction_match": false
+  },
+  {
+   "proxy_key": "turnover_membership",
+   "official_key": "turnover",
+   "proxy_delta_pct": -0.036589223608008446,
+   "official_delta_pct": -0.04680254516729626,
+   "direction_match": true
+  }
+ ],
+ "core_direction_matches": 4,
+ "core_total": 5,
+ "turnover_proxy_verdict": {
+  "turnover_mean_abs_dz": false,
+  "turnover_membership": true
+ },
+ "calibration_pass": false,
+ "w070_prediction": {
+  "candidate": "W070",
+  "proxy_delta_pct_vs_w064": {
+   "ic_mean": 0.4101100435038074,
+   "ic_ir": 0.20549349055791974,
+   "rank_ic": 0.46194385885105443,
+   "rank_ic_ir": 0.20372500535283014,
+   "sharpe": 0.472738568851459,
+   "sharpe_daily": 0.4084968914106305,
+   "mdd": -0.5053593469971192,
+   "mdd_daily": -0.09865514906903719,
+   "turnover_mean_abs_dz": -0.019846222193212665,
+   "turnover_membership": -0.01233456463859927
+  },
+  "note": "relative to W064 on the same 2024-01 window; magnitudes are NOT official-scale, directions only"
+ },
+ "decision_rule": "If calibration_pass is false, the proxy MUST NOT be used to justify any submission. If true, use only direction agreement across all core metrics plus a turnover proxy that matches the official turnover direction."
+}
