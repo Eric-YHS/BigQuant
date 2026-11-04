@@ -1,0 +1,16 @@
+{
+ "candidate": "W059",
+ "base": "submissions/W046-20261103-prepared/W046.ipynb",
+ "added_cell": "expanding-window fresh head: HistGradientBoosting on 2024 features, predict 2025, blend weight 0.35, fail-safe",
+ "params": {
+  "FRESH_CUTOFF": "2024-12-31",
+  "FRESH_WEIGHT": 0.35,
+  "FRESH_ROUNDS": 60,
+  "FRESH_LEAVES": 31
+ },
+ "file_sha256": "2d293df1fa3f7673768e22fc728c0cdc45e01e55ff472ee09383858d91392685",
+ "code_sha256": "65019ffc21918c51ad9f85a07a7ab016e9243c56d271182543acee6bbcaca44f",
+ "cells": 8,
+ "prepared_at": "2026-11-04T13:12+08:00",
+ "risk": "任一环节失败（无 sklearn / 面板太小 / 合并为空）都原样返回冻结因子，最坏等于 W046"
+}
