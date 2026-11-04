@@ -1,0 +1,32 @@
+{
+ "candidate": "W062",
+ "derived_from": "submissions/W060-20261105-prepared/W060.ipynb",
+ "frozen_source_modified": false,
+ "fixes": [
+  "EXPOSURE_CALENDAR_SIGNATURE",
+  "EXPOSURE_CALENDAR_FROM_PREDICTION",
+  "EXPOSURE_CALL_SITE"
+ ],
+ "fix_detail": [
+  {
+   "fix": "EXPOSURE_CALENDAR_FROM_PREDICTION",
+   "reason": "W060 empirical end_date-extension test FAIL: 3136 rows (one trading day) changed because the exposure-only trading-day calendar cannot reach the final requested section.",
+   "before": "    days = _npr.sort(frame['day'].unique())",
+   "after": "    days = np.sort(np.unique(np.concatenate([exposure_days, trade_days])))  # trade_days from the prediction frame"
+  },
+  {
+   "fix": "EXPOSURE_CALL_SITE",
+   "before": "exposure = _head_exposure(lo, end)",
+   "after": "trade_days = np.sort(frame['day'].unique()); exposure = _head_exposure(lo, end, trade_days)"
+  }
+ ],
+ "inherits": [
+  "EXPOSURE_LAG_DIRECTION (W060)",
+  "NO_FUTURE_QUERY_UPPER_BOUND (W060)"
+ ],
+ "cells": 6,
+ "file_bytes": 1678460,
+ "file_sha256": "f3e0df4e80fe09613d8ec8bb524193b2c2cf3ba5de7bc3dcf4648dc01c28089c",
+ "code_sha256": "d6aa30edb59d59f46f759788b9dd860e56f1ed93a12039fe2f1bc99e9af4e70c",
+ "causal_audit": "pending (run scripts/audit_causality.py)"
+}

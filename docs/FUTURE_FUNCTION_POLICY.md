@@ -30,6 +30,11 @@
 6. **全样本统计量**：用整段（含未来）面板计算 mean/std/rank/分位阈值、用未来数据拟合的 neutralize 系数、
    用未来收益调参或选参。
 7. **跨截面回填**：用 `t+1` 的因子/价格去修 `t` 的因子（`t ← t-1` 是合法的，`t ← t+1` 不是）。
+8. **因子依赖请求上界**：同一个 `(date, instrument)` 在 `main(start, end_short)` 与
+   `main(start, end_long)` 中必须逐位相同。延长 `end_date` 若改变了既有日期的取值，
+   说明实现依赖请求窗口尾部。典型成因是把「数据查询返回的日期列表」当成交易日历，
+   使末尾截面够不到 `d+RISK_LAG` 映射。这条由 `scripts/validate_candidate_runtime.py`
+   的 `future` 模式实证检验，静态审计查不出来。
 
 **合法且鼓励的**：`shift(x, +k)`（正 k = 取过去第 k 行）、日内前缀累计（09:31→当前槽）、
 `1130 ← 1115` 这类**从过去槽回填当前槽**、因果 EWMA、只用同一时刻全部标的的截面标准化、
@@ -180,11 +185,42 @@ W057 W058 W059
 - `file_sha256 b2d3868bf7d414fa3290a499e52c133663983b2cfa843948e9f2487113727982`；
 - `code_sha256 0e2bf5386db66aa396c242468858ba7e15c944632d812706c799d51436d6a3f1`；
 - 审计结论：**PASS**（`scripts/audit_causality.py`，2026-11-05）。
+- **但运行期实证前视检验 FAIL**（`future` 模式，2026-11-05 00:36）：
+  延长 `end_date` 改变了 1 个交易日共 3 136 行的因子值。根因见 §2.5。
+  **W060 保留为证据，不得提交。**
+
+### 5.1 W062：边界安全的首个可提交基线（现行）
+
+`submissions/W062-20261105-prepared/W062.ipynb`，由冻结的 W060 派生
+（`scripts/fix_boundary.py`），继承两处因果修复，另修第三个问题：
+
+**§2.5 `EXPOSURE_CALENDAR_FROM_PREDICTION`（W060 残留）**
+
+```python
+# W060：交易日历只来自暴露查询返回的行；请求末尾那天在短窗口里没有被映射
+days = np.sort(frame['day'].unique())
+shift = {d: days[i + RISK_LAG] for i, d in enumerate(days)
+         if i + RISK_LAG < len(days)}
+
+# W062：日历 = 暴露快照日 ∪ 预测截面日（取自预测 frame，全部 <= end_date）
+days = np.sort(np.unique(np.concatenate([
+    np.asarray(frame['day'].unique(), dtype='datetime64[ns]'),
+    np.asarray(trade_days, dtype='datetime64[ns]')])))
+trade_days = np.sort(pd.to_datetime(frame['date']).dt.normalize().unique())
+exposure = _head_exposure(lo, end, trade_days)
+```
+
+这样最后一个预测截面也能被 `d -> d+2` 映射命中，且**不读取任何未来行**：
+所有预测日都在请求窗口内，映射到的暴露仍是 2 个交易日前的快照。
+W062 `file_sha256 f3e0df4e…`、`code_sha256 d6aa30ed…`，静态审计 PASS。
 
 允许的后续派生（仍须逐个过审计）：
 
-- `W061 = W060 + RISK_INDUSTRY=False`（承接原 W058 的研究问题）；
-- 任何新候选必须以 **W060 或更新的 PASS 候选**为父本，不得回到 W046/W058/W059。
+- `W063 = W062 + RISK_INDUSTRY=False`（承接原 W058 的研究问题）。
+  早前从 W060 派生的 `W061` 因父本未通过运行期前视检验，一并**降级为封存、不得提交**；
+  其云端文件与提交配置保留作证据。
+- 任何新候选必须以 **W062 或更新的「静态审计 PASS + 运行期前视检验 PASS」候选**为父本，
+  不得回到 W046/W058/W059/W060/W061。静态 PASS 与运行期 PASS 必须同时具备。
 
 ---
 

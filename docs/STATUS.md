@@ -451,3 +451,25 @@ B 案（没降）回退 W050 / W049 / W051。
 52. 提交门禁更新：每次提交前跑 `scripts/audit_causality.py`，PASS 才上传；
     `experiments/<candidate>-public-submission.json` 必须记录 `causal_audit: PASS` 与观测时间。
     相关一次性自动化已全部 `PAUSED`，恢复前须把门禁写入 prompt。
+
+## 11-05 00:40 追加（运行期实证检验发现第三个问题，W060 不出场）
+
+53. 云端工作室 00:15 自动重启成功（`running`，有效期到 02:15），因此可以在授权空间里**真跑验证**，
+    不必拿提交当实验。新增 `scripts/validate_candidate_runtime.py`（`short / future / full / compare`），
+    其中 `future` 是**实证前视检验**：同一 `start_date` 分别以 `end_short` / `end_long` 调用 `main()`，
+    逐行比对重叠 `(date, instrument)`。因果因子在重叠区必须逐位相同。
+54. **W060 三组边界请求全部通过实质检查**（`experiments/w060-runtime-short-20261105.json`）：
+    2021-01 / 2024-01—02 / 2025-12 共 62 720 / 116 032 / 68 320 行，三列精确、
+    16 个日内槽齐全（含 1500 后缀）、重复键 / NaN / Inf / 越界行全为 0、每截面 194—196 只，
+    `HEAD_NEUTRAL` 覆盖全部截面。初版报告 FAIL 只是校验脚本把元旦休市误判成缺前缀，已修。
+55. **实证前视检验把 W060 判 FAIL**：`end=2024-01-31` 与 `end=2024-03-29` 两次运行，
+    重叠 68 992 行中有 **3 136 行变化**（= 1 个交易日 × 16 槽 × 196 标的），
+    `max_abs_diff 1.9867`、`corr 0.9954`。根因：**W060 修好了暴露映射的因果方向，
+    但交易日日历仍只取自暴露查询返回的行**；请求末尾那天在短窗口里够不到 `d+2` 映射，
+    于是最后一个截面的中性化随 `end_date` 改变。这不是读取未来数据，但**因子依赖请求上界**，
+    违反「同刻逐行一致性」，不能作为基线提交。
+56. 新建 `scripts/fix_boundary.py`，从冻结的 W060 派生 **W062**：把交易日日历改为
+    「暴露快照日 ∪ 预测截面日」（`np.unique(np.concatenate([...]))`），并把 `trade_days`
+    从预测 frame 传入 `_head_exposure`。所有预测日 ≤ `end_date`，映射到的暴露仍是 2 个交易日前，
+    不读取未来行。W062 `file_sha256 f3e0df4e…`、`code_sha256 d6aa30ed…`，静态审计 PASS。
+    **W060 保留为证据但不再作为提交候选；11-05 首发改为 W062（待运行期检验确认）。**

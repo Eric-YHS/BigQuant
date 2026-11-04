@@ -3549,5 +3549,101 @@
     "meaning": "1130/1500 windows anchored to the last legal minute"
    }
   ]
+ },
+ {
+  "file": "submissions/W061-20261105-prepared/W061.ipynb",
+  "candidate": "W061",
+  "cells": 7,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W062-20261105-prepared/W062.ipynb",
+  "candidate": "W062",
+  "cells": 7,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W063-20261105-prepared/W063.ipynb",
+  "candidate": "W063",
+  "cells": 7,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
  }
 ]

@@ -93,11 +93,18 @@ def overlap_diff(a, b, tolerance=1e-6):
     b["instrument"] = b["instrument"].astype(str)
     m = a.merge(b, on=["date", "instrument"], how="inner", suffixes=("_a", "_b"))
     d = (m["factor_a"].to_numpy(float) - m["factor_b"].to_numpy(float))
+    changed = np.abs(d) > tolerance
+    by_date = (m.assign(_changed=changed, _day=m["date"].dt.strftime("%Y-%m-%d"))
+               .groupby("_day")["_changed"].agg(["sum", "size"]))
+    changed_dates = by_date.loc[by_date["sum"] > 0].sort_values("sum", ascending=False)
     return {"overlap_rows": int(len(m)),
             "rows_a": int(len(a)), "rows_b": int(len(b)),
             "max_abs_diff": float(np.max(np.abs(d))) if len(d) else None,
             "mean_abs_diff": float(np.mean(np.abs(d))) if len(d) else None,
-            "changed_rows_gt_tol": int(np.sum(np.abs(d) > tolerance)),
+            "changed_rows_gt_tol": int(np.sum(changed)),
+            "changed_dates": [{"day": str(k), "changed_rows": int(v["sum"]),
+                               "rows": int(v["size"])}
+                              for k, v in changed_dates.head(12).iterrows()],
             "corr": float(np.corrcoef(m["factor_a"], m["factor_b"])[0, 1]) if len(d) > 2 else None,
             "tolerance": tolerance}
 

@@ -1,0 +1,39 @@
+{
+ "candidate": "W063",
+ "derived_from": "submissions/W062-20261105-prepared/W062.ipynb",
+ "frozen_source_modified": false,
+ "fixes": [
+  "EXPOSURE_CALENDAR_SIGNATURE",
+  "EXPOSURE_CALENDAR_FROM_PREDICTION",
+  "EXPOSURE_CALL_SITE"
+ ],
+ "fix_detail": [
+  {
+   "fix": "EXPOSURE_CALENDAR_FROM_PREDICTION",
+   "reason": "W060 empirical end_date-extension test FAIL: 3136 rows (one trading day) changed because the exposure-only trading-day calendar cannot reach the final requested section.",
+   "before": "    days = _npr.sort(frame['day'].unique())",
+   "after": "    days = np.sort(np.unique(np.concatenate([exposure_days, trade_days])))  # trade_days from the prediction frame"
+  },
+  {
+   "fix": "EXPOSURE_CALL_SITE",
+   "before": "exposure = _head_exposure(lo, end)",
+   "after": "trade_days = np.sort(frame['day'].unique()); exposure = _head_exposure(lo, end, trade_days)"
+  }
+ ],
+ "inherits": [
+  "EXPOSURE_LAG_DIRECTION (W060)",
+  "NO_FUTURE_QUERY_UPPER_BOUND (W060)"
+ ],
+ "cells": 6,
+ "file_bytes": 1678461,
+ "file_sha256": "cf40aa4b1dac582bdf4f2e6b789f70b097c8dc3359b0fe91f204c5d1ee5eedac",
+ "code_sha256": "5319d6a598e43678534ed6a71ee095d6675a4401a153ced573c6d191aeddcced",
+ "causal_audit": "pending",
+ "overrides": {
+  "RISK_INDUSTRY": "False"
+ },
+ "override_hits": {
+  "RISK_INDUSTRY": 1
+ },
+ "purpose": "Clean-baseline derivative: disable industry dummy neutralisation; inherits all three W062 causality fixes."
+}
