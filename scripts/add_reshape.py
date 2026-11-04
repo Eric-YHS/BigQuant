@@ -18,7 +18,7 @@ from pathlib import Path
 CELL = '''# --- monotone turnover reshape (appended cell) ---
 import numpy as _rs_np
 
-RESHAPE_Q = 2.5
+RESHAPE_Q = __Q__
 _rs_inner_main = main
 
 
@@ -44,14 +44,14 @@ def main(datasources, start_date, end_date):
 MARK = "monotone turnover reshape"
 
 
-def main(src: str, dst: str) -> None:
+def main(src: str, dst: str, q: float = 2.5) -> None:
     nb = json.loads(Path(src).read_text(encoding="utf-8"))
     for c in nb["cells"]:
         if MARK in "".join(c["source"]):
             raise SystemExit("cell already present")
     nb["cells"].append({"cell_type": "code", "execution_count": None,
                         "id": "reshape", "metadata": {}, "outputs": [],
-                        "source": CELL.splitlines(keepends=True)})
+                        "source": CELL.replace("__Q__", repr(float(q))).splitlines(keepends=True)})
     Path(dst).parent.mkdir(parents=True, exist_ok=True)
     Path(dst).write_text(json.dumps(nb, ensure_ascii=False), encoding="utf-8")
     print("wrote", dst, "cells", len(nb["cells"]),
@@ -59,4 +59,4 @@ def main(src: str, dst: str) -> None:
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+    main(sys.argv[1], sys.argv[2], float(sys.argv[3]) if len(sys.argv) > 3 else 2.5)

@@ -1,0 +1,9 @@
+{
+ "candidate": "W057",
+ "base": "submissions/W046-20261103-prepared/W046.ipynb",
+ "added_cell": "no-trade band, BAND=0.25",
+ "file_sha256": "bb0e0f1c7b68d9cfe3886133e8f4f9b943140c4143333561955061182c0d9ac4",
+ "code_sha256": "da87fe56747732fa484b67d1b097f22f4362057387f32a9d123c31f1abad74b1",
+ "cells": 8,
+ "prepared_at": "2026-11-04T13:05+08:00"
+}

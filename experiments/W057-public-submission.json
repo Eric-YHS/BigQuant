@@ -1,0 +1,42 @@
+{
+ "candidate": "W057",
+ "submitted_at": "2026-11-04 13:00:21+0800",
+ "submission_id": null,
+ "file_id": "c7cc13ba3fde411db5def90121967acc",
+ "cloud_file_sha256": "bb0e0f1c7b68d9cfe3886133e8f4f9b943140c4143333561955061182c0d9ac4",
+ "prepared_code_sha256": "da87fe56747732fa484b67d1b097f22f4362057387f32a9d123c31f1abad74b1",
+ "design": "W046 原配 + 无交易带 BAND=0.25：某标的的新分值若与上一截面相差不到 0.25 个标准差，就沿用上一截面的值；随后逐截面标准化。只改时间维度，不改截面形状。",
+ "offline_lab": {
+  "band_0.10": {
+   "ic": 0.0524,
+   "ic_ir": 0.8327,
+   "turnover": 0.5703
+  },
+  "band_0.20": {
+   "ic": 0.0523,
+   "ic_ir": 0.828,
+   "turnover": 0.5578
+  },
+  "band_0.25": {
+   "ic": 0.0522,
+   "ic_ir": 0.823,
+   "turnover": 0.545
+  },
+  "band_0.30": {
+   "ic": 0.052,
+   "ic_ir": 0.8204,
+   "turnover": 0.5424
+  },
+  "note": "换手分解：隔夜步占全部步数 19%、占总 |Δz| 的 23.3%（隔夜 0.705 vs 日内 0.546）。"
+ },
+ "expectation": {
+  "ic_mean": "≈0.0498",
+  "ic_ir": "≈0.843",
+  "turnover": "0.545—0.555",
+  "max_drawdown": "≈0.063",
+  "sharpe_ratio": "≈32.7",
+  "score": "0.885 上下"
+ },
+ "public_score": null,
+ "status": "awaiting_score"
+}
