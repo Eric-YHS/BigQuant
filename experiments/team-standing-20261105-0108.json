@@ -1,0 +1,164 @@
+{
+ "observed_at": "2026-11-04T17:08:01.786Z",
+ "status": 200,
+ "total": 531,
+ "keys": [
+  "type",
+  "user_id",
+  "school",
+  "public_score",
+  "private_score",
+  "submission_count",
+  "last_submission_time",
+  "rank"
+ ],
+ "top": [
+  {
+   "rank": 1,
+   "name": null,
+   "type": "individual",
+   "school": "广州职业技术大学",
+   "score": "0.99805",
+   "n": 6,
+   "last": "2026-11-04T21:03:01.747929"
+  },
+  {
+   "rank": 2,
+   "name": "Divinesys Capital",
+   "type": "team",
+   "school": null,
+   "score": "0.99675",
+   "n": 12,
+   "last": "2026-10-31T11:52:52.621659"
+  },
+  {
+   "rank": 3,
+   "name": null,
+   "type": "individual",
+   "school": "广州职业技术大学",
+   "score": "0.96040",
+   "n": 2,
+   "last": "2026-11-04T12:52:03.658792"
+  },
+  {
+   "rank": 4,
+   "name": "小奶龙爱交易",
+   "type": "team",
+   "school": null,
+   "score": "0.91704",
+   "n": 32,
+   "last": "2026-11-02T18:16:18.198015"
+  },
+  {
+   "rank": 5,
+   "name": "千言万语感谢洗菜",
+   "type": "team",
+   "school": null,
+   "score": "0.91653",
+   "n": 12,
+   "last": "2026-11-04T20:42:50.429791"
+  },
+  {
+   "rank": 6,
+   "name": "技能量化就是在传统量化的基础上加入技能",
+   "type": "team",
+   "school": null,
+   "score": "0.90611",
+   "n": 14,
+   "last": "2026-11-03T11:16:21.412062"
+  },
+  {
+   "rank": 7,
+   "name": "奶家人永不屈服",
+   "type": "team",
+   "school": null,
+   "score": "0.87452",
+   "n": 68,
+   "last": "2026-11-04T13:00:21.937390"
+  },
+  {
+   "rank": 8,
+   "name": "T1",
+   "type": "team",
+   "school": null,
+   "score": "0.84791",
+   "n": 12,
+   "last": "2026-11-05T01:06:03.605347"
+  },
+  {
+   "rank": 9,
+   "name": null,
+   "type": "individual",
+   "school": "对外经济贸易大学",
+   "score": "0.80536",
+   "n": 19,
+   "last": "2026-11-01T21:24:19.526324"
+  },
+  {
+   "rank": 10,
+   "name": "前十组",
+   "type": "team",
+   "school": null,
+   "score": "0.77842",
+   "n": 13,
+   "last": "2026-11-04T20:48:19.028640"
+  },
+  {
+   "rank": 11,
+   "name": null,
+   "type": "individual",
+   "school": "浙江大学",
+   "score": "0.74524",
+   "n": 14,
+   "last": "2026-11-04T18:26:42.916414"
+  },
+  {
+   "rank": 12,
+   "name": "这次一定队",
+   "type": "team",
+   "school": null,
+   "score": "0.72700",
+   "n": 10,
+   "last": "2026-10-25T21:37:09.847478"
+  },
+  {
+   "rank": 13,
+   "name": "67",
+   "type": "team",
+   "school": null,
+   "score": "0.71115",
+   "n": 12,
+   "last": "2026-10-30T00:03:55.889456"
+  },
+  {
+   "rank": 14,
+   "name": "quanting",
+   "type": "team",
+   "school": null,
+   "score": "0.70475",
+   "n": 36,
+   "last": "2026-11-04T22:10:07.259842"
+  },
+  {
+   "rank": 15,
+   "name": "Alpha Architects",
+   "type": "team",
+   "school": null,
+   "score": "0.67443",
+   "n": 36,
+   "last": "2026-11-04T21:34:23.495534"
+  }
+ ],
+ "mine": [
+  {
+   "rank": 7,
+   "name": "奶家人永不屈服",
+   "type": "team",
+   "school": null,
+   "score": "0.87452",
+   "n": 68,
+   "last": "2026-11-04T13:00:21.937390"
+  }
+ ],
+ "count": 531
+}

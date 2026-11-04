@@ -1,0 +1,25 @@
+{
+ "candidate": "W066",
+ "derived_from": "submissions/W064-20261105-prepared/W064.ipynb",
+ "frozen_source_modified": false,
+ "inherits": [
+  "EXPOSURE_LAG_DIRECTION (W060)",
+  "NO_FUTURE_QUERY_UPPER_BOUND (W060)",
+  "EXPOSURE_CALENDAR_FROM_PREDICTION (W062)",
+  "TILT_CARRIER_ROWS (W064)"
+ ],
+ "cells": 6,
+ "file_bytes": 1679828,
+ "file_sha256": "125132087c7afb5cdad6e116c2d71330a092a6f51da0e09bcac315102a43b721",
+ "code_sha256": "2fe05deccc2be5c8dc4983828234a3508618b619a1a8c2767e1e30fa6901e33e",
+ "overrides": {
+  "TRIM_MIDDLE": "0.25"
+ },
+ "override_hits": {
+  "TRIM_MIDDLE": 1
+ },
+ "purpose": "W050 (trim 0.39) raised IC but worsened turnover +0.0115 and DD +0.0070 and lost 0.0018 score. Hypothesis: the trim axis is monotone decreasing in our favour; try 0.25 to lower turnover/DD at a small IC cost, since IC has ~zero marginal score value on this team.",
+ "causal_audit": {
+  "verdict": "pending"
+ }
+}

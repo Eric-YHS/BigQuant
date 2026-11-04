@@ -1,0 +1,58 @@
+{
+ "candidate": "W064",
+ "status": "prepared_pending_five_year_check",
+ "submitted_at": null,
+ "submission_id": null,
+ "file_id": null,
+ "cloud_subpath": "work/round13_zr/W064.ipynb",
+ "cloud_file_sha256": "0c77de4bf28ca895c21481e7aa3c19a37cbea25091781b2328ad53d1d7eb72f8",
+ "prepared_code_sha256": "cc05e671bb2287c1788cb02bec62bd9ea8b0b37a87bd3cb537e58800ba4a8b2d",
+ "design": "项目第一个无未来函数基线。父本 W046（冻结）→ W060（修暴露映射方向 days[i+RISK_LAG]、把辅助收益查询上界收紧到 end_date）→ W062（暴露交易日历改为快照日∪预测截面日）→ W064（_tilt_vol 对收益表缺失的尾部预测日补 return_rate=NaN 的载体行，使 rolling.std().shift(2) 有处可落）。三处修复共同保证同一 (date, instrument) 不随 end_date 延长而改变。",
+ "causal_audit": {
+  "verdict": "PASS",
+  "command": "python scripts/audit_causality.py submissions/W064-20261105-prepared/W064.ipynb",
+  "observed_at": "2026-11-05T01:06:00+08:00",
+  "output": "audited 1 notebooks | FAIL 0 | PASS 1"
+ },
+ "lookahead_test": {
+  "verdict": "PASS",
+  "report": "experiments/w064-runtime-future-20261105.json",
+  "command": "python3 validate_candidate_runtime3.py W064.ipynb future w064_future.json",
+  "observed_at": "2026-11-05T01:07:08+08:00",
+  "overlap_rows": 68992,
+  "max_abs_diff": 0.0,
+  "mean_abs_diff": 0.0,
+  "changed_rows_gt_tol": 0,
+  "changed_dates": [],
+  "corr": 1.0,
+  "tolerance": 1e-06,
+  "note": "短窗口 2024-01-02..2024-01-31 与长窗口延到 2024-03-29 的重叠行逐位相同；W060/W062 曾在此检验 FAIL（3136 行变化、max_abs_diff 1.9867）。"
+ },
+ "boundary_requests": {
+  "verdict": "PASS",
+  "report": "experiments/w064-runtime-short-20261105.json",
+  "cases": [
+   {"case": "early", "rows": 62720, "sections": 320, "all_checks_pass": true},
+   {"case": "middle", "rows": 116032, "sections": 592, "all_checks_pass": true},
+   {"case": "late", "rows": 68320, "sections": 352, "all_checks_pass": true}
+  ]
+ },
+ "five_year_coverage": {
+  "verdict": "PENDING",
+  "report": null,
+  "years": []
+ },
+ "pre_submit_snapshot": {
+  "quota": {"observed_at": "2026-11-04T17:07:57.251Z", "today": "2026-11-05", "today_count": 0, "limit": 5},
+  "leaderboard": {"observed_at": "2026-11-04T17:08:01.786Z", "total": 531,
+                  "mine": {"rank": 7, "score": "0.87452", "submissions": 68},
+                  "first": {"score": "0.99805", "submissions": 6},
+                  "second": {"name": "Divinesys Capital", "score": "0.99675"},
+                  "third": {"score": "0.96040"}},
+  "note": "0.87452 是含未来函数的历史最佳分，不是干净基线分；W064 出分后必须重新定位，不得跨口径比较。"
+ },
+ "public_score": null,
+ "public_score_data": null,
+ "score_epoch": null,
+ "verdict": null
+}
