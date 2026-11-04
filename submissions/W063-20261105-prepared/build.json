@@ -28,7 +28,14 @@
  "file_bytes": 1678461,
  "file_sha256": "cf40aa4b1dac582bdf4f2e6b789f70b097c8dc3359b0fe91f204c5d1ee5eedac",
  "code_sha256": "5319d6a598e43678534ed6a71ee095d6675a4401a153ced573c6d191aeddcced",
- "causal_audit": "pending",
+ "causal_audit": {
+  "verdict": "PASS",
+  "observed_at": "2026-11-05T00:46:00+0800",
+  "command": "python scripts/audit_causality.py submissions/W063-20261105-prepared/W063.ipynb",
+  "exit_code": 0,
+  "blocking": [],
+  "note": "inherits all three W062 causality fixes; only RISK_INDUSTRY toggled"
+ },
  "overrides": {
   "RISK_INDUSTRY": "False"
  },
