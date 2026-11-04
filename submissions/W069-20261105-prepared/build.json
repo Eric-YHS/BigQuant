@@ -20,6 +20,11 @@
  },
  "purpose": "Third/fourth point on the clean-base risk dial. W064 trim 0.35 -> turnover 0.5639 / DD 0.0891 / IC 0.0461; W066 trim 0.25 -> turnover 0.5375 / DD 0.0685 / IC 0.0427. Trim 0.0 brackets the optimum on the turnover/DD axis.",
  "causal_audit": {
-  "verdict": "pending"
- }
+  "verdict": "PASS",
+  "static": "audited 1 notebooks | FAIL 0 | PASS 1",
+  "runtime_future": "experiments/w069-runtime-future-20261105.json: verdict PASS, changed_rows_gt_tol 0, corr 1.0",
+  "boundary_requests": "experiments/w069-runtime-short-20261105.json: verdict PASS",
+  "observed_at": "2026-11-05T03:16:57+08:00"
+ },
+ "submission_decision": "HOLD: local-gradient analysis predicts further trim reduction is score-neutral to negative; do not spend a slot while composite scores are unavailable."
 }

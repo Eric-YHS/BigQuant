@@ -1,0 +1,27 @@
+{
+ "purpose": "同刻差分反解综合分对五项的局部梯度，用来判断 W066 及更小裁切档位的净值符号；平台综合分批次延迟期间只能靠这个做决策。",
+ "observed_at": "2026-11-05T03:20:00+08:00",
+ "calibration_epoch": "2026-11-04T05:07:00Z（同一快照）",
+ "reference": {"candidate": "W046", "score": 0.8793,
+   "ic_mean": 0.050072, "ic_ir": 0.851147, "turnover": 0.564878,
+   "max_drawdown": 0.063244, "sharpe_ratio": 32.7806},
+ "deltas": [
+  {"candidate": "W050", "d_score": -0.00174, "d_ic_mean": 0.00174, "d_ic_ir": 0.00815, "d_turnover": 0.01151, "d_max_drawdown": 0.00699, "d_sharpe_ratio": -1.0201},
+  {"candidate": "W054", "d_score": -0.00889, "d_ic_mean": -0.00160, "d_ic_ir": -0.01015, "d_turnover": 0.03902, "d_max_drawdown": 0.00356, "d_sharpe_ratio": -0.0107},
+  {"candidate": "W056", "d_score": -0.05222, "d_ic_mean": -0.00397, "d_ic_ir": -0.22505, "d_turnover": 0.02012, "d_max_drawdown": 0.00736, "d_sharpe_ratio": -3.1121},
+  {"candidate": "W057", "d_score": -0.00038, "d_ic_mean": -0.00058, "d_ic_ir": -0.01125, "d_turnover": -0.00370, "d_max_drawdown": 0.00416, "d_sharpe_ratio": 0.8903}
+ ],
+ "fits": [
+  {"model": "min-norm full (5 coef, 4 eq)", "coef": {"ic_mean": 0.015, "ic_ir": 0.1976, "turnover": -0.1756, "max_drawdown": 0.0019, "sharpe_ratio": 0.00134}, "w066_d_score": -0.00056},
+  {"model": "ICIR+TO+Sharpe", "coef": {"ic_ir": 0.198, "turnover": -0.1759, "sharpe_ratio": 0.0013}, "w066_d_score": -0.00046},
+  {"model": "ICIR+TO+DD+Sharpe", "coef": {"ic_ir": 0.1981, "turnover": -0.1763, "max_drawdown": 0.0039, "sharpe_ratio": 0.0013}, "w066_d_score": -0.00053},
+  {"model": "IC+ICIR+TO+Sharpe", "coef": {"ic_mean": 0.0291, "ic_ir": 0.1971, "turnover": -0.175, "sharpe_ratio": 0.0014}, "w066_d_score": -0.00059},
+  {"model": "DD fixed -0.293 (10-31 regression)", "w066_d_score": -0.00502},
+  {"model": "DD fixed -0.100", "w066_d_score": -0.00211},
+  {"model": "DD fixed 0", "w066_d_score": -0.00059},
+  {"model": "DD fixed +0.100", "w066_d_score": 0.00092}
+ ],
+ "w066_delta_vs_w064": {"d_ic_mean": -0.003414, "d_ic_ir": -0.020671, "d_turnover": -0.026391, "d_max_drawdown": -0.020618, "d_sharpe_ratio": -0.764741},
+ "conclusion": "所有拟合都给出 W066 相对 W064 的综合分变化在 -0.005 到 +0.001 之间（多数约 -0.0005），即近似中性、略偏负。机制是换手改善（约 +0.0046）几乎被 ICIR 与夏普下滑抵消。IC 的局部系数接近 0，与 11-04「IC 边际价值≈0」一致；ICIR 与换手是本队位置上真正有边际的两项。由此推断：继续把裁切降到 0.15 / 0.0 会把同一条权衡推得更远，期望值中性偏负。W068/W069 虽双门禁全过，仍决定 HOLD，不占提交额度。",
+ "caveats": ["4 个方程 5 个未知数，最小范数解不唯一；DD 系数只能靠外部回归假设，故给出多组结果。", "W066 的 Δ 已超出标定范围（ΔDD -0.0206 vs 标定最大 +0.0074），属外推，只能判符号不能判幅度。", "平台综合分批次延迟，无法用实测分验证；结论以官方综合分落地为准。"]
+}
