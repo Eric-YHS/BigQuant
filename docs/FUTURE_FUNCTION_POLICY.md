@@ -266,7 +266,15 @@ daily['tilt_vol'] = (daily.groupby('instrument')['return_rate']
 
 `tilt_vol[t] = rolling_std[t-2]` 从不读取 `return_rate[t]`；所有载体日都 ≤ `end_date`，
 不查询未来行、不消费前向标签。W064 `file_sha256 0c77de4b…`、
-`code_sha256 cc05e671…`，静态审计 PASS；运行期前视检验进行中。
+`code_sha256 cc05e671…`，静态审计 PASS。
+
+**2026-11-05 01:07 云端验证结论：W064 实证前视检验 `PASS`。**
+短窗口 68 992 行 / 长窗口 181 728 行，重叠 68 992 行 `max_abs_diff 0.0`、
+`changed_rows_gt_tol 0`、`changed_dates []`、`corr 1.0`；三组边界请求三例
+`all_checks_pass: true`。`TILT_DIAG hit` 由 W060 短窗口 0.955 变为 **1.000**。
+W064 因此是项目**第一个同时通过静态审计与运行期前视检验的干净候选**，
+证据见 `experiments/w064-runtime-future-20261105.json` 与
+`experiments/w064-runtime-short-20261105.json`。
 
 允许的后续派生（仍须逐个过双门禁）：
 
@@ -280,8 +288,11 @@ daily['tilt_vol'] = (daily.groupby('instrument')['return_rate']
 ## 6. 自动化与留痕
 
 - 所有一次性自动化在 2026-11-05 00:05 前已 `PAUSED`；恢复/新建前必须把
-  「提交前运行 `scripts/audit_causality.py`，FAIL 即停止」写进自动化 prompt。
-- 每次提交的 `experiments/<candidate>-public-submission.json` 必须记录
-  `causal_audit: PASS`、审计命令与观测时间；缺此项视为证据不全。
+  「**双门禁**：① `python scripts/audit_causality.py <notebook>` 得 `PASS`；
+  ② 授权云端空间 `python3 validate_candidate_runtime.py <notebook> future <report>.json`
+  得 `verdict: PASS`；任一 FAIL 立即停止、不得提交」写进自动化 prompt。
+- 每次提交的 `experiments/<candidate>-public-submission.json` 必须同时记录
+  `causal_audit: PASS`（含审计命令与观测时间）与 `lookahead_test: PASS`
+  （含报告路径、`changed_rows_gt_tol: 0`、`max_abs_diff`）；缺任一项视为证据不全。
 - 本规则同时适用于本地离线实验：离线脚本若构造了含未来信息的"改进"，
   不得据此生成提交候选。

@@ -495,3 +495,29 @@ B 案（没降）回退 W050 / W049 / W051。
 60. 门禁升级为**双 PASS**：静态 `scripts/audit_causality.py` PASS +
     运行期 `scripts/validate_candidate_runtime.py future` 模式 PASS。
     只过静态审计的候选不得提交（W060/W062 都是静态 PASS 但运行期 FAIL）。
+
+## 11-05 01:08 追加（W064 双门禁全过，干净基线成立）
+
+61. **W064 实证前视检验 `verdict: PASS`**（云端 `work/w064_future.json`，
+    `started_at 2026-11-05 00:56:18`、`finished_at 01:07:08`）：
+    短窗口 `2024-01-02…2024-01-31` 68 992 行、长窗口延到 `2024-03-29` 181 728 行，
+    重叠 68 992 行 **`max_abs_diff 0.0` / `mean_abs_diff 0.0` /
+    `changed_rows_gt_tol 0` / `changed_dates []` / `corr 1.0`**（tolerance 1e-06）。
+    也就是延长 `end_date` 对既有 `(date, instrument)` 逐位零影响，
+    W060/W062 的 3 136 行变化被彻底消除。日志中 `TILT_DIAG hit=1.000`（W060 为 0.955）
+    证实尾部载体行修复生效。这是项目**第一个通过运行期前视检验的候选**。
+62. **W064 三组边界请求 `verdict: PASS`**：early(2021-01) 62 720 行 / 320 截面 / 27.2s，
+    middle(2024-01~02) 116 032 行 / 592 截面 / 367.9s，late(2025-12) 68 320 行 /
+    352 截面 / 242.2s；三例 `all_checks_pass: true`，列契约严格 `date/instrument/factor`，
+    `dup_keys 0`、`nan 0`、`inf 0`、`outside_request 0`、`prefix_ok`、
+    `intraday_suffix_ok` 全真。证据 `experiments/w064-runtime-short-20261105.json`、
+    `experiments/w064-runtime-future-20261105.json`。
+63. 静态审计复跑 W064/W064 派生 W065 均 `FAIL 0 | PASS 1`；云端双 SHA 回读
+    `file_match true` / `code_match true` / `cells 7`（W064 `0c77de4b…`，
+    W065 `4bced9e6…`）。**W064 正式成为 11-05 首发候选**，只待五年覆盖 `full` 通过。
+64. 提交前快照（观测时间 **2026-11-04T17:07:57.251Z / 17:08:01.786Z**，即北京 11-05 01:07/01:08）：
+    今日 `today 2026-11-05`、`today_count 0 / limit 5`；本队「奶家人永不屈服」
+    **第 7、0.87452、68 发**（最后提交 `2026-11-04T13:00:21.937390`）；
+    榜首个人 0.99805（6 发）、第 2 `Divinesys Capital` 0.99675、第 3 个人 0.96040、
+    第 4 `小奶龙爱交易` 0.91704。531 队/人。**注意：0.87452 是含未来函数的历史分，
+    不是干净基线分；W064 出分后必须重新定位，不得跨口径比较。**
