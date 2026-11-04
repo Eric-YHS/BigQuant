@@ -1,0 +1,187 @@
+{
+ "notebook": "W046.ipynb",
+ "mode": "compare",
+ "started_at": "2026-11-05 01:29:04",
+ "cases": [],
+ "cells_loaded": true,
+ "other_notebook": "W064.ipynb",
+ "window": [
+  "2024-01-02 00:00:00",
+  "2024-01-31 23:59:59"
+ ],
+ "self": {
+  "rows": 68992,
+  "columns": [
+   "date",
+   "instrument",
+   "factor"
+  ],
+  "sections": 352,
+  "instruments": 300,
+  "min_date": "2024-01-02 09:45:00",
+  "max_date": "2024-01-31 15:00:00",
+  "min_names_per_section": 196,
+  "columns_ok": true,
+  "dup_keys": 0,
+  "nan_factor": 0,
+  "inf_factor": 0,
+  "factor_std": 0.9974457174120672,
+  "outside_request": 0,
+  "slots": [
+   "0945",
+   "1000",
+   "1015",
+   "1030",
+   "1045",
+   "1100",
+   "1115",
+   "1130",
+   "1315",
+   "1330",
+   "1345",
+   "1400",
+   "1415",
+   "1430",
+   "1445",
+   "1500"
+  ],
+  "prefix_ok": true,
+  "intraday_suffix_ok": true,
+  "checks": {
+   "columns_ok": true,
+   "no_dup_keys": true,
+   "no_nan": true,
+   "no_inf": true,
+   "inside_window": true,
+   "non_empty": true,
+   "prefix_ok": true,
+   "intraday_suffix_ok": true
+  },
+  "failed_checks": [],
+  "all_checks_pass": true
+ },
+ "other": {
+  "rows": 68992,
+  "columns": [
+   "date",
+   "instrument",
+   "factor"
+  ],
+  "sections": 352,
+  "instruments": 297,
+  "min_date": "2024-01-02 09:45:00",
+  "max_date": "2024-01-31 15:00:00",
+  "min_names_per_section": 196,
+  "columns_ok": true,
+  "dup_keys": 0,
+  "nan_factor": 0,
+  "inf_factor": 0,
+  "factor_std": 0.9974457174120672,
+  "outside_request": 0,
+  "slots": [
+   "0945",
+   "1000",
+   "1015",
+   "1030",
+   "1045",
+   "1100",
+   "1115",
+   "1130",
+   "1315",
+   "1330",
+   "1345",
+   "1400",
+   "1415",
+   "1430",
+   "1445",
+   "1500"
+  ],
+  "prefix_ok": true,
+  "intraday_suffix_ok": true,
+  "checks": {
+   "columns_ok": true,
+   "no_dup_keys": true,
+   "no_nan": true,
+   "no_inf": true,
+   "inside_window": true,
+   "non_empty": true,
+   "prefix_ok": true,
+   "intraday_suffix_ok": true
+  },
+  "failed_checks": [],
+  "all_checks_pass": true
+ },
+ "diff": {
+  "overlap_rows": 66176,
+  "rows_a": 68992,
+  "rows_b": 68992,
+  "max_abs_diff": 4.924393239053808,
+  "mean_abs_diff": 0.05832490635408102,
+  "changed_rows_gt_tol": 66175,
+  "changed_dates": [
+   {
+    "day": "2024-01-05",
+    "changed_rows": 3090,
+    "rows": 3090
+   },
+   {
+    "day": "2024-01-15",
+    "changed_rows": 3084,
+    "rows": 3084
+   },
+   {
+    "day": "2024-01-11",
+    "changed_rows": 3082,
+    "rows": 3083
+   },
+   {
+    "day": "2024-01-12",
+    "changed_rows": 3080,
+    "rows": 3080
+   },
+   {
+    "day": "2024-01-16",
+    "changed_rows": 3078,
+    "rows": 3078
+   },
+   {
+    "day": "2024-01-04",
+    "changed_rows": 3078,
+    "rows": 3078
+   },
+   {
+    "day": "2024-01-17",
+    "changed_rows": 3078,
+    "rows": 3078
+   },
+   {
+    "day": "2024-01-08",
+    "changed_rows": 3075,
+    "rows": 3075
+   },
+   {
+    "day": "2024-01-09",
+    "changed_rows": 3068,
+    "rows": 3068
+   },
+   {
+    "day": "2024-01-02",
+    "changed_rows": 3067,
+    "rows": 3067
+   },
+   {
+    "day": "2024-01-10",
+    "changed_rows": 3067,
+    "rows": 3067
+   },
+   {
+    "day": "2024-01-29",
+    "changed_rows": 3062,
+    "rows": 3062
+   }
+  ],
+  "corr": 0.9907458624460764,
+  "tolerance": 1e-06
+ },
+ "finished_at": "2026-11-05 01:35:19"
+}
