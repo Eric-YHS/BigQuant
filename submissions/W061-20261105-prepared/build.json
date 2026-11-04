@@ -1,0 +1,42 @@
+{
+ "candidate": "W061",
+ "derived_from": "submissions/W060-20261105-prepared/W060.ipynb",
+ "frozen_source_modified": false,
+ "fixes": [
+  "EXPOSURE_LAG_DIRECTION",
+  "NO_FUTURE_QUERY_UPPER_BOUND"
+ ],
+ "fix_detail": [
+  {
+   "cell": 3,
+   "fix": "EXPOSURE_LAG_DIRECTION",
+   "before": "    days = _npr.sort(frame['day'].unique())\n    shift = {d: days[i - RISK_LAG] for i, d in enumerate(days) if i >= RISK_LAG}\n    frame['day'] = frame['day'].map(shift)",
+   "after": "    days = _npr.sort(frame['day'].unique())\n    # CAUSAL: a risk snapshot is only knowable after its OWN session closes. Attach it to\n    # the SECOND FOLLOWING trading day, so section D consumes the snapshot of D-2 only.\n    # The old d -> days[i-2] mapping gave section D the snapshot of D+2 (look-ahead).\n    shift = {d: days[i + RISK_LAG] for i, d in enumerate(days)\n             if i + RISK_LAG < len(days)}\n    frame['day'] = frame['day'].map(shift)"
+  },
+  {
+   "cell": 4,
+   "fix": "NO_FUTURE_QUERY_UPPER_BOUND",
+   "before": "        hi = _pdt.Timestamp(end_date) + _pdt.Timedelta(days=2)",
+   "after": "        # CAUSAL: never query beyond the requested evaluation window. The rolling\n        # std is already lagged by TILT_LAG_DAYS, so the tail needs no extra future rows.\n        hi = _pdt.Timestamp(end_date)"
+  }
+ ],
+ "cells": 6,
+ "file_bytes": 1679696,
+ "file_sha256": "c7ef27f881062fdcdc2d203b241a5e93cec11a75e6741e21df74664d6f29d7a8",
+ "code_sha256": "c9747ed7e1967332b8c105f97c38668338154a8d9c9e8f663312653fe508e29e",
+ "causal_audit": {
+  "verdict": "PASS",
+  "observed_at": "2026-11-05T00:22:00+0800",
+  "command": "python scripts/audit_causality.py submissions/W061-20261105-prepared/W061.ipynb",
+  "exit_code": 0,
+  "blocking": [],
+  "note": "inherits both W060 causality fixes; only RISK_INDUSTRY toggled"
+ },
+ "overrides": {
+  "RISK_INDUSTRY": "False"
+ },
+ "override_hits": {
+  "RISK_INDUSTRY": 1
+ },
+ "purpose": "Clean-baseline derivative: disable industry dummy neutralisation (40 -> 11 regressors). Inherits W060 causality fixes."
+}

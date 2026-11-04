@@ -1,0 +1,38 @@
+{
+ "candidate": "W060",
+ "derived_from": "submissions/W046-20261103-prepared/W046.ipynb",
+ "frozen_source_modified": false,
+ "fixes": [
+  "EXPOSURE_LAG_DIRECTION",
+  "NO_FUTURE_QUERY_UPPER_BOUND"
+ ],
+ "fix_detail": [
+  {
+   "cell": 3,
+   "fix": "EXPOSURE_LAG_DIRECTION",
+   "before": "    days = _npr.sort(frame['day'].unique())\n    shift = {d: days[i - RISK_LAG] for i, d in enumerate(days) if i >= RISK_LAG}\n    frame['day'] = frame['day'].map(shift)",
+   "after": "    days = _npr.sort(frame['day'].unique())\n    # CAUSAL: a risk snapshot is only knowable after its OWN session closes. Attach it to\n    # the SECOND FOLLOWING trading day, so section D consumes the snapshot of D-2 only.\n    # The old d -> days[i-2] mapping gave section D the snapshot of D+2 (look-ahead).\n    shift = {d: days[i + RISK_LAG] for i, d in enumerate(days)\n             if i + RISK_LAG < len(days)}\n    frame['day'] = frame['day'].map(shift)"
+  },
+  {
+   "cell": 4,
+   "fix": "NO_FUTURE_QUERY_UPPER_BOUND",
+   "before": "        hi = _pdt.Timestamp(end_date) + _pdt.Timedelta(days=2)",
+   "after": "        # CAUSAL: never query beyond the requested evaluation window. The rolling\n        # std is already lagged by TILT_LAG_DAYS, so the tail needs no extra future rows.\n        hi = _pdt.Timestamp(end_date)"
+  }
+ ],
+ "cells": 7,
+ "file_bytes": 1668852,
+ "file_sha256": "b2d3868bf7d414fa3290a499e52c133663983b2cfa843948e9f2487113727982",
+ "code_sha256": "0e2bf5386db66aa396c242468858ba7e15c944632d812706c799d51436d6a3f1",
+ "causal_audit": {
+  "verdict": "PASS",
+  "observed_at": "2026-11-05T00:14:00+0800",
+  "command": "python scripts/audit_causality.py submissions/W060-20261105-prepared/W060.ipynb",
+  "exit_code": 0,
+  "blocking": [],
+  "full_report": "experiments/causality-audit-20261105.json",
+  "full_summary": "audited 99 notebooks | FAIL 50 | PASS 49",
+  "policy": "docs/FUTURE_FUNCTION_POLICY.md",
+  "manual_review": "shift(x,+k) past-only; day_cummean intraday prefix; 1130<-1115 backward-fill; causal EWMA; per-section residualisation; frozen model heads never refit. All causal."
+ }
+}

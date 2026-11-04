@@ -1,6 +1,7 @@
 # Project workflow
 
-- Read `docs/STATUS.md` and `docs/OPEN_QUESTIONS.md` before continuing research.
+- **严禁使用未来函数（look-ahead）。** 这是覆盖性硬规则，优先级高于任何实验计划、排队候选、自动化指令和历史分数。完整定义、已查实的问题、封存清单与例外见 `docs/FUTURE_FUNCTION_POLICY.md`。任何候选提交前必须运行 `python scripts/audit_causality.py <notebook>.ipynb` 并得到 `PASS`；`FAIL` 一律停止提交，不得为用完当日额度而放行，不得把违规代码加回去追旧分数。截面 `t` 的因子只能依赖 `t` 时刻（含）已产生且可获取的信息：`cpt_gifp_2026_exposure` 快照 `D` 只能服务 `D+RISK_LAG` 及以后的截面；`return_rate` 是次日同分钟前向收益，禁止不加正向滞后地当特征；查询上界不得越过 `end_date`；现场 `model.fit()` 必须有显式标签成熟缓冲。**审计 PASS 是必要不充分条件**，新增数据源/跨表 join/现场训练都要人工复核并写入当日日志。
+- Read `docs/STATUS.md`, `docs/OPEN_QUESTIONS.md` and `docs/FUTURE_FUNCTION_POLICY.md` before continuing research.
 - Run market-data calculations in the authorized GIFP BigQuant space. Keep raw market data and individual factor rows there; synchronize source code, public documentation and aggregate evaluation summaries.
 - Obtain minute data through `datasources["bar1m"]` in every entrypoint. Align with the point-in-time official pool.
 - After changing `src/gifp_factor/baseline.py`, run `python scripts/build_notebook.py`, `python scripts/build_candidates.py` and `python -m pytest -q`.

@@ -423,3 +423,31 @@ B 案（没降）回退 W050 / W049 / W051。
     （同快照）。**队内最优仍是 W046 = 0.87930，第 7 名**；榜首 0.99797、第 3 名升到 0.96163。
 45. 11-05 队列已备：**W058**（关掉行业哑变量中性化，参数 40→11，检验中性化是否在吃 alpha）、
     **W059**（提交时现训 2024→2025 的第二模型，0.35 权重并入，全程 try/except 保底）。
+    → **2026-11-05 撤销：两者均含未来函数，已封存，禁止提交。见结论 46—52。**
+
+## 11-05 00:10 追加（未来函数合规整改 —— 覆盖以上全部实验结论）
+
+46. **用户明确指出当前提交用了未来函数**，要求「改一下」并「在本地文档写清楚严禁使用未来函数」。
+    已建立硬规则文件 `docs/FUTURE_FUNCTION_POLICY.md`，并写入 `AGENTS.md` 首条。**合规优先于分数。**
+47. **查实两处实现级未来函数**（W046 及 W011—W059 全部派生）：
+    - `_head_exposure`：`shift = {d: days[i - RISK_LAG] ...}` 把 D 的暴露挂到 D-2 截面，
+      等价于截面 D 使用 D+2 的暴露。`docs/DAILY_20261030.md` / `docs/FIFTEENTH_ROUND.md`
+      声称「滞后 2 日严格因果」，但**代码方向写反**。
+    - `_tilt_vol`：`hi = Timestamp(end_date) + Timedelta(days=2)` 查询越过评估窗口上界。
+    - W059 另有 `UNGUARDED_IN_NOTEBOOK_FIT`：现场训练用前向 `return_rate` 且无标签成熟缓冲。
+48. 新建 `scripts/audit_causality.py`（静态因果审计，含正向契约检查与注释剥离）。
+    2026-11-05 全量：**99 个 Notebook / FAIL 50 / PASS 49**；规则命中
+    `BACKWARD_EXPOSURE_SHIFT` 48、`EXPOSURE_DIRECTION_NOT_CAUSAL` 41、
+    `FUTURE_QUERY_HI` 25、`UNGUARDED_IN_NOTEBOOK_FIT` 3。报告 `experiments/causality-audit-20261105.json`。
+49. 新建 `scripts/fix_causality.py`，从**冻结的** W046 派生 `W060`（不改冻结资产）：
+    `days[i - RISK_LAG] → days[i + RISK_LAG]`；`hi = end_date + 2d → end_date`。
+    W060 `file_sha256 b2d3868b…`、`code_sha256 0e2bf538…`，逐单元 compile 通过，审计 **PASS**。
+    人工复核：`shift(x,+k)` / `day_cummean` / `1130←1115` / 因果 EWMA / 截面内标准化均不含未来信息。
+50. **封存 W011—W059（除 W034 外全部 W 系）**，W058/W059 从 11-05 队列永久移除。
+    11-05 及以后所有候选必须以 W060 或更新的 PASS 候选为父本；`RISK_INDUSTRY=False` 思路改由 W061 承接。
+51. **所有历史分数与 A/B 结论降级为「含未来函数条件下的观测」**：队内最优 W046 = 0.87930、
+    以及 W055/W056/W057 的同快照差值，都**不是干净基线**，不能直接外推到合规版本。
+    需先提交 W060 建立无未来函数基线，再在其上做增量。榜首 0.99797 仍为目标。
+52. 提交门禁更新：每次提交前跑 `scripts/audit_causality.py`，PASS 才上传；
+    `experiments/<candidate>-public-submission.json` 必须记录 `causal_audit: PASS` 与观测时间。
+    相关一次性自动化已全部 `PAUSED`，恢复前须把门禁写入 prompt。
