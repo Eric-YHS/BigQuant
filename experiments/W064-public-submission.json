@@ -84,8 +84,24 @@
   ],
   "note": "同刻对照只能与同一 observed_at 的读数比较；以上三条均为含未来函数的历史提交。"
  },
- "public_score": null,
- "public_score_data": null,
+ "public_score": "-1.00000",
+ "public_score_note": "-1.00000 是评分占位符，不是运行失败（-2.00000 且带 err_msg 才是 Notebook 跑挂）。五项指标已于 02:07:23 落地，综合分待平台百分位重算。原始提交行无 err_msg。",
+ "public_score_data": {
+  "ic_ir": 0.7768688005756547,
+  "ic_mean": 0.04611704285853935,
+  "turnover": 0.5638789505068574,
+  "max_drawdown": 0.08914229124881945,
+  "sharpe_ratio": 28.391801714536907
+ },
+ "metrics_observed_at": "2026-11-04T18:35:49.881Z",
+ "metrics_updated_at": "2026-11-05T02:07:23.052888+08:00",
  "score_epoch": null,
- "verdict": null
+ "compliance_cost_vs_w046": {
+  "snapshot": "2026-11-04T18:35:49.881Z（W046 取同刻 0.87355）",
+  "w046": {"ic_mean": 0.050072, "ic_ir": 0.851147, "turnover": 0.564878, "max_drawdown": 0.063244, "sharpe_ratio": 32.7806},
+  "w064": {"ic_mean": 0.046117, "ic_ir": 0.776869, "turnover": 0.563879, "max_drawdown": 0.089142, "sharpe_ratio": 28.3918},
+  "delta": {"ic_mean": "-7.9%", "ic_ir": "-8.7%", "turnover": "-0.18%", "max_drawdown": "+41.0%", "sharpe_ratio": "-13.4%"},
+  "diagnosis": "换手几乎不变，说明日内 churn 结构没动；IC/ICIR/夏普下降且回撤大幅上升，符合「D-2 滞后风格暴露无法有效中性化、留下风格押注」的解释。W046 的 D+2 暴露是实质性信息泄漏，合规代价真实存在，不能用旧分数当干净基线。"
+ },
+ "verdict": "五项正式指标已出、综合分待落；这份提交的价值是建立项目第一个无未来函数的官方基线，并把合规代价量化。" 
 }

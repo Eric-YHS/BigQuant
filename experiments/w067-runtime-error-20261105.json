@@ -1,0 +1,10 @@
+{
+ "notebook": "round13_zr/W067.ipynb",
+ "mode": "future",
+ "started_at": "2026-11-05 02:34:51",
+ "cases": [],
+ "cells_loaded": true,
+ "error": "Traceback (most recent call last):\n  File \"/home/aiuser/work/validate_candidate_runtime3.py\", line 137, in main\n    a, t1 = run(ns, s, short_end)\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/aiuser/work/validate_candidate_runtime3.py\", line 83, in run\n    f = ns[\"main\"](DATASOURCES, start, end)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<cell5>\", line 9, in main\n  File \"<cell4>\", line 11, in main\n  File \"<cell3>\", line 54, in main\n  File \"<cell2>\", line 141, in main\n  File \"<cell2>\", line 44, in _head_exposure\n  File \"/var/app/enabled/dai/_telemetry.py\", line 128, in wrapper\n  File \"/var/app/enabled/dai/_functions.py\", line 258, in query\nbigdb.bigdb.ParserException: Parser Error: syntax error at or near \",\"\n",
+ "verdict": "ERROR",
+ "finished_at": "2026-11-05 02:36:16"
+}

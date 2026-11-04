@@ -20,6 +20,11 @@
  },
  "purpose": "W050 (trim 0.39) raised IC but worsened turnover +0.0115 and DD +0.0070 and lost 0.0018 score. Hypothesis: the trim axis is monotone decreasing in our favour; try 0.25 to lower turnover/DD at a small IC cost, since IC has ~zero marginal score value on this team.",
  "causal_audit": {
-  "verdict": "pending"
- }
+  "verdict": "PASS",
+  "static": "audited 1 notebooks | FAIL 0 | PASS 1",
+  "runtime_future": "experiments/w066-runtime-future-20261105.json: verdict PASS, changed_rows_gt_tol 0, corr 1.0",
+  "boundary_requests": "experiments/w066-runtime-short-20261105.json: verdict PASS",
+  "observed_at": "2026-11-05T02:10:12+08:00"
+ },
+ "five_year_coverage": "inherited from W064 (same row/coverage structure; TRIM_MIDDLE only changes retained rows, all within-window and causal)"
 }

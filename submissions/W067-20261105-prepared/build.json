@@ -1,0 +1,28 @@
+{
+ "candidate": "W067",
+ "derived_from": "submissions/W064-20261105-prepared/W064.ipynb",
+ "frozen_source_modified": false,
+ "inherits": [
+  "EXPOSURE_LAG_DIRECTION (W060)",
+  "NO_FUTURE_QUERY_UPPER_BOUND (W060)",
+  "EXPOSURE_CALENDAR_FROM_PREDICTION (W062)",
+  "TILT_CARRIER_ROWS (W064)"
+ ],
+ "cells": 6,
+ "file_bytes": 1679775,
+ "file_sha256": "d56dd5d21d602c79ee16270388d63b9d5b446f2b3badef1aeef50c2fc433416d",
+ "code_sha256": "d41979c79b6399d019ada2504e855899072291a600c677df0d8e98d7ebf76219",
+ "overrides": {
+  "RISK_STYLES": "[]"
+ },
+ "override_hits": {
+  "RISK_STYLES": 1
+ },
+ "purpose": "W064 official metrics (ic_mean 0.046117, ic_ir 0.776869, sharpe 28.3918, dd 0.089142) are materially worse than W046 (0.050072 / 0.851147 / 32.7806 / 0.063244) while turnover is unchanged. Hypothesis: with the now-correct causal direction, style exposures are D-2 stale, so residualising against them removes the wrong thing and leaves style bets (DD +41%). Keep only static industry dummies (no staleness), drop all 10 style columns.",
+ "causal_audit": {
+  "verdict": "INVALID_DO_NOT_SUBMIT",
+  "reason": "RISK_STYLES=[] makes _head_exposure build an empty SELECT column list; dai.query raises ParserException: syntax error at or near \",\".",
+  "evidence": "cloud w067_future.json / w067_short.json verdict ERROR (2026-11-05 02:36:16)",
+  "lesson": "静态审计 PASS 不等于运行可用；运行期 future/short 双门禁再次拦下一个不可提交候选。"
+ }
+}
