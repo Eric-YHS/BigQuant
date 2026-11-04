@@ -6,7 +6,7 @@
  "cloud_file_sha256": "a4a1ee36991dc26cb025e2ad2fa345096f0a7460d826e61bb2aa24b5a7d2c351",
  "prepared_code_sha256": "8b3e687f9a646d862c99a833a7317e5cd1acc01bef208f34955a27d3496e4c37",
  "design": "W055：W046 原配，在末尾追加一个把 base 头训练标签换成 z(次日同时点)+z(同日下一槽) 的单元，试图用高信噪比的 15 分钟前向收益把快速成分估准。",
- "public_score": -1.0,
+ "public_score": 0.88301,
  "public_score_data": {
   "ic_ir": 0.8511474490778996,
   "ic_mean": 0.05007241584112206,
@@ -15,17 +15,17 @@
   "sharpe_ratio": 32.780591182543034
  },
  "score_epoch": {
-  "observed_at": "2026-11-04T04:41:05Z",
-  "note": "北京 12:41 首次读到 -1.00000，updated_at 12:41:46.608642+08:00，无 err_msg。五项与 W046 十六位小数完全一致，属继承值而非本次实测。"
+  "observed_at": "2026-11-04T04:52:11Z",
+  "note": "12:41 首次读到 -1.00000（占位符），12:52 落成 0.88301，与同一快照的 W046 完全相同。占位符不是判负。"
  },
- "verdict": "无效（-1.00000）：输出与 W046 逐值重复，被判重复提交。根因是 base 头不重训——fit_slot_weights 命中 YEAR_PARAMETERS 年度快照后直接返回，slot_training_pairs 根本不执行。",
+ "verdict": "零增益：最终 0.88301，与同快照 W046 一分不差，证明输出与 W046 完全一致。根因是 base 头不重训——fit_slot_weights 命中 YEAR_PARAMETERS 年度快照后直接返回，slot_training_pairs 在提交时从不执行。",
  "root_cause": {
   "evidence": "cell 1 偏移 36387：def fit_slot_weights(...): selected = choose_year_snapshot(cutoff); if selected is None: 才走 _rolling_fit_slot_weights(...)",
   "implication": "整条模型层（base 岭回归 + 六个树头 + 新 head）在提交时全部冻结，唯一活着的是后处理单元。"
  },
  "negative_score_semantics": {
-  "-1.00000": "无 err_msg，五项继承上一条且逐位相同 → 输出重复，判无效",
+  "-1.00000": "评分进行中的占位符（带五项继承值），数分钟后被真实分替换；W050 在 00:26 同样出现过",
   "-2.00000": "err_msg: run error: check your code / get code templates in [code] tab → Notebook 跑挂（W022/W028/W031）"
  },
- "cost": "1 发额度，零信息增益（除结构事实之外）。"
+ "cost": "1 发额度，换来一条结构事实（模型层全部冻结），零分数增益。"
 }
