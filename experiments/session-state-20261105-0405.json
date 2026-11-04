@@ -1,0 +1,70 @@
+{
+ "purpose": "Session recovery card. Read this plus AGENTS.md / docs/STATUS.md / docs/DAILY_20261105.md before continuing.",
+ "observed_at": "2026-11-05T04:05:00+08:00",
+ "hard_rules": [
+  "Strictly no look-ahead. Both gates are mandatory before every submission: static `python scripts/audit_causality.py <nb>` PASS AND cloud `validate_candidate_runtime3.py <nb> future <report>` verdict PASS (changed_rows_gt_tol 0).",
+  "Never re-add the violating code to chase the old 0.874 score; W011-W059 are sealed as look-ahead-era observations.",
+  "Never upload .local/, auth state, raw market data, Parquet, caches, keys or private chats. Commit and push all new code/docs/evidence.",
+  "Do not submit to use up quota; wait for official scores before deciding the next shot."
+ ],
+ "account_and_quota": {
+  "team": "奶家人永不屈服",
+  "login_verified": true,
+  "quota_observed_at": "2026-11-04T20:03:43.297Z",
+  "today_count": 3,
+  "limit": 5,
+  "remaining": 2,
+  "leaderboard_observed_at": "2026-11-04T20:03:12.128Z",
+  "mine": {"rank": 7, "score": "0.87498", "submissions": 71},
+  "first": {"score": "0.99807", "submissions": 6},
+  "important": "0.87498 is the legacy W057 score (contains look-ahead), NOT the clean baseline. Do not compare across these two regimes."
+ },
+ "platform_incident": {
+  "symptom": "W064 (submitted 02:03), W066 (02:56), W070 (03:51) all still have public_score -1.00000 at 04:03; all five metrics are complete, no err_msg, updated_at frozen at the moment five metrics landed.",
+  "diagnosis": "Platform composite-score percentile batch stalled, not a Notebook failure (that would be -2.00000 + err_msg). Leaderboard percentiles ARE slowly recomputing (top1 0.99806->0.99807, mine 0.87494->0.87503->0.87498), so the scoring service is partly alive.",
+  "action": "Keep polling. Until composite scores land, only same-snapshot five-metric comparisons are valid. Do NOT cross-snapshot compare composite scores."
+ },
+ "today_submissions": [
+  {"candidate": "W064", "submission_id": "ae68f359-d272-4672-82c7-7fb1940ddb70",
+   "role": "first clean no-look-ahead baseline",
+   "metrics": {"ic_mean": 0.0461170, "ic_ir": 0.7768688, "turnover": 0.5638790,
+               "max_drawdown": 0.0891423, "sharpe_ratio": 28.3918017}},
+  {"candidate": "W066", "submission_id": "3d6bedd8-7e2f-436c-8f19-12bebf688ee1",
+   "role": "trim 0.25 probe; lower turnover/DD but lower IC/ICIR/Sharpe",
+   "metrics": {"ic_mean": 0.0427034, "ic_ir": 0.7561981, "turnover": 0.5374880,
+               "max_drawdown": 0.0685244, "sharpe_ratio": 27.6270605}},
+  {"candidate": "W070", "submission_id": "0919bc50-adba-475a-a1f5-3b94151aeb23",
+   "role": "NEW CLEAN BASELINE: W064 minus all D-2 lagged style exposures (industry neutralisation only), fixes W067 empty-column SQL",
+   "metrics": {"ic_mean": 0.0461178, "ic_ir": 0.7847952, "turnover": 0.5766418,
+               "max_drawdown": 0.0643418, "sharpe_ratio": 29.3932491},
+   "delta_vs_w064": "DD -27.8%, Sharpe +3.5%, ICIR +1.0%, IC flat, turnover +2.3%; DD 0.0643 is close to look-ahead-era W046 0.0632",
+   "evidence": "experiments/W070-public-submission.json"}
+ ],
+ "clean_candidates": {
+  "W065": "dual-gate PASS, RISK_INDUSTRY=False, not submitted",
+  "W068": "dual-gate PASS, trim 0.15, HOLD (gradient says neutral/negative)",
+  "W069": "dual-gate PASS, trim 0.0, HOLD",
+  "W067": "SEALED: runtime SQL ERROR (empty RISK_STYLES column list); superseded by W070",
+  "W070": "dual-gate PASS, submitted, new baseline"
+ },
+ "research_conclusions": [
+  "Parameter tweaking is a dead end (11-04 tested box spans only 0.0146 in composite). Reaching rank 1 (0.998) needs a NEW alpha source.",
+  "Offline five-metric proxy (scripts/eval_five_metrics.py + calibrate_five_metrics.py): calibration_pass FALSE. IC/ICIR/rank IC/Sharpe/membership-turnover directions match on the known W064->W066 pair, but mdd and mdd_daily are reversed and mean|dz| turnover is reversed.",
+  "Platform turnover IS quantile-membership turnover, not mean|delta z| (empirically confirmed). Platform max_drawdown is NOT the local decile long-short equity curve; do not try to fit it again.",
+  "The proxy does NOT extrapolate across structural changes: it predicted W070 IC +41% but official IC was +0.0%. Use it only for coarse screening of same-structure parameter tweaks, never for quantitative prediction or as sole submission justification.",
+  "W070 composite-score extrapolation (experiments/w070-score-extrapolation-20261105.json) gives d_score +0.0005..+0.0007 under 11-04 gradients, but the DD coefficient is unidentifiable: -0.293 gives +0.0079, +0.1 gives -0.0019. Sign depends on the platform drawdown weight. Do NOT add a submission based on this.",
+  "Per-slot diagnostic on W070 (experiments/slot-ic-diagnostic-20261105.json): 1130 rank_ic 0.0271 (weakest, 30% of best), 0945 0.0404; 1500 0.0899 / 1445 0.0828 / 1430 0.0768 (strong tail gradient). This is the data basis for per-slot differentiated assembly."
+ ],
+ "next_steps": [
+  "Poll composite scores for W064/W066/W070; once they land, record same-snapshot score + five metrics + control score with observation time, update the three *-public-submission.json files.",
+  "Then calibrate W070 vs W064 vs W066 on the same snapshot and decide whether to spend the remaining 2 slots. No blind fourth submission.",
+  "11-06 main line: NEW alpha source. Either per-slot differentiated assembly (target ICIR, using the slot diagnostic) or a new frozen model head trained offline with a strict label-maturity guard, serialized as base64+zlib into the Notebook (NO in-notebook fit at submission time). Both must pass the dual gate.",
+  "Private leaderboard: max 2 models, deadline 11-21, selected_for_private all false. Legacy look-ahead candidates must NOT be selected; W070 is the current best clean candidate pending its composite score.",
+  "All automations remain PAUSED; if any is re-enabled, its prompt must require BOTH the static audit PASS and the runtime look-ahead PASS."
+ ],
+ "git": {
+  "branch": "main",
+  "last_commits": ["b711809", "f013130", "c688f51", "1eebb2a", "b974179", "1f945b7", "c97e457"],
+  "working_tree_clean": true
+ }
+}
