@@ -1,0 +1,19 @@
+{
+ "observed_at": "2026-11-04T19:28:44.786Z",
+ "today": "2026-11-05",
+ "today_count": 2,
+ "limit": 5,
+ "rows": [
+  {
+   "t": "2026-11-05T02:56:18.668494+08:00",
+   "s": "-1.00000",
+   "f": "W066.ipynb"
+  },
+  {
+   "t": "2026-11-05T02:03:21.430029+08:00",
+   "s": "-1.00000",
+   "f": "W064.ipynb"
+  }
+ ],
+ "note": "W064/W066 composite score still -1.00000 placeholder; five metrics complete; platform percentile batch delay."
+}

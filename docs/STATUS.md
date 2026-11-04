@@ -602,3 +602,34 @@ B 案（没降）回退 W050 / W049 / W051。
     W066（0.25，已提交）、W068（0.15）、W069（0.0）。后两者静态审计 PASS、
     云端双 SHA 校验通过，运行期验证于 03:08:41 在云端启动，**未过双门禁前不得提交**。
     W067（`RISK_STYLES=[]`）保持封存。今日已用 2/5 发，另 3 发留待综合分落地后按档位定标。
+
+## 11-05 03:40 追加（梯度证据入库 / W070 修复 W067 / 离线五项代理器）
+
+79. `c97e457` 已推送：`experiments/score-gradient-20261105.json` 与
+    W068/W069 运行期证据、build.json 的 HOLD 结论入库。W068/W069 双门禁全过
+    （`future` `changed 0 / corr 1.0`，三组边界 PASS），但同刻差分反解的综合分局部梯度
+    给出「继续降裁切」期望值中性偏负（W066−W064 `d_score` 多数约 −0.0005），
+    **维持 HOLD，不占额度**。
+80. **03:28 快照**：`today_count 2 / 5`；本队第 7、**0.87494 / 70 发**，
+    榜首 0.99806 / 第 2 0.99678 / 第 3 0.96058（第 8 名 03:26:58 仍有新提交，榜单在活动）。
+    W064 / W066 综合分到 **03:34 仍为 `-1.00000`**（W064 已 91 分钟），五项齐全、无 `err_msg`；
+    队史 `-1.0` 通常 ~14 分钟转分，判定平台百分位重算批次延迟持续。
+    榜上 0.87494 来自 11-04 的 W057（含未来函数的旧候选），**不是干净基线分**。
+    证据 `experiments/submission-quota-20261105-0328.json`、
+    `experiments/team-standing-20261105-0328.json`。
+81. **W070 修复了 W067 的实现 bug，双门禁全过**。W067 的失败纯属 SQL 列拼接：
+    `', '.join(RISK_STYLES) + ", industry_level1_code"` 在 `RISK_STYLES=[]` 时生成
+    `SELECT date, instrument, , industry_level1_code ...`，触发 `ParserException`。
+    W070 改为 `', '.join(RISK_STYLES + ['industry_level1_code'])`，空列表仍生成合法 SQL；
+    数值路径退化成「截距 + 行业哑变量」，`lstsq` 正常（云端日志 `HEAD_NEUTRAL applied=928 assets=1`）。
+    概念针对结论 71：W064 的 D−2 滞后风格暴露无信息却留下风格押注（DD +41%、夏普 −13.4%），
+    去掉后只保留行业中性化。静态审计 `FAIL 0 | PASS 1`、编译通过、云端双 SHA 一致；
+    运行期前视 `verdict PASS`（重叠 68 992 行 / `max_abs_diff 0.0` / `changed 0` / `corr 1.0`），
+    三组边界 `62 719 / 116 032 / 68 320` 全 `pass=True`。
+    证据 `experiments/w070-runtime-{future,short}-20261105.json`。
+82. 新增可复现工具 `scripts/eval_five_metrics.py`：在授权空间执行候选 `main`，
+    与 `cpt_gifp_2026_return` 做**回顾性**统计（仅作评估标签，不作特征），
+    按平台口径产出 per-section Pearson/rank IC、十分位多空夏普/回撤、
+    `mean|Δz|` 与分位成分换手两种换手代理。**必须先用 W064→W066 的官方五项
+    校准方向一致性**，校准不过则不得用于任何提交决策。目标是离线筛候选、省提交额度。
+    当前 W070 决策 `PENDING_OFFLINE_FIVE_METRIC_PROXY`，今日仍为 2/5。

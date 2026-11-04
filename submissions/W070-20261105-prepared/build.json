@@ -1,0 +1,36 @@
+{
+ "candidate": "W070",
+ "derived_from": "submissions/W064-20261105-prepared/W064.ipynb",
+ "frozen_source_modified": false,
+ "inherits": [
+  "EXPOSURE_LAG_DIRECTION (W060)",
+  "NO_FUTURE_QUERY_UPPER_BOUND (W060)",
+  "EXPOSURE_CALENDAR_FROM_PREDICTION (W062)",
+  "TILT_CARRIER_ROWS (W064)"
+ ],
+ "fixes": [
+  "EMPTY_RISK_STYLES_SQL_COLUMN_LIST"
+ ],
+ "fix_reason": "W067 (RISK_STYLES=[]) was statically PASS but failed at runtime with bigdb.ParserException 'syntax error at or near \",\"' because the SQL SELECT list was built as ', '.join(RISK_STYLES) + ', industry_level1_code'. W070 builds the column list from RISK_STYLES + ['industry_level1_code'] so an empty style list still yields valid SQL.",
+ "purpose": "Test whether the D-2 lagged style exposures are the source of the W064 compliance cost (DD 0.0891 vs W046 0.0632; Sharpe 28.39 vs 32.78). Keep industry neutralisation, remove only the stale style block.",
+ "cells": 6,
+ "file_bytes": 1679765,
+ "file_sha256": "9ebdfec5474c1e00c90aef3b4681531daa46a6ae19a696aa8d90a6f44c6a4117",
+ "code_sha256": "16e893574e9fb7cac15e52fcbe380f09a0e30b3e7bc11a2a32513df61ce08812",
+ "overrides": {
+  "RISK_STYLES": "[]"
+ },
+ "replacement_hits": {
+  "RISK_STYLES": 1,
+  "SQL": 1
+ },
+ "submission_decision": "PENDING_OFFLINE_FIVE_METRIC_PROXY",
+ "causal_audit": {
+  "verdict": "PASS",
+  "static": "audited 1 notebooks | FAIL 0 | PASS 1 (scripts/audit_causality.py)",
+  "runtime_future": "experiments/w070-runtime-future-20261105.json: verdict PASS, max_abs_diff 0.0, changed_rows_gt_tol 0, corr 1.0",
+  "boundary_requests": "experiments/w070-runtime-short-20261105.json: verdict PASS (early/middle/late all_checks_pass true)",
+  "dual_sha": "cloud file_match/code_match true (verify_cloud.py)",
+  "observed_at": "2026-11-05T03:37:01+08:00"
+ }
+}
