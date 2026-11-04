@@ -1,0 +1,30 @@
+{
+ "candidate": "W065",
+ "derived_from": "submissions/W064-20261105-prepared/W064.ipynb",
+ "frozen_source_modified": false,
+ "fixes": [
+  "TILT_CARRIER_SIGNATURE",
+  "TILT_CARRIER_ROWS",
+  "TILT_CALL_SITE"
+ ],
+ "fix_reason": "W060/W062 empirical end_date-extension test FAIL: only 2024-01-31 changed (3136 rows). TILT_DIAG hit 0.955 (short) vs 0.983 (long) showed one trailing day of missing tilt_vol in each run.",
+ "inherits": [
+  "EXPOSURE_LAG_DIRECTION (W060)",
+  "NO_FUTURE_QUERY_UPPER_BOUND (W060)",
+  "EXPOSURE_CALENDAR_FROM_PREDICTION (W062)"
+ ],
+ "cells": 6,
+ "file_bytes": 1679829,
+ "file_sha256": "4bced9e6324467aaaa3b6169fbdad29250b91eeb2548434c52c012510f4d5921",
+ "code_sha256": "d1e758abf7454e01ce69b9705ab80f51e523d00e1777fb90eb249436426f2029",
+ "causal_audit": {
+  "verdict": "PASS (static only; runtime inherited from parent, must be re-checked before submission)"
+ },
+ "overrides": {
+  "RISK_INDUSTRY": "False"
+ },
+ "override_hits": {
+  "RISK_INDUSTRY": 1
+ },
+ "purpose": "Clean-baseline derivative: disable industry dummy neutralisation; inherits all W064 causality fixes."
+}

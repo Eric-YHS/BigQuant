@@ -112,14 +112,22 @@ W059 计划在提交时现训 `HistGradientBoostingRegressor`，训练区间直�
 
 ## 3. 提交前门禁（强制流程）
 
+**双门禁：静态 PASS 与运行期 PASS 缺一不可。** W060 / W062 都是静态审计 PASS，
+但都被运行期实证前视检验判 FAIL，足以说明只有静态规则不够。
+
 ```bash
-# 1) 单文件审计：必须 PASS（退出码 0）
+# 1) 静态审计：必须 PASS（退出码 0）
 python scripts/audit_causality.py submissions/<candidate>/<candidate>.ipynb
 
-# 2) 全量审计（每次新增候选后跑一次，留档）
+# 2) 全量静态审计（每次新增候选后跑一次，留档）
 python scripts/audit_causality.py --json experiments/causality-audit-<YYYYMMDD>.json
 
-# 3) 只有 PASS 才能进入：云端上传 -> SHA 回读校验 -> 五年覆盖 / 三组边界请求 /
+# 3) 授权云端空间内运行期实证检验（脚本在 studio 的 ~/work 下执行）
+python3 validate_candidate_runtime.py <candidate>.ipynb future <future>.json  # 必须 verdict=PASS
+python3 validate_candidate_runtime.py <candidate>.ipynb short  <short>.json
+python3 validate_candidate_runtime.py <candidate>.ipynb full   <full>.json
+
+# 4) 两个 PASS 都拿到后才能进入：云端上传 -> 双 SHA 回读校验 -> 五年覆盖 / 三组边界请求 /
 #    前缀与日内后缀 / 评分输入逐行一致性 / 缺失率·重复键·无穷值 / 输出三列 -> 官方提交
 ```
 
@@ -158,10 +166,20 @@ W042 W043 W044 W045 W046 W047 W048 W049 W050 W051 W052 W053 W054 W055 W056
 W057 W058 W059
 ```
 
-- 含 `BACKWARD_EXPOSURE_SHIFT`：48 个；含 `FUTURE_QUERY_HI`：25 个；
-  含 `EXPOSURE_DIRECTION_NOT_CAUSAL`：41 个；含 `UNGUARDED_IN_NOTEBOOK_FIT`：3 个（含 W059 与两个 `factor.ipynb`）。
+**新增封存（静态 PASS 但运行期前视检验 FAIL 或父本 FAIL）：**
+
+```
+W060 W061 W062 W063
+```
+
+- 静态审计命中：`BACKWARD_EXPOSURE_SHIFT` 48 个、`FUTURE_QUERY_HI` 25 个、
+  `EXPOSURE_DIRECTION_NOT_CAUSAL` 41 个、`UNGUARDED_IN_NOTEBOOK_FIT` 3 个
+  （含 W059 与两个 `factor.ipynb`）。
 - **W058 / W059 从 11-05 首发队列中永久移除**。W058 原计划「关掉行业中性化」，
-  W059 原计划「提交时现训第二模型」；两者思路若要继续，必须**从 W060 重新派生**。
+  W059 原计划「提交时现训第二模型」；两者思路若要继续，必须**从 W064 重新派生**。
+- W060（暴露方向 + 查询上界已修）与 W062（再加暴露日历修复）都通过静态审计，
+  但运行期 `end_date` 延长检验各判 FAIL，唯一变化日 `2024-01-31`；
+  W061 / W063 是它们的派生，一并封存。
 - 冻结资产仍然不可修改。修复采取「从冻结源派生新候选」的方式（见 `scripts/fix_causality.py`），
   W046 及所有历史 Notebook / 证据文件保持原样。
 
@@ -189,7 +207,7 @@ W057 W058 W059
   延长 `end_date` 改变了 1 个交易日共 3 136 行的因子值。根因见 §2.5。
   **W060 保留为证据，不得提交。**
 
-### 5.1 W062：边界安全的首个可提交基线（现行）
+### 5.1 W062：一次无效的边界修复（已封存，保留为反例）
 
 `submissions/W062-20261105-prepared/W062.ipynb`，由冻结的 W060 派生
 （`scripts/fix_boundary.py`），继承两处因果修复，另修第三个问题：
@@ -213,14 +231,49 @@ exposure = _head_exposure(lo, end, trade_days)
 这样最后一个预测截面也能被 `d -> d+2` 映射命中，且**不读取任何未来行**：
 所有预测日都在请求窗口内，映射到的暴露仍是 2 个交易日前的快照。
 W062 `file_sha256 f3e0df4e…`、`code_sha256 d6aa30ed…`，静态审计 PASS。
+**但运行期前视检验仍 FAIL，且逐位复现 W060 的失败数值**：唯一变化日期是
+`2024-01-31`（短窗口最后一天，3136/3136 行全变）。说明真因不在暴露日历，
+W062 的改动在行为上是空操作。**W062 及其派生 W063 一并封存，不得提交。**
 
-允许的后续派生（仍须逐个过审计）：
+### 5.2 W064：真正通过实证检验的干净基线（现行）
 
-- `W063 = W062 + RISK_INDUSTRY=False`（承接原 W058 的研究问题）。
-  早前从 W060 派生的 `W061` 因父本未通过运行期前视检验，一并**降级为封存、不得提交**；
-  其云端文件与提交配置保留作证据。
-- 任何新候选必须以 **W062 或更新的「静态审计 PASS + 运行期前视检验 PASS」候选**为父本，
-  不得回到 W046/W058/W059/W060/W061。静态 PASS 与运行期 PASS 必须同时具备。
+逐日诊断 + `TILT_DIAG hit` 对照锁定真因：
+
+| 运行 | `end_date` | `TILT_DIAG hit` | 缺失交易日 |
+| --- | --- | --- | --- |
+| 短 | 2024-01-31 | 0.955 | 1 天（正好 2024-01-31） |
+| 长 | 2024-03-29 | 0.983 | 1 天（正好 2024-03-29） |
+
+`_tilt_vol` 的 `cpt_gifp_2026_return` 查询按日期上界过滤，拿不到窗口最后一天的
+15:00 行；`rolling(TILT_WINDOW).std().shift(TILT_LAG_DAYS)` 没有载体行可落，
+最后一天的倾斜权重被静默置 1。延长 `end_date` 后那一天的倾斜又被「补上」，
+于是同一个 `(date, instrument)` 的因子值随请求上界改变。
+
+`scripts/fix_tilt_carrier.py` 从冻结 W062 派生 W064：对收益表中缺失的**尾部预测日**
+补 NaN 载体行，再做 rolling/shift。
+
+```python
+last_day = daily['day'].max()
+extra = sorted({d for d in predict_days if d > last_day})
+carriers = pd.MultiIndex.from_product(
+    [daily['instrument'].unique(), pd.DatetimeIndex(extra)],
+    names=['instrument', 'day']).to_frame(index=False)
+carriers['return_rate'] = np.nan          # 载体不携带任何收益信息
+daily = pd.concat([daily, carriers], ignore_index=True).sort_values(['instrument','day'])
+daily['tilt_vol'] = (daily.groupby('instrument')['return_rate']
+                     .transform(lambda x: x.rolling(5, min_periods=3).std().shift(2)))
+```
+
+`tilt_vol[t] = rolling_std[t-2]` 从不读取 `return_rate[t]`；所有载体日都 ≤ `end_date`，
+不查询未来行、不消费前向标签。W064 `file_sha256 0c77de4b…`、
+`code_sha256 cc05e671…`，静态审计 PASS；运行期前视检验进行中。
+
+允许的后续派生（仍须逐个过双门禁）：
+
+- `W065 = W064 + RISK_INDUSTRY=False`（承接原 W058 的研究问题）；
+- 任何新候选必须以 **W064 或更新的「静态审计 PASS + 运行期前视检验 PASS」候选**为父本，
+  不得回到 W046/W058/W059/W060/W061/W062/W063。
+  **静态 PASS 与运行期 PASS 必须同时具备**——W060/W062 都是静态 PASS 但运行期 FAIL。
 
 ---
 

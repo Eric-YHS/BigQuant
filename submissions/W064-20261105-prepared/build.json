@@ -1,0 +1,21 @@
+{
+ "candidate": "W064",
+ "derived_from": "submissions/W062-20261105-prepared/W062.ipynb",
+ "frozen_source_modified": false,
+ "fixes": [
+  "TILT_CARRIER_SIGNATURE",
+  "TILT_CARRIER_ROWS",
+  "TILT_CALL_SITE"
+ ],
+ "fix_reason": "W060/W062 empirical end_date-extension test FAIL: only 2024-01-31 changed (3136 rows). TILT_DIAG hit 0.955 (short) vs 0.983 (long) showed one trailing day of missing tilt_vol in each run.",
+ "inherits": [
+  "EXPOSURE_LAG_DIRECTION (W060)",
+  "NO_FUTURE_QUERY_UPPER_BOUND (W060)",
+  "EXPOSURE_CALENDAR_FROM_PREDICTION (W062)"
+ ],
+ "cells": 6,
+ "file_bytes": 1679828,
+ "file_sha256": "0c77de4bf28ca895c21481e7aa3c19a37cbea25091781b2328ad53d1d7eb72f8",
+ "code_sha256": "cc05e671bb2287c1788cb02bec62bd9ea8b0b37a87bd3cb537e58800ba4a8b2d",
+ "causal_audit": "pending (run scripts/audit_causality.py)"
+}

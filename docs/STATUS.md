@@ -472,4 +472,26 @@ B 案（没降）回退 W050 / W049 / W051。
     「暴露快照日 ∪ 预测截面日」（`np.unique(np.concatenate([...]))`），并把 `trade_days`
     从预测 frame 传入 `_head_exposure`。所有预测日 ≤ `end_date`，映射到的暴露仍是 2 个交易日前，
     不读取未来行。W062 `file_sha256 f3e0df4e…`、`code_sha256 d6aa30ed…`，静态审计 PASS。
-    **W060 保留为证据但不再作为提交候选；11-05 首发改为 W062（待运行期检验确认）。**
+    **W060 保留为证据但不再作为提交候选。**
+
+## 11-05 00:55 追加（第二次运行期检验锁定真因，W064 出场）
+
+57. **W062 的实证前视检验同样 FAIL**，且数值与 W060 逐位相同
+    （`max_abs_diff 1.986681609830884`、`changed 3136`、`corr 0.9954106745686969`）。
+    新增的逐日诊断给出唯一变化日期：**`2024-01-31`，正好是短窗口的最后一天，3136/3136 行全变**。
+    因此暴露日历不是真因，W062 的改动在行为上是空操作。
+58. 真因在 `_tilt_vol`：日志里 `TILT_DIAG hit` 短窗口 **0.955**、长窗口 **0.983**，
+    各自恰好缺 1 个交易日（1/22 与 1/58）。收益查询的日期上界拿不到窗口最后一天的 15:00 行，
+    `rolling.std().shift(2)` 就没有载体行可落，最后一天的倾斜权重被静默置 1；
+    延长 `end_date` 后那一天又「修好」了。**因子随请求上界改变**，
+    但暴露/中性化层无问题（`HEAD_NEUTRAL applied=352` 覆盖全部截面）。
+59. 新建 `scripts/fix_tilt_carrier.py`，从冻结 W062 派生 **W064**：
+    对收益表里缺失的**尾部预测日**补 NaN 载体行再做 rolling/shift。
+    载体不携带任何收益信息（`tilt_vol[t] = rolling_std[t-2]` 从不读 `return_rate[t]`），
+    所有载体日 ≤ `end_date`，不查询未来行、不消费前向标签。
+    W064 `file_sha256 0c77de4b…`、`code_sha256 cc05e671…`，静态审计 PASS；
+    `W065 = W064 + RISK_INDUSTRY=False` 亦已备好。
+    **W060/W061/W062/W063 全部封存；11-05 首发改为 W064（运行期检验进行中）。**
+60. 门禁升级为**双 PASS**：静态 `scripts/audit_causality.py` PASS +
+    运行期 `scripts/validate_candidate_runtime.py future` 模式 PASS。
+    只过静态审计的候选不得提交（W060/W062 都是静态 PASS 但运行期 FAIL）。
