@@ -1,0 +1,12 @@
+{
+ "cells": 6,
+ "file_bytes": 1678828,
+ "file_sha256": "766ab7971525386703c40ed0e3923102feaa510c5c136c08065e3ddc5be81b7e",
+ "code_sha256": "2a0617be624d0d00946bff8714882c5236e0ce502e1b23636fe6b45ba5443c61",
+ "overrides": {
+  "RISK_INDUSTRY": "False"
+ },
+ "override_hits": {
+  "RISK_INDUSTRY": 1
+ }
+}
