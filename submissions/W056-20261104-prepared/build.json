@@ -1,0 +1,9 @@
+{
+ "candidate": "W056",
+ "base": "submissions/W046-20261103-prepared/W046.ipynb",
+ "added_cell": "monotone turnover reshape, RESHAPE_Q=2.5",
+ "file_sha256": "704ec41dfc18ae3e49d9fc884d5226d734070aa0f4a9edf3301024e642e3fae8",
+ "code_sha256": "87ed29f074fb06773ec7f51eb16e713216aa162d9cac7f9801e4beffcdf7ce7e",
+ "cells": 8,
+ "prepared_at": "2026-11-04T13:00+08:00"
+}

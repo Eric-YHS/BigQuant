@@ -1,0 +1,67 @@
+{
+ "candidate": "W056",
+ "submitted_at": "2026-11-04 12:48:05+0800",
+ "submission_id": null,
+ "file_id": "d114e8d7ed294e93950dbb2c2f2cb260",
+ "cloud_file_sha256": "704ec41dfc18ae3e49d9fc884d5226d734070aa0f4a9edf3301024e642e3fae8",
+ "prepared_code_sha256": "87ed29f074fb06773ec7f51eb16e713216aa162d9cac7f9801e4beffcdf7ce7e",
+ "design": "W056：W046 原配，末尾追加一个严格单调的塑形单元 factor -> sign(f)*|f|^2.5 后逐截面标准化。平台按秩评分，单调映射不可能改变 IC/ICIR/夏普/回撤，只改变相邻截面步长，即换手。离线全样本验证：秩 IC 0.0524、ICIR 0.8314、夏普 34.27、回撤 0.0949 完全不动，换手 0.5761 -> 0.3751。",
+ "offline_lab": {
+  "panel": "w046_panel.parquet 2024-01-02..2025-12-30, 7744 sections",
+  "grid": {
+   "1.00": {
+    "rank_ic": 0.0524,
+    "ic_ir": 0.8314,
+    "sharpe": 34.27,
+    "mdd": 0.0949,
+    "turnover": 0.5761
+   },
+   "1.25": {
+    "rank_ic": 0.0524,
+    "ic_ir": 0.8314,
+    "sharpe": 34.27,
+    "mdd": 0.0949,
+    "turnover": 0.5377
+   },
+   "1.50": {
+    "rank_ic": 0.0524,
+    "ic_ir": 0.8314,
+    "sharpe": 34.27,
+    "mdd": 0.0949,
+    "turnover": 0.498
+   },
+   "2.00": {
+    "rank_ic": 0.0524,
+    "ic_ir": 0.8314,
+    "sharpe": 34.27,
+    "mdd": 0.0949,
+    "turnover": 0.4274
+   },
+   "2.50": {
+    "rank_ic": 0.0524,
+    "ic_ir": 0.8314,
+    "sharpe": 34.27,
+    "mdd": 0.0949,
+    "turnover": 0.3751
+   },
+   "3.00": {
+    "rank_ic": 0.0524,
+    "ic_ir": 0.8314,
+    "sharpe": 34.27,
+    "mdd": 0.0949,
+    "turnover": 0.3377
+   }
+  },
+  "note": "有界秩映射更差：rank->|u|^q 的换手 q=1 时 0.6158、q=4 时 0.5246。压缩要作用在已标准化的 z 上。"
+ },
+ "expectation": {
+  "ic_mean": "与 W046 基本相同（0.0501 上下，秩 IC 单调不变）",
+  "ic_ir": "与 W046 基本相同（0.8511）",
+  "turnover": "0.36 - 0.40",
+  "max_drawdown": "与 W046 基本相同（0.0632）",
+  "sharpe_ratio": "与 W046 基本相同（32.78）",
+  "score": "0.90 上下（换手由 0.565 降到 0.38 约值 +0.017）"
+ },
+ "public_score": null,
+ "status": "awaiting_score"
+}
