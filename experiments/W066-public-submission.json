@@ -1,0 +1,65 @@
+{
+ "candidate": "W066",
+ "status": "submitted_awaiting_score",
+ "submitted_at": "2026-11-05 02:56:18+0800",
+ "submission_id": "3d6bedd8-7e2f-436c-8f19-12bebf688ee1",
+ "file_id": "5787374524d54e17ab80f608ed371dc4",
+ "cloud_subpath": "work/round13_zr/W066.ipynb",
+ "cloud_file_sha256": "125132087c7afb5cdad6e116c2d71330a092a6f51da0e09bcac315102a43b721",
+ "prepared_code_sha256": "2fe05deccc2be5c8dc4983828234a3508618b619a1a8c2767e1e30fa6901e33e",
+ "submit_response": {"http_status": 200, "code": 0, "original_filename": "W066.ipynb", "size": 1679828,
+                     "quota_before": {"today": "2026-11-05", "today_count": 1, "limit": 5},
+                     "file_match": true, "code_match": true, "cells": 7},
+ "design": "以双门禁 PASS 的 W064 为父本，仅把截面裁切 TRIM_MIDDLE 由 0.35 降到 0.25（覆盖 75%，仍低于 max_missing 0.40 的补集上限）。其余全部继承 W064 的因果修复，不改动暴露方向、查询上界或载体行。",
+ "hypothesis": "W050（trim 0.39）官方实测：IC 0.05007→0.05181、ICIR 0.8511→0.8593 创队史新高，但换手 0.5649→0.5764、回撤 0.0632→0.0702、综合分 0.87653→0.87473 反降。结合「换手/回撤主导、IC 边际价值≈0」，裁切轴可能朝更小方向单调有利。本发取 0.25 检验是否能用小幅 IC 代价换到换手与回撤的改善；另因覆盖股票数从约 127 提到约 146，截面 IC 抽样噪声地板 1/√N 下降，ICIR 也未必受损。",
+ "causal_audit": {
+  "verdict": "PASS",
+  "command": "python scripts/audit_causality.py submissions/W066-20261105-prepared/W066.ipynb",
+  "output": "audited 1 notebooks | FAIL 0 | PASS 1"
+ },
+ "lookahead_test": {
+  "verdict": "PASS",
+  "report": "experiments/w066-runtime-future-20261105.json",
+  "observed_at": "2026-11-05T02:10:12+08:00",
+  "changed_rows_gt_tol": 0,
+  "max_abs_diff": 0.0,
+  "corr": 1.0
+ },
+ "boundary_requests": {
+  "verdict": "PASS",
+  "report": "experiments/w066-runtime-short-20261105.json",
+  "observed_at": "2026-11-05T02:09:32+08:00"
+ },
+ "five_year_coverage": {
+  "note": "继承 W064 的五年覆盖 PASS（3 789 716 行 / 19 376 截面）；TRIM_MIDDLE 只改变每个截面保留的行数，不改变日期/标的契约与因果结构。"
+ },
+ "pre_submit_snapshot": {
+  "quota": {"observed_at": "2026-11-04T18:55:34.124Z", "today": "2026-11-05", "today_count": 1, "limit": 5},
+  "leaderboard": {"observed_at": "2026-11-04T18:55:38.699Z", "total": 531,
+                  "mine": {"rank": 7, "score": "0.87489", "submissions": 69},
+                  "first": {"score": "0.99806", "submissions": 6},
+                  "second": {"name": "Divinesys Capital", "score": "0.99677"},
+                  "third": {"score": "0.96051"}},
+  "clean_baseline": {"candidate": "W064", "public_score": "-1.00000",
+                     "metrics": {"ic_ir": 0.7768688, "ic_mean": 0.0461170, "turnover": 0.5638790,
+                                 "max_drawdown": 0.0891423, "sharpe_ratio": 28.3918017},
+                     "note": "W064 综合分到提交 W066 时仍是 -1.0 占位符（约 52 分钟），五项已落地且无 err_msg；本发依据五项正式指标决策，不跨快照比综合分。"}
+ },
+ "public_score": "-1.00000",
+ "public_score_note": "与 W064 相同，综合分停在 -1.0 占位符；平台百分位批次未刷新（03:06 观测两发都如此，UI 与 API 一致，无 err_msg）。",
+ "public_score_data": {
+  "ic_ir": 0.7561980543796343,
+  "ic_mean": 0.04270340499286602,
+  "turnover": 0.5374879804568726,
+  "max_drawdown": 0.06852442018611582,
+  "sharpe_ratio": 27.627060522355144
+ },
+ "metrics_observed_at": "2026-11-04T18:59:50.196Z",
+ "score_epoch": null,
+ "delta_vs_w064": {
+  "ic_mean": "-7.4%", "ic_ir": "-2.7%", "turnover": "-4.7%",
+  "max_drawdown": "-23.1%", "sharpe_ratio": "-2.7%",
+  "note": "假设方向被证实：裁切从 0.35 降到 0.25 确实同时压低换手与回撤（回撤降幅达 23%），代价是 IC/ICIR/夏普下滑。综合分未落地，暂不能判定净值；若「换手/回撤主导」成立则本发应为正，若 IC 仍有较高边际则为负。两个本地评分回归给出相反符号，故不据回归下结论。"
+ },
+ "verdict": "五项正式指标已出、综合分待平台批次重算；本发把干净基线的换手/回撤档位向前推了一格，并与 W064 构成同刻可比的轴端点。"
+}

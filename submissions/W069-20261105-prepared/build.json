@@ -1,0 +1,25 @@
+{
+ "candidate": "W069",
+ "derived_from": "submissions/W064-20261105-prepared/W064.ipynb",
+ "frozen_source_modified": false,
+ "inherits": [
+  "EXPOSURE_LAG_DIRECTION (W060)",
+  "NO_FUTURE_QUERY_UPPER_BOUND (W060)",
+  "EXPOSURE_CALENDAR_FROM_PREDICTION (W062)",
+  "TILT_CARRIER_ROWS (W064)"
+ ],
+ "cells": 6,
+ "file_bytes": 1679827,
+ "file_sha256": "6615af801afd65eacd578e5f2a37bd8a047807831631aac56fb8f4ced5830d52",
+ "code_sha256": "af72acc6a5b0a47836561f06d339b398dc7b3bdbdc38ef6a93e6434fca444daa",
+ "overrides": {
+  "TRIM_MIDDLE": "0.0"
+ },
+ "override_hits": {
+  "TRIM_MIDDLE": 1
+ },
+ "purpose": "Third/fourth point on the clean-base risk dial. W064 trim 0.35 -> turnover 0.5639 / DD 0.0891 / IC 0.0461; W066 trim 0.25 -> turnover 0.5375 / DD 0.0685 / IC 0.0427. Trim 0.0 brackets the optimum on the turnover/DD axis.",
+ "causal_audit": {
+  "verdict": "pending"
+ }
+}
