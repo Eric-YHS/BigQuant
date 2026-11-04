@@ -63,12 +63,18 @@ def describe(frame, start, end):
     out["outside_request"] = int(((f["date"] < lo) | (f["date"] > hi)).sum())
     slots = sorted(f["date"].dt.strftime("%H%M").unique())
     out["slots"] = slots
-    out["prefix_ok"] = bool(f["date"].min() <= lo + pd.Timedelta(days=1))
+    # start_date can fall on a weekend / market holiday (e.g. 2021-01-01, 2024-01-01),
+    # so the first legal section may be several calendar days later. A 7-day tolerance
+    # still catches a real missing prefix (which would be a whole month or more).
+    out["prefix_ok"] = bool(f["date"].min() <= lo + pd.Timedelta(days=7))
     out["intraday_suffix_ok"] = bool("1500" in slots or any(s >= "1445" for s in slots))
-    out["all_checks_pass"] = bool(
-        out["columns_ok"] and out["dup_keys"] == 0 and out["nan_factor"] == 0
-        and out["inf_factor"] == 0 and out["outside_request"] == 0
-        and out["rows"] > 0 and out["prefix_ok"] and out["intraday_suffix_ok"])
+    checks = {"columns_ok": out["columns_ok"], "no_dup_keys": out["dup_keys"] == 0,
+              "no_nan": out["nan_factor"] == 0, "no_inf": out["inf_factor"] == 0,
+              "inside_window": out["outside_request"] == 0, "non_empty": out["rows"] > 0,
+              "prefix_ok": out["prefix_ok"], "intraday_suffix_ok": out["intraday_suffix_ok"]}
+    out["checks"] = checks
+    out["failed_checks"] = [k for k, v in checks.items() if not v]
+    out["all_checks_pass"] = not out["failed_checks"]
     return out
 
 

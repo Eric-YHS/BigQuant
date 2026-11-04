@@ -21,8 +21,8 @@
   }
  ],
  "cells": 6,
- "file_bytes": 1679696,
- "file_sha256": "c7ef27f881062fdcdc2d203b241a5e93cec11a75e6741e21df74664d6f29d7a8",
+ "file_bytes": 1677628,
+ "file_sha256": "aa2bd7565007811a6324d723c28950d9a529d2945722a965bb93eb92ad635ae0",
  "code_sha256": "c9747ed7e1967332b8c105f97c38668338154a8d9c9e8f663312653fe508e29e",
  "causal_audit": {
   "verdict": "PASS",
@@ -38,5 +38,6 @@
  "override_hits": {
   "RISK_INDUSTRY": 1
  },
- "purpose": "Clean-baseline derivative: disable industry dummy neutralisation (40 -> 11 regressors). Inherits W060 causality fixes."
+ "purpose": "Clean-baseline derivative: disable industry dummy neutralisation (40 -> 11 regressors). Inherits W060 causality fixes.",
+ "line_ending_note": "Normalised to LF so the local raw-file SHA equals the cloud file_content SHA (W050 lesson)."
 }
