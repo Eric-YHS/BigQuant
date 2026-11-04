@@ -1,0 +1,88 @@
+{
+ "purpose": "W070 official five metrics extrapolated through the 11-04 same-snapshot local score gradient",
+ "observed_at": "2026-11-05T04:02:00+08:00",
+ "calibration_epoch": "2026-11-04T05:07:00Z（同一快照）",
+ "reference_delta": "W070 vs W064 (official metrics, same-platform, different submissions)",
+ "deltas": {
+  "ic_ir": 0.007926433219355045,
+  "ic_mean": 7.921667211016614e-07,
+  "turnover": 0.012762840537918652,
+  "max_drawdown": -0.024800533177345097,
+  "sharpe_ratio": 1.001447393032354
+ },
+ "fits": [
+  {
+   "model": "min-norm full (5 coef, 4 eq)",
+   "coef": {
+    "ic_mean": 0.015,
+    "ic_ir": 0.1976,
+    "turnover": -0.1756,
+    "max_drawdown": 0.0019,
+    "sharpe_ratio": 0.00134
+   },
+   "w070_d_score": 0.00062
+  },
+  {
+   "model": "ICIR+TO+Sharpe",
+   "coef": {
+    "ic_ir": 0.198,
+    "turnover": -0.1759,
+    "sharpe_ratio": 0.0013
+   },
+   "w070_d_score": 0.000626
+  },
+  {
+   "model": "ICIR+TO+DD+Sharpe",
+   "coef": {
+    "ic_ir": 0.1981,
+    "turnover": -0.1763,
+    "max_drawdown": 0.0039,
+    "sharpe_ratio": 0.0013
+   },
+   "w070_d_score": 0.000525
+  },
+  {
+   "model": "IC+ICIR+TO+Sharpe",
+   "coef": {
+    "ic_mean": 0.0291,
+    "ic_ir": 0.1971,
+    "turnover": -0.175,
+    "sharpe_ratio": 0.0014
+   },
+   "w070_d_score": 0.000731
+  }
+ ],
+ "dd_coefficient_sensitivity": [
+  {
+   "dd_coef": -0.293,
+   "w070_d_score": 0.007893
+  },
+  {
+   "dd_coef": -0.1,
+   "w070_d_score": 0.003106
+  },
+  {
+   "dd_coef": 0.0,
+   "w070_d_score": 0.000626
+  },
+  {
+   "dd_coef": 0.1,
+   "w070_d_score": -0.001854
+  },
+  {
+   "dd_coef": 0.0019,
+   "w070_d_score": 0.000579
+  },
+  {
+   "dd_coef": 0.0039,
+   "w070_d_score": 0.00053
+  }
+ ],
+ "conclusion": "11-04 同刻差分反解的非 DD 系数给出 W070 相对 W064 的 d_score 约 +0.0006~+0.0007（小幅正）：ICIR +0.0079 与夏普 +1.00 的正贡献，几乎被换手 +0.0128 的负贡献抵消。W070 的主要改善是回撤 -0.0248，但 11-04 标定样本的 DD 变化只有 +0.0036~+0.0074，远小于本次外推幅度，DD 系数不可识别。若采用 10-31 回归的 DD 系数 -0.293，d_score 会升到约 +0.0079；不同假设跨度高一个数量级。",
+ "caveats": [
+  "线性外推，且 DD 变化远超标定范围，只能判符号不能判幅度。",
+  "平台综合分批次延迟，W064/W066/W070 均为 -1.0，无法用实测分验证。",
+  "DD 系数不确定是主导风险；结论必须以官方综合分落地为准，不得据此追加提交。"
+ ],
+ "decision": "仅记录为对照，不据此提交第四发。"
+}

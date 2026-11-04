@@ -117,9 +117,9 @@ def main():
         json.dump(rep, fh, ensure_ascii=False, indent=1)
     print("WROTE", OUT, "slots", len(rep["slots"]),
           "errors", sorted(rep["errors"]), flush=True)
-    for k, v in rep.get("ranked_by_rank_ic", []):
+    for row in rep.get("ranked_by_rank_ic", []):
         print("SLOT %s rank_ic=%.5f rank_ic_ir=%.4f"
-              % (k["slot"], k["rank_ic"], k["rank_ic_ir"]), flush=True)
+              % (row["slot"], row["rank_ic"], row["rank_ic_ir"]), flush=True)
 
 
 if __name__ == "__main__":
