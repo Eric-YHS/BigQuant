@@ -1,0 +1,64 @@
+{
+ "observed_at": "2026-11-04T19:56:56.703Z",
+ "status": 200,
+ "total": 531,
+ "top5": [
+  {
+   "rank": 1,
+   "name": null,
+   "type": "individual",
+   "school": "广州职业技术大学",
+   "score": "0.99807",
+   "n": 6,
+   "last": "2026-11-04T21:03:01.747929"
+  },
+  {
+   "rank": 2,
+   "name": "Divinesys Capital",
+   "type": "team",
+   "school": null,
+   "score": "0.99679",
+   "n": 12,
+   "last": "2026-10-31T11:52:52.621659"
+  },
+  {
+   "rank": 3,
+   "name": null,
+   "type": "individual",
+   "school": "广州职业技术大学",
+   "score": "0.96054",
+   "n": 2,
+   "last": "2026-11-04T12:52:03.658792"
+  },
+  {
+   "rank": 4,
+   "name": "小奶龙爱交易",
+   "type": "team",
+   "school": null,
+   "score": "0.91737",
+   "n": 32,
+   "last": "2026-11-02T18:16:18.198015"
+  },
+  {
+   "rank": 5,
+   "name": "千言万语感谢洗菜",
+   "type": "team",
+   "school": null,
+   "score": "0.91613",
+   "n": 12,
+   "last": "2026-11-04T20:42:50.429791"
+  }
+ ],
+ "mine": [
+  {
+   "rank": 7,
+   "name": "奶家人永不屈服",
+   "type": "team",
+   "school": null,
+   "score": "0.87503",
+   "n": 71,
+   "last": "2026-11-05T03:51:44.573772"
+  }
+ ],
+ "note": "After W070 submission: my team score 0.87503 / 71 submissions, up from 0.87494 / 70 at 03:28. Leaderboard percentiles are being recomputed (top1 0.99806->0.99807, top2 0.99678->0.99679, top3 0.96040->0.96054), but W064/W066/W070 public_score fields all still -1.00000."
+}
