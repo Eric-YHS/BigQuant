@@ -1,0 +1,75 @@
+{
+ "purpose": "Session recovery card (10:55 +0800). Read this plus AGENTS.md / docs/STATUS.md / docs/DAILY_20261105.md before continuing.",
+ "observed_at": "2026-11-05T10:55:00+08:00",
+ "hard_rules": [
+  "Strictly no look-ahead. Both gates are mandatory before every submission: static `python scripts/audit_causality.py <nb>` PASS AND cloud `validate_candidate_runtime3.py <nb> future <report>` verdict PASS (changed_rows_gt_tol 0), plus three boundary requests all_checks_pass true.",
+  "Never re-add the violating code to chase the old 0.874 score; W011-W059 are sealed as look-ahead-era observations.",
+  "Never upload .local/, auth state, raw market data, Parquet, caches, keys or private chats. Commit and push all new code/docs/evidence.",
+  "Do not submit to use up quota; wait for official scores before deciding the next shot.",
+  "No cached labels as features; no external data; factor entry must be datasources['bar1m']; output strictly date/instrument/factor.",
+  "Never compare composite scores across snapshots; only same-snapshot five-metric comparisons are valid.",
+  "NEW: the five metrics are COUPLED. Never submit on the offline direction of a SINGLE metric. Turnover gains were wiped out by drawdown/Sharpe damage on W071. The offline proxy can only rule out obviously bad directions; it can never by itself justify a submission."
+ ],
+ "account_and_quota": {
+  "team": "奶家人永不屈服",
+  "login_verified": true,
+  "quota_observed_at": "2026-11-05T02:47:06.956Z",
+  "today_count": 4,
+  "limit": 5,
+  "remaining": 1,
+  "leaderboard_observed_at": "2026-11-05T02:43:52.770Z",
+  "mine": {"rank": 7, "score": "0.87218", "submissions": 71},
+  "first": {"score": "0.99813", "submissions": 11, "last": "2026-11-05T09:21:13"},
+  "important": "0.87218 is the legacy W057 score (contains look-ahead), NOT the clean baseline. Do not compare across regimes."
+ },
+ "platform_incident": {
+  "symptom": "W064(02:03), W066(02:56), W070(03:51), W071(10:46) ALL have public_score -1.00000 with complete five metrics and no err_msg.",
+  "new_evidence": "Raw object comparison: W057.updated_at was rewritten to 10:16:07 (2 min before observation) and legacy scores W055/W056/W057 were recomputed downward ~0.0013, while the new rows' updated_at stay frozen at the moment their five metrics landed. Key sets identical, no err_msg, no status field.",
+  "diagnosis": "The percentile batch is LIVE and keeps rewriting already-scored rows but never writes composite scores for new rows. Leader #1 scored normally at 09:21 (0.99813/11) and rank5 submitted 10:04, so it is not a global outage.",
+  "action": "Keep polling. Do NOT resubmit or re-upload to 'fix' it. Only same-snapshot five-metric comparisons are valid."
+ },
+ "today_submissions": [
+  {"candidate": "W064", "submission_id": "ae68f359-d272-4672-82c7-7fb1940ddb70", "role": "first clean no-look-ahead baseline",
+   "metrics": {"ic_mean": 0.0461170, "ic_ir": 0.7768688, "turnover": 0.5638790, "max_drawdown": 0.0891423, "sharpe_ratio": 28.3918017}},
+  {"candidate": "W066", "submission_id": "3d6bedd8-7e2f-436c-8f19-12bebf688ee1", "role": "trim 0.25 probe (worse IC/ICIR/Sharpe)",
+   "metrics": {"ic_mean": 0.0427034, "ic_ir": 0.7561981, "turnover": 0.5374880, "max_drawdown": 0.0685244, "sharpe_ratio": 27.6270605}},
+  {"candidate": "W070", "submission_id": "0919bc50-adba-475a-a1f5-3b94151aeb23", "role": "BEST CLEAN BASELINE, keep as private candidate",
+   "metrics": {"ic_mean": 0.0461178, "ic_ir": 0.7847952, "turnover": 0.5766418, "max_drawdown": 0.0643418, "sharpe_ratio": 29.3932491}},
+  {"candidate": "W071", "submission_id": "a468bbb2-59e0-40c1-9ea6-b990a140b383", "role": "4th shot: W070 + causal BAND 0.25 no-trade cell. NEGATIVE RESULT, do NOT use for private.",
+   "metrics": {"ic_mean": 0.0458450, "ic_ir": 0.7859383, "turnover": 0.5733881, "max_drawdown": 0.0749845, "sharpe_ratio": 28.8410099},
+   "delta_vs_w070": "turnover -0.564% (offline direction confirmed) BUT drawdown +16.54% and Sharpe -1.88% (proxy could not see); IC -0.59%, ICIR +0.15%",
+   "evidence": "experiments/W071-public-submission.json"}
+ ],
+ "clean_candidates": {
+  "W065": "dual-gate PASS, RISK_INDUSTRY=False, not submitted",
+  "W068": "dual-gate PASS, trim 0.15, HOLD",
+  "W069": "dual-gate PASS, trim 0.0, HOLD",
+  "W067": "SEALED: runtime SQL ERROR; superseded by W070",
+  "W070": "dual-gate PASS, submitted, BEST clean baseline",
+  "W071": "dual-gate PASS, submitted, SCORED NEGATIVE; BAND axis closed"
+ },
+ "research_conclusions": [
+  "Reaching rank 1 (0.998 vs 0.872) needs a fundamentally NEW alpha source; all post-processing axes are now closed.",
+  "CLOSED: parameter tweaking (11-04 box span 0.0146). CLOSED: 1130 slot repair (best from_1030 gives only +1.0% all-slot rank IC).",
+  "CLOSED: EWMA / per-slot adaptive alpha. Q1 best alpha 0.90 (+0.98%) reversed to -1.05% in Q2; shipped alpha 0.70 is jointly optimal. Per-slot ramp adds nothing.",
+  "CLOSED: no-trade BAND. Q1/Q2 both show ~-0.94% quantile-membership turnover, but official W071 five metrics show drawdown +16.5% / Sharpe -1.9%. W057's +0.00107 precedent was on the look-ahead-era baseline and does NOT transfer.",
+  "Offline five-metric proxy: calibration_pass=false; directions match only on same-structure tweaks; mdd/mdd_daily reversed. Proxy MUST NOT predict drawdown, composite score, or justify a submission.",
+  "Platform turnover IS quantile-membership turnover; platform max_drawdown is NOT the local decile equity curve.",
+  "NEW IN PROGRESS: W070 computes a frozen (16,48) rank-target linear head into frame['head'] (HEAD_CAPTURED filled=278320) but BLEND_WEIGHTS has no 'head' key, so members never include it. It is a ready-made, never-used alpha source; activating it needs one weight and no retraining. head_lab.py Q1 started 10:51, ~11:03 ETA.",
+  "Frozen model layer: YEAR_PARAMETERS annual snapshots make fit_slot_weights() return immediately at submission time; slot_training_pairs()/_rolling_fit_slot_weights() have a strict label-maturity guard but never run at submission. A new head must be trained offline and serialized into the notebook."
+ ],
+ "next_steps": [
+  "Finish head_lab.py Q1 (weights 0/0.25/0.50/1.00). If a weight lifts all-slot rank IC materially, rerun Q2 out-of-sample before deriving any candidate.",
+  "If head_lab is negative, start the offline 'new frozen model head' line: train with a strict label-maturity guard inside the authorized studio, serialize base64+zlib into YEAR_PARAMETERS, NO in-notebook fit at submission.",
+  "Keep ONE submission slot in reserve. The 5th shot requires an exceptionally strong, cross-validated, dual-gated candidate; do not spend it to use up quota.",
+  "Keep polling composite scores for all four 11-05 submissions; once they land, record same-snapshot score + five metrics + control score with observation time.",
+  "Private leaderboard: max 2 models, deadline 11-21, selected_for_private all false. W070 is the only clean candidate worth selecting; W071 and all look-ahead-era candidates must NOT be selected.",
+  "All automations remain PAUSED; any re-enable must require BOTH static audit PASS and runtime look-ahead PASS."
+ ],
+ "studio": {"status": "running", "expires_at": "2026-11-05T12:03:39.319527+08:00"},
+ "git": {
+  "branch": "main",
+  "last_commits": ["f894955", "fb10396", "b12827a", "788ed82", "93a1335", "1fac425", "c2982e8"],
+  "working_tree_clean": true
+ }
+}
