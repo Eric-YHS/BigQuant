@@ -1,0 +1,124 @@
+{
+ "purpose": "Which official metric limits our composite score? Diagnostic only; no composite prediction.",
+ "observed_at": "2026-11-05T03:29:16.676Z",
+ "snapshot_rule": "single same-instant snapshot; composite scores are NEVER compared across snapshots",
+ "scored_rows": 56,
+ "caveats": [
+  "All scored rows in this snapshot are look-ahead-era submissions; the four 11-05 clean rows have composite -1.00000 and are excluded.",
+  "Univariate rank correlation is not a causal gradient; the five metrics are coupled and the scoring is percentile-based.",
+  "Therefore this report can rank WHICH metric to study, but must not be used to forecast a composite score."
+ ],
+ "per_metric": {
+  "ic_mean": {
+   "min": 0.0034569740560262954,
+   "max": 0.05181439389834759,
+   "mean": 0.03490420093996474,
+   "best_row": "W050.ipynb"
+  },
+  "ic_ir": {
+   "min": 0.06067592978389763,
+   "max": 0.8688292451998991,
+   "mean": 0.6306874914744837,
+   "best_row": "W040.ipynb"
+  },
+  "turnover": {
+   "min": 0.23209209209209208,
+   "max": 0.78987987987988,
+   "mean": 0.630018815128825,
+   "best_row": "M006.ipynb"
+  },
+  "max_drawdown": {
+   "min": 0.04256937139136341,
+   "max": 0.6193641216491867,
+   "mean": 0.14835900071985322,
+   "best_row": "F010.ipynb"
+  },
+  "sharpe_ratio": {
+   "min": -1.5444106179236574,
+   "max": 33.670866831557674,
+   "mean": 22.37020593305502,
+   "best_row": "W057.ipynb"
+  }
+ },
+ "score_rank_correlation": {
+  "ic_mean": 0.9538,
+  "ic_ir": 0.944,
+  "turnover": -0.0604,
+  "max_drawdown": -0.8688,
+  "sharpe_ratio": 0.9672
+ },
+ "top_scores": [
+  {
+   "name": "W057.ipynb",
+   "score": 0.8724,
+   "ic_mean": 0.04949496963289424,
+   "ic_ir": 0.8398654787686085,
+   "turnover": 0.5611806797853309,
+   "max_drawdown": 0.06739957501050597,
+   "sharpe_ratio": 33.670866831557674
+  },
+  {
+   "name": "W055.ipynb",
+   "score": 0.87134,
+   "ic_mean": 0.05007241584112206,
+   "ic_ir": 0.8511474490778996,
+   "turnover": 0.5648777579010137,
+   "max_drawdown": 0.06324449507170793,
+   "sharpe_ratio": 32.780591182543034
+  },
+  {
+   "name": "W046.ipynb",
+   "score": 0.87134,
+   "ic_mean": 0.05007241584112206,
+   "ic_ir": 0.8511474490778996,
+   "turnover": 0.5648777579010137,
+   "max_drawdown": 0.06324449507170793,
+   "sharpe_ratio": 32.780591182543034
+  },
+  {
+   "name": "W050.ipynb",
+   "score": 0.8692,
+   "ic_mean": 0.05181439389834759,
+   "ic_ir": 0.859280830977931,
+   "turnover": 0.5763925895739945,
+   "max_drawdown": 0.07023237649904923,
+   "sharpe_ratio": 31.76051058272974
+  },
+  {
+   "name": "W040.ipynb",
+   "score": 0.86619,
+   "ic_mean": 0.0505127902517652,
+   "ic_ir": 0.8688292451998991,
+   "turnover": 0.6688580799045915,
+   "max_drawdown": 0.04493837413138113,
+   "sharpe_ratio": 32.47322896607448
+  },
+  {
+   "name": "W054.ipynb",
+   "score": 0.86226,
+   "ic_mean": 0.04849923192164495,
+   "ic_ir": 0.8410085453774178,
+   "turnover": 0.6038610614192009,
+   "max_drawdown": 0.06683245904877044,
+   "sharpe_ratio": 32.76986013479042
+  },
+  {
+   "name": "W041.ipynb",
+   "score": 0.86067,
+   "ic_mean": 0.04017643061510067,
+   "ic_ir": 0.7800239769632912,
+   "turnover": 0.5124924924924925,
+   "max_drawdown": 0.05346146173312816,
+   "sharpe_ratio": 31.96882218906657
+  },
+  {
+   "name": "W044.ipynb",
+   "score": 0.86049,
+   "ic_mean": 0.039945685989140674,
+   "ic_ir": 0.7770600083775023,
+   "turnover": 0.4879079079079079,
+   "max_drawdown": 0.05597057757442647,
+   "sharpe_ratio": 31.645524648614643
+  }
+ ]
+}

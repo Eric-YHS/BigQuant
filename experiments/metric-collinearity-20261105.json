@@ -1,0 +1,64 @@
+{
+ "purpose": "Disentangle five-metric collinearity against the composite score (diagnostic, not causal).",
+ "observed_at": "2026-11-05T03:29:16.676Z",
+ "n": 56,
+ "spearman_vs_score": {
+  "ic_mean": 0.9538,
+  "ic_ir": 0.944,
+  "turnover": -0.0604,
+  "max_drawdown": -0.8688,
+  "sharpe_ratio": 0.9672
+ },
+ "spearman_metric_matrix": {
+  "ic_mean": {
+   "ic_mean": 1.0,
+   "ic_ir": 0.9359,
+   "turnover": 0.0041,
+   "max_drawdown": -0.7751,
+   "sharpe_ratio": 0.9111
+  },
+  "ic_ir": {
+   "ic_mean": 0.9359,
+   "ic_ir": 1.0,
+   "turnover": 0.0353,
+   "max_drawdown": -0.8003,
+   "sharpe_ratio": 0.9037
+  },
+  "turnover": {
+   "ic_mean": 0.0041,
+   "ic_ir": 0.0353,
+   "turnover": 1.0,
+   "max_drawdown": -0.0012,
+   "sharpe_ratio": -0.0904
+  },
+  "max_drawdown": {
+   "ic_mean": -0.7751,
+   "ic_ir": -0.8003,
+   "turnover": -0.0012,
+   "max_drawdown": 1.0,
+   "sharpe_ratio": -0.9017
+  },
+  "sharpe_ratio": {
+   "ic_mean": 0.9111,
+   "ic_ir": 0.9037,
+   "turnover": -0.0904,
+   "max_drawdown": -0.9017,
+   "sharpe_ratio": 1.0
+  }
+ },
+ "standardised_ols_beta": {
+  "ic_mean": 0.0317,
+  "ic_ir": 0.7151,
+  "turnover": -0.0382,
+  "max_drawdown": -0.205,
+  "sharpe_ratio": 0.0996
+ },
+ "standardised_ols_r2": 0.988,
+ "reading": [
+  "turnover has near-zero univariate association with the composite in this same-instant snapshot, consistent with W071 where a -0.564% turnover gain was wiped out by drawdown/Sharpe damage.",
+  "ic_mean / ic_ir / sharpe_ratio are strongly collinear; the univariate correlations cannot identify which one drives the score, and the OLS betas are unstable under that collinearity.",
+  "Local same-structure gradients (experiments/score-gradient-20261105.json) and global cross-structure associations answer DIFFERENT questions and legitimately disagree; neither may be used to predict a composite score.",
+  "Actionable conclusion: stop optimising turnover. Any future candidate must be judged on ic_mean / ic_ir / Sharpe / drawdown together, and the only reliable readout is the official five metrics."
+ ],
+ "caveat": "All n scored rows are look-ahead-era submissions; clean 11-05 rows are excluded because their composite is -1.00000. Percentile scoring makes this non-linear; coefficients are associations only."
+}

@@ -19,5 +19,16 @@
   "cloud validate_candidate_runtime3.py <candidate>.ipynb short <report>.json -> all_checks_pass true",
   "cloud dual SHA verification of the uploaded notebook"
  ],
- "submission_decision": "NOT SUBMITTED: candidate prepared only, all gates pending"
+ "submission_decision": "NOT SUBMITTED, deliberately. All dual gates PASS, but three independent quarters show the trade improves only ic_mean (OLS beta 0.032) while damaging ic_ir (beta 0.715, dominant) and turnover. See experiments/head-multiwindow-verdict-20261105.json.",
+ "gates_completed": {
+  "static_audit": "PASS",
+  "cloud_dual_sha": "file_match=true code_match=true cells=8",
+  "runtime_future": "PASS (overlap 68992, max_abs_diff 0.0, changed 0, corr 1.0)",
+  "runtime_short": "PASS (early 62720 / middle 116032 / late 68320 rows, all_checks_pass true)"
+ },
+ "evidence": [
+  "experiments/head-multiwindow-verdict-20261105.json",
+  "experiments/w072-runtime-future-20261105.json",
+  "experiments/w072-runtime-short-20261105.json"
+ ]
 }

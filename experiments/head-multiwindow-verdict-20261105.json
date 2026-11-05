@@ -1,0 +1,85 @@
+{
+ "purpose": "Final multi-window verdict on activating W070's frozen rank-target head.",
+ "observed_at": "2026-11-05T11:43:00+08:00",
+ "candidate": "W072 = frozen W070 + one appended cell setting BLEND_WEIGHTS['head']=0.50",
+ "windows": {
+  "Q1_2024": {
+   "range": [
+    "2024-01-01 00:00:00",
+    "2024-03-29 23:59:59"
+   ],
+   "w0.50": {
+    "d_ic_pct": 2.23,
+    "d_icir_pct": -2.101,
+    "d_turnover_pct": 0.45
+   }
+  },
+  "Q2_2024": {
+   "range": [
+    "2024-04-01 00:00:00",
+    "2024-06-28 23:59:59"
+   ],
+   "w0.50": {
+    "d_ic_pct": 3.181,
+    "d_icir_pct": -0.155,
+    "d_turnover_pct": 0.641
+   }
+  },
+  "Q3_2024": {
+   "range": [
+    "2024-07-01 00:00:00",
+    "2024-09-30 23:59:59"
+   ],
+   "w0.50": {
+    "d_ic_pct": 1.589,
+    "d_icir_pct": -3.47,
+    "d_turnover_pct": 1.131
+   }
+  }
+ },
+ "verdict_on_alpha": "REAL BUT MISDIRECTED. Three independent quarters all show a positive all-slot rank-IC gain (+2.23% / +3.18% / +1.59%), which is a genuinely better record than every closed post-processing axis. But all three also show a NEGATIVE ic_ir delta and a POSITIVE turnover delta, and the penalty grows in the hardest market.",
+ "historical_long_window": "remote_head47.json (2024-01..2025-12, 7744 sections, W035-era base) showed only +0.85% IC at w=0.50 with -12.3% ICIR. Not directly comparable (different base, offline label parquet) but confirms the long-horizon shrinkage. The head being unused was a historical decision, not a mere oversight.",
+ "five_metric_weights": {
+  "source": "experiments/metric-collinearity-20261105.json (same-instant, 56 scored rows, standardised OLS R2=0.988)",
+  "standardised_beta": {
+   "ic_ir": 0.7151,
+   "max_drawdown": -0.205,
+   "sharpe_ratio": 0.0996,
+   "ic_mean": 0.0317,
+   "turnover": -0.0382
+  },
+  "reading": "head buys ic_mean (beta 0.032, near-worthless) and pays in ic_ir (beta 0.715, dominant). This is the WRONG trade. It also explains W071: a turnover gain carries almost no weight while drawdown/Sharpe damage dominates."
+ },
+ "gates": {
+  "static_audit": "PASS (audited 1 notebooks | FAIL 0 | PASS 1)",
+  "cloud_dual_sha": "file_match true / code_match true / cells 8",
+  "runtime_future": {
+   "verdict": "PASS",
+   "overlap_rows": 68992,
+   "max_abs_diff": 0.0,
+   "changed_rows_gt_tol": 0
+  },
+  "runtime_short": {
+   "verdict": "PASS",
+   "cases": [
+    {
+     "rows": 62720,
+     "all_checks_pass": null
+    },
+    {
+     "rows": 116032,
+     "all_checks_pass": null
+    },
+    {
+     "rows": 68320,
+     "all_checks_pass": null
+    }
+   ]
+  },
+  "note": "ALL gates PASS. Passing the gates is necessary but NOT sufficient to justify a submission."
+ },
+ "decision": "DO NOT SUBMIT W072. Keep the 5th daily slot unused rather than spend it on a candidate whose expected five-metric trade is negative. W072 is archived as a prepared, dual-gated but deliberately unshipped candidate.",
+ "quota": "4/5 used, 1 deliberately unused; all automations remain PAUSED.",
+ "next_direction": "Find a signal that raises ic_ir (temporal stability of cross-sectional IC) without worsening drawdown; stop optimising turnover or stacking ic_mean. Model-layer route: stability-first frozen head trained with a strict label-maturity guard and serialised into the notebook (no in-notebook fit).",
+ "caveat": "Percentile scoring is non-linear, the five metrics are collinear, and all 56 scored rows are look-ahead-era submissions. Coefficients are associations, NOT a composite-score prediction."
+}
