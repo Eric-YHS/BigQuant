@@ -1,0 +1,205 @@
+{
+ "purpose": "Refine the 11:30 five-metric OLS conclusion by testing whether it holds in the competitive high-score regime.",
+ "source": ".local/subs_all.json (12:12 same-instant capture)",
+ "observed_at": "2026-11-05T04:11:56.654Z",
+ "method": "standardised 5-variable OLS, repeated on nested score subsets plus 2000-resample bootstrap and leave-one-out on the full set. ASSOCIATIONS ONLY.",
+ "caveat": "Composite scoring is a non-linear cross-team percentile, the five metrics are strongly collinear, and all 56 rows are look-ahead-era. Never use these coefficients to predict a candidate's composite score.",
+ "subsets": {
+  "score_gt_0.00": {
+   "n": 56,
+   "r2": 0.988,
+   "standardised_beta": {
+    "ic_mean": 0.0317,
+    "ic_ir": 0.7151,
+    "sharpe_ratio": 0.0996,
+    "turnover": -0.0382,
+    "max_drawdown": -0.205
+   },
+   "spearman_vs_score": {
+    "ic_mean": 0.9535,
+    "ic_ir": 0.9434,
+    "sharpe_ratio": 0.9667,
+    "turnover": -0.0603,
+    "max_drawdown": -0.8685
+   }
+  },
+  "score_gt_0.50": {
+   "n": 49,
+   "r2": 0.9695,
+   "standardised_beta": {
+    "ic_mean": 0.0397,
+    "ic_ir": 0.6409,
+    "sharpe_ratio": 0.2672,
+    "turnover": -0.0143,
+    "max_drawdown": -0.1258
+   },
+   "spearman_vs_score": {
+    "ic_mean": 0.9314,
+    "ic_ir": 0.9162,
+    "sharpe_ratio": 0.9507,
+    "turnover": -0.4199,
+    "max_drawdown": -0.8352
+   }
+  },
+  "score_gt_0.80": {
+   "n": 21,
+   "r2": 0.9947,
+   "standardised_beta": {
+    "ic_mean": 0.1639,
+    "ic_ir": 0.3388,
+    "sharpe_ratio": 0.3072,
+    "turnover": -0.3684,
+    "max_drawdown": -0.1796
+   },
+   "spearman_vs_score": {
+    "ic_mean": 0.5557,
+    "ic_ir": 0.7336,
+    "sharpe_ratio": 0.7574,
+    "turnover": -0.759,
+    "max_drawdown": -0.596
+   }
+  },
+  "score_gt_0.84": {
+   "n": 13,
+   "r2": 0.9628,
+   "standardised_beta": {
+    "ic_mean": 0.0574,
+    "ic_ir": 1.1839,
+    "sharpe_ratio": 0.2783,
+    "turnover": -1.0616,
+    "max_drawdown": -0.2766
+   },
+   "spearman_vs_score": {
+    "ic_mean": 0.5261,
+    "ic_ir": 0.4928,
+    "sharpe_ratio": 0.16,
+    "turnover": -0.3372,
+    "max_drawdown": 0.5066
+   }
+  }
+ },
+ "bootstrap_competitive": {
+  "ic_mean": {
+   "median": 0.1666,
+   "ci05": 0.0985,
+   "ci95": 0.3048,
+   "sign_stable": true
+  },
+  "ic_ir": {
+   "median": 0.341,
+   "ci05": 0.0815,
+   "ci95": 0.4848,
+   "sign_stable": true
+  },
+  "sharpe_ratio": {
+   "median": 0.3004,
+   "ci05": 0.2072,
+   "ci95": 0.4006,
+   "sign_stable": true
+  },
+  "turnover": {
+   "median": -0.3706,
+   "ci05": -0.4813,
+   "ci95": -0.2818,
+   "sign_stable": true
+  },
+  "max_drawdown": {
+   "median": -0.1835,
+   "ci05": -0.2933,
+   "ci95": -0.1022,
+   "sign_stable": true
+  }
+ },
+ "bootstrap_full": {
+  "ic_mean": {
+   "median": 0.0327,
+   "ci05": -0.345,
+   "ci95": 0.2237,
+   "sign_stable": false
+  },
+  "ic_ir": {
+   "median": 0.7105,
+   "ci05": 0.4644,
+   "ci95": 1.1807,
+   "sign_stable": true
+  },
+  "sharpe_ratio": {
+   "median": 0.0853,
+   "ci05": -0.0266,
+   "ci95": 0.218,
+   "sign_stable": false
+  },
+  "turnover": {
+   "median": -0.0418,
+   "ci05": -0.0938,
+   "ci95": 0.0255,
+   "sign_stable": false
+  },
+  "max_drawdown": {
+   "median": -0.1996,
+   "ci05": -0.3065,
+   "ci95": -0.11,
+   "sign_stable": true
+  }
+ },
+ "leave_one_out_full": {
+  "ic_mean": {
+   "min": -0.2338,
+   "max": 0.0591,
+   "mean": 0.03
+  },
+  "ic_ir": {
+   "min": 0.6789,
+   "max": 1.0504,
+   "mean": 0.7173
+  },
+  "sharpe_ratio": {
+   "min": 0.0379,
+   "max": 0.1319,
+   "mean": 0.0991
+  },
+  "turnover": {
+   "min": -0.0619,
+   "max": -0.0249,
+   "mean": -0.0383
+  },
+  "max_drawdown": {
+   "min": -0.2698,
+   "max": -0.1875,
+   "mean": -0.2051
+  }
+ },
+ "top_row_metric_ranks": {
+  "ic_mean": {
+   "best_row": "W057.ipynb",
+   "best_score": 0.8724,
+   "metric_value": 0.049495,
+   "rank_of_56": 7
+  },
+  "ic_ir": {
+   "best_row": "W057.ipynb",
+   "best_score": 0.8724,
+   "metric_value": 0.839865,
+   "rank_of_56": 7
+  },
+  "sharpe_ratio": {
+   "best_row": "W057.ipynb",
+   "best_score": 0.8724,
+   "metric_value": 33.670867,
+   "rank_of_56": 1
+  },
+  "turnover": {
+   "best_row": "W057.ipynb",
+   "best_score": 0.8724,
+   "metric_value": 0.561181,
+   "rank_of_56": 13
+  },
+  "max_drawdown": {
+   "best_row": "W057.ipynb",
+   "best_score": 0.8724,
+   "metric_value": 0.0674,
+   "rank_of_56": 11
+  }
+ },
+ "conclusion": "ROBUST across every subset and every leave-one-out fit: ic_ir is positive and max_drawdown is negative, so raising ic_ir without worsening drawdown remains the primary direction. BUT the 11:30 headline that 'turnover has almost no weight' is an artefact of including failed low-score rows: in the competitive subset (score>0.80) turnover's beta grows strongly negative and sharpe_ratio's beta grows to roughly the same size as ic_ir's. The best-scoring row W057 is rank 1/56 on sharpe_ratio but only 7/56 on ic_ir and ic_mean. Therefore the decision rule must be JOINT, not single-metric: prefer changes that raise ic_ir AND sharpe_ratio while lowering max_drawdown AND turnover; reject any change that trades one of these against another (W071 cut turnover 0.56% but raised drawdown 16.5% and cut sharpe 1.9%). Bootstrap CIs on the small competitive subset are wide, so this is a direction, never a score prediction."
+}
