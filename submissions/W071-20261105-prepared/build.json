@@ -17,7 +17,7 @@
   "cloud validate_candidate_runtime3.py <candidate>.ipynb future <report>.json -> verdict PASS",
   "cloud validate_candidate_runtime3.py <candidate>.ipynb short <report>.json -> all_checks_pass true"
  ],
- "submission_decision": "SUBMITTED 2026-11-05 10:46:50+0800 as the 4th shot (HTTP 200); awaiting official five metrics. Both causality gates PASS.",
+ "submission_decision": "SUBMITTED 10:46:50 and SCORED. NEGATIVE RESULT (DD +16.5%, Sharpe -1.9% despite turnover -0.56%). NOT a private candidate; BAND axis closed.",
  "submitted_at": "2026-11-05 10:46:50+0800",
  "submission_id": "a468bbb2-59e0-40c1-9ea6-b990a140b383",
  "file_id": "121eb1fdc74742069d18ad8196d5aa91",
@@ -29,5 +29,19 @@
   "experiments/w071-runtime-short-20261105.json",
   "experiments/band-lab-20261105.json",
   "experiments/band-lab-20261105-oos.json"
- ]
+ ],
+ "official_five_metrics": {
+  "ic_ir": 0.7859382803437703,
+  "ic_mean": 0.04584504594820735,
+  "turnover": 0.5733880597014925,
+  "max_drawdown": 0.07498451817651641,
+  "sharpe_ratio": 28.841009889623784
+ },
+ "delta_vs_w070": {
+  "ic_mean": "-0.592%",
+  "ic_ir": "+0.146%",
+  "turnover": "-0.564%",
+  "max_drawdown": "+16.541%",
+  "sharpe_ratio": "-1.879%"
+ }
 }
