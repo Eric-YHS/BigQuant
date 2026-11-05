@@ -1,0 +1,209 @@
+{
+ "candidate": "round13_zr/W070.ipynb",
+ "window": [
+  "2024-01-01 00:00:00",
+  "2024-03-29 23:59:59"
+ ],
+ "started_at": "2026-11-05 12:41:01",
+ "target_metric": "mean_rank_ic_ir; joint rule ic_ir UP + turnover DOWN + rank IC not materially down",
+ "question": "does causal cross-day smoothing of the final factor buy IC stability and lower turnover at an acceptable IC cost?",
+ "why_now": "12:12 regime analysis: in the competitive band (score>0.80) ic_ir beta +0.3388 and turnover beta -0.3684; this axis pushes both favourably at once",
+ "causality": "trailing rolling mean grouped by (instrument, slot), sorted ascending by date, min_periods=1; only the already-computed final factor is reused; no new data source, no query, no label in the factor, no in-notebook fit; inherits W070 dual-gate PASS",
+ "label_source": "cpt_gifp_2026_return (retrospective diagnostics only)",
+ "caveat": "Single 2024Q1 window. A large, monotone, direction-consistent LOSS is enough to close an axis; claiming a winner would require two independent quarters.",
+ "reproduction_reference": {
+  "overall_rank_ic": 0.061652670732032025,
+  "mean_rank_ic_ir": 0.823079861632559,
+  "turnover_membership": 0.7293136963031714
+ },
+ "reproduction_tol_pct": 0.2,
+ "days": [
+  1,
+  2,
+  3,
+  5,
+  8
+ ],
+ "weights": [
+  0.5,
+  1.0
+ ],
+ "variants": {
+  "days1__w0.50": {
+   "overall_rank_ic": 0.061652670732032025,
+   "mean_rank_ic_ir": 0.823079861632559,
+   "turnover_membership": 0.7293136963031714,
+   "turnover_mean_abs_dz": 0.5582663185856802,
+   "factor_rows": 181728,
+   "seconds": 1.0,
+   "days": 1,
+   "weight": 0.5,
+   "d_icir_pct": 0.0,
+   "d_ic_pct": 0.0,
+   "d_turnover_pct": 0.0,
+   "joint_rule_pass": false
+  },
+  "days1__w1.00": {
+   "overall_rank_ic": 0.061652670732032025,
+   "mean_rank_ic_ir": 0.823079861632559,
+   "turnover_membership": 0.7293136963031714,
+   "turnover_mean_abs_dz": 0.5582663185856802,
+   "factor_rows": 181728,
+   "seconds": 0.9,
+   "days": 1,
+   "weight": 1.0,
+   "d_icir_pct": 0.0,
+   "d_ic_pct": 0.0,
+   "d_turnover_pct": 0.0,
+   "joint_rule_pass": false
+  },
+  "days2__w0.50": {
+   "overall_rank_ic": 0.057591261701640084,
+   "mean_rank_ic_ir": 0.7433180758245747,
+   "turnover_membership": 0.7325985572304414,
+   "turnover_mean_abs_dz": 0.5525038896782054,
+   "factor_rows": 181728,
+   "seconds": 1.9,
+   "days": 2,
+   "weight": 0.5,
+   "d_icir_pct": -9.690649659412,
+   "d_ic_pct": -6.587563818677866,
+   "d_turnover_pct": 0.45040439305070734,
+   "joint_rule_pass": false
+  },
+  "days2__w1.00": {
+   "overall_rank_ic": 0.044805960279634044,
+   "mean_rank_ic_ir": 0.5669161076206548,
+   "turnover_membership": 0.7602515035538545,
+   "turnover_mean_abs_dz": 0.5952541747590662,
+   "factor_rows": 181728,
+   "seconds": 2.1,
+   "days": 2,
+   "weight": 1.0,
+   "d_icir_pct": -31.122587971452674,
+   "d_ic_pct": -27.32519167842824,
+   "d_turnover_pct": 4.24204391162597,
+   "joint_rule_pass": false
+  },
+  "days3__w0.50": {
+   "overall_rank_ic": 0.0576479206566964,
+   "mean_rank_ic_ir": 0.7349065304351639,
+   "turnover_membership": 0.7265930748846107,
+   "turnover_mean_abs_dz": 0.5420319193545365,
+   "factor_rows": 181728,
+   "seconds": 2.0,
+   "days": 3,
+   "weight": 0.5,
+   "d_icir_pct": -10.712609469329681,
+   "d_ic_pct": -6.495663574319311,
+   "d_turnover_pct": -0.3730385748068832,
+   "joint_rule_pass": false
+  },
+  "days3__w1.00": {
+   "overall_rank_ic": 0.040378859270742265,
+   "mean_rank_ic_ir": 0.5053468814511102,
+   "turnover_membership": 0.7575767953152289,
+   "turnover_mean_abs_dz": 0.5841485737427689,
+   "factor_rows": 181728,
+   "seconds": 2.6,
+   "days": 3,
+   "weight": 1.0,
+   "d_icir_pct": -38.60293453799649,
+   "d_ic_pct": -34.50590413796433,
+   "d_turnover_pct": 3.8753007320883492,
+   "joint_rule_pass": false
+  },
+  "days5__w0.50": {
+   "overall_rank_ic": 0.05826869638319926,
+   "mean_rank_ic_ir": 0.738082540152619,
+   "turnover_membership": 0.7217475557121465,
+   "turnover_mean_abs_dz": 0.5288900043377361,
+   "factor_rows": 181728,
+   "seconds": 2.0,
+   "days": 5,
+   "weight": 0.5,
+   "d_icir_pct": -10.326740507458155,
+   "d_ic_pct": -5.488771708756812,
+   "d_turnover_pct": -1.0374329495492884,
+   "joint_rule_pass": false
+  },
+  "days5__w1.00": {
+   "overall_rank_ic": 0.03738851297523886,
+   "mean_rank_ic_ir": 0.4539889002440661,
+   "turnover_membership": 0.7459384721742136,
+   "turnover_mean_abs_dz": 0.552108276702213,
+   "factor_rows": 181728,
+   "seconds": 1.9,
+   "days": 5,
+   "weight": 1.0,
+   "d_icir_pct": -44.842666986944614,
+   "d_ic_pct": -39.356215178828535,
+   "d_turnover_pct": 2.279509620525677,
+   "joint_rule_pass": false
+  },
+  "days8__w0.50": {
+   "overall_rank_ic": 0.05844059898211863,
+   "mean_rank_ic_ir": 0.727550690500675,
+   "turnover_membership": 0.7147513107552784,
+   "turnover_mean_abs_dz": 0.5187297437513562,
+   "factor_rows": 181728,
+   "seconds": 1.9,
+   "days": 8,
+   "weight": 0.5,
+   "d_icir_pct": -11.606306457602322,
+   "d_ic_pct": -5.20994745527632,
+   "d_turnover_pct": -1.9967245400310585,
+   "joint_rule_pass": false
+  },
+  "days8__w1.00": {
+   "overall_rank_ic": 0.033789552399708864,
+   "mean_rank_ic_ir": 0.38729361209882474,
+   "turnover_membership": 0.7307140608053738,
+   "turnover_mean_abs_dz": 0.5147874943751704,
+   "factor_rows": 181728,
+   "seconds": 1.9,
+   "days": 8,
+   "weight": 1.0,
+   "d_icir_pct": -52.94580390648397,
+   "d_ic_pct": -45.19369234372309,
+   "d_turnover_pct": 0.19201127159693687,
+   "joint_rule_pass": false
+  }
+ },
+ "errors": {},
+ "base_seconds": 137.8,
+ "base_rows": 181728,
+ "reproduction_check": {
+  "control_variant": "days=1 (no smoothing)",
+  "d_pct": {
+   "overall_rank_ic": 0.0,
+   "mean_rank_ic_ir": 0.0,
+   "turnover_membership": 0.0
+  },
+  "pass": true
+ },
+ "baseline": {
+  "variant": "days1",
+  "overall_rank_ic": 0.061652670732032025,
+  "mean_rank_ic_ir": 0.823079861632559,
+  "turnover_membership": 0.7293136963031714,
+  "turnover_mean_abs_dz": 0.5582663185856802,
+  "factor_rows": 181728,
+  "seconds": 1.0,
+  "days": 1,
+  "weight": 0.5
+ },
+ "best_by_icir": {
+  "variant": "days1__w1.00",
+  "mean_rank_ic_ir": 0.823079861632559
+ },
+ "joint_winners": [],
+ "finished_at": "2026-11-05 12:43:37",
+ "analysis_zh": "2024Q1，复现守卫通过（days=1 与独立 Q1 基线三项差异全部 0.0%）。跨日因果平滑是明确负面结果：任何 days>=2 都大幅损害 IC 与 ICIR，w=1.00 时 IC −27%~−45%、ICIR −31%~−53%；w=0.50 时 IC 约 −5%~−6.6%、ICIR 约 −10%~−11.6%。joint_winners 为空。更反直觉的是**完全平滑（w=1.00）反而抬高换手**（+0.19%~+4.24%）：平均后的截面离散度下降，再标准化会放大残余噪声，使十分位成分换手不降反升；只有长窗口半权重（days5/8, w=0.50）才拿到 −1.04%/−2.00% 的换手改善，但要付约 −10%/−11.6% 的 ICIR。机制解释：W070 的 alpha 来自**短生命周期的日内微观结构信息**，相邻交易日同一槽的因子几乎不相关，做时间平均等于把信号当噪声消掉。这与 2026-11-02「严格因果的日频过去信息在本票池无 standalone alpha」的结论一致。历史 scripts/add_day_smooth.py 建过此类候选但从未有已出分提交，现在在干净基线上得到确定答案。",
+ "verdict": "CROSS-DAY SMOOTHING AXIS CLOSED (strong negative). joint_winners empty. The factor's alpha is short-lived intraday information; any temporal averaging destroys both IC and ic_ir. Full smoothing even RAISES turnover. No candidate, no submission, no OOS replication needed for a direction this large and consistent.",
+ "evidence_chain": [
+  "experiments/volatility-tilt-20261102-negative.json",
+  "experiments/blend-stability-lab-20261105-q1.json",
+  "experiments/metric-weight-regimes-20261105.json"
+ ]
+}
