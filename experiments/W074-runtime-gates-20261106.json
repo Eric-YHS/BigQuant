@@ -1,0 +1,11 @@
+{
+  "experiment": "W074",
+  "candidate": "W070 + duplicate sign(abs(factor)^1.25) tail",
+  "prepared_notebook": "submissions/W074-20261106-prepared/W074.ipynb",
+  "local_static_audit": "PASS",
+  "cloud_future": {"verdict": "PASS", "report": "cloud:/home/aiuser/work/w074_future_20261106b.json", "changed_rows": 0, "max_abs_diff": 0.0},
+  "cloud_short": {"verdict": "FAIL", "report": "cloud:/home/aiuser/work/w074_short_20261106.json", "failed_cases": ["early prefix_ok", "middle prefix_ok"], "late_pass": true},
+  "decision": "DO_NOT_SUBMIT",
+  "reason": "Runtime short gate failed; candidate is also a duplicate power transform with no positive evidence. Full gate was not run.",
+  "observed_at": "2026-11-06T02:36:00+08:00"
+}
