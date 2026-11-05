@@ -17,5 +17,17 @@
   "cloud validate_candidate_runtime3.py <candidate>.ipynb future <report>.json -> verdict PASS",
   "cloud validate_candidate_runtime3.py <candidate>.ipynb short <report>.json -> all_checks_pass true"
  ],
- "submission_decision": "NOT SUBMITTED: pending dual gate and official five metrics"
+ "submission_decision": "SUBMITTED 2026-11-05 10:46:50+0800 as the 4th shot (HTTP 200); awaiting official five metrics. Both causality gates PASS.",
+ "submitted_at": "2026-11-05 10:46:50+0800",
+ "submission_id": "a468bbb2-59e0-40c1-9ea6-b990a140b383",
+ "file_id": "121eb1fdc74742069d18ad8196d5aa91",
+ "causal_audit": "PASS (audited 1 | FAIL 0 | PASS 1)",
+ "lookahead_test": "PASS: overlap 68992, max_abs_diff 0.0, changed_rows_gt_tol 0, corr 1.0",
+ "boundary_requests": "PASS: early 62719 / middle 116032 / late 68320, all_checks_pass true",
+ "evidence": [
+  "experiments/w071-runtime-future-20261105.json",
+  "experiments/w071-runtime-short-20261105.json",
+  "experiments/band-lab-20261105.json",
+  "experiments/band-lab-20261105-oos.json"
+ ]
 }

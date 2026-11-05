@@ -1,0 +1,72 @@
+{
+ "candidate": "W071",
+ "status": "submitted_awaiting_five_metrics",
+ "submitted_at": "2026-11-05 10:46:50+0800",
+ "submission_id": "a468bbb2-59e0-40c1-9ea6-b990a140b383",
+ "file_id": "121eb1fdc74742069d18ad8196d5aa91",
+ "original_filename": "W071.ipynb",
+ "file_size": 1682341,
+ "http_status": 200,
+ "cloud_file_sha256": "3e6cc3395255aff5379d143be5379229e2569fdffdb594635ee7ad907d4a4443",
+ "prepared_code_sha256": "893bddaf742750052128abe8717d9176326e2a467a3aa7e4fbdb7fdbd2e7ff5f",
+ "parent": {
+  "candidate": "W070",
+  "file_sha256": "9ebdfec5474c1e00c90aef3b4681531daa46a6ae19a696aa8d90a6f44c6a4117",
+  "code_sha256": "16e893574e9fb7cac15e52fcbe380f09a0e30b3e7bc11a2a32513df61ce08812",
+  "note": "frozen clean baseline; not a single line was modified"
+ },
+ "structural_change": "Append ONE code cell (6 -> 7) implementing a causal no-trade band: BAND=0.25, BAND_RESET='chain'. out[i] may only reuse out[i-1] for the same instrument. No SQL, no exposure or label query, no date arithmetic, no in-notebook fit.",
+ "causal_audit": {
+  "verdict": "PASS",
+  "command": "python scripts/audit_causality.py submissions/W071-20261105-prepared/W071.ipynb",
+  "result": "audited 1 notebooks | FAIL 0 | PASS 1",
+  "observed_at": "2026-11-05 10:37 +0800"
+ },
+ "lookahead_test": {
+  "verdict": "PASS",
+  "report": "experiments/w071-runtime-future-20261105.json",
+  "overlap_rows": 68992,
+  "max_abs_diff": 0.0,
+  "changed_rows_gt_tol": 0,
+  "changed_dates": [],
+  "corr": 1.0,
+  "cloud_log": "FUTURE max_abs_diff=0.0 changed=0 verdict=PASS",
+  "observed_at": "2026-11-05 10:45:23 +0800"
+ },
+ "boundary_requests": {
+  "verdict": "PASS",
+  "report": "experiments/w071-runtime-short-20261105.json",
+  "cases": [
+   {"case": "early", "rows": 62719, "all_checks_pass": true},
+   {"case": "middle", "rows": 116032, "all_checks_pass": true},
+   {"case": "late", "rows": 68320, "all_checks_pass": true}
+  ],
+  "observed_at": "2026-11-05 10:44:42 +0800"
+ },
+ "five_year_coverage": {
+  "independent_full_run": false,
+  "note": "W071 did NOT run a separate five-year full pass. It inherits the frozen W064 full PASS (3,789,716 rows / 19,376 sections) because the appended band cell cannot change row/section counts; its own three boundary cases span 2024-01 .. 2025-12 and all passed coverage, duplicate-key, NaN/Inf and intraday-suffix checks. Stated honestly rather than claimed as a PASS."
+ },
+ "offline_evidence": {
+  "q1": "experiments/band-lab-20261105.json",
+  "q1_result": "BAND 0.25: quantile-membership turnover -0.95%, all-slot rank IC -0.14%, ICIR -0.4% (32 variants, errors [])",
+  "q2_oos": "experiments/band-lab-20261105-oos.json",
+  "q2_result": "BAND 0.25: turnover -0.93%, rank IC -0.68%, ICIR -0.2%; the turnover reduction replicates across windows",
+  "official_precedent": "W046 -> W057 (same pure-causal BAND 0.25 cell) gave +0.00107 composite on the same 10:16 snapshot; official turnover 0.576 -> 0.5612",
+  "proxy_caveat": "offline five-metric proxy calibration_pass=false; only rank-IC and quantile-membership-turnover DIRECTIONS were used; no composite score was predicted"
+ },
+ "quota_before": {"today_count": 3, "limit": 5, "remaining": 2, "observed_at": "2026-11-05T02:43:48.444Z"},
+ "pre_submission_snapshots": [
+  "experiments/submission-quota-20261105-1044.json",
+  "experiments/team-standing-20261105-1044.json",
+  "experiments/score-state-20261105-1044.json"
+ ],
+ "same_snapshot_control": "W070 (clean baseline, five metrics already landed); to be filled with the same-snapshot values once W071 metrics land",
+ "public_score": null,
+ "public_score_data": null,
+ "notes": [
+  "This is the 4th of 5 daily submissions. One slot is deliberately kept in reserve.",
+  "Composite scores for W064/W066/W070 are still -1.00000 (platform-side percentile write stall); decisions use only same-snapshot five metrics.",
+  "All raw market data stayed inside the authorized GIFP BigQuant space; only aggregate diagnostics and evidence left the studio."
+ ]
+}
