@@ -1,0 +1,111 @@
+{
+ "candidate": "round13_zr/W070.ipynb",
+ "window": [
+  "2024-01-01 00:00:00",
+  "2024-03-29 23:59:59"
+ ],
+ "started_at": "2026-11-05 11:01:34",
+ "causality": "static industry map from snapshots strictly before the window; peer signals use only section t-1 or earlier of the same day; return_rate used only for retrospective diagnostics",
+ "label_source": "cpt_gifp_2026_return (retrospective only)",
+ "caveat": "FEASIBILITY ONLY. Offline proxy calibration_pass=false; no composite-score prediction, no submission justified.",
+ "blend_weights": [
+  0.0,
+  0.25,
+  0.5,
+  1.0
+ ],
+ "variants": {
+  "peer_lag1": {
+   "overall_rank_ic": 0.038649059274283346,
+   "mean_rank_ic_ir": 0.15099334571356623,
+   "turnover_membership": 0.9220387821408095,
+   "turnover_mean_abs_dz": 1.0680824322524476
+  },
+  "peer_lag2": {
+   "overall_rank_ic": 0.034496474625465,
+   "mean_rank_ic_ir": 0.1327287833625321,
+   "turnover_membership": 0.92018779342723,
+   "turnover_mean_abs_dz": 1.0575492456607425
+  },
+  "peer_minus_self": {
+   "overall_rank_ic": -0.00220763979883,
+   "mean_rank_ic_ir": -0.026689730789599814,
+   "turnover_membership": 0.9305134189031505,
+   "turnover_mean_abs_dz": 1.0507096248565915
+  },
+  "self_reversal": {
+   "overall_rank_ic": -0.022205926458970997,
+   "mean_rank_ic_ir": -0.11731024665625414,
+   "turnover_membership": 0.9280910965659463,
+   "turnover_mean_abs_dz": 1.0429366401382898
+  },
+  "w070_base": {
+   "overall_rank_ic": 0.061652670732032025,
+   "mean_rank_ic_ir": 0.823079861632559,
+   "turnover_membership": 0.7293136963031714,
+   "turnover_mean_abs_dz": 0.5582663185856802
+  },
+  "w070_plus_0.00": {
+   "overall_rank_ic": 0.06276998857752489,
+   "mean_rank_ic_ir": 0.7936349471055675,
+   "turnover_membership": 0.7259810732167667,
+   "turnover_mean_abs_dz": 0.5585500554009203
+  },
+  "w070_plus_0.25": {
+   "overall_rank_ic": 0.05954202562632734,
+   "mean_rank_ic_ir": 0.7215781010949797,
+   "turnover_membership": 0.7418127216713698,
+   "turnover_mean_abs_dz": 0.6169880675721683
+  },
+  "w070_plus_0.50": {
+   "overall_rank_ic": 0.05328334697912035,
+   "mean_rank_ic_ir": 0.6168584180816364,
+   "turnover_membership": 0.7832356917530419,
+   "turnover_mean_abs_dz": 0.7109288584608155
+  },
+  "w070_plus_1.00": {
+   "overall_rank_ic": 0.04204751338247593,
+   "mean_rank_ic_ir": 0.4537834079040953,
+   "turnover_membership": 0.851063829787234,
+   "turnover_mean_abs_dz": 0.8488884114898388
+  }
+ },
+ "errors": {},
+ "industry_source": {
+  "window": [
+   "2023-12-12",
+   "2023-12-31"
+  ],
+  "names": 300
+ },
+ "price_panel": {
+  "price_rows": 278320,
+  "industry_names": 300,
+  "peer_lag1_coverage": 0.6678571428571428
+ },
+ "base_seconds": 190.4,
+ "base_peer_corr": 0.04393180259515554,
+ "finished_at": "2026-11-05 11:05:01",
+ "analysis": {
+  "question": "Does a strictly causal cross-instrument / same-industry peer-lag return dimension carry standalone rank IC?",
+  "standalone_positive": {
+   "peer_lag1": {
+    "rank_ic": 0.038649,
+    "icir": 0.151,
+    "note": "real standalone signal but very unstable (ICIR 0.15) and membership turnover 0.922"
+   },
+   "peer_lag2": {
+    "rank_ic": 0.034496,
+    "icir": 0.1327
+   }
+  },
+  "standalone_flat_or_negative": {
+   "peer_minus_self": -0.002208,
+   "self_reversal": -0.022206
+  },
+  "design_flaw": "The blend stage used ONLY peer_minus_self (standalone IC ~0), so all four blend weights monotonically damaged rank IC (0.062770 -> 0.042048). This does NOT test the two signals that actually carry IC. It also compared blends (inner join) against the full-universe baseline 0.061653, while the w=0 inner-join control scored 0.062770: an unmatched-universe delta.",
+  "base_peer_corr": 0.04393180259515554,
+  "followup": "scripts/peer_blend_lab.py now blends EVERY signal at w=0/0.25/0.50/1.00 against its OWN matched w=0 control, and records base/peer correlation. Q1 launched 11:11 +0800.",
+  "verdict": "FEASIBILITY: the new dimension DOES carry standalone IC, but Q1 as run does not answer whether it helps W070. No submission justified."
+ }
+}

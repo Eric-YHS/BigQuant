@@ -1,0 +1,258 @@
+{
+ "candidate": "round13_zr/W070.ipynb",
+ "window": [
+  "2024-01-01 00:00:00",
+  "2024-03-29 23:59:59"
+ ],
+ "started_at": "2026-11-05 11:13:32",
+ "why": "peer_lab.py blended only the near-zero-IC signal and compared against an unmatched universe; this lab blends every signal against its own w=0 control",
+ "causality": "static pre-window industry map; peer signals use section t-1 or earlier of the same day; return_rate retrospective diagnostics only",
+ "label_source": "cpt_gifp_2026_return (retrospective only)",
+ "caveat": "FEASIBILITY ONLY. Offline proxy calibration_pass=false; five metrics are coupled; no single metric may justify a submission.",
+ "weights": [
+  0.0,
+  0.25,
+  0.5,
+  1.0
+ ],
+ "signals": {
+  "peer_lag1": {
+   "standalone": {
+    "overall_rank_ic": 0.038649059274283346,
+    "mean_rank_ic_ir": 0.15099334571356623,
+    "turnover_membership": 0.9220387821408095,
+    "turnover_mean_abs_dz": 1.0680824322524476
+   },
+   "blends": {
+    "w0.00": {
+     "overall_rank_ic": 0.06276998857752489,
+     "mean_rank_ic_ir": 0.7936349471055675,
+     "turnover_membership": 0.7259810732167667,
+     "turnover_mean_abs_dz": 0.5585500554009203,
+     "d_ic_pct_vs_w0": 0.0,
+     "d_turnover_pct_vs_w0": 0.0
+    },
+    "w0.25": {
+     "overall_rank_ic": 0.0685015465171482,
+     "mean_rank_ic_ir": 0.6834055945104003,
+     "turnover_membership": 0.7489381419414627,
+     "turnover_mean_abs_dz": 0.6212875494236187,
+     "d_ic_pct_vs_w0": 9.131048243770934,
+     "d_turnover_pct_vs_w0": 3.1622131170685908
+    },
+    "w0.50": {
+     "overall_rank_ic": 0.070432063136403,
+     "mean_rank_ic_ir": 0.50932144790735,
+     "turnover_membership": 0.799940737814213,
+     "turnover_mean_abs_dz": 0.7245299871807321,
+     "d_ic_pct_vs_w0": 12.206589060335693,
+     "d_turnover_pct_vs_w0": 10.187547213832548
+    },
+    "w1.00": {
+     "overall_rank_ic": 0.0695267261775998,
+     "mean_rank_ic_ir": 0.36357586301528627,
+     "turnover_membership": 0.8696622941668992,
+     "turnover_mean_abs_dz": 0.8783954723127644,
+     "d_ic_pct_vs_w0": 10.764280435912333,
+     "d_turnover_pct_vs_w0": 19.791317742416048
+    }
+   },
+   "overlap_rows": 123710,
+   "base_peer_corr": 0.010097247448663214,
+   "best": {
+    "variant": "w0.50",
+    "overall_rank_ic": 0.070432063136403
+   }
+  },
+  "peer_lag2": {
+   "standalone": {
+    "overall_rank_ic": 0.034496474625465,
+    "mean_rank_ic_ir": 0.1327287833625321,
+    "turnover_membership": 0.92018779342723,
+    "turnover_mean_abs_dz": 1.0575492456607425
+   },
+   "blends": {
+    "w0.00": {
+     "overall_rank_ic": 0.06369571229946808,
+     "mean_rank_ic_ir": 0.809846072559275,
+     "turnover_membership": 0.7267441860465116,
+     "turnover_mean_abs_dz": 0.5615716263351177,
+     "d_ic_pct_vs_w0": 0.0,
+     "d_turnover_pct_vs_w0": 0.0
+    },
+    "w0.25": {
+     "overall_rank_ic": 0.06787392874370062,
+     "mean_rank_ic_ir": 0.6654635346736465,
+     "turnover_membership": 0.7534814323607427,
+     "turnover_mean_abs_dz": 0.6252681155967318,
+     "d_ic_pct_vs_w0": 6.559651024214119,
+     "d_turnover_pct_vs_w0": 3.679045092838207
+    },
+    "w0.50": {
+     "overall_rank_ic": 0.06841540166293486,
+     "mean_rank_ic_ir": 0.47826214894274083,
+     "turnover_membership": 0.8008930707280121,
+     "turnover_mean_abs_dz": 0.7271917651448218,
+     "d_ic_pct_vs_w0": 7.409744224661408,
+     "d_turnover_pct_vs_w0": 10.202886532174471
+    },
+    "w1.00": {
+     "overall_rank_ic": 0.06514327961480156,
+     "mean_rank_ic_ir": 0.32688273500046033,
+     "turnover_membership": 0.8696632591701744,
+     "turnover_mean_abs_dz": 0.8789542033070319,
+     "d_ic_pct_vs_w0": 2.2726291347958893,
+     "d_turnover_pct_vs_w0": 19.665664461816014
+    }
+   },
+   "overlap_rows": 114854,
+   "base_peer_corr": 0.006451517926234388,
+   "best": {
+    "variant": "w0.50",
+    "overall_rank_ic": 0.06841540166293486
+   }
+  },
+  "peer_minus_self": {
+   "standalone": {
+    "overall_rank_ic": -0.00220763979883,
+    "mean_rank_ic_ir": -0.026689730789599814,
+    "turnover_membership": 0.9305134189031505,
+    "turnover_mean_abs_dz": 1.0507096248565915
+   },
+   "blends": {
+    "w0.00": {
+     "overall_rank_ic": 0.06276998857752489,
+     "mean_rank_ic_ir": 0.7936349471055675,
+     "turnover_membership": 0.7259810732167667,
+     "turnover_mean_abs_dz": 0.5585500554009203,
+     "d_ic_pct_vs_w0": 0.0,
+     "d_turnover_pct_vs_w0": 0.0
+    },
+    "w0.25": {
+     "overall_rank_ic": 0.05954202562632734,
+     "mean_rank_ic_ir": 0.7215781010949797,
+     "turnover_membership": 0.7418127216713698,
+     "turnover_mean_abs_dz": 0.6169880675721683,
+     "d_ic_pct_vs_w0": -5.142525949659538,
+     "d_turnover_pct_vs_w0": 2.1807246825945814
+    },
+    "w0.50": {
+     "overall_rank_ic": 0.05328334697912035,
+     "mean_rank_ic_ir": 0.6168584180816364,
+     "turnover_membership": 0.7832356917530419,
+     "turnover_mean_abs_dz": 0.7109288584608155,
+     "d_ic_pct_vs_w0": -15.113339692085393,
+     "d_turnover_pct_vs_w0": 7.886516694241674
+    },
+    "w1.00": {
+     "overall_rank_ic": 0.04204751338247593,
+     "mean_rank_ic_ir": 0.4537834079040953,
+     "turnover_membership": 0.851063829787234,
+     "turnover_mean_abs_dz": 0.8488884114898388,
+     "d_ic_pct_vs_w0": -33.01334867929027,
+     "d_turnover_pct_vs_w0": 17.229479002287928
+    }
+   },
+   "overlap_rows": 123710,
+   "base_peer_corr": 0.04393180259515554,
+   "best": {
+    "variant": "w0.00",
+    "overall_rank_ic": 0.06276998857752489
+   }
+  },
+  "self_reversal": {
+   "standalone": {
+    "overall_rank_ic": -0.022205926458970997,
+    "mean_rank_ic_ir": -0.11731024665625414,
+    "turnover_membership": 0.9280910965659463,
+    "turnover_mean_abs_dz": 1.0429366401382898
+   },
+   "blends": {
+    "w0.00": {
+     "overall_rank_ic": 0.06357466631919872,
+     "mean_rank_ic_ir": 0.8573714206821731,
+     "turnover_membership": 0.728951004144725,
+     "turnover_mean_abs_dz": 0.5628703375806606,
+     "d_ic_pct_vs_w0": 0.0,
+     "d_turnover_pct_vs_w0": 0.0
+    },
+    "w0.25": {
+     "overall_rank_ic": 0.0564672342000202,
+     "mean_rank_ic_ir": 0.6387122650848193,
+     "turnover_membership": 0.7465197559386292,
+     "turnover_mean_abs_dz": 0.6222861237161312,
+     "d_ic_pct_vs_w0": -11.179660910044243,
+     "d_turnover_pct_vs_w0": 2.4101416547902987
+    },
+    "w0.50": {
+     "overall_rank_ic": 0.04680251563140499,
+     "mean_rank_ic_ir": 0.42717403892889105,
+     "turnover_membership": 0.7873230557625078,
+     "turnover_mean_abs_dz": 0.7157361950987923,
+     "d_ic_pct_vs_w0": -26.381814736680365,
+     "d_turnover_pct_vs_w0": 8.007678333095992
+    },
+    "w1.00": {
+     "overall_rank_ic": 0.03034517313669457,
+     "mean_rank_ic_ir": 0.21552720775161519,
+     "turnover_membership": 0.8548750789212591,
+     "turnover_mean_abs_dz": 0.8514285196449191,
+     "d_ic_pct_vs_w0": -52.26845079400641,
+     "d_turnover_pct_vs_w0": 17.274696661441634
+    }
+   },
+   "overlap_rows": 159012,
+   "base_peer_corr": 0.03793618213514896,
+   "best": {
+    "variant": "w0.00",
+    "overall_rank_ic": 0.06357466631919872
+   }
+  }
+ },
+ "errors": {},
+ "industry_source": {
+  "window": [
+   "2023-12-12",
+   "2023-12-31"
+  ],
+  "names": 300
+ },
+ "price_panel": {
+  "price_rows": 278320,
+  "industry_names": 300,
+  "peer_lag1_coverage": 0.6678571428571428
+ },
+ "base_seconds": 228.4,
+ "base_full_universe": {
+  "overall_rank_ic": 0.061652670732032025,
+  "mean_rank_ic_ir": 0.823079861632559,
+  "turnover_membership": 0.7293136963031714,
+  "turnover_mean_abs_dz": 0.5582663185856802
+ },
+ "finished_at": "2026-11-05 11:17:55",
+ "analysis": {
+  "headline": "FIRST genuinely new alpha source with a double-digit offline gain. peer_lag1 at w=0.50 lifts all-slot rank IC +12.21% over its OWN matched w=0 inner-join control; base/peer correlation is only +0.0101, i.e. almost perfectly orthogonal to W070.",
+  "q1_detail": {
+   "peer_lag1_w0.25": {
+    "d_ic_pct": 9.131,
+    "d_icir_pct": -13.8892,
+    "d_turnover_pct": 3.1622
+   },
+   "peer_lag1_w0.50": {
+    "d_ic_pct": 12.2066,
+    "d_icir_pct": -35.8242,
+    "d_turnover_pct": 10.1875
+   },
+   "peer_lag2_w0.50": {
+    "d_ic_pct": 7.4097,
+    "d_icir_pct": -40.9441
+   }
+  },
+  "cost": "The gain is NOT free: ICIR collapses (0.7936 -> 0.5093 at w=0.50, -35.8%) and quantile-membership turnover rises +10.2%. Per the 2026-11-05 five-metric coupling discipline and the local score gradient (ic_ir coef ~0.198, turnover coef ~-0.176, ic_mean coef ~0.015-0.029), this trade is likely NEGATIVE for the composite even though rank IC improves. A pure rank-IC win is explicitly NOT a submission justification.",
+  "confound_controlled": "Each signal has its own w=0 inner-join control, so the ~+1.8% IC lift from simply shrinking the universe is already removed. The remaining +12.2% is the net peer contribution.",
+  "implementation_caveat": "combine() uses an INNER JOIN, so only ~67% of rows (peer_lag1 coverage 0.668) survive. A submittable candidate must instead LEFT JOIN and fill missing peer with 0 to keep the full point-in-time pool; otherwise the five official metrics are measured on a different universe and cannot be compared with W070.",
+  "closed_signals": "peer_minus_self and self_reversal damage rank IC monotonically at every weight and are closed.",
+  "next": "2024Q2 out-of-sample launched 11:18 +0800 (peer_blend_lab_oos.json) BEFORE any candidate is derived. If Q2 replicates, the follow-up is a DENOISING lab (multi-slot smoothing / EWMA / cross-sectional rank / left-join-with-zero-fill) to buy the IC gain without the ICIR and turnover damage.",
+  "verdict": "Q1 STRONG SIGNAL, UNCONFIRMED AND NOT YET TRADEABLE. No candidate derived, no submission slot spent, both gates untouched."
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "candidate": "round13_zr/W070.ipynb",
+ "window": [
+  "2024-01-01 00:00:00",
+  "2024-03-29 23:59:59"
+ ],
+ "started_at": "2026-11-05 10:51:11",
+ "discovery": "W070 computes frame['head'] from the frozen (16,48) HEAD_WEIGHTS but BLEND_WEIGHTS has no 'head' key, so members never include it. Activating it requires no retraining and no new data source.",
+ "causality": "the frozen head is built by W070's own causal slot features; this lab only changes a blend weight; no future slot, no label in the factor",
+ "label_source": "cpt_gifp_2026_return (retrospective diagnostics only)",
+ "caveat": "offline proxy calibration_pass=false; rank-IC and quantile-membership-turnover DIRECTIONS only; no composite-score prediction",
+ "weights": [
+  0.0,
+  0.25,
+  0.5,
+  1.0
+ ],
+ "variants": {
+  "head_w0.00": {
+   "overall_rank_ic": 0.061652670732032025,
+   "mean_rank_ic_ir": 0.823079861632559,
+   "turnover_membership": 0.7293136963031714,
+   "turnover_mean_abs_dz": 0.5582663185856802,
+   "factor_rows": 181728,
+   "seconds": 172.8,
+   "d_ic_pct": 0.0,
+   "d_turnover_pct": 0.0
+  },
+  "head_w0.25": {
+   "overall_rank_ic": 0.062123928159022596,
+   "mean_rank_ic_ir": 0.8108973086071534,
+   "turnover_membership": 0.7319784002935883,
+   "turnover_mean_abs_dz": 0.5582069435719526,
+   "factor_rows": 181728,
+   "seconds": 179.0,
+   "d_ic_pct": 0.764374716285765,
+   "d_turnover_pct": 0.365371444952145
+  },
+  "head_w0.50": {
+   "overall_rank_ic": 0.0630278202441604,
+   "mean_rank_ic_ir": 0.8057859387229243,
+   "turnover_membership": 0.7325985572304414,
+   "turnover_mean_abs_dz": 0.5568363044443164,
+   "factor_rows": 181728,
+   "seconds": 169.3,
+   "d_ic_pct": 2.230478413668968,
+   "d_turnover_pct": 0.45040439305070734
+  },
+  "head_w1.00": {
+   "overall_rank_ic": 0.06195749991647821,
+   "mean_rank_ic_ir": 0.763892231873276,
+   "turnover_membership": 0.7347863993025283,
+   "turnover_mean_abs_dz": 0.5536043819167249,
+   "factor_rows": 181728,
+   "seconds": 210.4,
+   "d_ic_pct": 0.49442981273446485,
+   "d_turnover_pct": 0.7503908163383644
+  }
+ },
+ "errors": {},
+ "baseline": {
+  "variant": "head_w0.00",
+  "overall_rank_ic": 0.061652670732032025,
+  "mean_rank_ic_ir": 0.823079861632559,
+  "turnover_membership": 0.7293136963031714,
+  "turnover_mean_abs_dz": 0.5582663185856802,
+  "factor_rows": 181728,
+  "seconds": 172.8
+ },
+ "best": {
+  "variant": "head_w0.50",
+  "overall_rank_ic": 0.0630278202441604
+ },
+ "finished_at": "2026-11-05 11:03:23",
+ "analysis": {
+  "question": "Does activating W070's frozen, never-blended (16,48) rank-target head improve all-slot rank IC?",
+  "q1_best": "head_w0.50",
+  "q1_best_d_ic_pct": 2.230478413668968,
+  "q1_best_d_icir_pct": -2.101123319349918,
+  "q1_best_d_turnover_pct": 0.45040439305070734,
+  "shape": "rank IC peaks at w=0.50 (+2.23%) but ICIR falls monotonically (0.8231 -> 0.7639 at w=1.0) and membership turnover rises monotonically (+0.75% at w=1.0). The head adds signal magnitude at the cost of stability.",
+  "comparison": "This is roughly 2.3x the largest gain ever seen from a post-processing axis (EWMA Q1 +0.98%), and it comes from a genuinely unused alpha source rather than a reparameterisation.",
+  "discipline": "Per the 2026-11-05 coupling rule, +2.23% Q1 rank IC with WORSE ICIR and WORSE turnover is NOT sufficient to derive a candidate. Q2 out-of-sample (2024-04-01..2024-06-28, HEAD_WS 0/0.25/0.50/0.75/1.00) was launched 11:10 +0800 BEFORE any submission decision.",
+  "verdict_pending": "Q1 PROMISING BUT UNCONFIRMED; awaiting Q2. No submission slot spent."
+ }
+}
