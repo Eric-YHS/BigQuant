@@ -1,0 +1,100 @@
+{
+ "candidate": "round13_zr/W070.ipynb",
+ "window": [
+  "2024-01-01 00:00:00",
+  "2024-03-29 23:59:59"
+ ],
+ "started_at": "2026-11-05 11:49:24",
+ "target_metric": "mean_rank_ic_ir (ic_ir is the dominant composite-score driver, OLS beta +0.7151)",
+ "why": "POWER=1.25 amplifies standardised tails and should depress ic_ir; POWER has never been tested",
+ "causality": "only module-level constants POWER / TRIM_MIDDLE are rebound; no new data source, no query, no label in the factor, no in-notebook fit; inherits W070's dual-gate PASS",
+ "label_source": "cpt_gifp_2026_return (retrospective diagnostics only)",
+ "caveat": "FEASIBILITY ONLY. Offline proxy calibration_pass=false. A winner still needs a second independent quarter AND the official five metrics; never submit on one offline metric.",
+ "powers": [
+  0.75,
+  1.0,
+  1.25
+ ],
+ "trims": [
+  0.35
+ ],
+ "variants": {
+  "power0.75__trim0.35": {
+   "overall_rank_ic": 0.059889288253885724,
+   "mean_rank_ic_ir": 0.8135399654071757,
+   "turnover_membership": 0.7043088516276496,
+   "turnover_mean_abs_dz": 0.5610071430140976,
+   "factor_rows": 181728,
+   "seconds": 235.5,
+   "d_icir_pct": -1.1590486743851547,
+   "d_ic_pct": -2.8601883052409627,
+   "d_turnover_pct": -3.4285445072907983
+  },
+  "power1.00__trim0.35": {
+   "overall_rank_ic": 0.06097949618564666,
+   "mean_rank_ic_ir": 0.8205556612467086,
+   "turnover_membership": 0.7182023742227247,
+   "turnover_mean_abs_dz": 0.5620133364046564,
+   "factor_rows": 181728,
+   "seconds": 243.0,
+   "d_icir_pct": -0.3066774566496622,
+   "d_ic_pct": -1.0918822143346607,
+   "d_turnover_pct": -1.5235312509238597
+  },
+  "power1.25__trim0.35": {
+   "overall_rank_ic": 0.061652670732032025,
+   "mean_rank_ic_ir": 0.823079861632559,
+   "turnover_membership": 0.7293136963031714,
+   "turnover_mean_abs_dz": 0.5582663185856802,
+   "factor_rows": 181728,
+   "seconds": 234.0,
+   "d_icir_pct": 0.0,
+   "d_ic_pct": 0.0,
+   "d_turnover_pct": 0.0
+  }
+ },
+ "errors": {},
+ "baseline": {
+  "variant": "power1.25__trim0.35",
+  "overall_rank_ic": 0.061652670732032025,
+  "mean_rank_ic_ir": 0.823079861632559,
+  "turnover_membership": 0.7293136963031714,
+  "turnover_mean_abs_dz": 0.5582663185856802,
+  "factor_rows": 181728,
+  "seconds": 234.0
+ },
+ "best_by_icir": {
+  "variant": "power1.25__trim0.35",
+  "mean_rank_ic_ir": 0.823079861632559
+ },
+ "finished_at": "2026-11-05 12:01:17",
+ "analysis": {
+  "question": "Does reducing W070's POWER (which amplifies standardised tails) RAISE ic_ir, the dominant composite-score driver?",
+  "answer": "NO - the hypothesis is REVERSED. Both rank IC and ic_ir rise MONOTONICALLY with POWER.",
+  "table": {
+   "POWER=0.75": {
+    "d_ic_pct": -2.86,
+    "d_icir_pct": -1.17,
+    "d_turnover_pct": -3.43
+   },
+   "POWER=1.00": {
+    "d_ic_pct": -1.09,
+    "d_icir_pct": -0.3,
+    "d_turnover_pct": -1.52
+   },
+   "POWER=1.25 (shipped)": {
+    "d_ic_pct": 0.0,
+    "d_icir_pct": 0.0,
+    "d_turnover_pct": 0.0
+   }
+  },
+  "cross_check": "The POWER=1.25 / TRIM=0.35 baseline reproduces head_lab Q1 EXACTLY (ic 0.061652670732032025 / icir 0.823079861632559 / to 0.7293136963031714). This validates that rebinding the module-level POWER constant is behaviourally equivalent to the frozen notebook.",
+  "verdict": "LOW-POWER AXIS CLOSED. The shipped 1.25 is jointly best on both rank IC and ic_ir within the tested range. The only remaining direction on this axis is ABOVE 1.25: .local/go_stability_q1b.sh (POWER 1.25/1.50/1.75/2.00) is prepared on the cloud and will run after the studio lease is renewed.",
+  "caveats": [
+   "Turnover also rises with POWER, but turnover has almost no independent weight in the composite (standardised OLS beta -0.0382).",
+   "This is a single quarter and an offline proxy. POWER changes the cross-sectional shape of the factor and could move official max_drawdown / sharpe_ratio in ways the proxy cannot see (W071 precedent).",
+   "Any winner above 1.25 must replicate in Q2 AND Q3 and pass both causality gates before a candidate is derived. No submission is justified by this report."
+  ],
+  "decision": "No candidate derived, no submission slot spent."
+ }
+}
