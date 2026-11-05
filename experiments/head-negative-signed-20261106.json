@@ -1,0 +1,18 @@
+{
+  "candidate": "round13_zr/W070.ipynb",
+  "direction": "signed frozen head blend diagnostic",
+  "causality": "retrospective label use only in band_lab.evaluate; frozen W070 factor unchanged",
+  "windows": {
+    "Q1_2024-01-01_to_2024-03-29": {
+      "baseline_w0": {"ic": 0.061652670732032025, "icir": 0.823079861632559, "turnover": 0.7293136963031714},
+      "w_-0.25": {"ic": 0.06096583722111574, "icir": 0.8254051815614474, "turnover": 0.7253627516424832},
+      "w_-1.0": {"ic": 0.05482271013566634, "icir": 0.7702869272205837, "turnover": 0.7144552911787113}
+    },
+    "Q2_2024-04-01_to_2024-06-28": {
+      "baseline_w0": {"ic": 0.06403709958015855, "icir": 0.9103173672171664, "turnover": 0.727069697125874},
+      "w_-0.25": {"ic": 0.062129358226314324, "icir": 0.8868205902372019, "turnover": 0.724264389387235}
+    }
+  },
+  "decision": "DO_NOT_SUBMIT",
+  "reason": "negative head lowers IC and ICIR in both tested quarters; no multi-window positive evidence or candidate gates"
+}
