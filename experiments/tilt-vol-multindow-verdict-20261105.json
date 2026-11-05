@@ -1,0 +1,323 @@
+{
+ "purpose": "Three-window OOS-FIRST verdict for smoothing the volatility regime estimate (TILT_WINDOW x TILT_LAG_DAYS).",
+ "observed_at": "2026-11-05T13:42:39+08:00",
+ "control_per_window": "w5__lag2 (shipped W070)",
+ "rule": "joint = d_icir>0 AND d_turnover<=0 AND d_ic>-3%; a variant is interesting ONLY if joint in ALL of Q1/Q2/Q3",
+ "reproduction_guard": "Q1 shipped control reproduced the independent baseline at exactly 0.0% on ic/icir/turnover",
+ "result": {
+  "three_window_joint_winners": [],
+  "Q1_joint_winners": [],
+  "Q2_joint_winners": [
+   "w5__lag5"
+  ],
+  "Q3_joint_winners": [
+   "w8__lag2",
+   "w13__lag2",
+   "w21__lag2",
+   "w5__lag3",
+   "w8__lag3",
+   "w13__lag5"
+  ],
+  "best_by_icir": {
+   "Q1": {
+    "variant": "w5__lag2",
+    "mean_rank_ic_ir": 0.823079861632559
+   },
+   "Q2": {
+    "variant": "w5__lag5",
+    "mean_rank_ic_ir": 0.9184514568756399
+   },
+   "Q3": {
+    "variant": "w5__lag5",
+    "mean_rank_ic_ir": 0.6493338853605409
+   }
+  }
+ },
+ "analysis_zh": "三窗口一次性并行的结果：没有任何变体在 Q1/Q2/Q3 全部满足联合规则。Q1 无赢家且 shipped 最优；Q2 只有 w5/lag5 一个赢家；Q3 有 6 个赢家，但这 6 个在 Q1/Q2 的 ICIR 全部为负。w5/lag5 是 Q2 与 Q3 的 best_by_icir（+0.894% / +8.179%），却在 Q1 −1.528%、Q3 换手 +0.181% —— 恰好是今日早些时候「Q1 强信号被 Q2/Q3 否掉」的镜像，说明这仍是区间效应而非结构增益。机制上：延长波动率滞后期在 ICIR 最低的 2024Q3 帮助最大，在 ICIR 最高的 2024Q2 帮助很小、在 2024Q1 反而有害，符合「制度估计平滑度只在噪声大的季度有用」的解释，不构成可跨季度外推的改进。",
+ "verdict": "AXIS CLOSED. No three-window joint winner. NO CANDIDATE, NO SUBMISSION.",
+ "decision": {
+  "derive_candidate": false,
+  "submit_5th_slot": false,
+  "reason": "OOS-first discipline: no variant satisfies the joint rule in all three independent quarters."
+ },
+ "unresolved_observation": "w5/lag5 (TILT_LAG_DAYS=5) has the highest ic_ir in Q2 and Q3 but the lowest-direction in Q1. If an extra independent window is ever cheap, it could be checked, but by the standing three-window rule it is NOT submittable and must not be described as a gain.",
+ "caveat": "Offline proxies cannot measure sharpe_ratio / max_drawdown. No composite score is predicted.",
+ "evidence_chain": [
+  "experiments/tilt-vol-lab-20261105-q1.json",
+  "experiments/tilt-vol-lab-20261105-q2.json",
+  "experiments/tilt-vol-lab-20261105-q3.json",
+  "experiments/clean-regime-calibration-20261105.json"
+ ],
+ "ranked": [
+  {
+   "config": "w5__lag5",
+   "joint_windows": 1,
+   "all_three_joint": false,
+   "mean_d_icir_pct": 2.5149,
+   "mean_d_turnover_pct": -0.1285,
+   "per_window": {
+    "Q1": {
+     "d_ic_pct": -0.4699,
+     "d_icir_pct": -1.5281,
+     "d_turnover_pct": -0.4405,
+     "joint": false,
+     "icir": 0.810502
+    },
+    "Q2": {
+     "d_ic_pct": 1.0481,
+     "d_icir_pct": 0.8935,
+     "d_turnover_pct": -0.1264,
+     "joint": true,
+     "icir": 0.918451
+    },
+    "Q3": {
+     "d_ic_pct": 4.9756,
+     "d_icir_pct": 8.1792,
+     "d_turnover_pct": 0.1814,
+     "joint": false,
+     "icir": 0.649334
+    }
+   }
+  },
+  {
+   "config": "w13__lag5",
+   "joint_windows": 1,
+   "all_three_joint": false,
+   "mean_d_icir_pct": 0.8087,
+   "mean_d_turnover_pct": -0.3808,
+   "per_window": {
+    "Q1": {
+     "d_ic_pct": -1.9497,
+     "d_icir_pct": -1.9874,
+     "d_turnover_pct": -0.1894,
+     "joint": false,
+     "icir": 0.806722
+    },
+    "Q2": {
+     "d_ic_pct": -1.4279,
+     "d_icir_pct": -1.6459,
+     "d_turnover_pct": -0.1806,
+     "joint": false,
+     "icir": 0.895334
+    },
+    "Q3": {
+     "d_ic_pct": 3.611,
+     "d_icir_pct": 6.0595,
+     "d_turnover_pct": -0.7724,
+     "joint": true,
+     "icir": 0.636611
+    }
+   }
+  },
+  {
+   "config": "w5__lag3",
+   "joint_windows": 1,
+   "all_three_joint": false,
+   "mean_d_icir_pct": 0.382,
+   "mean_d_turnover_pct": -0.0551,
+   "per_window": {
+    "Q1": {
+     "d_ic_pct": -1.1196,
+     "d_icir_pct": -1.5722,
+     "d_turnover_pct": -0.1863,
+     "joint": false,
+     "icir": 0.810139
+    },
+    "Q2": {
+     "d_ic_pct": 0.0412,
+     "d_icir_pct": 0.3278,
+     "d_turnover_pct": 0.1743,
+     "joint": false,
+     "icir": 0.913302
+    },
+    "Q3": {
+     "d_ic_pct": 1.6957,
+     "d_icir_pct": 2.3905,
+     "d_turnover_pct": -0.1534,
+     "joint": true,
+     "icir": 0.614588
+    }
+   }
+  },
+  {
+   "config": "w8__lag2",
+   "joint_windows": 1,
+   "all_three_joint": false,
+   "mean_d_icir_pct": 0.0024,
+   "mean_d_turnover_pct": -0.2241,
+   "per_window": {
+    "Q1": {
+     "d_ic_pct": -1.7994,
+     "d_icir_pct": -1.0632,
+     "d_turnover_pct": 0.0092,
+     "joint": false,
+     "icir": 0.814329
+    },
+    "Q2": {
+     "d_ic_pct": -0.8875,
+     "d_icir_pct": -1.4399,
+     "d_turnover_pct": -0.3345,
+     "joint": false,
+     "icir": 0.89721
+    },
+    "Q3": {
+     "d_ic_pct": 0.6132,
+     "d_icir_pct": 2.5102,
+     "d_turnover_pct": -0.3469,
+     "joint": true,
+     "icir": 0.615306
+    }
+   }
+  },
+  {
+   "config": "w13__lag2",
+   "joint_windows": 1,
+   "all_three_joint": false,
+   "mean_d_icir_pct": -0.4076,
+   "mean_d_turnover_pct": -0.4157,
+   "per_window": {
+    "Q1": {
+     "d_ic_pct": -1.3843,
+     "d_icir_pct": -0.3867,
+     "d_turnover_pct": -0.1557,
+     "joint": false,
+     "icir": 0.819897
+    },
+    "Q2": {
+     "d_ic_pct": -2.3867,
+     "d_icir_pct": -3.0949,
+     "d_turnover_pct": -0.5733,
+     "joint": false,
+     "icir": 0.882144
+    },
+    "Q3": {
+     "d_ic_pct": -0.3187,
+     "d_icir_pct": 2.2589,
+     "d_turnover_pct": -0.518,
+     "joint": true,
+     "icir": 0.613798
+    }
+   }
+  },
+  {
+   "config": "w8__lag3",
+   "joint_windows": 1,
+   "all_three_joint": false,
+   "mean_d_icir_pct": -0.4308,
+   "mean_d_turnover_pct": -0.2901,
+   "per_window": {
+    "Q1": {
+     "d_ic_pct": -2.4781,
+     "d_icir_pct": -2.7504,
+     "d_turnover_pct": -0.0885,
+     "joint": false,
+     "icir": 0.800442
+    },
+    "Q2": {
+     "d_ic_pct": -1.3222,
+     "d_icir_pct": -1.2034,
+     "d_turnover_pct": -0.2953,
+     "joint": false,
+     "icir": 0.899363
+    },
+    "Q3": {
+     "d_ic_pct": 0.8507,
+     "d_icir_pct": 2.6614,
+     "d_turnover_pct": -0.4866,
+     "joint": true,
+     "icir": 0.616214
+    }
+   }
+  },
+  {
+   "config": "w21__lag2",
+   "joint_windows": 1,
+   "all_three_joint": false,
+   "mean_d_icir_pct": -0.6504,
+   "mean_d_turnover_pct": -0.3157,
+   "per_window": {
+    "Q1": {
+     "d_ic_pct": -2.0824,
+     "d_icir_pct": -1.4317,
+     "d_turnover_pct": 0.0976,
+     "joint": false,
+     "icir": 0.811296
+    },
+    "Q2": {
+     "d_ic_pct": -2.8983,
+     "d_icir_pct": -3.6131,
+     "d_turnover_pct": -0.2953,
+     "joint": false,
+     "icir": 0.877426
+    },
+    "Q3": {
+     "d_ic_pct": 0.427,
+     "d_icir_pct": 3.0937,
+     "d_turnover_pct": -0.7495,
+     "joint": true,
+     "icir": 0.618808
+    }
+   }
+  },
+  {
+   "config": "w5__lag2",
+   "joint_windows": 0,
+   "all_three_joint": false,
+   "mean_d_icir_pct": 0.0,
+   "mean_d_turnover_pct": 0.0,
+   "per_window": {
+    "Q1": {
+     "d_ic_pct": 0.0,
+     "d_icir_pct": 0.0,
+     "d_turnover_pct": 0.0,
+     "joint": false,
+     "icir": 0.82308
+    },
+    "Q2": {
+     "d_ic_pct": 0.0,
+     "d_icir_pct": 0.0,
+     "d_turnover_pct": 0.0,
+     "joint": false,
+     "icir": 0.910317
+    },
+    "Q3": {
+     "d_ic_pct": 0.0,
+     "d_icir_pct": 0.0,
+     "d_turnover_pct": 0.0,
+     "joint": false,
+     "icir": 0.600239
+    }
+   }
+  },
+  {
+   "config": "w3__lag2",
+   "joint_windows": 0,
+   "all_three_joint": false,
+   "mean_d_icir_pct": -1.8969,
+   "mean_d_turnover_pct": 0.4155,
+   "per_window": {
+    "Q1": {
+     "d_ic_pct": 0.8416,
+     "d_icir_pct": -0.7996,
+     "d_turnover_pct": 0.2072,
+     "joint": false,
+     "icir": 0.816499
+    },
+    "Q2": {
+     "d_ic_pct": -0.1128,
+     "d_icir_pct": -2.3196,
+     "d_turnover_pct": 0.4709,
+     "joint": false,
+     "icir": 0.889201
+    },
+    "Q3": {
+     "d_ic_pct": 0.5257,
+     "d_icir_pct": -2.5715,
+     "d_turnover_pct": 0.5685,
+     "joint": false,
+     "icir": 0.584804
+    }
+   }
+  }
+ ]
+}
