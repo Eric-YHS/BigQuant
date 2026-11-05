@@ -1,0 +1,94 @@
+{
+ "purpose": "Session recovery card (12:30 +0800). Supersedes session-state-20261105-1150.json. Read AGENTS.md, docs/STATUS.md (items 105-118), docs/OPEN_QUESTIONS.md, docs/DAILY_20261105.md (8.16-8.26) before continuing.",
+ "observed_at": "2026-11-05T12:30:00+08:00",
+ "hard_rules": [
+  "Strictly no look-ahead. BOTH gates mandatory before every submission: static `python scripts/audit_causality.py <nb>` PASS AND cloud `validate_candidate_runtime3.py <nb> future <report>` verdict PASS (changed_rows_gt_tol 0), plus three boundary requests all_checks_pass true. Passing gates is NECESSARY BUT NOT SUFFICIENT.",
+  "Never re-add look-ahead code to chase the old 0.874 score; W011-W059 are sealed look-ahead-era observations.",
+  "Never upload .local/, auth state, raw market data, Parquet, caches, keys or private chats. Commit and push all new code/docs/evidence.",
+  "Do not submit to use up quota; wait for official five metrics before deciding the next shot.",
+  "Factor entry must be datasources['bar1m']; output strictly date/instrument/factor; no cached labels as features, no external data.",
+  "Never compare composite scores across snapshots; only same-snapshot five-metric comparisons are valid.",
+  "The five metrics are COUPLED. Offline proxy can only rule out obviously bad directions; it can NEVER justify a submission or predict sharpe_ratio / max_drawdown / composite score.",
+  "CORRECTED (12:20): the decision rule is a FOUR-WAY JOINT one -- ic_ir UP, sharpe_ratio UP, max_drawdown DOWN, turnover DOWN -- with no cross-metric trade. The 11:30 claim 'turnover has almost no weight' holds ONLY on the full 56-row set including ~30 failed low-score rows. In the competitive band (score>0.80, n=21, R2=0.995) standardised betas are turnover -0.3684, sharpe_ratio +0.3072, ic_ir +0.3388, max_drawdown -0.1796, ic_mean +0.1639; all five signs stable under 2000 bootstrap resamples. Best-scoring W057 is rank 1/56 on sharpe_ratio but only 7/56 on ic_ir. Robust core across all subsets: ic_ir positive, max_drawdown negative."
+ ],
+ "account_and_quota": {
+  "team": "奶家人永不屈服",
+  "login_verified_at": "2026-11-05T04:11:52.344Z",
+  "quota_observed_at": "2026-11-05T04:11:47.651Z",
+  "today_count": 4,
+  "limit": 5,
+  "remaining": 1,
+  "decision": "5th slot still DELIBERATELY UNUSED. W072 was fully dual-gated but its five-metric trade is negative. Do not spend it to use up quota. If used at all, it must be a calibration experiment whose official five metrics resolve a specific offline-proxy question.",
+  "leaderboard_observed_at": "2026-11-05T04:11:52.344Z",
+  "mine": {"rank": 7, "score": "0.87240", "submissions": 72},
+  "first": {"score": "0.99813", "submissions": 11, "school": "广州职业技术大学", "type": "individual"},
+  "second": {"score": "0.99688", "submissions": 12},
+  "third": {"score": "0.96067", "submissions": 2},
+  "important": "0.87240 is legacy W057 (contains look-ahead), NOT the clean baseline. Do not compare across regimes."
+ },
+ "platform_incident": {
+  "symptom": "W064(02:03), W066(02:56), W070(03:51), W071(10:46) ALL have public_score -1.00000 with complete five metrics and no err_msg.",
+  "diagnosis": "The percentile batch is LIVE (W057 updated_at rewritten again at 12:10:42) and keeps rewriting already-scored rows but never writes composite scores for new rows. Leader #1 scored normally at 09:21.",
+  "action": "Keep polling. Do NOT resubmit or re-upload to 'fix' it. Only same-snapshot five-metric comparisons are valid."
+ },
+ "today_submissions": [
+  {"candidate": "W064", "role": "first clean no-look-ahead baseline", "metrics": {"ic_mean": 0.0461170, "ic_ir": 0.7768688, "turnover": 0.5638790, "max_drawdown": 0.0891423, "sharpe_ratio": 28.3918017}},
+  {"candidate": "W066", "role": "trim 0.25 probe, worse", "metrics": {"ic_mean": 0.0427034, "ic_ir": 0.7561981, "turnover": 0.5374880, "max_drawdown": 0.0685244, "sharpe_ratio": 27.6270605}},
+  {"candidate": "W070", "role": "BEST CLEAN BASELINE, only private candidate worth selecting", "metrics": {"ic_mean": 0.0461178, "ic_ir": 0.7847952, "turnover": 0.5766418, "max_drawdown": 0.0643418, "sharpe_ratio": 29.3932491}},
+  {"candidate": "W071", "role": "BAND 0.25, NEGATIVE RESULT, do NOT use for private", "metrics": {"ic_mean": 0.0458450, "ic_ir": 0.7859383, "turnover": 0.5733881, "max_drawdown": 0.0749845, "sharpe_ratio": 28.8410099}, "postmortem": "turnover -0.564% but drawdown +16.5% / Sharpe -1.9%"}
+ ],
+ "closed_axes": [
+  "parameter tweaking", "1130 slot repair", "EWMA / per-slot adaptive alpha", "no-trade BAND",
+  "cross-instrument peer returns", "frozen head activation", "POWER (both low and high sides)"
+ ],
+ "power_axis_final": {
+  "verdict": "CLOSED. Shipped POWER=1.25 is jointly optimal.",
+  "q1_low": "0.75 / 1.00 both lower rank IC AND lower ic_ir than 1.25",
+  "q1b_high": "1.50 ic +0.652% / icir -0.202% / to +0.917%; 1.75 +0.811% / -0.743% / +1.680%; 2.00 +0.385% / -1.731% / +2.015%",
+  "evidence": ["experiments/stability-lab-20261105-q1.json", "experiments/stability-lab-20261105-q1b.json"]
+ },
+ "member_lab_findings": {
+  "window": "2024Q1",
+  "shipped_blend": {"ic": 0.061653, "icir": 0.8231, "turnover": 0.72931},
+  "base_alone": {"ic": 0.061713, "icir": 0.6926, "turnover": 0.74873},
+  "c_lin": {"ic": 0.040741, "icir": 0.4963, "turnover": 0.76313},
+  "c_gb": {"ic": 0.043777, "icir": 0.4435, "turnover": 0.70544},
+  "c_clf5": {"ic": 0.033258, "icir": 0.4164, "turnover": 0.55763},
+  "c_clf12": {"ic": 0.039806, "icir": 0.4974, "turnover": 0.66163},
+  "c_clf25": {"ic": 0.043284, "icir": 0.4923, "turnover": 0.71630},
+  "insight": "base alone matches the full blend's IC but has much lower ic_ir; no single member exceeds 0.6926 ic_ir while the blend reaches 0.8231. The six tree members buy diversification/stability, not IC level. Hence the tree:base ratio is the most direct structural lever on ic_ir."
+ },
+ "running_cloud_jobs": {
+  "wave1": "go_resume.sh started 12:10:14. stability_lab_hi.json COMPLETE 12:20:50. member_lab.json still running (6 of 8 members done at 12:26).",
+  "wave2": "go_wave2.sh is WAITING on 'RESUME ALL DONE' in go_resume.out, then auto-launches go_tilt_q1.sh (TILT_K -1.20/-0.90/-0.60/-0.30/0.00 at TRIM 0.35) and go_blend_q1.sh (tree scale 0.50/0.75/1.00/1.50/2.00). Both scripts and labs already uploaded and byte-verified.",
+  "head_lab_2025h1": "interrupted by the 12:03 lease expiry; corroboration ONLY, cannot change the W072 decision. Do not spend compute restarting it."
+ },
+ "lab_design_discipline": {
+  "rule": "Every new lab must carry a reproduction guard: the shipped configuration must reproduce the independent Q1 baseline (ic 0.0616527 / icir 0.8230799 / turnover 0.7293137) within 0.2%, otherwise the whole report is VOID.",
+  "why": "peer_lab.py Q1 used an unmatched inner-join control and produced a fake +12.21% signal that Q2 reversed to -19.60%.",
+  "implemented_in": ["scripts/tilt_stability_lab.py", "scripts/blend_stability_lab.py"]
+ },
+ "studio": {
+  "status": "running",
+  "expires_at": "2026-11-05T14:08:33.403154+08:00",
+  "lease_note": "Free 4C/16G studio grants exactly 2h per start. NO working extend API (POST /studios/<sid>/extend and /start both 404). All long jobs must finish or be re-queued before 14:08.",
+  "recovery": [
+   "1. bash .local/run_any.sh studio_status.py -> confirm stopped",
+   "2. bash .local/run_any.sh task_restart.py -> click 重新启动 on landing page",
+   "3. bash .local/run_any.sh studio_status.py -> confirm running with NEW expires_at",
+   "4. re-upload any needed go_*.sh with put_cloud.py, then cloud_exec.py 'nohup bash <script> > <out> 2>&1 &'"
+  ]
+ },
+ "next_steps": [
+  "Read member_lab.json when done, then tilt_stability_lab.json and blend_stability_lab.json. CHECK THE REPRODUCTION GUARD FIRST.",
+  "A variant is interesting ONLY if it satisfies the four-way joint rule in Q1: ic_ir UP, turnover DOWN, rank IC not materially down. Any ic_ir gain paired with a turnover RISE is unresolved, not a win.",
+  "Any Q1 winner must replicate in 2024Q2 AND 2024Q3 before deriving a candidate. Use env LAB_START/LAB_END and *_OUT to point the same labs at a new window.",
+  "Derive candidates only from frozen W070 by appending a single code cell (see scripts/derive_head_candidate.py and scripts/derive_w071.py). Parent SHA must not change.",
+  "Before any submission: static audit PASS, cloud dual SHA match, runtime future PASS, three boundary requests PASS, five-year/equivalent coverage, duplicate-key / NaN / inf checks, and a same-instant quota + leaderboard + score snapshot.",
+  "Keep polling composite scores for all four 11-05 submissions; once they land, record same-snapshot score + five metrics + control score with observation time.",
+  "Private leaderboard: max 2 models, deadline 11-21, selected_for_private all false. W070 is the ONLY clean candidate worth selecting; W071, W072 and all look-ahead-era candidates must NOT be selected.",
+  "All automations remain PAUSED; any re-enable must require BOTH static audit PASS and runtime look-ahead PASS.",
+  "Every new code/doc/evidence file must be committed and pushed; never upload .local/."
+ ],
+ "git": {"branch": "main", "working_tree_clean": true, "recent_commits": ["ce83bc5", "fdbadcd", "ade2284", "b7cce37"]}
+}
