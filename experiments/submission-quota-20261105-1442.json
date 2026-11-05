@@ -1,0 +1,29 @@
+{
+ "observed_at": "2026-11-05T06:42:06.656Z",
+ "today": "2026-11-05",
+ "today_count": 4,
+ "limit": 5,
+ "rows": [
+  {
+   "t": "2026-11-05T10:46:50.552047+08:00",
+   "s": "-1.00000",
+   "f": "W071.ipynb"
+  },
+  {
+   "t": "2026-11-05T03:51:44.573772+08:00",
+   "s": "-1.00000",
+   "f": "W070.ipynb"
+  },
+  {
+   "t": "2026-11-05T02:56:18.668494+08:00",
+   "s": "-1.00000",
+   "f": "W066.ipynb"
+  },
+  {
+   "t": "2026-11-05T02:03:21.430029+08:00",
+   "s": "-1.00000",
+   "f": "W064.ipynb"
+  }
+ ],
+ "note": "Same-instant snapshot at 14:42 +0800. A further percentile batch ran ~14:39:57 (W057/W056 updated_at rewritten); the four 11-05 clean rows remain -1.00000 and their updated_at is UNCHANGED. Composite drift with NO new submission: W057 0.87240(13:12) -> 0.87255(14:01) -> 0.87278(14:42). Account 奶家人永不屈服 verified. NEVER compare composite scores across snapshots."
+}

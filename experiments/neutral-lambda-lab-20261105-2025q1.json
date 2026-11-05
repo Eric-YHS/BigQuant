@@ -1,0 +1,176 @@
+{
+ "candidate": "round13_zr/W070.ipynb",
+ "window": [
+  "2025-01-01 00:00:00",
+  "2025-03-31 23:59:59"
+ ],
+ "started_at": "2026-11-05 14:25:34",
+ "axis": "NEUTRALISATION STRENGTH lambda (scale the fitted causal risk beta)",
+ "question": "can we vary the factor's systematic industry exposure at constant alpha, so an official-five-metric calibration submission can isolate its effect on sharpe_ratio / max_drawdown?",
+ "hypothesis": "W064->W070 showed removing stale D-2 style exposure moved max_drawdown -27.8% and sharpe +3.5%; scaling the remaining industry neutralisation is the untried structural continuation of that lever",
+ "causality": "exposure query UNCHANGED; only the multiplier on an already-fitted causal D-2 industry beta is varied; base/tree/head/exposure inputs computed ONCE and frozen; no new datasource, no extra SQL, no label as feature, no in-notebook fit beyond W070's own per-section OLS; RISK_LAG stays 2",
+ "label_source": "cpt_gifp_2026_return (retrospective diagnostics only)",
+ "caveat": "FEASIBILITY SCREEN for an official-five-metric calibration submission ONLY. Offline proxies are rank-based and CANNOT measure sharpe_ratio / max_drawdown (calibration_pass=false). No composite score is predicted. A lambda must be calibration_safe in EVERY window before any candidate.",
+ "reproduction_reference": {
+  "overall_rank_ic": 0.061652670732032025,
+  "mean_rank_ic_ir": 0.823079861632559,
+  "turnover_membership": 0.7293136963031714
+ },
+ "reproduction_tol_pct": 0.2,
+ "specs": [
+  "lam0.00",
+  "lam0.25",
+  "lam0.50",
+  "lam0.75",
+  "lam1.00",
+  "lam1.25",
+  "lam1.50"
+ ],
+ "variants": {
+  "lam0.00": {
+   "overall_rank_ic": 0.06457001631714432,
+   "mean_rank_ic_ir": 0.5423713044706289,
+   "turnover_membership": 0.7232499630013319,
+   "turnover_mean_abs_dz": 0.5456997568965641,
+   "factor_rows": 177472,
+   "seconds": 4.6,
+   "lambda": 0.0,
+   "d_icir_pct": -37.167066472896,
+   "d_ic_pct": 10.444039954453267,
+   "d_turnover_pct": -0.6785036637557473,
+   "joint_rule_pass": false,
+   "calibration_safe": false
+  },
+  "lam0.25": {
+   "overall_rank_ic": 0.06427979806827178,
+   "mean_rank_ic_ir": 0.6050026809942608,
+   "turnover_membership": 0.7246183981964002,
+   "turnover_mean_abs_dz": 0.5507691822010413,
+   "factor_rows": 177472,
+   "seconds": 4.7,
+   "lambda": 0.25,
+   "d_icir_pct": -29.911311816662156,
+   "d_ic_pct": 9.94763500209026,
+   "d_turnover_pct": -0.4905810392604182,
+   "joint_rule_pass": false,
+   "calibration_safe": false
+  },
+  "lam0.50": {
+   "overall_rank_ic": 0.06349612956370097,
+   "mean_rank_ic_ir": 0.6895582127464636,
+   "turnover_membership": 0.7283582089552239,
+   "turnover_mean_abs_dz": 0.5566063592890982,
+   "factor_rows": 177472,
+   "seconds": 4.6,
+   "lambda": 0.5,
+   "d_icir_pct": -20.115675391684597,
+   "d_ic_pct": 8.607206106970345,
+   "d_turnover_pct": 0.02299465321433658,
+   "joint_rule_pass": false,
+   "calibration_safe": false
+  },
+  "lam0.75": {
+   "overall_rank_ic": 0.06096951551623704,
+   "mean_rank_ic_ir": 0.7811265713623593,
+   "turnover_membership": 0.7269205939315687,
+   "turnover_mean_abs_dz": 0.5617232610360836,
+   "factor_rows": 177472,
+   "seconds": 4.6,
+   "lambda": 0.75,
+   "d_icir_pct": -9.507613086997956,
+   "d_ic_pct": 4.285549110060205,
+   "d_turnover_pct": -0.1744282055610169,
+   "joint_rule_pass": false,
+   "calibration_safe": false
+  },
+  "lam1.00": {
+   "overall_rank_ic": 0.05846401158792522,
+   "mean_rank_ic_ir": 0.8631958974773448,
+   "turnover_membership": 0.7281907640142999,
+   "turnover_mean_abs_dz": 0.5627681478715857,
+   "factor_rows": 177472,
+   "seconds": 4.6,
+   "lambda": 1.0,
+   "d_icir_pct": 0.0,
+   "d_ic_pct": 0.0,
+   "d_turnover_pct": 0.0,
+   "joint_rule_pass": false,
+   "calibration_safe": true
+  },
+  "lam1.25": {
+   "overall_rank_ic": 0.05464659737312691,
+   "mean_rank_ic_ir": 0.8276631324302788,
+   "turnover_membership": 0.7280032437612887,
+   "turnover_mean_abs_dz": 0.5599716120167223,
+   "factor_rows": 177472,
+   "seconds": 4.7,
+   "lambda": 1.25,
+   "d_icir_pct": -4.116419592691434,
+   "d_ic_pct": -6.529511251647902,
+   "d_turnover_pct": -0.025751528621087427,
+   "joint_rule_pass": false,
+   "calibration_safe": false
+  },
+  "lam1.50": {
+   "overall_rank_ic": 0.049221113626812474,
+   "mean_rank_ic_ir": 0.6761771759022701,
+   "turnover_membership": 0.7257016248153619,
+   "turnover_mean_abs_dz": 0.5549544642486024,
+   "factor_rows": 177472,
+   "seconds": 4.6,
+   "lambda": 1.5,
+   "d_icir_pct": -21.665849214718158,
+   "d_ic_pct": -15.809551397635724,
+   "d_turnover_pct": -0.341825153784725,
+   "joint_rule_pass": false,
+   "calibration_safe": false
+  }
+ },
+ "errors": {},
+ "decision_rule": "calibration_safe = d_icir_pct > -1.0 AND d_ic_pct > -2.0 in EVERY window; joint_rule_pass (d_icir>0, d_turnover<=0, d_ic>-3%) is reported for continuity but is NOT the decision criterion",
+ "shipped_constants": {
+  "RISK_LAG": 2,
+  "RISK_INDUSTRY": true,
+  "RISK_MIN_NAMES": 150,
+  "RISK_STYLES": [],
+  "POWER": 1.25,
+  "TRIM_MIDDLE": 0.35,
+  "EWMA_ALPHA": 0.7
+ },
+ "cell3_seconds": 212.8,
+ "implementation_check": {
+  "lambda": 1.0,
+  "same_keys": true,
+  "max_abs_diff": 0.0,
+  "pass": true,
+  "seconds": 3.8
+ },
+ "baseline": {
+  "variant": "lam1.00",
+  "overall_rank_ic": 0.05846401158792522,
+  "mean_rank_ic_ir": 0.8631958974773448,
+  "turnover_membership": 0.7281907640142999,
+  "turnover_mean_abs_dz": 0.5627681478715857,
+  "factor_rows": 177472,
+  "seconds": 4.6,
+  "lambda": 1.0
+ },
+ "calibration_safe": [
+  "lam1.00"
+ ],
+ "joint_winners": [],
+ "best_by_icir": {
+  "variant": "lam1.00",
+  "mean_rank_ic_ir": 0.8631958974773448
+ },
+ "finished_at": "2026-11-05 14:29:43",
+ "window_label": "2025Q1",
+ "analysis_zh": "2025Q1 独立季度复现；λ=1.00 仍是唯一 calibration_safe 档。",
+ "verdict": "NEGATIVE for every lambda != 1.00. Shipped W070 is the exact ICIR optimum of this structural axis.",
+ "guard_note": "lambda=1.00 was verified bit-identical to the ORIGINAL W070 implementation (same_keys True, max_abs_diff 0.0). The reproduction guard is Q1-only by design; Q1 shipped reproduced the independent baseline at exactly 0.0% on ic/icir/turnover. Every other window normalises against its own in-run shipped control. All six reports have errors={} and identical frozen causal inputs (base/tree/head/exposure).",
+ "evidence_chain": [
+  "experiments/clean-regime-calibration-20261105.json",
+  "experiments/metric-percentile-bottleneck-20261105.json",
+  "experiments/platform-admission-structcheck-20261105-1420.json"
+ ]
+}

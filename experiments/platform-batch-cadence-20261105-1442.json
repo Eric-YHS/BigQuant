@@ -1,0 +1,166 @@
+{
+ "purpose": "Consolidated percentile-batch cadence + composite-score drift evidence. Shows the 11-05 rows are excluded by a stable server-side admission rule, and that composite scores drift WITHOUT any new submission.",
+ "observed_at": "2026-11-05T06:42:06.656Z",
+ "observed_at_local": "2026-11-05T14:42:06+08:00",
+ "snapshot_files": [
+  "experiments/submission-quota-20261105-1442.json",
+  "experiments/team-standing-20261105-1442.json",
+  "experiments/score-state-20261105-1442.json"
+ ],
+ "account": {
+  "team": "奶家人永不屈服",
+  "verified": true,
+  "rank": 7,
+  "score": "0.87278",
+  "note": "Login identity CORRECT; no account mismatch to report."
+ },
+ "quota": {
+  "today_count": 4,
+  "limit": 5,
+  "remaining": 1,
+  "decision": "5th slot DELIBERATELY UNUSED (6-window lambda verdict: no candidate, no calibration submission)"
+ },
+ "leaderboard": {
+  "observed_at": "2026-11-05T06:42:06.656Z",
+  "total_teams": 531,
+  "mine": [
+   {
+    "rank": 7,
+    "name": "奶家人永不屈服",
+    "type": "team",
+    "school": null,
+    "score": "0.87278",
+    "n": 72,
+    "last": "2026-11-05T10:46:50.552047"
+   }
+  ],
+  "first": {
+   "rank": 1,
+   "name": null,
+   "type": "individual",
+   "school": "广州职业技术大学",
+   "score": "0.99814",
+   "n": 11,
+   "last": "2026-11-05T09:21:13.909539"
+  }
+ },
+ "batch_history": [
+  {
+   "at_local": "2026-11-05T12:10:42+08:00",
+   "observation": "rewrote pre-11-05 rows; 11-05 rows untouched"
+  },
+  {
+   "at_local": "2026-11-05T13:12:17+08:00",
+   "observation": "rewrote pre-11-05 rows; 11-05 rows untouched"
+  },
+  {
+   "at_local": "2026-11-05T13:58:26..38+08:00",
+   "coverage": {
+    "rows_rewritten": 56,
+    "valid_in_pool_rewritten": 56,
+    "valid_in_pool_total": 56,
+    "run_error_rows_rewritten": 0,
+    "run_error_rows_total": 3,
+    "new_rows_rewritten": 0,
+    "new_rows_total": 4,
+    "source": "experiments/platform-percentile-incident-20261105.json (14:01 capture)"
+   },
+   "coverage_note": "Measured at 14:01. The later 14:39 batch rewrote those same updated_at values, so recomputing the 13:58 prefix against the 14:42 snapshot would misleadingly return 0.",
+   "observation": "56/56 valid in-pool rows, 0/3 run-error rows, 0/4 new rows"
+  },
+  {
+   "at_local": "2026-11-05T14:19:15+08:00",
+   "observation": "W057.updated_at rewritten during the structural probe; 11-05 rows untouched"
+  },
+  {
+   "at_local": "2026-11-05T14:39:57+08:00",
+   "coverage": {
+    "rows_rewritten": 56,
+    "valid_in_pool_rewritten": 56,
+    "valid_in_pool_total": 56,
+    "new_rows_rewritten": 0,
+    "new_rows_total": 4
+   },
+   "observation": "56/56 valid in-pool rows, 0/4 new rows -- IDENTICAL signature to 13:58"
+  }
+ ],
+ "deterministic_signature": {
+  "batches_with_full_coverage_measured": [
+   "13:58",
+   "14:39"
+  ],
+  "both": "exactly 56/56 valid in-pool rows rewritten and 0/4 clean 11-05 rows rewritten",
+  "interpretation": "Two consecutive full batches produce a byte-identical coverage pattern. This is a STABLE server-side admission filter, not queueing, backfill delay, or a date-partition that will catch up."
+ },
+ "composite_drift_without_new_submission": {
+  "W057": [
+   {
+    "observed_at_local": "2026-11-05T13:12:17+08:00",
+    "score": "0.87240"
+   },
+   {
+    "observed_at_local": "2026-11-05T14:01:21+08:00",
+    "score": "0.87255"
+   },
+   {
+    "observed_at_local": "2026-11-05T14:42:06+08:00",
+    "score": "0.87278"
+   }
+  ],
+  "leader": [
+   {
+    "observed_at_local": "2026-11-05T13:12:17+08:00",
+    "score": "0.99813"
+   },
+   {
+    "observed_at_local": "2026-11-05T14:01:21+08:00",
+    "score": "0.99814"
+   },
+   {
+    "observed_at_local": "2026-11-05T14:42:06+08:00",
+    "score": "0.99814"
+   }
+  ],
+  "submissions_by_us_over_this_interval": 0,
+  "conclusion": "W057 moved +0.00038 across three snapshots with ZERO new submissions. Composite scores are live cross-team percentile values that drift as the pool is recomputed. NEVER compare composite scores across snapshots; only same-snapshot five-metric comparisons are valid."
+ },
+ "four_clean_rows_at_14_42": [
+  {
+   "file": "W064.ipynb",
+   "public_score": "-1.00000",
+   "updated_at": "2026-11-05T02:07:23.052888+08:00",
+   "five_complete": true,
+   "err_msg": null
+  },
+  {
+   "file": "W066.ipynb",
+   "public_score": "-1.00000",
+   "updated_at": "2026-11-05T02:59:10.885651+08:00",
+   "five_complete": true,
+   "err_msg": null
+  },
+  {
+   "file": "W070.ipynb",
+   "public_score": "-1.00000",
+   "updated_at": "2026-11-05T03:55:01.711179+08:00",
+   "five_complete": true,
+   "err_msg": null
+  },
+  {
+   "file": "W071.ipynb",
+   "public_score": "-1.00000",
+   "updated_at": "2026-11-05T10:52:21.446919+08:00",
+   "five_complete": true,
+   "err_msg": null
+  }
+ ],
+ "action": "Keep passively polling. No client-side remedy exists (experiments/platform-admission-structcheck-20261105-1420.json). Escalate to the organiser with the batch timestamps and the 56/56 vs 0/4 coverage signature. Do not burn the 5th slot on a duplicate submission.",
+ "caveat": "All scores above are recorded with observation times for identification only; they are NOT compared as evidence of improvement. No composite score is predicted.",
+ "evidence_chain": [
+  "experiments/platform-percentile-incident-20261105.json",
+  "experiments/platform-admission-structcheck-20261105-1420.json",
+  "experiments/submission-quota-20261105-1401.json",
+  "experiments/team-standing-20261105-1401.json",
+  "experiments/score-state-20261105-1401.json"
+ ]
+}

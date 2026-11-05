@@ -1,0 +1,112 @@
+{
+ "purpose": "Session recovery card (14:45 +0800). Supersedes session-state-20261105-1404.json. Read AGENTS.md, docs/STATUS.md (items 120-133), docs/OPEN_QUESTIONS.md, docs/DAILY_20261105.md (8.26-8.30) and docs/FUTURE_FUNCTION_POLICY.md before continuing.",
+ "observed_at": "2026-11-05T14:44:46+08:00",
+ "hard_rules": [
+  "Strictly no look-ahead. BOTH gates mandatory before every submission: static `python scripts/audit_causality.py <nb>` PASS AND cloud `validate_candidate_runtime3.py <nb> future <report>` verdict PASS (changed_rows_gt_tol 0), plus three boundary requests all_checks_pass true. Passing gates is NECESSARY BUT NOT SUFFICIENT.",
+  "Never re-add look-ahead code to chase the old 0.874 score; W011-W059 are sealed look-ahead-era observations.",
+  "Never upload .local/, auth state, raw market data, Parquet, caches, keys or private chats. Commit and push all new code/docs/evidence.",
+  "Do not submit to use up quota; wait for official five metrics before deciding the next shot.",
+  "Factor entry must be datasources['bar1m']; output strictly date/instrument/factor; no cached labels as features, no external data.",
+  "NEVER compare composite scores across snapshots; only same-snapshot five-metric comparisons are valid. PROVEN three times (W057 0.87240 -> 0.87255 -> 0.87278 with ZERO new submissions).",
+  "The five metrics are COUPLED. Offline proxy can only rule out obviously bad directions; it can NEVER justify a submission or predict sharpe_ratio / max_drawdown / composite score (calibration_pass=false).",
+  "CORRECTED 13:20: 'turnover down' is NOT an independent objective in the CLEAN regime (sharpe~turnover Spearman +1.000, mdd~turnover -0.400 within the four clean rows). ic_ir remains the robust positive core; do NOT target turnover in isolation.",
+  "UPGRADED 14:04: all Q1-only / single-regime signals are UNPROVEN. FIVE axes were closed/falsified out of sample on 11-05 (peer, head, tilt x blend, tilt_vol over 6 quarters, neutralisation lambda over 6 quarters). Every new lab must run >=3 independent windows in ONE launch. A positive MEAN delta is NOT a derivation basis.",
+  "Offline proxies are RANK-BASED (Spearman). A monotonic shape transform (POWER/CLIP/rank) is INVISIBLE to ic/icir/turnover_membership. A new axis must change the cross-sectional ORDERING to be measurable offline.",
+  "Any new axis targeting sharpe_ratio / max_drawdown must be closed out with an official-five-metric calibration submission; that submission is interpretable ONLY if the structural perturbation leaves alpha quality near-constant (pre-registered calibration_safe = d_icir > -1% AND d_ic > -2% in EVERY window).",
+  "Every new lab must carry a reproduction guard: shipped must reproduce the independent Q1 baseline (ic 0.0616527 / icir 0.8230799 / turnover 0.7293137) within 0.2%, otherwise the whole report is VOID. Prefer ALSO a bit-identical implementation guard when reimplementing any W070 function.",
+  "Any change to cell 3's exposure query (RISK_STYLES / risk neutralisation) needs a FRESH static audit + runtime look-ahead test + three boundary requests; RISK_LAG must stay >= 2.",
+  "Every Chinese numeric claim written into experiments/ evidence must be cross-checked against the raw cloud JSON first.",
+  "Cloud upload gotcha: put_cloud.py destination MUST include the `work/` prefix (e.g. `work/foo.py`), otherwise the file lands outside /home/aiuser/work and `bash foo.sh` fails with 'no such file'."
+ ],
+ "account_and_quota": {
+  "team": "奶家人永不屈服",
+  "login_verified_at": "2026-11-05T06:42:06.656Z",
+  "verification_result": "CORRECT account. No mismatch to report to the user.",
+  "quota_observed_at": "2026-11-05T06:42:06.656Z",
+  "today_count": 4,
+  "limit": 5,
+  "remaining": 1,
+  "decision": "5th slot DELIBERATELY UNUSED. The six-window lambda verdict found no candidate and no interpretable calibration experiment. No axis has multi-window support for a submission.",
+  "leaderboard_observed_at": "2026-11-05T06:42:06.656Z",
+  "mine": {"rank": 7, "score": "0.87278", "submissions": 72},
+  "first": {"score": "0.99814", "submissions": 11, "school": "广州职业技术大学", "type": "individual"},
+  "important": "0.87278 is legacy W057 (contains look-ahead), NOT the clean baseline. It drifted +0.00038 today with ZERO new submissions. Do not compare across regimes or snapshots."
+ },
+ "platform_incident": {
+  "evidence": ["experiments/platform-percentile-incident-20261105.json", "experiments/platform-admission-structcheck-20261105-1420.json", "experiments/platform-batch-cadence-20261105-1442.json"],
+  "symptom": "W064(02:03), W066(02:56), W070(03:51), W071(10:46) ALL have public_score -1.00000 with complete five metrics and err_msg=None.",
+  "diagnosis": "STABLE SERVER-SIDE ADMISSION FILTER. Two consecutive full batches (13:58:26..38 and 14:39:57) have the IDENTICAL coverage signature: exactly 56/56 valid in-pool pre-11-05 rows rewritten, 0/3 run-error rows, 0/4 clean 11-05 rows rewritten, and the four rows' updated_at never changed. NOT queueing, backfill delay, or a date partition that will catch up.",
+  "client_side_ruled_out": "Raw submission objects for W070 / W057 / W031 have identical 11-key schemas, identical value types, the same data shape, same flags, and W070.public_score_data already has all five metric keys with no err_msg. There is NO status bit / pool-membership marker / private-selection toggle we can set.",
+  "batch_timestamps_local": ["12:10:42", "13:12:17", "13:58:26..38", "14:19:15", "14:39:57"],
+  "action": "Keep passively polling. Do NOT resubmit, re-upload, change descriptions, or toggle private selection. Escalate to the organiser with the batch timestamps and the 56/56 vs 0/4 signature. The five official metrics ARE usable for same-snapshot structural calibration."
+ },
+ "today_submissions": [
+  {"candidate": "W064", "metrics": {"ic_mean": 0.0461170, "ic_ir": 0.7768688, "turnover": 0.5638790, "max_drawdown": 0.0891423, "sharpe_ratio": 28.3918017}},
+  {"candidate": "W066", "metrics": {"ic_mean": 0.0427034, "ic_ir": 0.7561981, "turnover": 0.5374880, "max_drawdown": 0.0685244, "sharpe_ratio": 27.6270605}},
+  {"candidate": "W070", "role": "BEST CLEAN BASELINE, only private candidate worth selecting", "metrics": {"ic_mean": 0.0461178, "ic_ir": 0.7847952, "turnover": 0.5766418, "max_drawdown": 0.0643418, "sharpe_ratio": 29.3932491}},
+  {"candidate": "W071", "role": "BAND 0.25, NEGATIVE RESULT, do NOT use for private", "metrics": {"ic_mean": 0.0458450, "ic_ir": 0.7859383, "turnover": 0.5733881, "max_drawdown": 0.0749845, "sharpe_ratio": 28.8410099}}
+ ],
+ "clean_regime_calibration": {
+  "evidence": "experiments/clean-regime-calibration-20261105.json",
+  "W064_to_W070": "drop stale D-2 style neutralisation: ic_ir +1.020%, sharpe +3.527%, max_drawdown -27.821%, turnover +2.263%",
+  "W070_to_W071": "add no-trade BAND 0.25: turnover -0.564%, max_drawdown +16.541%, sharpe -1.879%",
+  "insight": "Removing stale exposure helped drawdown; ADDING systematic exposure (lambda<1) is the unfavourable direction."
+ },
+ "closed_axes": [
+  "parameter tweaking", "1130 slot repair", "EWMA / per-slot adaptive alpha", "no-trade BAND",
+  "cross-instrument peer returns", "frozen head activation (W072)", "POWER (both sides)",
+  "TILT_K single axis", "blend scale single axis", "cross-day factor smoothing",
+  "blend scale x cross-day smoothing 2-D", "TILT_K x blend scale 2-D (closed 13:04 on Q2/Q3)",
+  "TILT_WINDOW x TILT_LAG_DAYS tilt_vol (closed 14:01 on SIX windows: zero 6/6 joint winners)",
+  "RISK NEUTRALISATION STRENGTH lambda (closed 14:42 on SIX windows: shipped lam1.00 is the exact 6/6 ICIR peak)"
+ ],
+ "latest_axis_lambda": {
+  "evidence": "experiments/neutral-lambda-multindow-verdict-20261105.json",
+  "script": "scripts/neutral_lambda_lab.py",
+  "definition": "residual = target - LAMBDA * (design @ beta), where design = [intercept, industry dummies] from the UNCHANGED causal D-2 exposure query",
+  "windows": ["2024Q1", "2024Q2", "2024Q3", "2024Q4", "2025Q1", "2025Q2"],
+  "guards": "lambda=1.00 bit-identical to original W070 in all six windows (max_abs_diff 0.0); Q1 reproduction guard exactly 0.0%; all six errors={}",
+  "six_window_calibration_safe": ["lam1.00"],
+  "icir_peak_at_shipped_in": 6,
+  "six_window_mean": {"lam0.00": {"d_ic": "+31.69%", "d_icir": "-27.25%"}, "lam0.75": {"d_icir": "-5.69%"}, "lam1.25": {"d_icir": "-5.96%"}, "lam1.50": {"d_icir": "-25.79%"}},
+  "verdict": "AXIS CLOSED AND CONFIRMED: W070 lambda=1.00 is the exact six-window ICIR optimum. NO CANDIDATE, NO CALIBRATION SUBMISSION, 5TH SLOT UNUSED.",
+  "note": "This is the FIRST axis today that positively validates a frozen W070 constant rather than merely failing to beat it."
+ },
+ "model_layer_research": {
+  "status": "SCOPED (read-only Explore agent), NOT implemented",
+  "finding": "HEAD_WEIGHTS is a 48-feature x 16-slot linear ridge head (ridge=50) targeting the cross-sectional rank of the risk-residual, serialised as base64+zlib float32. In W070 it is DEAD CODE: BLEND_WEIGHTS has no 'head' key (W072 activated it at 0.50 and it bought ic_mean while selling ic_ir, hence DO NOT SUBMIT).",
+  "reusable_training_code": ["scripts/train_slot_prefix_models.py", "scripts/train_residual_prefix_models.py", "src/gifp_factor/slot_model.py:fit_slot_weights", "src/gifp_factor/residual_training.py:fit_residual_section"],
+  "feature_label_contract": "48 FEATURES rebuilt from datasources['bar1m'] via prepare_slot_features / strict_slot_sql; training labels come from slot_price_sql (next-trading-day same-clock price), NOT from return_rate",
+  "mandatory_label_guards": ["configs/*_fit_plan.json label_ceiling (2026-01-01)", "origin < cutoff", "endpoint_date < cutoff and > origin", "latest_endpoint < cutoff", "counts>=20 per slot else ValueError('Invalid prefix sample maturity')"],
+  "serialization": "scripts/build_head_candidate.py:encode_weights -> np.asarray(blob['residrank'], '<f4') shape (16,48) -> zlib.compress(...,9) -> base64 -> repr() embedded in ONE appended code cell; LF-only Notebook + build.json with dual SHA",
+  "ab_harness": "scripts/head_lab.py with LAB_START/LAB_END/HEAD_WS/HEAD_OUT + band_lab.evaluate; existing three-window precedent in experiments/head-multiwindow-verdict-20261105.json",
+  "blockers": [
+   "Original vm_head2.py, heads2425.parquet and the residrank weights.npz are CLOUD-ONLY artifacts, not in the repo -- the old head cannot be reproduced, only a NEW head trained",
+   "scripts/build_head_candidate.py hard-requires exactly 2 code cells (M070) while W070 has 6, AND its CELL still contains the OLD look-ahead exposure shift days[i-RISK_LAG] -> would FAIL audit. A NEW builder is mandatory, using derive_head_candidate.py's append-one-cell + dual-SHA pattern",
+   "Single (16,48) matrix contract must be extended to per-year snapshots for a true stability-first head (YEAR_PARAMETERS already does this for base)",
+   "New head must WIN on ic_ir in >=3 independent windows first; W072 proved the current head trades ic_mean for ic_ir, which is the wrong direction"
+  ],
+  "critical": "NO in-notebook fit in any submitted notebook. Train fully offline, embed constants only. Any live fit needs explicit LABEL_BUFFER_DAYS / label_realised / realised_on guards (AGENTS.md, FUTURE_FUNCTION_POLICY.md, audit_causality.py UNGUARDED_IN_NOTEBOOK_FIT)."
+ },
+ "studio": {
+  "status_at_14_09": "running (restarted after the 14:08:33 expiry)",
+  "expires_at": "2026-11-05T16:09:46.438503+08:00",
+  "lease_note": "Free 4C/16G studio grants exactly 2h per start. NO working extend API. All six lambda windows finished at 14:29:58; no cloud job is currently running.",
+  "recovery": [
+   "1. bash .local/run_any.sh studio_status.py -> confirm stopped",
+   "2. bash .local/run_any.sh task_restart.py -> click 重新启动 on landing page",
+   "3. bash .local/run_any.sh studio_status.py -> confirm running with NEW expires_at",
+   "4. put_cloud.py dst MUST start with work/, then cloud_exec.py 'nohup bash <script> > <out> 2>&1 &'"
+  ]
+ },
+ "next_steps": [
+  "Keep polling composite scores for all four 11-05 submissions; once they land, record same-snapshot score + five metrics + W057 control score with observation time.",
+  "Highest-value remaining direction for 11-06 is the MODEL LAYER (stability-first frozen head). Use the concrete scripts/guards/blockers in model_layer_research above. Start by writing a NEW builder that appends ONE cell to frozen W070 and a multi-window A/B lab; do NOT reuse build_head_candidate.py verbatim.",
+  "Second direction: other RISK_STYLES values (W064->W070 already showed re-adding stale D-2 styles is harmful; lambda=1 is the confirmed optimum for neutralisation strength). Any exposure-query change needs a fresh dual-gate audit with RISK_LAG>=2.",
+  "Do NOT burn the 5th slot today unless a candidate has >=3-window support, passes both gates, three boundary requests, five-year coverage, duplicate/NaN/inf checks and a same-instant snapshot. Currently NO such candidate exists.",
+  "Private leaderboard: max 2 models, deadline 11-21, selected_for_private all false. W070 is the ONLY clean candidate worth selecting; W071, W072 and all look-ahead-era candidates must NOT be selected.",
+  "All automations remain PAUSED; any re-enable must require BOTH static audit PASS and runtime look-ahead PASS.",
+  "Every new code/doc/evidence file must be committed and pushed; never upload .local/."
+ ],
+ "git": {"branch": "main", "head_before_final_commit": "8d5f7b6", "pushed": true}
+}
