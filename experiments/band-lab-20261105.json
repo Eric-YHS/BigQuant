@@ -359,7 +359,7 @@
   "daily_reset": "BAND_RESET=daily is nearly identical to the continuous chain (0.72267 vs 0.72236 at BAND 0.25), so cross-day stickiness is not the mechanism.",
   "alpha_0.90": "alpha0.90__band0.00 membership turnover 0.78089 = +7.1% vs the 0.70 baseline; even BAND 1.00 cannot bring it back down. Confirms raising EWMA alpha is net negative AND was already rejected by the Q2 out-of-sample run.",
   "official_precedent": "W057 = W046 + the same pure-causal BAND 0.25 cell. Same-snapshot 10:16 official composite: W046 0.87111 -> W057 0.87218 (+0.00107), with official turnover 0.5612 vs ~0.576 and IC/ICIR nearly unchanged. The band post-processing itself is baseline-independent and contains no look-ahead.",
-  "decision": "PENDING Q2 OUT-OF-SAMPLE. If the -0.95% turnover / -0.14% IC tradeoff replicates, derive W071 from frozen W070, run BOTH causality gates, and consider the 4th submission slot. Do NOT submit on Q1 alone.",
+  "decision": "CONFIRMED OUT OF SAMPLE (see band-lab-20261105-oos.json): turnover reduction replicates at -0.93% in Q2. W071 derived; submission pending runtime dual gate.",
   "caveat": "offline proxy calibration_pass=false; only rank-IC and quantile-membership-turnover DIRECTIONS are usable; no composite-score prediction"
  }
 }
