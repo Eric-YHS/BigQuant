@@ -834,3 +834,26 @@ B 案（没降）回退 W050 / W049 / W051。
      **结论**：W071 具备「官方同刻先例 + Q1/Q2 双窗口一致 + 静态审计 PASS +
      双 SHA 匹配」四重依据；只待运行期 `future` 与三组边界请求 PASS 即可提交第 4 发。
      已把 Q2 结论写入 `.local/submit_w071.json` 的提交描述。
+
+## 11-05 10:47 追加（第 4 发 W071 正式提交）
+
+102. **W071 已正式提交**（`2026-11-05 10:46:50+0800`，HTTP 200，
+     `submission_id a468bbb2-59e0-40c1-9ea6-b990a140b383`、
+     `file_id 121eb1fdc74742069d18ad8196d5aa91`、1 682 341 字节）。
+     今日 **4/5，剩余 1 发**。证据 `experiments/W071-public-submission.json`。
+     - 提交前预检：额度 3/5、`already_in_records 0`、
+       `file_match / code_match true`、选中唯一 `W071.ipynb`、描述一致、
+       `confirmation_clicked false`；随后 `auto` 返回 `code 0 / OK`。
+     - 双门禁：**静态审计 PASS**；**运行期前视 PASS**
+       （重叠 68 992 行 `max_abs_diff 0.0 / changed 0 / corr 1.0`）；
+       **三组边界 PASS**（early 62 719 / middle 116 032 / late 68 320，
+       覆盖到 2025-12 期末，`all_checks_pass true`）。
+     - 诚实口径：W071 **未独立跑五年 `full`**，只继承冻结 W064 的
+       五年覆盖 PASS（追加的 band cell 不改变行/截面数），证据文件里明确标注
+       `independent_full_run: false`，不冒充 PASS。
+     - 10:48 观测五项尚未落地（`public_score None`），继续轮询；
+       落地后必须记录**同刻 W070 五项对照**与观测时间。
+     - 本发目的：在**干净基线**上验证「无交易带」对官方换手 / 回撤 / 夏普的
+       真实响应，为重回第一积累干净基线上的反馈数据；
+       **不是**靠这一发冲 0.998。榜首 0.99813 与本队 0.87218 的差距
+       仍需量级不同的新 alpha 源。剩余 1 发保留，不凑数。
