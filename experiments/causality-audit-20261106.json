@@ -1,0 +1,3937 @@
+[
+ {
+  "file": "submissions/B001-20261023-164102/factor.ipynb",
+  "candidate": "factor",
+  "cells": 4,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": false,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": false,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": false,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/B004-20261023-175840/factor.ipynb",
+  "candidate": "factor",
+  "cells": 4,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": false,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": false,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": false,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/B005-20261023-193327/factor.ipynb",
+  "candidate": "factor",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": false,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": false,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": false,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/C001-20261023-195734/factor.ipynb",
+  "candidate": "factor",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": false,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": false,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": false,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/C003-20261023-195734/factor.ipynb",
+  "candidate": "factor",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": false,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": false,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": false,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/C004-20261023-215031/factor.ipynb",
+  "candidate": "factor",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": false,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": false,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": false,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/F006-20261023-175840/factor.ipynb",
+  "candidate": "factor",
+  "cells": 4,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": false,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": false,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": false,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/F007-20261023-184421/factor.ipynb",
+  "candidate": "factor",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": false,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": false,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": false,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/F010-20261023-194452/factor.ipynb",
+  "candidate": "factor",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": false,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": false,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": false,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/F011-20261023-184833/factor.ipynb",
+  "candidate": "factor",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": false,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": false,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": false,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/F012-20261023-203523/factor.ipynb",
+  "candidate": "factor",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": false,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": false,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": false,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/F017-20261023-210925/factor.ipynb",
+  "candidate": "factor",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": false,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": false,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": false,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/first-20261025/M016.ipynb",
+  "candidate": "M016",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M001-20261023-225028/factor.ipynb",
+  "candidate": "factor",
+  "cells": 2,
+  "verdict": "FAIL",
+  "blocking": [
+   "UNGUARDED_IN_NOTEBOOK_FIT"
+  ],
+  "hits": [
+   {
+    "rule": "UNGUARDED_IN_NOTEBOOK_FIT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "A model is fitted inside the submission run without an explicit label-realisation buffer; next-day labels near the cut-off leak the first prediction day."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": false,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": false,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M002-20261023-225028/factor.ipynb",
+  "candidate": "factor",
+  "cells": 2,
+  "verdict": "FAIL",
+  "blocking": [
+   "UNGUARDED_IN_NOTEBOOK_FIT"
+  ],
+  "hits": [
+   {
+    "rule": "UNGUARDED_IN_NOTEBOOK_FIT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "A model is fitted inside the submission run without an explicit label-realisation buffer; next-day labels near the cut-off leak the first prediction day."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": false,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": false,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M006-20261024-114023/factor.ipynb",
+  "candidate": "factor",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M008-20261024-124521/factor.ipynb",
+  "candidate": "factor",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M016-20261024-212419/factor.ipynb",
+  "candidate": "factor",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M035-20261025-prepared/M035.ipynb",
+  "candidate": "M035",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M036-20261025-prepared/M036.ipynb",
+  "candidate": "M036",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M042-20261025-prepared/M042.ipynb",
+  "candidate": "M042",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M044-20261025-prepared/M044.ipynb",
+  "candidate": "M044",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M046-20261025-prepared/M046.ipynb",
+  "candidate": "M046",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M055-20261026-prepared/M055.ipynb",
+  "candidate": "M055",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M058-20261026-prepared/M058.ipynb",
+  "candidate": "M058",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M060-20261026-prepared/M060.ipynb",
+  "candidate": "M060",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M061-20261026-prepared/M061.ipynb",
+  "candidate": "M061",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M063-20261026-prepared/M063.ipynb",
+  "candidate": "M063",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M064-20261026-prepared/M064.ipynb",
+  "candidate": "M064",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M065-20261027-prepared/M065.ipynb",
+  "candidate": "M065",
+  "cells": 3,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M066-20261027-prepared/M066.ipynb",
+  "candidate": "M066",
+  "cells": 3,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M067-20261027-prepared/M067.ipynb",
+  "candidate": "M067",
+  "cells": 3,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M068-20261027-prepared/M068.ipynb",
+  "candidate": "M068",
+  "cells": 3,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M069-20261027-prepared/M069.ipynb",
+  "candidate": "M069",
+  "cells": 3,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M070-20261027-prepared/M070.ipynb",
+  "candidate": "M070",
+  "cells": 3,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M071-20261028-prepared/M071.ipynb",
+  "candidate": "M071",
+  "cells": 3,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M072-20261028-prepared/M072.ipynb",
+  "candidate": "M072",
+  "cells": 3,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M073-20261028-prepared/M073.ipynb",
+  "candidate": "M073",
+  "cells": 3,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M074-20261028-prepared/M074.ipynb",
+  "candidate": "M074",
+  "cells": 3,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M075-20261028-prepared/M075.ipynb",
+  "candidate": "M075",
+  "cells": 3,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M076-20261028-prepared/M076.ipynb",
+  "candidate": "M076",
+  "cells": 3,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/M077-20261028-prepared/M077.ipynb",
+  "candidate": "M077",
+  "cells": 3,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/N001-20261030-prepared/N001.ipynb",
+  "candidate": "N001",
+  "cells": 3,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/N002-20261030-prepared/N002.ipynb",
+  "candidate": "N002",
+  "cells": 3,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/N003-20261030-prepared/N003.ipynb",
+  "candidate": "N003",
+  "cells": 3,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/R001-20261030-prepared/R001.ipynb",
+  "candidate": "R001",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/R002-20261030-prepared/R002.ipynb",
+  "candidate": "R002",
+  "cells": 3,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/R003-20261030-prepared/R003.ipynb",
+  "candidate": "R003",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W001-20261030-prepared/W001.ipynb",
+  "candidate": "W001",
+  "cells": 2,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W008-20261030-prepared/W008.ipynb",
+  "candidate": "W008",
+  "cells": 3,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W011-20261030-prepared/W011.ipynb",
+  "candidate": "W011",
+  "cells": 4,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W012-20261030-prepared/W012.ipynb",
+  "candidate": "W012",
+  "cells": 4,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W013-20261030-prepared/W013.ipynb",
+  "candidate": "W013",
+  "cells": 4,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W014-20261030-prepared/W014.ipynb",
+  "candidate": "W014",
+  "cells": 4,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W015-20261030-prepared/W015.ipynb",
+  "candidate": "W015",
+  "cells": 4,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W016-20261030-prepared/W016.ipynb",
+  "candidate": "W016",
+  "cells": 4,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W017-20261031-prepared/W017.ipynb",
+  "candidate": "W017",
+  "cells": 4,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W018-20261031-prepared/W018.ipynb",
+  "candidate": "W018",
+  "cells": 4,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W019-20261031-prepared/W019.ipynb",
+  "candidate": "W019",
+  "cells": 4,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W020-20261031-prepared/W020.ipynb",
+  "candidate": "W020",
+  "cells": 4,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W021-20261031-prepared/W021.ipynb",
+  "candidate": "W021",
+  "cells": 4,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W022-20261031-prepared/W022.ipynb",
+  "candidate": "W022",
+  "cells": 4,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W023-20261031-prepared/W023.ipynb",
+  "candidate": "W023",
+  "cells": 4,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W024-20261031-prepared/W024.ipynb",
+  "candidate": "W024",
+  "cells": 4,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W025-20261031-prepared/W025.ipynb",
+  "candidate": "W025",
+  "cells": 4,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W026-20261031-prepared/W026.ipynb",
+  "candidate": "W026",
+  "cells": 4,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W027-20261031-prepared/W027.ipynb",
+  "candidate": "W027",
+  "cells": 4,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W028-20261101-prepared/W028.ipynb",
+  "candidate": "W028",
+  "cells": 4,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W029-20261101-prepared/W029.ipynb",
+  "candidate": "W029",
+  "cells": 4,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W030-20261102-prepared/W030.ipynb",
+  "candidate": "W030",
+  "cells": 4,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W031-20261102-prepared/W031.ipynb",
+  "candidate": "W031",
+  "cells": 5,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W032-20261102-prepared/W032.ipynb",
+  "candidate": "W032",
+  "cells": 5,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W033-20261102-prepared/W033.ipynb",
+  "candidate": "W033",
+  "cells": 5,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W035-20261102-prepared/W035.ipynb",
+  "candidate": "W035",
+  "cells": 5,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W036-20261102-prepared/W036.ipynb",
+  "candidate": "W036",
+  "cells": 5,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W037-20261102-prepared/W037.ipynb",
+  "candidate": "W037",
+  "cells": 5,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W038-20261102-prepared/W038.ipynb",
+  "candidate": "W038",
+  "cells": 5,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W039-20261102-prepared/W039.ipynb",
+  "candidate": "W039",
+  "cells": 5,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W040-20261102-prepared/W040.ipynb",
+  "candidate": "W040",
+  "cells": 6,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W041-20261102-prepared/W041.ipynb",
+  "candidate": "W041",
+  "cells": 6,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W042-20261102-prepared/W042.ipynb",
+  "candidate": "W042",
+  "cells": 5,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W043-20261102-prepared/W043.ipynb",
+  "candidate": "W043",
+  "cells": 6,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W044-20261103-prepared/W044.ipynb",
+  "candidate": "W044",
+  "cells": 7,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W045-20261103-prepared/W045.ipynb",
+  "candidate": "W045",
+  "cells": 7,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W046-20261103-prepared/W046.ipynb",
+  "candidate": "W046",
+  "cells": 7,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W047-20261103-prepared/W047.ipynb",
+  "candidate": "W047",
+  "cells": 7,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W048-20261103-prepared/W048.ipynb",
+  "candidate": "W048",
+  "cells": 7,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W049-20261103-prepared/W049.ipynb",
+  "candidate": "W049",
+  "cells": 7,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W050-20261103-prepared/W050.ipynb",
+  "candidate": "W050",
+  "cells": 7,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W051-20261103-prepared/W051.ipynb",
+  "candidate": "W051",
+  "cells": 7,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W052-20261104-prepared/W052.ipynb",
+  "candidate": "W052",
+  "cells": 8,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W053-20261104-prepared/W053.ipynb",
+  "candidate": "W053",
+  "cells": 8,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W054-20261104-prepared/W054.ipynb",
+  "candidate": "W054",
+  "cells": 8,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W055-20261104-prepared/W055.ipynb",
+  "candidate": "W055",
+  "cells": 8,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W056-20261104-prepared/W056.ipynb",
+  "candidate": "W056",
+  "cells": 8,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W057-20261104-prepared/W057.ipynb",
+  "candidate": "W057",
+  "cells": 8,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W058-20261105-prepared/W058.ipynb",
+  "candidate": "W058",
+  "cells": 7,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W059-20261105-prepared/W059.ipynb",
+  "candidate": "W059",
+  "cells": 8,
+  "verdict": "FAIL",
+  "blocking": [
+   "BACKWARD_EXPOSURE_SHIFT",
+   "FUTURE_QUERY_HI",
+   "UNGUARDED_IN_NOTEBOOK_FIT",
+   "EXPOSURE_DIRECTION_NOT_CAUSAL"
+  ],
+  "hits": [
+   {
+    "rule": "BACKWARD_EXPOSURE_SHIFT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "An exposure snapshot is attached to an EARLIER trading day, so section D uses the snapshot produced on D+k. A causal lag must map d -> d+k, never d -> d-k."
+   },
+   {
+    "rule": "FUTURE_QUERY_HI",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "The auxiliary-data query upper bound extends past the requested evaluation window."
+   },
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 7,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   },
+   {
+    "rule": "UNGUARDED_IN_NOTEBOOK_FIT",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "A model is fitted inside the submission run without an explicit label-realisation buffer; next-day labels near the cut-off leak the first prediction day."
+   },
+   {
+    "rule": "EXPOSURE_DIRECTION_NOT_CAUSAL",
+    "severity": "blocking",
+    "count": 1,
+    "meaning": "Exposure is consumed but no forward d -> d+RISK_LAG mapping exists; section D must only see the snapshot of D-2."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W060-20261105-prepared/W060.ipynb",
+  "candidate": "W060",
+  "cells": 7,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W061-20261105-prepared/W061.ipynb",
+  "candidate": "W061",
+  "cells": 7,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W062-20261105-prepared/W062.ipynb",
+  "candidate": "W062",
+  "cells": 7,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W063-20261105-prepared/W063.ipynb",
+  "candidate": "W063",
+  "cells": 7,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 3,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W064-20261105-prepared/W064.ipynb",
+  "candidate": "W064",
+  "cells": 7,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 4,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W065-20261105-prepared/W065.ipynb",
+  "candidate": "W065",
+  "cells": 7,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 4,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W066-20261105-prepared/W066.ipynb",
+  "candidate": "W066",
+  "cells": 7,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 4,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W067-20261105-prepared/W067.ipynb",
+  "candidate": "W067",
+  "cells": 7,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 4,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W068-20261105-prepared/W068.ipynb",
+  "candidate": "W068",
+  "cells": 7,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 4,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W069-20261105-prepared/W069.ipynb",
+  "candidate": "W069",
+  "cells": 7,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 4,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W070-20261105-prepared/W070.ipynb",
+  "candidate": "W070",
+  "cells": 7,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 4,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W071-20261105-prepared/W071.ipynb",
+  "candidate": "W071",
+  "cells": 8,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 4,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ },
+ {
+  "file": "submissions/W072-20261105-prepared/W072.ipynb",
+  "candidate": "W072",
+  "cells": 8,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 4,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ }
+]
