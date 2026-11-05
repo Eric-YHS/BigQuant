@@ -1,0 +1,29 @@
+{
+ "observed_at": "2026-11-05T04:36:10.648Z",
+ "today": "2026-11-05",
+ "today_count": 4,
+ "limit": 5,
+ "rows": [
+  {
+   "t": "2026-11-05T10:46:50.552047+08:00",
+   "s": "-1.00000",
+   "f": "W071.ipynb"
+  },
+  {
+   "t": "2026-11-05T03:51:44.573772+08:00",
+   "s": "-1.00000",
+   "f": "W070.ipynb"
+  },
+  {
+   "t": "2026-11-05T02:56:18.668494+08:00",
+   "s": "-1.00000",
+   "f": "W066.ipynb"
+  },
+  {
+   "t": "2026-11-05T02:03:21.430029+08:00",
+   "s": "-1.00000",
+   "f": "W064.ipynb"
+  }
+ ],
+ "note": "12:37 +0800. Wave2 (tilt/blend) running, wave3 (cross-day smoothing) queued. 4/5 with 5th slot deliberately unused; composite scores for all four 11-05 rows still pending."
+}
