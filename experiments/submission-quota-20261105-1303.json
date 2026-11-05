@@ -1,0 +1,29 @@
+{
+ "observed_at": "2026-11-05T05:02:47.635Z",
+ "today": "2026-11-05",
+ "today_count": 4,
+ "limit": 5,
+ "rows": [
+  {
+   "t": "2026-11-05T10:46:50.552047+08:00",
+   "s": "-1.00000",
+   "f": "W071.ipynb"
+  },
+  {
+   "t": "2026-11-05T03:51:44.573772+08:00",
+   "s": "-1.00000",
+   "f": "W070.ipynb"
+  },
+  {
+   "t": "2026-11-05T02:56:18.668494+08:00",
+   "s": "-1.00000",
+   "f": "W066.ipynb"
+  },
+  {
+   "t": "2026-11-05T02:03:21.430029+08:00",
+   "s": "-1.00000",
+   "f": "W064.ipynb"
+  }
+ ],
+ "note": "13:03 +0800. Q2/Q3 out-of-sample replication of the 2-D tilt x blend joint winners running. 4/5 with 5th slot still unused pending replication; composite scores for all four 11-05 rows still pending."
+}

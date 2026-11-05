@@ -1,0 +1,92 @@
+{
+ "observed_at": "2026-11-05T05:02:53.006Z",
+ "status": 200,
+ "total": 531,
+ "mine": [
+  {
+   "rank": 7,
+   "name": "奶家人永不屈服",
+   "type": "team",
+   "school": null,
+   "score": "0.87240",
+   "n": 72,
+   "last": "2026-11-05T10:46:50.552047"
+  }
+ ],
+ "count": 531,
+ "top8": [
+  {
+   "rank": 1,
+   "name": null,
+   "type": "individual",
+   "school": "广州职业技术大学",
+   "score": "0.99813",
+   "n": 11,
+   "last": "2026-11-05T09:21:13.909539"
+  },
+  {
+   "rank": 2,
+   "name": "Divinesys Capital",
+   "type": "team",
+   "school": null,
+   "score": "0.99688",
+   "n": 12,
+   "last": "2026-10-31T11:52:52.621659"
+  },
+  {
+   "rank": 3,
+   "name": null,
+   "type": "individual",
+   "school": "广州职业技术大学",
+   "score": "0.96067",
+   "n": 2,
+   "last": "2026-11-04T12:52:03.658792"
+  },
+  {
+   "rank": 4,
+   "name": "小奶龙爱交易",
+   "type": "team",
+   "school": null,
+   "score": "0.91471",
+   "n": 32,
+   "last": "2026-11-02T18:16:18.198015"
+  },
+  {
+   "rank": 5,
+   "name": "千言万语感谢洗菜",
+   "type": "team",
+   "school": null,
+   "score": "0.91422",
+   "n": 12,
+   "last": "2026-11-05T10:04:41.412231"
+  },
+  {
+   "rank": 6,
+   "name": "技能量化就是在传统量化的基础上加入技能",
+   "type": "team",
+   "school": null,
+   "score": "0.90638",
+   "n": 17,
+   "last": "2026-11-05T09:45:53.765912"
+  },
+  {
+   "rank": 7,
+   "name": "奶家人永不屈服",
+   "type": "team",
+   "school": null,
+   "score": "0.87240",
+   "n": 72,
+   "last": "2026-11-05T10:46:50.552047"
+  },
+  {
+   "rank": 8,
+   "name": "T1",
+   "type": "team",
+   "school": null,
+   "score": "0.83963",
+   "n": 12,
+   "last": "2026-11-05T04:09:09.436942"
+  }
+ ],
+ "note": "13:03 +0800. Q2/Q3 out-of-sample replication of the 2-D tilt x blend joint winners running. 4/5 with 5th slot still unused pending replication; composite scores for all four 11-05 rows still pending."
+}
