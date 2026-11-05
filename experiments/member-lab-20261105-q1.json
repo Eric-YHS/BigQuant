@@ -1,0 +1,142 @@
+{
+ "candidate": "round13_zr/W070.ipynb",
+ "window": [
+  "2024-01-01 00:00:00",
+  "2024-03-29 23:59:59"
+ ],
+ "started_at": "2026-11-05 12:10:15",
+ "target_metric": "mean_rank_ic_ir (ic_ir is the dominant composite-score driver, OLS beta +0.7151)",
+ "question": "which blend members carry stable IC, and which ones drag ic_ir down?",
+ "causality": "only the module-level BLEND_WEIGHTS dict is rebound; no new data source, no query, no label in the factor, no in-notebook fit; inherits W070 dual-gate PASS",
+ "label_source": "cpt_gifp_2026_return (retrospective diagnostics only)",
+ "caveat": "Single 2024Q1 window, single-member factors are NOT submittable, offline proxies cannot measure sharpe_ratio or max_drawdown.",
+ "members": [
+  "base",
+  "c_lin",
+  "c_gb",
+  "c_clf5",
+  "c_clf12",
+  "c_clf25",
+  "c_book",
+  "head"
+ ],
+ "variants": {
+  "base": {
+   "overall_rank_ic": 0.061712665285439255,
+   "mean_rank_ic_ir": 0.6926440453266475,
+   "turnover_membership": 0.7487282070737553,
+   "turnover_mean_abs_dz": 0.6045613640572108,
+   "factor_rows": 181714,
+   "seconds": 170.5
+  },
+  "c_lin": {
+   "overall_rank_ic": 0.04074063254221478,
+   "mean_rank_ic_ir": 0.4963431787599019,
+   "turnover_membership": 0.7631255966180281,
+   "turnover_mean_abs_dz": 0.6197252153156984,
+   "factor_rows": 181727,
+   "seconds": 166.1
+  },
+  "c_gb": {
+   "overall_rank_ic": 0.043776823317343186,
+   "mean_rank_ic_ir": 0.4434543729588128,
+   "turnover_membership": 0.7054415700267618,
+   "turnover_mean_abs_dz": 0.50642805097478,
+   "factor_rows": 181728,
+   "seconds": 161.5
+  },
+  "c_clf5": {
+   "overall_rank_ic": 0.03325828926191645,
+   "mean_rank_ic_ir": 0.4163731938934576,
+   "turnover_membership": 0.5576273207967241,
+   "turnover_mean_abs_dz": 0.3547581225467913,
+   "factor_rows": 181728,
+   "seconds": 149.3
+  },
+  "c_clf12": {
+   "overall_rank_ic": 0.03980641379639142,
+   "mean_rank_ic_ir": 0.49744201360185913,
+   "turnover_membership": 0.6616250115281749,
+   "turnover_mean_abs_dz": 0.46351024044628725,
+   "factor_rows": 181728,
+   "seconds": 111.1
+  },
+  "c_clf25": {
+   "overall_rank_ic": 0.04328430101305371,
+   "mean_rank_ic_ir": 0.49225292703651274,
+   "turnover_membership": 0.716297501946076,
+   "turnover_mean_abs_dz": 0.5195243176316982,
+   "factor_rows": 181728,
+   "seconds": 113.5
+  },
+  "c_book": {
+   "overall_rank_ic": 0.03235609342336114,
+   "mean_rank_ic_ir": 0.2946766108314053,
+   "turnover_membership": 0.40246587406428885,
+   "turnover_mean_abs_dz": 0.2718816524892088,
+   "factor_rows": 181728,
+   "seconds": 114.4
+  },
+  "head": {
+   "overall_rank_ic": 0.051500636660566534,
+   "mean_rank_ic_ir": 0.5451426327730733,
+   "turnover_membership": 0.7161839381446947,
+   "turnover_mean_abs_dz": 0.4926858942556667,
+   "factor_rows": 181728,
+   "seconds": 127.4
+  }
+ },
+ "errors": {},
+ "shipped_weights": {
+  "base": 1.0,
+  "c_lin": 0.3333,
+  "c_gb": 0.3333,
+  "c_clf5": 0.3333,
+  "c_clf12": 0.3333,
+  "c_clf25": 0.3333,
+  "c_book": 0.3333
+ },
+ "icir_ranking": [
+  {
+   "member": "base",
+   "mean_rank_ic_ir": 0.6926440453266475
+  },
+  {
+   "member": "head",
+   "mean_rank_ic_ir": 0.5451426327730733
+  },
+  {
+   "member": "c_clf12",
+   "mean_rank_ic_ir": 0.49744201360185913
+  },
+  {
+   "member": "c_lin",
+   "mean_rank_ic_ir": 0.4963431787599019
+  },
+  {
+   "member": "c_clf25",
+   "mean_rank_ic_ir": 0.49225292703651274
+  },
+  {
+   "member": "c_gb",
+   "mean_rank_ic_ir": 0.4434543729588128
+  },
+  {
+   "member": "c_clf5",
+   "mean_rank_ic_ir": 0.4163731938934576
+  },
+  {
+   "member": "c_book",
+   "mean_rank_ic_ir": 0.2946766108314053
+  }
+ ],
+ "finished_at": "2026-11-05 12:28:49",
+ "shipped_blend_reference": {
+  "source": "experiments/stability-lab-20261105-q1.json (power1.25__trim0.35), same 2024Q1 window and same evaluate()",
+  "overall_rank_ic": 0.061652670732032025,
+  "mean_rank_ic_ir": 0.823079861632559,
+  "turnover_membership": 0.7293136963031714
+ },
+ "analysis_zh": "2024Q1 逐个隔离 W070 的 8 个 blend 成员（含从未启用的 head）。ic_ir 排名：base 0.6926 > head 0.5451 > c_clf12 0.4974 > c_lin 0.4963 > c_clf25 0.4923 > c_gb 0.4435 > c_clf5 0.4164 > c_book 0.2947；完整 blend 是 0.8231，比最好的单成员高 18.8%。base 单成员 IC 0.061713 几乎等于完整 blend 的 0.061653，但 ic_ir 低 15.9%，说明六个树成员买的是**分散化稳定性**而不是 IC 水平。换手离散度很大：c_book 0.40247 / c_clf5 0.55763 为低端，c_lin 0.76313 / c_clf25 0.71630 为高端，blend 0.72931 靠近高端。head 的 standalone ic_ir 排第 2、IC 0.051501 也不弱，但 head_lab 三窗口已证明把它加入 blend 会损害整体 ic_ir 与换手 —— 再次说明单成员质量不能直接推出边际贡献，必须测 blend 后的联合效果。按 12:12 分档权重修正，竞争区间 turnover beta −0.3684，因此低换手成员（c_book / c_clf5）值得单独测一次针对性重加权，但它们恰是 ic_ir 最低的两个，存在明确的跨项交换风险。",
+ "verdict": "DIAGNOSTIC COMPLETE. No single member reaches the blend's ic_ir; the ensemble is a genuine diversifier. This motivates (a) the tree:base scale sweep in blend_stability_lab.py and (b) a possible per-member turnover-aware reweighting. Neither is a candidate. Any winner must replicate in two independent quarters and satisfy the four-way joint rule."
+}
