@@ -1,0 +1,89 @@
+{
+ "candidate": "round13_zr/W070.ipynb",
+ "window": [
+  "2024-01-01 00:00:00",
+  "2024-03-29 23:59:59"
+ ],
+ "started_at": "2026-11-05 12:10:15",
+ "target_metric": "mean_rank_ic_ir (ic_ir is the dominant composite-score driver, OLS beta +0.7151)",
+ "why": "POWER=1.25 amplifies standardised tails and should depress ic_ir; POWER has never been tested",
+ "causality": "only module-level constants POWER / TRIM_MIDDLE are rebound; no new data source, no query, no label in the factor, no in-notebook fit; inherits W070's dual-gate PASS",
+ "label_source": "cpt_gifp_2026_return (retrospective diagnostics only)",
+ "caveat": "Single 2024Q1 window. Closing an axis on a monotone, direction-consistent trade is legitimate; the opposite (claiming a winner) would still require two independent quarters. Offline proxies cannot measure sharpe_ratio or max_drawdown.",
+ "powers": [
+  1.25,
+  1.5,
+  1.75,
+  2.0
+ ],
+ "trims": [
+  0.35
+ ],
+ "variants": {
+  "power1.25__trim0.35": {
+   "overall_rank_ic": 0.061652670732032025,
+   "mean_rank_ic_ir": 0.823079861632559,
+   "turnover_membership": 0.7293136963031714,
+   "turnover_mean_abs_dz": 0.5582663185856802,
+   "factor_rows": 181728,
+   "seconds": 170.3,
+   "d_icir_pct": 0.0,
+   "d_ic_pct": 0.0,
+   "d_turnover_pct": 0.0
+  },
+  "power1.50__trim0.35": {
+   "overall_rank_ic": 0.06205492847728604,
+   "mean_rank_ic_ir": 0.82141883312896,
+   "turnover_membership": 0.7359986063931713,
+   "turnover_mean_abs_dz": 0.5501552033842338,
+   "factor_rows": 181728,
+   "seconds": 161.2,
+   "d_icir_pct": -0.2018064808807618,
+   "d_ic_pct": 0.6524579397418018,
+   "d_turnover_pct": 0.9166028450974029
+  },
+  "power1.75__trim0.35": {
+   "overall_rank_ic": 0.06215287701261882,
+   "mean_rank_ic_ir": 0.8169612789867922,
+   "turnover_membership": 0.7415667978979864,
+   "turnover_mean_abs_dz": 0.5384561468306075,
+   "factor_rows": 181728,
+   "seconds": 153.8,
+   "d_icir_pct": -0.7433765459442521,
+   "d_ic_pct": 0.811329460098964,
+   "d_turnover_pct": 1.6800865878324966
+  },
+  "power2.00__trim0.35": {
+   "overall_rank_ic": 0.061890091881411397,
+   "mean_rank_ic_ir": 0.8088341563727423,
+   "turnover_membership": 0.7440065084557996,
+   "turnover_mean_abs_dz": 0.5241243064382287,
+   "factor_rows": 181728,
+   "seconds": 150.0,
+   "d_icir_pct": -1.7307804411057615,
+   "d_ic_pct": 0.385094670774766,
+   "d_turnover_pct": 2.0146080112172227
+  }
+ },
+ "errors": {},
+ "baseline": {
+  "variant": "power1.25__trim0.35",
+  "overall_rank_ic": 0.061652670732032025,
+  "mean_rank_ic_ir": 0.823079861632559,
+  "turnover_membership": 0.7293136963031714,
+  "turnover_mean_abs_dz": 0.5582663185856802,
+  "factor_rows": 181728,
+  "seconds": 170.3
+ },
+ "best_by_icir": {
+  "variant": "power1.25__trim0.35",
+  "mean_rank_ic_ir": 0.823079861632559
+ },
+ "finished_at": "2026-11-05 12:20:50",
+ "analysis_zh": "高 POWER 补测（2024Q1，与 Q1 首批同窗口、同 evaluate 口径）。把 POWER 从现行的 1.25 继续上调到 1.50/1.75/2.00：rank IC 先升后降（+0.652% / +0.811% / +0.385%，峰值在 1.75），但 ic_ir 单调下降（−0.202% / −0.743% / −1.731%），分位成分换手单调上升（+0.917% / +1.680% / +2.015%）。结合 12:20 分档权重修正：竞争区间里 turnover beta −0.3684、ic_ir +0.3388，所以高 POWER 是「买几乎无权的 IC、同时损害 ic_ir 和换手」的双重坏交易。首批 Q1（0.75/1.00/1.25）已证明低 POWER 同样同时损害 IC 与 ic_ir，因此 POWER 轴两端都已封闭，现行的 1.25 是联合最优点，不应派生任何候选。",
+ "verdict": "POWER AXIS CLOSED on both sides. Shipped POWER=1.25 is jointly optimal: highest ic_ir, lowest turnover, rank IC within 0.81% of the 1.75 peak. No candidate, no submission.",
+ "evidence_chain": [
+  "experiments/stability-lab-20261105-q1.json",
+  "experiments/metric-weight-regimes-20261105.json"
+ ]
+}
