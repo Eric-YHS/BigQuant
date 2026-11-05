@@ -11,8 +11,12 @@
     "Q2_2024-04-01_to_2024-06-28": {
       "baseline_w0": {"ic": 0.06403709958015855, "icir": 0.9103173672171664, "turnover": 0.727069697125874},
       "w_-0.25": {"ic": 0.062129358226314324, "icir": 0.8868205902372019, "turnover": 0.724264389387235}
+    },
+    "Q3_2024-07-01_to_2024-09-30": {
+      "baseline_w0": {"ic": 0.047035423461567916, "icir": 0.600238997260343, "turnover": 0.7286536772598641},
+      "w_-0.25": {"ic": 0.045861309310692974, "icir": 0.6036271798642394, "turnover": 0.7244631551465309}
     }
   },
   "decision": "DO_NOT_SUBMIT",
-  "reason": "negative head lowers IC and ICIR in both tested quarters; no multi-window positive evidence or candidate gates"
+  "reason": "negative head lowers IC in all three tested quarters; ICIR improves only marginally in Q1/Q3 and falls in Q2. No joint five-metric or multi-window positive evidence."
 }
