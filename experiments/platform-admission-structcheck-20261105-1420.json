@@ -1,0 +1,65 @@
+{
+ "purpose": "Supplementary structural check for the 11-05 composite-score incident: is there ANY submission-side field that differs between a scored row, an unscored-but-complete clean row, and a run-error row?",
+ "observed_at_local": "2026-11-05T14:19:30+08:00",
+ "evidence_supplements": "experiments/platform-percentile-incident-20261105.json",
+ "method": "Fetch the raw /bigapis/alphathon/v1/submissions objects (not the flattened snapshot) and compare sorted key sets, value types, nested data shapes and public_score_data key sets across three rows.",
+ "rows_examined": {
+  "unscored_clean": "W070 (public_score -1.00000)",
+  "scored": "W057 (public_score 0.87255)",
+  "run_error": "W031 (public_score -2.00000, err_msg present)"
+ },
+ "result": {
+  "top_level_key_count": 11,
+  "top_level_keys": [
+   "competition_id",
+   "created_at",
+   "data",
+   "id",
+   "private_score",
+   "private_score_data",
+   "public_score",
+   "public_score_data",
+   "selected_for_private",
+   "updated_at",
+   "user_id"
+  ],
+  "key_sets_identical": true,
+  "value_types_identical": true,
+  "nested_data_shape": "dict(2): description, files -- identical for all three",
+  "public_score_data_keys": {
+   "W070": [
+    "ic_ir",
+    "ic_mean",
+    "max_drawdown",
+    "sharpe_ratio",
+    "turnover"
+   ],
+   "W057": [
+    "ic_ir",
+    "ic_mean",
+    "max_drawdown",
+    "sharpe_ratio",
+    "turnover"
+   ],
+   "W031": [
+    "err_msg"
+   ]
+  },
+  "user_id_same": true,
+  "competition_id_same": true,
+  "selected_for_private_all_false": true,
+  "private_score_all_none": true
+ },
+ "W070_public_score_data": {
+  "ic_ir": 0.7847952337950097,
+  "ic_mean": 0.04611783502526045,
+  "turnover": 0.5766417910447761,
+  "max_drawdown": 0.06434175807147435,
+  "sharpe_ratio": 29.39324910756926
+ },
+ "W057_updated_at_at_probe": "2026-11-05T14:19:15.443632+08:00",
+ "new_batch_observation": "W057.updated_at was rewritten to 14:19:15 while this probe ran, i.e. ANOTHER percentile batch executed around 14:19. The 11-05 clean rows were still at their original updated_at and -1.00000. Batch cadence is therefore frequent (12:10, 13:12, 13:58, 14:19) and NOT the cause of the delay.",
+ "conclusion": "The three rows are structurally indistinguishable except for the score values themselves. W070 has a COMPLETE, WELL-FORMED five-metric payload identical in shape to the scored W057, and no err_msg. There is NO submission-side field (status flag, pool-membership marker, data shape, selection flag) that we could set or change to force admission. Admission is entirely server-side.",
+ "action": "Definitively rule out all client-side 'fixes': no re-submit, no re-upload, no metadata/description change, no private-selection toggle. Keep passively polling; escalate to the organiser with the concrete batch timestamps.",
+ "caveat": "This probe compares STRUCTURE only. The public_score values are recorded for identification, never compared across snapshots, and are not evidence of any improvement."
+}
