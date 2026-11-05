@@ -1,0 +1,29 @@
+{
+ "observed_at": "2026-11-05T05:12:29.768Z",
+ "today": "2026-11-05",
+ "today_count": 4,
+ "limit": 5,
+ "rows": [
+  {
+   "t": "2026-11-05T10:46:50.552047+08:00",
+   "s": "-1.00000",
+   "f": "W071.ipynb"
+  },
+  {
+   "t": "2026-11-05T03:51:44.573772+08:00",
+   "s": "-1.00000",
+   "f": "W070.ipynb"
+  },
+  {
+   "t": "2026-11-05T02:56:18.668494+08:00",
+   "s": "-1.00000",
+   "f": "W066.ipynb"
+  },
+  {
+   "t": "2026-11-05T02:03:21.430029+08:00",
+   "s": "-1.00000",
+   "f": "W064.ipynb"
+  }
+ ],
+ "note": "13:12 +0800. Q2/Q3 out-of-sample replication COMPLETE: all three Q1 joint winners reverse; 2-D tilt x blend axis CLOSED. 4/5 with 5th slot still unused. New percentile batch at 13:12:17 rewrote W057/W056 but still did NOT score the four 11-05 rows."
+}

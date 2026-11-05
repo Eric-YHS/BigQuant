@@ -1,0 +1,125 @@
+{
+ "purpose": "Same-regime calibration from the four 11-05 CLEAN official submissions. Descriptive only; NO composite-score prediction.",
+ "observed_at": "2026-11-05T05:12:29.768Z",
+ "why_valid": "All four rows are clean (no look-ahead), created the same day, each with complete official five metrics. Unlike the 56 scored rows, they contain no look-ahead and no regime crossing.",
+ "why_limited": "n=4 only; all public_score are -1.00000 (platform percentile batch incident), so composite-score response CANNOT be measured. Structural steps are not pure single-variable changes.",
+ "rows": {
+  "W064": {
+   "structure": "first clean baseline; RISK_STYLES still carries stale D-2 style snapshots",
+   "metrics": {
+    "ic_mean": 0.04611704285853935,
+    "ic_ir": 0.7768688005756547,
+    "sharpe_ratio": 28.391801714536907,
+    "max_drawdown": 0.08914229124881945,
+    "turnover": 0.5638789505068574
+   },
+   "created_at": "2026-11-05T02:03:21.430029+08:00",
+   "public_score": "-1.00000"
+  },
+  "W066": {
+   "structure": "W064 + TRIM_MIDDLE 0.25 probe",
+   "metrics": {
+    "ic_mean": 0.04270340499286602,
+    "ic_ir": 0.7561980543796343,
+    "sharpe_ratio": 27.627060522355144,
+    "max_drawdown": 0.06852442018611582,
+    "turnover": 0.5374879804568726
+   },
+   "created_at": "2026-11-05T02:56:18.668494+08:00",
+   "public_score": "-1.00000"
+  },
+  "W070": {
+   "structure": "W066 lineage with RISK_STYLES=[] (industry only); BEST clean baseline",
+   "metrics": {
+    "ic_mean": 0.04611783502526045,
+    "ic_ir": 0.7847952337950097,
+    "sharpe_ratio": 29.39324910756926,
+    "max_drawdown": 0.06434175807147435,
+    "turnover": 0.5766417910447761
+   },
+   "created_at": "2026-11-05T03:51:44.573772+08:00",
+   "public_score": "-1.00000"
+  },
+  "W071": {
+   "structure": "W070 + no-trade BAND 0.25 / chain reset (single appended cell)",
+   "metrics": {
+    "ic_mean": 0.04584504594820735,
+    "ic_ir": 0.7859382803437703,
+    "sharpe_ratio": 28.841009889623784,
+    "max_drawdown": 0.07498451817651641,
+    "turnover": 0.5733880597014925
+   },
+   "created_at": "2026-11-05T10:46:50.552047+08:00",
+   "public_score": "-1.00000"
+  }
+ },
+ "structural_steps": [
+  {
+   "from": "W064",
+   "to": "W070",
+   "change": "remove stale style neutralisation",
+   "d_pct": {
+    "ic_mean": 0.0017,
+    "ic_ir": 1.0203,
+    "sharpe_ratio": 3.5272,
+    "max_drawdown": -27.8213,
+    "turnover": 2.2634
+   }
+  },
+  {
+   "from": "W070",
+   "to": "W071",
+   "change": "add no-trade BAND 0.25",
+   "d_pct": {
+    "ic_mean": -0.5915,
+    "ic_ir": 0.1456,
+    "sharpe_ratio": -1.8788,
+    "max_drawdown": 16.541,
+    "turnover": -0.5643
+   }
+  },
+  {
+   "from": "W064",
+   "to": "W066",
+   "change": "trim 0.25 probe",
+   "d_pct": {
+    "ic_mean": -7.4021,
+    "ic_ir": -2.6608,
+    "sharpe_ratio": -2.6935,
+    "max_drawdown": -23.1292,
+    "turnover": -4.6803
+   }
+  },
+  {
+   "from": "W066",
+   "to": "W070",
+   "change": "W066 -> W070 structural step",
+   "d_pct": {
+    "ic_mean": 7.9957,
+    "ic_ir": 3.7817,
+    "sharpe_ratio": 6.393,
+    "max_drawdown": -6.1039,
+    "turnover": 7.2846
+   }
+  }
+ ],
+ "within_clean_spearman": {
+  "ic_mean~ic_ir": 0.4,
+  "ic_mean~sharpe_ratio": 0.8,
+  "ic_mean~max_drawdown": -0.2,
+  "ic_mean~turnover": 0.8,
+  "ic_ir~sharpe_ratio": 0.8,
+  "ic_ir~max_drawdown": 0.0,
+  "ic_ir~turnover": 0.8,
+  "sharpe_ratio~max_drawdown": -0.4,
+  "sharpe_ratio~turnover": 1.0,
+  "max_drawdown~turnover": -0.4
+ },
+ "findings": [
+  "Removing stale D-2 style neutralisation (W064->W070) improved BOTH sharpe_ratio and max_drawdown while raising ic_ir: the only clean structural change that moved the two bottleneck metrics in the right direction together.",
+  "Adding the no-trade BAND (W070->W071) cut turnover but damaged max_drawdown far more than it helped turnover, and lowered sharpe_ratio. This is direct official evidence AGAINST pursuing turnover reduction by freezing positions.",
+  "Official turnover and official max_drawdown move in OPPOSITE directions across our clean rows: the 12:20 four-way joint rule (both should fall) is not automatically satisfiable by a single post-processing transform.",
+  "Offline proxies reproduce turnover direction but NOT max_drawdown (calibration_pass=false). Four clean rows are still too few to fit a proxy for sharpe_ratio / max_drawdown; any new axis targeting them needs an official-five-metric calibration submission, not an offline verdict."
+ ],
+ "decision_rule": "Do not use these four rows to predict any composite score. Use them only to rule out directions that have already damaged official max_drawdown / sharpe_ratio."
+}

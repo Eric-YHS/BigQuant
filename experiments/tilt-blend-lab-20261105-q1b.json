@@ -1,0 +1,99 @@
+{
+ "candidate": "round13_zr/W070.ipynb",
+ "window": [
+  "2024-01-01 00:00:00",
+  "2024-03-29 23:59:59"
+ ],
+ "started_at": "2026-11-05 12:56:58",
+ "target_metric": "mean_rank_ic_ir; joint rule ic_ir UP + turnover DOWN + rank IC not materially down",
+ "question": "can combining a lower tree:base scale (raises ic_ir) with a stronger volatility tilt (lowers turnover) break the Pareto frontier?",
+ "additive_hypothesis": "scale0.75 (+1.217% icir, +0.575% turnover) plus K=-1.20 (-0.680% icir, -1.468% turnover) ~ +0.54% icir and -0.89% turnover",
+ "causality": "only module-level TILT_K and BLEND_WEIGHTS rebound plus reuse of an already-computed cell-3 frame; no new data source, no extra query, no label in the factor, no in-notebook fit; inherits W070 dual-gate PASS",
+ "label_source": "cpt_gifp_2026_return (retrospective diagnostics only)",
+ "caveat": "FEASIBILITY ONLY. Offline proxies cannot measure sharpe_ratio / max_drawdown. Winner must replicate in two independent quarters AND pass both gates.",
+ "reproduction_reference": {
+  "overall_rank_ic": 0.061652670732032025,
+  "mean_rank_ic_ir": 0.823079861632559,
+  "turnover_membership": 0.7293136963031714
+ },
+ "reproduction_tol_pct": 0.2,
+ "scales": [
+  0.75
+ ],
+ "tilt_ks": [
+  -1.5,
+  -1.35,
+  -1.2,
+  -1.05,
+  -0.9
+ ],
+ "variants": {
+  "scale0.75__k-1.50": {
+   "overall_rank_ic": 0.0606964407913664,
+   "mean_rank_ic_ir": 0.8226357014892038,
+   "turnover_membership": 0.7159340270404191,
+   "turnover_mean_abs_dz": 0.5028229502067313,
+   "factor_rows": 181728,
+   "scale": 0.75,
+   "tilt_k": -1.5
+  },
+  "scale0.75__k-1.35": {
+   "overall_rank_ic": 0.06123549998582582,
+   "mean_rank_ic_ir": 0.8267845603649842,
+   "turnover_membership": 0.7195595397755347,
+   "turnover_mean_abs_dz": 0.5180779359248415,
+   "factor_rows": 181728,
+   "scale": 0.75,
+   "tilt_k": -1.35
+  },
+  "scale0.75__k-1.20": {
+   "overall_rank_ic": 0.06178405037936728,
+   "mean_rank_ic_ir": 0.829763850420376,
+   "turnover_membership": 0.7240178665635002,
+   "turnover_mean_abs_dz": 0.5340675770512144,
+   "factor_rows": 181728,
+   "scale": 0.75,
+   "tilt_k": -1.2
+  },
+  "scale0.75__k-1.05": {
+   "overall_rank_ic": 0.06239885881041632,
+   "mean_rank_ic_ir": 0.8317397873372704,
+   "turnover_membership": 0.7279102384291725,
+   "turnover_mean_abs_dz": 0.5504997678955603,
+   "factor_rows": 181728,
+   "scale": 0.75,
+   "tilt_k": -1.05
+  },
+  "scale0.75__k-0.90": {
+   "overall_rank_ic": 0.06301883923551868,
+   "mean_rank_ic_ir": 0.8330968115196715,
+   "turnover_membership": 0.7335055505131607,
+   "turnover_mean_abs_dz": 0.5669479968507896,
+   "factor_rows": 181728,
+   "scale": 0.75,
+   "tilt_k": -0.9
+  }
+ },
+ "errors": {},
+ "shipped_weights": {
+  "base": 1.0,
+  "c_lin": 0.3333,
+  "c_gb": 0.3333,
+  "c_clf5": 0.3333,
+  "c_clf12": 0.3333,
+  "c_clf25": 0.3333,
+  "c_book": 0.3333
+ },
+ "cell3_seconds": {
+  "scale0.75": 196.2
+ },
+ "finished_at": "2026-11-05 13:00:31",
+ "analysis_zh": "2024Q1 同窗口扩展，只跑 scale0.75 与更强倾斜 K=-1.50/-1.35/-1.20/-1.05/-0.90，用于确认 Q1 联合赢家是否落在网格边界内。该报告不含 scale1.00 自身控制档，故 reproduction_check / best_by_icir / joint_winners 为设计性 None，不自归一化；多窗口裁决由脚本统一使用 Q1 同窗口控制档。K=-1.35 换手约 -1.34%、ICIR 约 +0.45%，K=-1.50 换手更优但 ICIR 转负或接近零，说明最优点确实在网格内、并非被 K 边界截断。",
+ "verdict": "BOUNDARY CHECK ONLY. Grid optimum is interior at K about -1.35, not clipped by the edge. No independent control in this run; use Q1 same-window control for normalisation.",
+ "reproduction_guard_note": "reproduction_check is Q1-only by design (guard triggers on START starting 2024-01). Each OOS window is normalised against its OWN in-run shipped control scale1.00__k-0.90, so no cross-snapshot or cross-window comparison is involved. Q1 guard passed with 0.0% error.",
+ "evidence_chain": [
+  "experiments/tilt-blend-lab-20261105-q1.json",
+  "experiments/metric-weight-regimes-20261105.json",
+  "experiments/tilt-blend-multindow-verdict-20261105.json"
+ ]
+}
