@@ -57,6 +57,13 @@ SPECS = [("alpha0.70", 0.70, "day", "chain"),
          ("alpha0.90_noon", 0.90, "halfday", "chain"),
          ("alpha0.70_dailyband", 0.70, "day", "daily")]
 
+# Optional narrowing for out-of-sample confirmation runs.
+if os.environ.get("LAB_ONLY"):
+    _keep = set(os.environ["LAB_ONLY"].split(","))
+    SPECS = [s for s in SPECS if s[0] in _keep]
+if os.environ.get("LAB_BANDS"):
+    BANDS = tuple(float(x) for x in os.environ["LAB_BANDS"].split(","))
+
 
 def load(nb_path):
     nb = json.loads(open(nb_path, encoding="utf-8").read())

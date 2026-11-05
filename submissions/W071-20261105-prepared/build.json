@@ -1,0 +1,21 @@
+{
+ "candidate": "W071",
+ "derived_from": "W070-20261105-prepared/W070.ipynb",
+ "parent_file_sha256": "9ebdfec5474c1e00c90aef3b4681531daa46a6ae19a696aa8d90a6f44c6a4117",
+ "parent_code_sha256": "16e893574e9fb7cac15e52fcbe380f09a0e30b3e7bc11a2a32513df61ce08812",
+ "file_sha256": "3e6cc3395255aff5379d143be5379229e2569fdffdb594635ee7ad907d4a4443",
+ "code_sha256": "893bddaf742750052128abe8717d9176326e2a467a3aa7e4fbdb7fdbd2e7ff5f",
+ "overrides": {
+  "BAND": 0.25,
+  "BAND_RESET": "chain"
+ },
+ "code_cells_before": 6,
+ "code_cells_after": 7,
+ "causal_note": "appended cell reuses only the previous section of the same instrument; no future slot, no exposure, no return_rate, no query, no in-notebook fit",
+ "gates_required": [
+  "python scripts/audit_causality.py <candidate>.ipynb -> PASS",
+  "cloud validate_candidate_runtime3.py <candidate>.ipynb future <report>.json -> verdict PASS",
+  "cloud validate_candidate_runtime3.py <candidate>.ipynb short <report>.json -> all_checks_pass true"
+ ],
+ "submission_decision": "NOT SUBMITTED: pending dual gate and official five metrics"
+}
