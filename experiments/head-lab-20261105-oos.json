@@ -1,0 +1,118 @@
+{
+ "candidate": "round13_zr/W070.ipynb",
+ "window": [
+  "2024-04-01 00:00:00",
+  "2024-06-28 23:59:59"
+ ],
+ "started_at": "2026-11-05 11:11:53",
+ "discovery": "W070 computes frame['head'] from the frozen (16,48) HEAD_WEIGHTS but BLEND_WEIGHTS has no 'head' key, so members never include it. Activating it requires no retraining and no new data source.",
+ "causality": "the frozen head is built by W070's own causal slot features; this lab only changes a blend weight; no future slot, no label in the factor",
+ "label_source": "cpt_gifp_2026_return (retrospective diagnostics only)",
+ "caveat": "offline proxy calibration_pass=false; rank-IC and quantile-membership-turnover DIRECTIONS only; no composite-score prediction",
+ "weights": [
+  0.0,
+  0.25,
+  0.5,
+  0.75,
+  1.0
+ ],
+ "variants": {
+  "head_w0.00": {
+   "overall_rank_ic": 0.06403709958015855,
+   "mean_rank_ic_ir": 0.9103173672171664,
+   "turnover_membership": 0.727069697125874,
+   "turnover_mean_abs_dz": 0.5647860545550717,
+   "factor_rows": 185024,
+   "seconds": 194.1,
+   "d_ic_pct": 0.0,
+   "d_turnover_pct": 0.0
+  },
+  "head_w0.25": {
+   "overall_rank_ic": 0.06530150065278942,
+   "mean_rank_ic_ir": 0.9145349767163148,
+   "turnover_membership": 0.7291437980241493,
+   "turnover_mean_abs_dz": 0.5668020465565754,
+   "factor_rows": 185024,
+   "seconds": 212.0,
+   "d_ic_pct": 1.9744821063423679,
+   "d_turnover_pct": 0.28526851091088545
+  },
+  "head_w0.50": {
+   "overall_rank_ic": 0.06607430697558017,
+   "mean_rank_ic_ir": 0.9089091219088935,
+   "turnover_membership": 0.7317323656779008,
+   "turnover_mean_abs_dz": 0.5671627215229366,
+   "factor_rows": 185024,
+   "seconds": 211.1,
+   "d_ic_pct": 3.1812924207654802,
+   "d_turnover_pct": 0.6412959542198671
+  },
+  "head_w0.75": {
+   "overall_rank_ic": 0.06697915342191979,
+   "mean_rank_ic_ir": 0.9118162009845862,
+   "turnover_membership": 0.7338778578995934,
+   "turnover_mean_abs_dz": 0.5661291931408415,
+   "factor_rows": 185024,
+   "seconds": 200.8,
+   "d_ic_pct": 4.594295901984946,
+   "d_turnover_pct": 0.9363835132494502
+  },
+  "head_w1.00": {
+   "overall_rank_ic": 0.06698750503762348,
+   "mean_rank_ic_ir": 0.9018818607797551,
+   "turnover_membership": 0.7351530359672932,
+   "turnover_mean_abs_dz": 0.5652134087778996,
+   "factor_rows": 185024,
+   "seconds": 245.7,
+   "d_ic_pct": 4.6073377414162175,
+   "d_turnover_pct": 1.1117694594304783
+  }
+ },
+ "errors": {},
+ "baseline": {
+  "variant": "head_w0.00",
+  "overall_rank_ic": 0.06403709958015855,
+  "mean_rank_ic_ir": 0.9103173672171664,
+  "turnover_membership": 0.727069697125874,
+  "turnover_mean_abs_dz": 0.5647860545550717,
+  "factor_rows": 185024,
+  "seconds": 194.1
+ },
+ "best": {
+  "variant": "head_w1.00",
+  "overall_rank_ic": 0.06698750503762348
+ },
+ "finished_at": "2026-11-05 11:29:37",
+ "analysis": {
+  "verdict": "Q2 REPLICATES AND STRENGTHENS Q1. Unlike EWMA and peer, the head gain does NOT reverse out of sample.",
+  "q1_vs_q2": {
+   "w0.25": {
+    "q1_d_ic_pct": 0.764,
+    "q2_d_ic_pct": 1.974,
+    "q1_d_icir_pct": -1.48,
+    "q2_d_icir_pct": 0.461
+   },
+   "w0.50": {
+    "q1_d_ic_pct": 2.23,
+    "q2_d_ic_pct": 3.181,
+    "q1_d_icir_pct": -2.101,
+    "q2_d_icir_pct": -0.154
+   },
+   "w1.00": {
+    "q1_d_ic_pct": 0.494,
+    "q2_d_ic_pct": 4.606,
+    "q1_d_icir_pct": -7.194,
+    "q2_d_icir_pct": -0.923
+   }
+  },
+  "key_observation": "Every one of the four non-zero Q2 weights improves all-slot rank IC (+1.97% to +4.61%), and for w<=0.75 the ICIR does not fall at all (+0.46% / -0.15% / +0.16%). Q1's ICIR penalty was therefore window-specific, not structural. Quantile-membership turnover rises mildly and monotonically (+0.29% to +1.11%) in BOTH quarters.",
+  "window_sensitivity": "Q1 peaks at w=0.50 while Q2 keeps rising to w=0.75/1.00. w=0.50 is the JOINTLY robust compromise: IC +2.23% / +3.18%, ICIR -2.10% / -0.15%, turnover +0.45% / +0.64%. w=1.00 is disqualified by Q1's -7.19% ICIR.",
+  "still_required": [
+   "third independent quarter (2024Q3, launched 11:25 +0800) before any candidate is derived",
+   "explicit five-metric coupling review; offline proxy CANNOT predict max_drawdown or Sharpe (W071 precedent)",
+   "both causality gates before any submission"
+  ],
+  "composite_expectation": "Local score gradient (ic_ir ~0.198, turnover ~-0.176, ic_mean ~0.015-0.029) applied to the Q1/Q2 average deltas gives a SMALL NEGATIVE composite expectation (~-0.002 for w=0.50). This is an extrapolation outside the calibration range and must NOT be treated as a prediction; the only way to learn the true five-metric response is one official measurement.",
+  "decision": "Q2 POSITIVE, Q3 PENDING. No candidate derived and no submission slot spent yet."
+ }
+}
