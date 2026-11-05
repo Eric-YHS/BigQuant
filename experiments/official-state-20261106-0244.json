@@ -1,0 +1,10 @@
+{
+  "observed_at": "2026-11-06T02:44:35+08:00",
+  "today_submission_count": 1,
+  "limit": 5,
+  "latest_submission": {"id":"c65c37ef-c062-495a-b9db-50bde8a5dc1d","file":"W065.ipynb","score":null,"metrics":{}},
+  "team_rank": 7,
+  "team_score": "0.87855",
+  "first_score": "0.99770",
+  "decision": "No further submission until a candidate passes static audit, future, short, full and coverage gates."
+}
