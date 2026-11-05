@@ -1,0 +1,282 @@
+{
+ "candidate": "round13_zr/W070.ipynb",
+ "window": [
+  "2024-01-01 00:00:00",
+  "2024-03-29 23:59:59"
+ ],
+ "started_at": "2026-11-05 12:46:11",
+ "target_metric": "mean_rank_ic_ir; joint rule ic_ir UP + turnover DOWN + rank IC not materially down",
+ "question": "can combining a lower tree:base scale (raises ic_ir) with a stronger volatility tilt (lowers turnover) break the Pareto frontier?",
+ "additive_hypothesis": "scale0.75 (+1.217% icir, +0.575% turnover) plus K=-1.20 (-0.680% icir, -1.468% turnover) ~ +0.54% icir and -0.89% turnover",
+ "causality": "only module-level TILT_K and BLEND_WEIGHTS rebound plus reuse of an already-computed cell-3 frame; no new data source, no extra query, no label in the factor, no in-notebook fit; inherits W070 dual-gate PASS",
+ "label_source": "cpt_gifp_2026_return (retrospective diagnostics only)",
+ "caveat": "Single 2024Q1 window. Offline proxies cannot measure sharpe_ratio / max_drawdown. Q1-only wins have already been falsified twice today (peer +12.2% -> -19.6%, head three-window ICIR damage).",
+ "reproduction_reference": {
+  "overall_rank_ic": 0.061652670732032025,
+  "mean_rank_ic_ir": 0.823079861632559,
+  "turnover_membership": 0.7293136963031714
+ },
+ "reproduction_tol_pct": 0.2,
+ "scales": [
+  0.5,
+  0.75,
+  1.0
+ ],
+ "tilt_ks": [
+  -1.2,
+  -1.05,
+  -0.9,
+  -0.75,
+  -0.6
+ ],
+ "variants": {
+  "scale0.50__k-1.20": {
+   "overall_rank_ic": 0.06307481332822239,
+   "mean_rank_ic_ir": 0.8270661332211967,
+   "turnover_membership": 0.7282000946488353,
+   "turnover_mean_abs_dz": 0.5447053762079466,
+   "factor_rows": 181728,
+   "scale": 0.5,
+   "tilt_k": -1.2,
+   "d_icir_pct": 0.4843116414889659,
+   "d_ic_pct": 2.3067007143479312,
+   "d_turnover_pct": -0.15269172373710838,
+   "joint_rule_pass": true
+  },
+  "scale0.50__k-1.05": {
+   "overall_rank_ic": 0.06368794627731232,
+   "mean_rank_ic_ir": 0.8288009346007696,
+   "turnover_membership": 0.7338591470649822,
+   "turnover_mean_abs_dz": 0.5616686535935641,
+   "factor_rows": 181728,
+   "scale": 0.5,
+   "tilt_k": -1.05,
+   "d_icir_pct": 0.6950811500676224,
+   "d_ic_pct": 3.3011960732835854,
+   "d_turnover_pct": 0.6232504318582466,
+   "joint_rule_pass": false
+  },
+  "scale0.50__k-0.90": {
+   "overall_rank_ic": 0.06429217983783157,
+   "mean_rank_ic_ir": 0.8319561319124316,
+   "turnover_membership": 0.7387450026073353,
+   "turnover_mean_abs_dz": 0.5786463148993697,
+   "factor_rows": 181728,
+   "scale": 0.5,
+   "tilt_k": -0.9,
+   "d_icir_pct": 1.078421510917149,
+   "d_ic_pct": 4.281256715174497,
+   "d_turnover_pct": 1.2931755363940534,
+   "joint_rule_pass": false
+  },
+  "scale0.50__k-0.75": {
+   "overall_rank_ic": 0.06497259279726575,
+   "mean_rank_ic_ir": 0.8322576014410384,
+   "turnover_membership": 0.7458300924725607,
+   "turnover_mean_abs_dz": 0.5950542834452303,
+   "factor_rows": 181728,
+   "scale": 0.5,
+   "tilt_k": -0.75,
+   "d_icir_pct": 1.1150485191407267,
+   "d_ic_pct": 5.384879561282063,
+   "d_turnover_pct": 2.264649115066608,
+   "joint_rule_pass": false
+  },
+  "scale0.50__k-0.60": {
+   "overall_rank_ic": 0.06561345170311551,
+   "mean_rank_ic_ir": 0.8301031796560184,
+   "turnover_membership": 0.7540139091611574,
+   "turnover_mean_abs_dz": 0.6101522779097414,
+   "factor_rows": 181728,
+   "scale": 0.5,
+   "tilt_k": -0.6,
+   "d_icir_pct": 0.8532972741586597,
+   "d_ic_pct": 6.42434613789673,
+   "d_turnover_pct": 3.386774851917518,
+   "joint_rule_pass": false
+  },
+  "scale0.75__k-1.20": {
+   "overall_rank_ic": 0.06178405037936728,
+   "mean_rank_ic_ir": 0.829763850420376,
+   "turnover_membership": 0.7240178665635002,
+   "turnover_mean_abs_dz": 0.5340675770512144,
+   "factor_rows": 181728,
+   "scale": 0.75,
+   "tilt_k": -1.2,
+   "d_icir_pct": 0.8120705048668686,
+   "d_ic_pct": 0.21309644136306982,
+   "d_turnover_pct": -0.7261388023446336,
+   "joint_rule_pass": true
+  },
+  "scale0.75__k-1.05": {
+   "overall_rank_ic": 0.06239885881041632,
+   "mean_rank_ic_ir": 0.8317397873372704,
+   "turnover_membership": 0.7279102384291725,
+   "turnover_mean_abs_dz": 0.5504997678955603,
+   "factor_rows": 181728,
+   "scale": 0.75,
+   "tilt_k": -1.05,
+   "d_icir_pct": 1.052136749833088,
+   "d_ic_pct": 1.2103094148630422,
+   "d_turnover_pct": -0.19243541991779134,
+   "joint_rule_pass": true
+  },
+  "scale0.75__k-0.90": {
+   "overall_rank_ic": 0.06301883923551868,
+   "mean_rank_ic_ir": 0.8330968115196715,
+   "turnover_membership": 0.7335055505131607,
+   "turnover_mean_abs_dz": 0.5669479968507896,
+   "factor_rows": 181728,
+   "scale": 0.75,
+   "tilt_k": -0.9,
+   "d_icir_pct": 1.2170082581347774,
+   "d_ic_pct": 2.2159113097055982,
+   "d_turnover_pct": 0.5747669667027333,
+   "joint_rule_pass": false
+  },
+  "scale0.75__k-0.75": {
+   "overall_rank_ic": 0.06368169788212069,
+   "mean_rank_ic_ir": 0.8338785469545569,
+   "turnover_membership": 0.7394023627519111,
+   "turnover_mean_abs_dz": 0.5828269036125863,
+   "factor_rows": 181728,
+   "scale": 0.75,
+   "tilt_k": -0.75,
+   "d_icir_pct": 1.311985121416881,
+   "d_ic_pct": 3.291061240327542,
+   "d_turnover_pct": 1.383309610100314,
+   "joint_rule_pass": false
+  },
+  "scale0.75__k-0.60": {
+   "overall_rank_ic": 0.0643396929804939,
+   "mean_rank_ic_ir": 0.832469192117877,
+   "turnover_membership": 0.7472159395017179,
+   "turnover_mean_abs_dz": 0.5974117853672575,
+   "factor_rows": 181728,
+   "scale": 0.75,
+   "tilt_k": -0.6,
+   "d_icir_pct": 1.1407557058551454,
+   "d_ic_pct": 4.358322545572735,
+   "d_turnover_pct": 2.4546698203107065,
+   "joint_rule_pass": false
+  },
+  "scale1.00__k-1.20": {
+   "overall_rank_ic": 0.060286716222015,
+   "mean_rank_ic_ir": 0.8174789907558627,
+   "turnover_membership": 0.7186098258750397,
+   "turnover_mean_abs_dz": 0.5262249941051647,
+   "factor_rows": 181728,
+   "scale": 1.0,
+   "tilt_k": -1.2,
+   "d_icir_pct": -0.6804772097797507,
+   "d_ic_pct": -2.21556421449125,
+   "d_turnover_pct": -1.4676634324007232,
+   "joint_rule_pass": false
+  },
+  "scale1.00__k-1.05": {
+   "overall_rank_ic": 0.06096802036815009,
+   "mean_rank_ic_ir": 0.8197988783217822,
+   "turnover_membership": 0.7228275218699945,
+   "turnover_mean_abs_dz": 0.542244757798476,
+   "factor_rows": 181728,
+   "scale": 1.0,
+   "tilt_k": -1.05,
+   "d_icir_pct": -0.39862271739573574,
+   "d_ic_pct": -1.1104958726892877,
+   "d_turnover_pct": -0.8893531639478036,
+   "joint_rule_pass": false
+  },
+  "scale1.00__k-0.90": {
+   "overall_rank_ic": 0.061652670732032025,
+   "mean_rank_ic_ir": 0.823079861632559,
+   "turnover_membership": 0.7293136963031714,
+   "turnover_mean_abs_dz": 0.5582663185856802,
+   "factor_rows": 181728,
+   "scale": 1.0,
+   "tilt_k": -0.9,
+   "d_icir_pct": 0.0,
+   "d_ic_pct": 0.0,
+   "d_turnover_pct": 0.0,
+   "joint_rule_pass": false
+  },
+  "scale1.00__k-0.75": {
+   "overall_rank_ic": 0.062456176546723426,
+   "mean_rank_ic_ir": 0.8251973037756442,
+   "turnover_membership": 0.7351833774926788,
+   "turnover_mean_abs_dz": 0.5737187477899766,
+   "factor_rows": 181728,
+   "scale": 1.0,
+   "tilt_k": -0.75,
+   "d_icir_pct": 0.2572584073294193,
+   "d_ic_pct": 1.3032781956580086,
+   "d_turnover_pct": 0.8048225639063489,
+   "joint_rule_pass": false
+  },
+  "scale1.00__k-0.60": {
+   "overall_rank_ic": 0.06325236805612314,
+   "mean_rank_ic_ir": 0.82625848002189,
+   "turnover_membership": 0.7418504646969066,
+   "turnover_mean_abs_dz": 0.5878641007654846,
+   "factor_rows": 181728,
+   "scale": 1.0,
+   "tilt_k": -0.6,
+   "d_icir_pct": 0.3861859021828451,
+   "d_ic_pct": 2.5946926631030376,
+   "d_turnover_pct": 1.7189816202935804,
+   "joint_rule_pass": false
+  }
+ },
+ "errors": {},
+ "shipped_weights": {
+  "base": 1.0,
+  "c_lin": 0.3333,
+  "c_gb": 0.3333,
+  "c_clf5": 0.3333,
+  "c_clf12": 0.3333,
+  "c_clf25": 0.3333,
+  "c_book": 0.3333
+ },
+ "cell3_seconds": {
+  "scale0.50": 146.6,
+  "scale0.75": 144.9,
+  "scale1.00": 119.8
+ },
+ "reproduction_check": {
+  "control_variant": "scale1.00__k-0.90",
+  "d_pct": {
+   "overall_rank_ic": 0.0,
+   "mean_rank_ic_ir": 0.0,
+   "turnover_membership": 0.0
+  },
+  "pass": true
+ },
+ "baseline": {
+  "variant": "scale1.00__k-0.90",
+  "overall_rank_ic": 0.061652670732032025,
+  "mean_rank_ic_ir": 0.823079861632559,
+  "turnover_membership": 0.7293136963031714,
+  "turnover_mean_abs_dz": 0.5582663185856802,
+  "factor_rows": 181728,
+  "scale": 1.0,
+  "tilt_k": -0.9
+ },
+ "best_by_icir": {
+  "variant": "scale0.75__k-0.75",
+  "mean_rank_ic_ir": 0.8338785469545569
+ },
+ "joint_winners": [
+  "scale0.50__k-1.20",
+  "scale0.75__k-1.20",
+  "scale0.75__k-1.05"
+ ],
+ "finished_at": "2026-11-05 12:53:52",
+ "analysis_zh": "2024Q1，3 个 blend scale × 5 个 TILT_K = 15 个变体，复现守卫通过（scale1.00/k-0.90 与独立 Q1 基线三项差异全部 0.0%）。**首次打破 122 的 Pareto 前沿**：三个变体同时满足四项联合规则。  scale0.50/k-1.20：IC +2.307% / ICIR +0.484% / 换手 −0.153%；  scale0.75/k-1.05：IC +1.210% / ICIR +1.052% / 换手 −0.192%；  scale0.75/k-1.20：IC +0.213% / ICIR +0.812% / 换手 −0.726%。机制：降低 tree:base 抬 IC/ICIR 但抬换手，加强负向波动率倾斜压换手但压 IC，两者在同一维度上部分对冲，于是联合改善成为可能；这与 12:20 分档权重（竞争区间 ICIR +0.339、换手 −0.368、IC +0.164）方向一致。单轴扫描里 scale1.00 的所有 K 档都拿不到联合赢家，说明必须二维组合。注意 Q1 增益只有 0.5%~1.3%，属于小效应，**必须 Q2 + Q3 独立复现**；且离线代理无法测 sharpe_ratio / max_drawdown，最终仍需官方五项定标。",
+ "verdict": "PROMISING, NOT YET SUBMITTABLE. Three Q1 joint-rule winners found (scale0.50/k-1.20, scale0.75/k-1.20, scale0.75/k-1.05). Reproduction guard PASS (exact). Best ICIR among joint winners: scale0.75/k-1.05 (+1.052%); best turnover: scale0.75/k-1.20 (-0.726%). Gains are small, so Q2 and Q3 out-of-sample replication is MANDATORY before any candidate is derived. Do not submit on Q1 alone.",
+ "evidence_chain": [
+  "experiments/metric-weight-regimes-20261105.json",
+  "experiments/tilt-stability-lab-20261105-q1.json",
+  "experiments/blend-stability-lab-20261105-q1.json",
+  "experiments/day-smooth-lab-20261105-q1.json",
+  "experiments/combo-stability-lab-20261105-q1.json"
+ ]
+}
