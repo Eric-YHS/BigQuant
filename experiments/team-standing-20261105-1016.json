@@ -1,0 +1,91 @@
+{
+ "observed_at": "2026-11-05T02:16:51.045Z",
+ "status": 200,
+ "total": 531,
+ "top8": [
+  {
+   "rank": 1,
+   "name": null,
+   "type": "individual",
+   "school": "广州职业技术大学",
+   "score": "0.99813",
+   "n": 11,
+   "last": "2026-11-05T09:21:13.909539"
+  },
+  {
+   "rank": 2,
+   "name": "Divinesys Capital",
+   "type": "team",
+   "school": null,
+   "score": "0.99688",
+   "n": 12,
+   "last": "2026-10-31T11:52:52.621659"
+  },
+  {
+   "rank": 3,
+   "name": null,
+   "type": "individual",
+   "school": "广州职业技术大学",
+   "score": "0.96060",
+   "n": 2,
+   "last": "2026-11-04T12:52:03.658792"
+  },
+  {
+   "rank": 4,
+   "name": "小奶龙爱交易",
+   "type": "team",
+   "school": null,
+   "score": "0.91473",
+   "n": 32,
+   "last": "2026-11-02T18:16:18.198015"
+  },
+  {
+   "rank": 5,
+   "name": "千言万语感谢洗菜",
+   "type": "team",
+   "school": null,
+   "score": "0.91443",
+   "n": 12,
+   "last": "2026-11-05T10:04:41.412231"
+  },
+  {
+   "rank": 6,
+   "name": "技能量化就是在传统量化的基础上加入技能",
+   "type": "team",
+   "school": null,
+   "score": "0.90657",
+   "n": 17,
+   "last": "2026-11-05T09:45:53.765912"
+  },
+  {
+   "rank": 7,
+   "name": "奶家人永不屈服",
+   "type": "team",
+   "school": null,
+   "score": "0.87218",
+   "n": 71,
+   "last": "2026-11-05T03:51:44.573772"
+  },
+  {
+   "rank": 8,
+   "name": "T1",
+   "type": "team",
+   "school": null,
+   "score": "0.84060",
+   "n": 12,
+   "last": "2026-11-05T04:09:09.436942"
+  }
+ ],
+ "mine": [
+  {
+   "rank": 7,
+   "name": "奶家人永不屈服",
+   "type": "team",
+   "school": null,
+   "score": "0.87218",
+   "n": 71,
+   "last": "2026-11-05T03:51:44.573772"
+  }
+ ],
+ "note": "Composite-score incident persists ~8h. Leader #1 0.99813/11 (last 09:21) and rank5 submitted 10:04 normally; our three clean rows still -1.00000. My team score drifted 0.87498(04:03) -> 0.87356(10:02) -> 0.87218(10:16) as the percentile pool grew. Never compare composite scores across snapshots."
+}

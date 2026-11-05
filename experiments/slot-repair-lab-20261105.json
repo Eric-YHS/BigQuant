@@ -1,0 +1,240 @@
+{
+ "candidate": "round13_zr/W070.ipynb",
+ "window": [
+  "2024-01-01 00:00:00",
+  "2024-03-29 23:59:59"
+ ],
+ "started_at": "2026-11-05 10:06:47",
+ "target_slot": "1130",
+ "causality": "all replacement sources are strictly earlier same-day slots; no future slot is read",
+ "label_source": "cpt_gifp_2026_return (retrospective evaluation only)",
+ "variants": {
+  "from_1115": {
+   "weights": {
+    "1115": 1.0
+   },
+   "replaced_rows": 7711,
+   "target": {
+    "sections": 57,
+    "rank_ic": 0.03183852807820792,
+    "rank_ic_ir": 0.3768533659521001
+   },
+   "overall_rank_ic": 0.061947229881423954,
+   "delta_target_vs_baseline": 0.0047129463902709084,
+   "delta_overall_vs_baseline": 0.0002945591493919292
+  },
+  "from_1100": {
+   "weights": {
+    "1100": 1.0
+   },
+   "replaced_rows": 7686,
+   "target": {
+    "sections": 57,
+    "rank_ic": 0.0359465602709285,
+    "rank_ic_ir": 0.4765887809248096
+   },
+   "overall_rank_ic": 0.062203981893468985,
+   "delta_target_vs_baseline": 0.008820978582991489,
+   "delta_overall_vs_baseline": 0.0005513111614369598
+  },
+  "from_1045": {
+   "weights": {
+    "1045": 1.0
+   },
+   "replaced_rows": 7645,
+   "target": {
+    "sections": 57,
+    "rank_ic": 0.030627962011995847,
+    "rank_ic_ir": 0.40318603488326477
+   },
+   "overall_rank_ic": 0.0618715695022857,
+   "delta_target_vs_baseline": 0.003502380324058838,
+   "delta_overall_vs_baseline": 0.00021889877025367543
+  },
+  "from_1030": {
+   "weights": {
+    "1030": 1.0
+   },
+   "replaced_rows": 7589,
+   "target": {
+    "sections": 57,
+    "rank_ic": 0.0370492459968203,
+    "rank_ic_ir": 0.47967866488284416
+   },
+   "overall_rank_ic": 0.06227289975133723,
+   "delta_target_vs_baseline": 0.009923664308883293,
+   "delta_overall_vs_baseline": 0.0006202290193052032
+  },
+  "mix_1115_1100": {
+   "weights": {
+    "1115": 0.5,
+    "1100": 0.5
+   },
+   "replaced_rows": 5340,
+   "target": {
+    "sections": 57,
+    "rank_ic": 0.03326622601903378,
+    "rank_ic_ir": 0.39305015817069117
+   },
+   "overall_rank_ic": 0.06203646100272557,
+   "delta_target_vs_baseline": 0.006140644331096769,
+   "delta_overall_vs_baseline": 0.0003837902706935459
+  },
+  "mix_recent_0.7": {
+   "weights": {
+    "1115": 0.7,
+    "1100": 0.3
+   },
+   "replaced_rows": 5340,
+   "target": {
+    "sections": 57,
+    "rank_ic": 0.031843185441419015,
+    "rank_ic_ir": 0.37167031792419464
+   },
+   "overall_rank_ic": 0.06194752096662465,
+   "delta_target_vs_baseline": 0.004717603753482007,
+   "delta_overall_vs_baseline": 0.0002948502345926224
+  },
+  "mix_1115_1100_1030": {
+   "weights": {
+    "1115": 0.3333333333333333,
+    "1100": 0.3333333333333333,
+    "1030": 0.3333333333333333
+   },
+   "replaced_rows": 3732,
+   "target": {
+    "sections": 57,
+    "rank_ic": 0.032345789134414785,
+    "rank_ic_ir": 0.3931226453459637
+   },
+   "overall_rank_ic": 0.061978933697436886,
+   "delta_target_vs_baseline": 0.005220207446477776,
+   "delta_overall_vs_baseline": 0.000326262965404861
+  },
+  "mean_morning": {
+   "weights": {
+    "0945": 0.2,
+    "1000": 0.2,
+    "1015": 0.2,
+    "1030": 0.1,
+    "1045": 0.1,
+    "1100": 0.1,
+    "1115": 0.1
+   },
+   "replaced_rows": 1122,
+   "target": {
+    "sections": 57,
+    "rank_ic": 0.029617152839660855,
+    "rank_ic_ir": 0.3494278323506005
+   },
+   "overall_rank_ic": 0.06180839392901476,
+   "delta_target_vs_baseline": 0.0024915711517238467,
+   "delta_overall_vs_baseline": 0.00015572319698273218
+  }
+ },
+ "errors": {},
+ "factor_seconds": 195.4,
+ "baseline": {
+  "per_slot": {
+   "0945": {
+    "sections": 57,
+    "rank_ic": 0.040392205369098516,
+    "rank_ic_ir": 0.5132160281339622
+   },
+   "1000": {
+    "sections": 57,
+    "rank_ic": 0.056005197874631645,
+    "rank_ic_ir": 0.6528618684365589
+   },
+   "1015": {
+    "sections": 57,
+    "rank_ic": 0.05144745452870487,
+    "rank_ic_ir": 0.6090674786213205
+   },
+   "1030": {
+    "sections": 57,
+    "rank_ic": 0.06671593218512833,
+    "rank_ic_ir": 0.9604293026146205
+   },
+   "1045": {
+    "sections": 57,
+    "rank_ic": 0.06032151046859668,
+    "rank_ic_ir": 0.8179104391696524
+   },
+   "1100": {
+    "sections": 57,
+    "rank_ic": 0.0758702828544581,
+    "rank_ic_ir": 1.0759292105766187
+   },
+   "1115": {
+    "sections": 57,
+    "rank_ic": 0.0642832982797949,
+    "rank_ic_ir": 0.8414984370275276
+   },
+   "1130": {
+    "sections": 57,
+    "rank_ic": 0.02712558168793701,
+    "rank_ic_ir": 0.31987227078905445
+   },
+   "1315": {
+    "sections": 57,
+    "rank_ic": 0.0606927406423893,
+    "rank_ic_ir": 0.8070810520959979
+   },
+   "1330": {
+    "sections": 57,
+    "rank_ic": 0.06234463462671971,
+    "rank_ic_ir": 1.0271321802453153
+   },
+   "1345": {
+    "sections": 57,
+    "rank_ic": 0.054490678248507965,
+    "rank_ic_ir": 0.8722226688468122
+   },
+   "1400": {
+    "sections": 57,
+    "rank_ic": 0.04998098757065008,
+    "rank_ic_ir": 0.6456804243895545
+   },
+   "1415": {
+    "sections": 57,
+    "rank_ic": 0.06736215791435742,
+    "rank_ic_ir": 0.9294196180708362
+   },
+   "1430": {
+    "sections": 57,
+    "rank_ic": 0.07677207310374293,
+    "rank_ic_ir": 1.0175565961187032
+   },
+   "1445": {
+    "sections": 57,
+    "rank_ic": 0.08278779211875484,
+    "rank_ic_ir": 0.9731064635106911
+   },
+   "1500": {
+    "sections": 57,
+    "rank_ic": 0.08985020423904008,
+    "rank_ic_ir": 1.106293747473718
+   }
+  },
+  "overall_rank_ic": 0.061652670732032025,
+  "target": {
+   "sections": 57,
+   "rank_ic": 0.02712558168793701,
+   "rank_ic_ir": 0.31987227078905445
+  }
+ },
+ "factor_rows": 181728,
+ "finished_at": "2026-11-05 10:10:23",
+ "analysis": {
+  "baseline_target_rank_ic": 0.02712558168793701,
+  "best_variant": "from_1030",
+  "best_target_rank_ic": 0.0370492459968203,
+  "best_target_gain_pct": "+36.6%",
+  "best_overall_rank_ic": 0.06227289975133723,
+  "best_overall_gain_pct": "+1.01%",
+  "ceiling": "All earlier-same-day sources top out at 1130 rank_ic 0.0371; mixing is strictly worse; morning mean is worst. Overall (16-slot) rank IC gain is only +0.00062 absolute (+1.0%).",
+  "decision": "HOLD: too small to justify a submission slot. Recorded as a closed research axis.",
+  "causality": "Replacement sources are strictly earlier same-day slots; retrospective label use only; no submission derived from this diagnostic."
+ }
+}
