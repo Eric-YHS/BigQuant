@@ -74,6 +74,18 @@
   "All automations remain PAUSED; any re-enable must require BOTH static audit PASS and runtime look-ahead PASS.",
   "Every new code/doc/evidence file must be committed and pushed; never upload .local/."
  ],
- "studio": {"status": "running", "expires_at": "2026-11-05T12:03:39.319527+08:00", "action": "Re-wake with .local/task_start.py around 12:00 if jobs are still running; long jobs may otherwise be killed."},
+ "studio": {
+  "status": "running",
+  "expires_at": "2026-11-05T12:03:39.319527+08:00",
+  "lease_note": "Free 4C/16G studio grants exactly 2h per start (created_at 10-23, updated_at 10:03:44 -> expires 12:03:39). There is NO working extend API: POST /studios/<sid>/extend and /start both return 404; status-bar badge and runtime-extension dialogs are absent. So the workspace MUST be re-woken after expiry, and background jobs will be killed.",
+  "recovery": [
+   "1. bash .local/run_any.sh studio_status.py  -> confirm status stopped",
+   "2. bash .local/run_any.sh task_restart.py   -> click 重新启动 on the landing page, or bash .local/run_any.sh task_start.py after it has stopped",
+   "3. bash .local/run_any.sh studio_status.py  -> confirm running with a NEW expires_at",
+   "4. bash .local/run_any.sh cloud_exec.py 'nohup bash go_resume.sh > go_resume.out 2>&1 &' go_resume_launch.log 4",
+   "go_resume.sh is ALREADY uploaded to work/ and launches go_stability_q1b.sh (POWER 1.25/1.50/1.75/2.00) and go_member_q1.sh (per-member ic_ir). All lab scripts and go_*.sh are already on the cloud.",
+   "Jobs interrupted at 12:03: stability_lab.json Q1 (2 of 3 variants done) and head_lab_2025h1.json (1 of 4 done, corroboration only). The stability Q1 third variant is just the shipped POWER=1.25 baseline, whose numbers are already known from head_lab Q1 (ic 0.061653 / icir 0.8231 / to 0.72931), so nothing is lost."
+  ]
+ },
  "git": {"branch": "main", "last_commits": ["e7bccc8", "c2306a6", "86270ee", "c07b2b0", "db6222d", "b5afe1b"], "working_tree_clean": true}
 }
