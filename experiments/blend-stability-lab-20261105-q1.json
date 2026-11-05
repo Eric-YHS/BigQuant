@@ -1,0 +1,143 @@
+{
+ "candidate": "round13_zr/W070.ipynb",
+ "window": [
+  "2024-01-01 00:00:00",
+  "2024-03-29 23:59:59"
+ ],
+ "started_at": "2026-11-05 12:28:58",
+ "target_metric": "mean_rank_ic_ir (dominant composite driver); joint rule: ic_ir UP, turnover DOWN, rank IC not materially down",
+ "question": "does raising or lowering the tree:base blend ratio buy IC stability?",
+ "motivation": "member_lab Q1: base alone ic 0.061713 / icir 0.6926 vs full blend ic 0.061653 / icir 0.8231; trees are a diversifier, not an IC source",
+ "causality": "only module-level BLEND_WEIGHTS rebound; no new data source, no query, no label in the factor, no in-notebook fit; inherits W070 dual-gate PASS",
+ "label_source": "cpt_gifp_2026_return (retrospective diagnostics only)",
+ "caveat": "Single 2024Q1 window; monotone direction-consistent trade is enough to close an axis. Offline proxies cannot measure sharpe_ratio or max_drawdown.",
+ "reproduction_reference": {
+  "overall_rank_ic": 0.061652670732032025,
+  "mean_rank_ic_ir": 0.823079861632559,
+  "turnover_membership": 0.7293136963031714
+ },
+ "reproduction_tol_pct": 0.2,
+ "scales": [
+  0.5,
+  0.75,
+  1.0,
+  1.5,
+  2.0
+ ],
+ "variants": {
+  "scale0.50": {
+   "overall_rank_ic": 0.06429217983783157,
+   "mean_rank_ic_ir": 0.8319561319124316,
+   "turnover_membership": 0.7387450026073353,
+   "turnover_mean_abs_dz": 0.5786463148993697,
+   "factor_rows": 181728,
+   "seconds": 172.9,
+   "scale": 0.5,
+   "tree_weight_each": 0.16665,
+   "d_icir_pct": 1.078421510917149,
+   "d_ic_pct": 4.281256715174497,
+   "d_turnover_pct": 1.2931755363940534,
+   "joint_rule_pass": false
+  },
+  "scale0.75": {
+   "overall_rank_ic": 0.06301883923551868,
+   "mean_rank_ic_ir": 0.8330968115196715,
+   "turnover_membership": 0.7335055505131607,
+   "turnover_mean_abs_dz": 0.5669479968507896,
+   "factor_rows": 181728,
+   "seconds": 141.5,
+   "scale": 0.75,
+   "tree_weight_each": 0.249975,
+   "d_icir_pct": 1.2170082581347774,
+   "d_ic_pct": 2.2159113097055982,
+   "d_turnover_pct": 0.5747669667027333,
+   "joint_rule_pass": false
+  },
+  "scale1.00": {
+   "overall_rank_ic": 0.061652670732032025,
+   "mean_rank_ic_ir": 0.823079861632559,
+   "turnover_membership": 0.7293136963031714,
+   "turnover_mean_abs_dz": 0.5582663185856802,
+   "factor_rows": 181728,
+   "seconds": 123.5,
+   "scale": 1.0,
+   "tree_weight_each": 0.3333,
+   "d_icir_pct": 0.0,
+   "d_ic_pct": 0.0,
+   "d_turnover_pct": 0.0,
+   "joint_rule_pass": false
+  },
+  "scale1.50": {
+   "overall_rank_ic": 0.06051944973530478,
+   "mean_rank_ic_ir": 0.8049527408527122,
+   "turnover_membership": 0.7224677359719703,
+   "turnover_mean_abs_dz": 0.5460031391171897,
+   "factor_rows": 181728,
+   "seconds": 135.4,
+   "scale": 1.5,
+   "tree_weight_each": 0.49995,
+   "d_icir_pct": -2.2023526057231013,
+   "d_ic_pct": -1.8380728414064906,
+   "d_turnover_pct": -0.9386852826023584,
+   "joint_rule_pass": false
+  },
+  "scale2.00": {
+   "overall_rank_ic": 0.06000935378307708,
+   "mean_rank_ic_ir": 0.799675312458278,
+   "turnover_membership": 0.7191074706962294,
+   "turnover_mean_abs_dz": 0.5385875740017078,
+   "factor_rows": 181728,
+   "seconds": 137.0,
+   "scale": 2.0,
+   "tree_weight_each": 0.6666,
+   "d_icir_pct": -2.8435332056185314,
+   "d_ic_pct": -2.6654432475398893,
+   "d_turnover_pct": -1.399428758664012,
+   "joint_rule_pass": false
+  }
+ },
+ "errors": {},
+ "shipped_weights": {
+  "base": 1.0,
+  "c_lin": 0.3333,
+  "c_gb": 0.3333,
+  "c_clf5": 0.3333,
+  "c_clf12": 0.3333,
+  "c_clf25": 0.3333,
+  "c_book": 0.3333
+ },
+ "reproduction_check": {
+  "shipped_variant": "scale1.00",
+  "d_pct": {
+   "overall_rank_ic": 0.0,
+   "mean_rank_ic_ir": 0.0,
+   "turnover_membership": 0.0
+  },
+  "pass": true
+ },
+ "baseline": {
+  "variant": "scale1.00",
+  "overall_rank_ic": 0.061652670732032025,
+  "mean_rank_ic_ir": 0.823079861632559,
+  "turnover_membership": 0.7293136963031714,
+  "turnover_mean_abs_dz": 0.5582663185856802,
+  "factor_rows": 181728,
+  "seconds": 123.5,
+  "scale": 1.0,
+  "tree_weight_each": 0.3333
+ },
+ "best_by_icir": {
+  "variant": "scale0.75",
+  "mean_rank_ic_ir": 0.8330968115196715
+ },
+ "joint_winners": [],
+ "finished_at": "2026-11-05 12:40:49",
+ "analysis_zh": "2024Q1，复现守卫通过（scale1.00 与独立 Q1 基线三项差异全部 0.0%）。把六个树成员的共同权重按 0.50/0.75/1.00/1.50/2.00 倍缩放、base 固定 1.0：降低树权重同时抬高 rank IC（scale0.50 +4.281%）与 ICIR（scale0.75 +1.217% 最佳），但换手同步上升（+0.575%~+1.293%）；提高树权重把换手压低（scale2.00 −1.399%），却让 ICIR −2.844% / IC −2.665%。joint_winners 为空。结合 POWER 与 TILT_K 两份报告，得到本日第二个结构性结论：**三条互不相关的单参数轴都显示 ic_ir 与换手同向变动**，即 W070 处在这个因子族的 Pareto 前沿上，不可能靠调一个常数同时满足 12:20 的四项联合规则。要打破耦合，必须引入一个「按构造降低换手、同时不损害稳定性」的新自由度 —— 跨日因果平滑正是这样的自由度，故启动 scripts/day_smooth_lab.py 与 scripts/combo_stability_lab.py 的二维网格。",
+ "verdict": "BLEND-SCALE AXIS CLOSED on the four-way joint rule (joint_winners empty). Best ic_ir at scale0.75 (+1.217%) costs turnover +0.575%; lowest turnover at scale2.00 (-1.399%) costs ic_ir -2.844%. Shipped scale1.00 is the Pareto compromise. STRUCTURAL FINDING: POWER, TILT_K and blend scale ALL show ic_ir and turnover moving together -- a new degree of freedom is required, not another constant tweak.",
+ "evidence_chain": [
+  "experiments/stability-lab-20261105-q1b.json",
+  "experiments/tilt-stability-lab-20261105-q1.json",
+  "experiments/member-lab-20261105-q1.json",
+  "experiments/metric-weight-regimes-20261105.json"
+ ]
+}
