@@ -1,0 +1,29 @@
+{
+ "observed_at": "2026-11-05T06:01:21.817Z",
+ "today": "2026-11-05",
+ "today_count": 4,
+ "limit": 5,
+ "rows": [
+  {
+   "t": "2026-11-05T10:46:50.552047+08:00",
+   "s": "-1.00000",
+   "f": "W071.ipynb"
+  },
+  {
+   "t": "2026-11-05T03:51:44.573772+08:00",
+   "s": "-1.00000",
+   "f": "W070.ipynb"
+  },
+  {
+   "t": "2026-11-05T02:56:18.668494+08:00",
+   "s": "-1.00000",
+   "f": "W066.ipynb"
+  },
+  {
+   "t": "2026-11-05T02:03:21.430029+08:00",
+   "s": "-1.00000",
+   "f": "W064.ipynb"
+  }
+ ],
+ "note": "Same-instant snapshot at 14:01 +0800. A large percentile batch ran 13:58:26-13:58:38; it rewrote 56/56 valid in-pool rows but skipped ALL four 11-05 clean rows. Account verified: 奶家人永不屈服. Composite scores drifted across snapshots (W057 0.87240 -> 0.87255, leader 0.99813 -> 0.99814); NEVER compare composite scores across snapshots."
+}

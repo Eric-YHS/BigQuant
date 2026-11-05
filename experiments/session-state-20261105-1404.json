@@ -1,0 +1,97 @@
+{
+ "purpose": "Session recovery card (14:04 +0800). Supersedes session-state-20261105-1340.json. Read AGENTS.md, docs/STATUS.md (items 120-130), docs/OPEN_QUESTIONS.md, docs/DAILY_20261105.md (8.26-8.29) and docs/FUTURE_FUNCTION_POLICY.md before continuing.",
+ "observed_at": "2026-11-05T14:04:29+08:00",
+ "hard_rules": [
+  "Strictly no look-ahead. BOTH gates mandatory before every submission: static `python scripts/audit_causality.py <nb>` PASS AND cloud `validate_candidate_runtime3.py <nb> future <report>` verdict PASS (changed_rows_gt_tol 0), plus three boundary requests all_checks_pass true. Passing gates is NECESSARY BUT NOT SUFFICIENT.",
+  "Never re-add look-ahead code to chase the old 0.874 score; W011-W059 are sealed look-ahead-era observations.",
+  "Never upload .local/, auth state, raw market data, Parquet, caches, keys or private chats. Commit and push all new code/docs/evidence.",
+  "Do not submit to use up quota; wait for official five metrics before deciding the next shot.",
+  "Factor entry must be datasources['bar1m']; output strictly date/instrument/factor; no cached labels as features, no external data.",
+  "NEVER compare composite scores across snapshots; only same-snapshot five-metric comparisons are valid. PROVEN again at 14:01 (W057 0.87240->0.87255 with zero new submissions).",
+  "The five metrics are COUPLED. Offline proxy can only rule out obviously bad directions; it can NEVER justify a submission or predict sharpe_ratio / max_drawdown / composite score (calibration_pass=false).",
+  "CORRECTED 13:20: 'turnover down' is NOT an independent objective in the CLEAN regime. Within the four clean official rows, sharpe_ratio~turnover Spearman is +1.000 and max_drawdown~turnover is -0.400, so cutting turnover damaged BOTH Sharpe and drawdown (W071: turnover -0.564%, drawdown +16.541%, Sharpe -1.879%). ic_ir remains the robust positive core; do NOT target turnover in isolation.",
+  "UPGRADED 14:04: all Q1-only / single-regime signals are UNPROVEN. FOUR were falsified out of sample on 11-05 (peer, head, tilt x blend, tilt_vol over SIX quarters). Every new lab must run >=3 independent windows in ONE launch, never Q1-then-replicate. A positive MEAN delta is NOT a derivation basis.",
+  "Any new axis targeting sharpe_ratio / max_drawdown must be closed out with an official-five-metric calibration submission; offline proxies cannot measure those two metrics.",
+  "Every new lab must carry a reproduction guard: the shipped configuration must reproduce the independent Q1 baseline (ic 0.0616527 / icir 0.8230799 / turnover 0.7293137) within 0.2%, otherwise the whole report is VOID.",
+  "Any change to cell 3's exposure query (RISK_STYLES / risk neutralisation) needs a FRESH static audit + runtime look-ahead test + three boundary requests; RISK_LAG must stay >= 2 (never decrease).",
+  "Every Chinese numeric claim written into experiments/ evidence must be cross-checked against the raw cloud JSON first. Three such errors were corrected in this closing phase."
+ ],
+ "account_and_quota": {
+  "team": "奶家人永不屈服",
+  "login_verified_at": "2026-11-05T06:01:21.817Z",
+  "verification_result": "CORRECT account. No mismatch to report to the user.",
+  "quota_observed_at": "2026-11-05T06:01:21.817Z",
+  "today_count": 4,
+  "limit": 5,
+  "remaining": 1,
+  "decision": "5th slot still DELIBERATELY UNUSED. No six-window-supported candidate exists. TILT_K x blend scale and tilt_vol are both CLOSED: scripts/derive_tilt_blend_candidate.py and .local/go_w073_gates.sh must NOT be run. If the slot is used at all, it must be an official-five-metric calibration experiment resolving a specific offline-proxy question on sharpe_ratio / max_drawdown.",
+  "leaderboard_observed_at": "2026-11-05T06:01:21.817Z",
+  "mine": {"rank": 7, "score": "0.87255", "submissions": 72},
+  "first": {"score": "0.99814", "submissions": 11, "school": "广州职业技术大学", "type": "individual"},
+  "important": "0.87255 is legacy W057 (contains look-ahead), NOT the clean baseline. It drifted from 0.87240 at 13:12 with NO new submission. Do not compare across regimes or snapshots."
+ },
+ "platform_incident": {
+  "evidence": "experiments/platform-percentile-incident-20261105.json",
+  "symptom": "W064(02:03), W066(02:56), W070(03:51), W071(10:46) ALL have public_score -1.00000 with complete five metrics and err_msg=None.",
+  "upgraded_diagnosis": "DECISIVE at 14:01. The 13:58:26..13:58:38 batch rewrote 56 rows: 56/56 valid in-pool pre-11-05 rows, 0/3 genuine -2.00000 run-error rows (correctly excluded), and 0/4 clean 11-05 rows. Because the batch covered the ENTIRE in-pool set yet never touched the new rows, the four rows have NEVER BEEN ADMITTED to the percentile pool. This FALSIFIES the earlier 'date partition / next-day batch will catch up' hypothesis. It is an admission gate, not queueing delay.",
+  "action": "Keep polling. Do NOT resubmit, re-upload, or burn the 5th slot to 'fix' it - no submission-side field can force admission. Ask the organiser: (1) admission conditions and batch time for new rows, (2) whether manual recompute can be triggered, (3) whether the issue is global or team-specific. The five official metrics ARE usable for same-snapshot structural calibration despite the missing composite.",
+  "batch_history": ["12:10:42 rewrote pre-11-05 rows", "13:12:17 rewrote pre-11-05 rows", "13:58:26..38 rewrote 56/56 valid in-pool rows, skipped 0/4 new rows"]
+ },
+ "today_submissions": [
+  {"candidate": "W064", "metrics": {"ic_mean": 0.0461170, "ic_ir": 0.7768688, "turnover": 0.5638790, "max_drawdown": 0.0891423, "sharpe_ratio": 28.3918017}},
+  {"candidate": "W066", "metrics": {"ic_mean": 0.0427034, "ic_ir": 0.7561981, "turnover": 0.5374880, "max_drawdown": 0.0685244, "sharpe_ratio": 27.6270605}},
+  {"candidate": "W070", "role": "BEST CLEAN BASELINE, only private candidate worth selecting", "metrics": {"ic_mean": 0.0461178, "ic_ir": 0.7847952, "turnover": 0.5766418, "max_drawdown": 0.0643418, "sharpe_ratio": 29.3932491}},
+  {"candidate": "W071", "role": "BAND 0.25, NEGATIVE RESULT, do NOT use for private", "metrics": {"ic_mean": 0.0458450, "ic_ir": 0.7859383, "turnover": 0.5733881, "max_drawdown": 0.0749845, "sharpe_ratio": 28.8410099}}
+ ],
+ "clean_regime_calibration": {
+  "evidence": "experiments/clean-regime-calibration-20261105.json",
+  "W064_to_W070": "drop stale D-2 style neutralisation: ic_ir +1.020%, sharpe +3.527%, max_drawdown -27.821%, turnover +2.263%",
+  "W070_to_W071": "add no-trade BAND 0.25: turnover -0.564%, max_drawdown +16.541%, sharpe -1.879%",
+  "insight": "RISK_STYLES / risk-neutralisation is the largest observed structural lever on the two bottleneck metrics and has NEVER been systematically scanned. But RISK_LAG must stay >= 2 and any change to cell 3's exposure query needs a fresh dual-gate audit."
+ },
+ "percentile_bottleneck": {
+  "evidence": "experiments/metric-percentile-bottleneck-20261105.json",
+  "W070_pct_good_within_own_pool": {"ic_mean": 87.27, "ic_ir": 87.27, "max_drawdown": 85.45, "sharpe_ratio": 76.36, "turnover": 72.73},
+  "caveat": "Percentiles are within OUR OWN 56 scored rows, NOT the official global pool. Descriptive only; no composite-score prediction. W057 is rank 1/56 on sharpe_ratio (33.6709)."
+ },
+ "closed_axes": [
+  "parameter tweaking", "1130 slot repair", "EWMA / per-slot adaptive alpha", "no-trade BAND",
+  "cross-instrument peer returns", "frozen head activation", "POWER (both sides)",
+  "TILT_K single axis", "blend scale single axis", "cross-day factor smoothing",
+  "blend scale x cross-day smoothing 2-D", "TILT_K x blend scale 2-D (closed 13:04 on Q2/Q3)",
+  "TILT_WINDOW x TILT_LAG_DAYS tilt_vol (closed 14:01 on SIX windows: zero 6/6 joint winners, max 3/6)"
+ ],
+ "tilt_vol_final": {
+  "evidence": "experiments/tilt-vol-multindow-verdict-20261105-6window.json",
+  "supersedes": "experiments/tilt-vol-multindow-verdict-20261105.json (FROZEN, NOT modified)",
+  "windows": ["2024Q1", "2024Q2", "2024Q3", "2024Q4", "2025Q1", "2025Q2"],
+  "six_window_joint_winners": [],
+  "max_joint_windows": 3,
+  "corr_base_icir_vs_n_joint_winners": -0.6821,
+  "corr_base_icir_vs_mean_d_icir": -0.6395,
+  "mechanism": "Gains concentrate in EX-POST low-ICIR quarters. Conditioning on that needs a future-data regime classifier (forbidden). A purely causal regime proxy would be a NEW axis requiring its own multi-window OOS + dual gates; this axis cannot be cited as its basis.",
+  "decision": "AXIS CLOSED. NO CANDIDATE, NO SUBMISSION."
+ },
+ "studio": {
+  "status_at_14_04": "running",
+  "expires_at": "2026-11-05T14:08:33.403154+08:00",
+  "lease_note": "Free 4C/16G studio grants exactly 2h per start. NO working extend API (POST /studios/<sid>/extend and /start both 404). Expect it to STOP at 14:08:33; all six tilt_vol windows already finished at 13:51:37 so no job is at risk.",
+  "recovery": [
+   "1. bash .local/run_any.sh studio_status.py -> confirm stopped",
+   "2. bash .local/run_any.sh task_restart.py -> click 重新启动 on landing page",
+   "3. bash .local/run_any.sh studio_status.py -> confirm running with NEW expires_at",
+   "4. re-upload any needed go_*.sh with put_cloud.py, then cloud_exec.py 'nohup bash <script> > <out> 2>&1 &'"
+  ]
+ },
+ "next_steps": [
+  "Restart the studio after 14:08:33 to obtain a fresh 2h lease before launching any long cloud lab.",
+  "Highest-priority untried structural direction: risk-neutralisation family (RISK_STYLES / RISK_MIN_NAMES / RISK_INDUSTRY / RISK_LAG). W064->W070 is evidence it moves max_drawdown by -27.8%. READ W070 cell 3 first to understand exactly what the exposure query and neutralisation do before designing any variant. Keep RISK_LAG>=2. Any change to the exposure query needs a FRESH dual-gate audit.",
+  "CRITICAL nuance: offline proxies CANNOT measure sharpe_ratio / max_drawdown, so an offline scan of this family is nearly blind on the very metrics it affects. The correct instrument is an official-five-metric calibration submission. Weigh using the 5th slot for ONE such calibration only after a specific, causal, fully-gated candidate is built; the composite score is broken today anyway, so the slot's only value today is information.",
+  "Second direction: model layer -- train a stability-first frozen head (stronger regularisation / cross-state ensemble / per-year update), serialise into the Notebook with base64+zlib, NO in-notebook fit, three-window A/B first.",
+  "Keep polling composite scores for all four 11-05 submissions; once they land, record same-snapshot score + five metrics + W057 control score with observation time.",
+  "Private leaderboard: max 2 models, deadline 11-21, selected_for_private all false. W070 is the ONLY clean candidate worth selecting; W071, W072 and all look-ahead-era candidates must NOT be selected.",
+  "All automations remain PAUSED; any re-enable must require BOTH static audit PASS and runtime look-ahead PASS.",
+  "Every new code/doc/evidence file must be committed and pushed; never upload .local/."
+ ],
+ "git": {"branch": "main", "working_tree_clean_before_closing_phase": true, "head_before": "b2f2709", "pushed": true}
+}

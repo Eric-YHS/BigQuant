@@ -1,0 +1,220 @@
+{
+ "purpose": "Consolidated evidence for the 11-05 composite-score (public_score) incident: four CLEAN submissions retain -1.00000 while all in-pool rows are repeatedly rescored.",
+ "observed_at": "2026-11-05T06:01:21.817Z",
+ "observed_at_local": "2026-11-05T14:01:21+08:00",
+ "snapshot_files": [
+  "experiments/submission-quota-20261105-1401.json",
+  "experiments/team-standing-20261105-1401.json",
+  "experiments/score-state-20261105-1401.json"
+ ],
+ "account_verification": {
+  "team": "奶家人永不屈服",
+  "verified": true,
+  "rank": 7,
+  "score": "0.87255",
+  "submissions": 72,
+  "note": "Login identity is CORRECT. No account mismatch to report to the user."
+ },
+ "quota": {
+  "today_count": 4,
+  "limit": 5,
+  "remaining": 1,
+  "decision": "5th slot DELIBERATELY UNUSED",
+  "today_rows": [
+   {
+    "t": "2026-11-05T10:46:50.552047+08:00",
+    "file": "W071.ipynb",
+    "score": "-1.00000"
+   },
+   {
+    "t": "2026-11-05T03:51:44.573772+08:00",
+    "file": "W070.ipynb",
+    "score": "-1.00000"
+   },
+   {
+    "t": "2026-11-05T02:56:18.668494+08:00",
+    "file": "W066.ipynb",
+    "score": "-1.00000"
+   },
+   {
+    "t": "2026-11-05T02:03:21.430029+08:00",
+    "file": "W064.ipynb",
+    "score": "-1.00000"
+   }
+  ]
+ },
+ "leaderboard": {
+  "observed_at": "2026-11-05T06:01:21.817Z",
+  "total_teams": 531,
+  "mine": [
+   {
+    "rank": 7,
+    "name": "奶家人永不屈服",
+    "type": "team",
+    "school": null,
+    "score": "0.87255",
+    "n": 72,
+    "last": "2026-11-05T10:46:50.552047"
+   }
+  ],
+  "top3": [
+   {
+    "rank": 1,
+    "name": null,
+    "type": "individual",
+    "school": "广州职业技术大学",
+    "score": "0.99814",
+    "n": 11,
+    "last": "2026-11-05T09:21:13.909539"
+   },
+   {
+    "rank": 2,
+    "name": "Divinesys Capital",
+    "type": "team",
+    "school": null,
+    "score": "0.99690",
+    "n": 12,
+    "last": "2026-10-31T11:52:52.621659"
+   },
+   {
+    "rank": 3,
+    "name": null,
+    "type": "individual",
+    "school": "广州职业技术大学",
+    "score": "0.96088",
+    "n": 2,
+    "last": "2026-11-04T12:52:03.658792"
+   }
+  ]
+ },
+ "decisive_batch": {
+  "window_local": "2026-11-05T13:58:26 .. 13:58:38 +08:00",
+  "total_rows_in_list": 63,
+  "rows_rewritten": 56,
+  "pre_11_05_rows": 59,
+  "pre_11_05_valid_in_pool": 56,
+  "pre_11_05_valid_rewritten": 56,
+  "run_error_rows": 3,
+  "run_error_rows_rewritten": 0,
+  "rows_11_05": 4,
+  "rows_11_05_rewritten": 0,
+  "interpretation": "The batch rewrote 100% of valid in-pool rows (56/56), skipped 100% of the 3 genuine -2.00000 run-error rows (correctly excluded), AND skipped 100% of the 4 clean 11-05 rows. Since the batch touches the entire in-pool set and still does not touch the new rows at all, the new rows are NOT merely late in a dated partition -- they have never been ADMITTED to the percentile pool. Re-submitting or re-uploading the same file cannot fix an admission gate."
+ },
+ "four_clean_rows": [
+  {
+   "file": "W064.ipynb",
+   "created_at": "2026-11-05T02:03:21.430029+08:00",
+   "updated_at": "2026-11-05T02:07:23.052888+08:00",
+   "public_score": "-1.00000",
+   "private_score": null,
+   "selected_for_private": false,
+   "five_metrics": {
+    "ic_mean": 0.04611704285853935,
+    "ic_ir": 0.7768688005756547,
+    "sharpe_ratio": 28.391801714536907,
+    "turnover": 0.5638789505068574,
+    "max_drawdown": 0.08914229124881945
+   },
+   "err_msg": null,
+   "five_complete": true
+  },
+  {
+   "file": "W066.ipynb",
+   "created_at": "2026-11-05T02:56:18.668494+08:00",
+   "updated_at": "2026-11-05T02:59:10.885651+08:00",
+   "public_score": "-1.00000",
+   "private_score": null,
+   "selected_for_private": false,
+   "five_metrics": {
+    "ic_mean": 0.04270340499286602,
+    "ic_ir": 0.7561980543796343,
+    "sharpe_ratio": 27.627060522355144,
+    "turnover": 0.5374879804568726,
+    "max_drawdown": 0.06852442018611582
+   },
+   "err_msg": null,
+   "five_complete": true
+  },
+  {
+   "file": "W070.ipynb",
+   "created_at": "2026-11-05T03:51:44.573772+08:00",
+   "updated_at": "2026-11-05T03:55:01.711179+08:00",
+   "public_score": "-1.00000",
+   "private_score": null,
+   "selected_for_private": false,
+   "five_metrics": {
+    "ic_mean": 0.04611783502526045,
+    "ic_ir": 0.7847952337950097,
+    "sharpe_ratio": 29.39324910756926,
+    "turnover": 0.5766417910447761,
+    "max_drawdown": 0.06434175807147435
+   },
+   "err_msg": null,
+   "five_complete": true
+  },
+  {
+   "file": "W071.ipynb",
+   "created_at": "2026-11-05T10:46:50.552047+08:00",
+   "updated_at": "2026-11-05T10:52:21.446919+08:00",
+   "public_score": "-1.00000",
+   "private_score": null,
+   "selected_for_private": false,
+   "five_metrics": {
+    "ic_mean": 0.04584504594820735,
+    "ic_ir": 0.7859382803437703,
+    "sharpe_ratio": 28.841009889623784,
+    "turnover": 0.5733880597014925,
+    "max_drawdown": 0.07498451817651641
+   },
+   "err_msg": null,
+   "five_complete": true
+  }
+ ],
+ "minus_two_control": [
+  {
+   "file": "W031.ipynb",
+   "score": "-2.00000",
+   "err_msg": "run error: check your code / get code templates in [code] tab"
+  },
+  {
+   "file": "W028.ipynb",
+   "score": "-2.00000",
+   "err_msg": "run error: check your code / get code templates in [code] tab"
+  },
+  {
+   "file": "W022.ipynb",
+   "score": "-2.00000",
+   "err_msg": "run error: check your code / get code templates in [code] tab"
+  }
+ ],
+ "batch_history": [
+  {
+   "at_local": "2026-11-05T12:10:42+08:00",
+   "observation": "rewrote updated_at for W057/W056/W055/W050/W054; 11-05 rows untouched"
+  },
+  {
+   "at_local": "2026-11-05T13:12:17+08:00",
+   "observation": "rewrote updated_at for pre-11-05 rows; 11-05 rows untouched"
+  },
+  {
+   "at_local": "2026-11-05T13:58:26..38+08:00",
+   "observation": "largest batch: 56/56 valid in-pool rows rewritten; 0/4 clean 11-05 rows rewritten"
+  }
+ ],
+ "composite_score_drift": {
+  "W057": {
+   "at_13_12": "0.87240",
+   "at_14_01": "0.87255",
+   "delta": "+0.00015"
+  },
+  "leader": {
+   "at_13_12": "0.99813",
+   "at_14_01": "0.99814",
+   "delta": "+0.00001"
+  },
+  "note": "Both moved with the 13:58 rescoring batch WITHOUT any new submission from us. This is direct evidence that composite scores are live percentile values that drift as the pool changes. NEVER compare composite scores across snapshots; only same-snapshot five-metric comparisons are valid."
+ },
+ "diagnosis": "NOT a Notebook failure: all four 11-05 rows have complete five metrics and err_msg=None; -2.00000 with err_msg is the genuine run-error signature and none of the four has it. -1.00000 is the 'in progress / not yet in percentile pool' placeholder. The 13:58 batch proves the four rows are outside the admission set, not slow within it.",
+ "action": "Keep passively polling. Do NOT resubmit, do NOT re-upload files, do NOT burn the 5th slot to 'fix' this. Submission-side fields contain nothing we can change to force admission. Ask the organiser why 11-05 rows have not entered the percentile pool. Meanwhile the five official metrics are already usable for same-snapshot structural calibration.",
+ "caveat": "All timestamps and scores above are from ONE same-instant capture; no cross-snapshot composite comparison is used as evidence of improvement."
+}

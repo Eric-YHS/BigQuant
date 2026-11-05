@@ -1,0 +1,666 @@
+{
+ "purpose": "SIX-window OOS-FIRST verdict for smoothing the volatility regime estimate (TILT_WINDOW x TILT_LAG_DAYS). Final authority for this axis.",
+ "observed_at": "2026-11-05T13:58:30+08:00",
+ "supersedes": "experiments/tilt-vol-multindow-verdict-20261105.json",
+ "supersedes_note": "The three-window verdict is FROZEN evidence and is NOT modified. This file extends it with three further independent quarters (2024Q4, 2025Q1, 2025Q2) launched at 13:47:15 and finished 13:51:37.",
+ "windows": {
+  "Q1": {
+   "label": "2024Q1",
+   "range": [
+    "2024-01-01 00:00:00",
+    "2024-03-29 23:59:59"
+   ],
+   "baseline_icir": 0.82308,
+   "joint_winners": [],
+   "best_by_icir": "w5__lag2",
+   "finished_at": "2026-11-05 13:42:22"
+  },
+  "Q2": {
+   "label": "2024Q2",
+   "range": [
+    "2024-04-01 00:00:00",
+    "2024-06-28 23:59:59"
+   ],
+   "baseline_icir": 0.910317,
+   "joint_winners": [
+    "w5__lag5"
+   ],
+   "best_by_icir": "w5__lag5",
+   "finished_at": "2026-11-05 13:42:20"
+  },
+  "Q3": {
+   "label": "2024Q3",
+   "range": [
+    "2024-07-01 00:00:00",
+    "2024-09-30 23:59:59"
+   ],
+   "baseline_icir": 0.600239,
+   "joint_winners": [
+    "w8__lag2",
+    "w13__lag2",
+    "w21__lag2",
+    "w5__lag3",
+    "w8__lag3",
+    "w13__lag5"
+   ],
+   "best_by_icir": "w5__lag5",
+   "finished_at": "2026-11-05 13:42:39"
+  },
+  "Q4": {
+   "label": "2024Q4",
+   "range": [
+    "2024-10-01 00:00:00",
+    "2024-12-31 23:59:59"
+   ],
+   "baseline_icir": 0.642347,
+   "joint_winners": [
+    "w8__lag2",
+    "w5__lag3"
+   ],
+   "best_by_icir": "w8__lag2",
+   "finished_at": "2026-11-05 13:51:37"
+  },
+  "2025Q1": {
+   "label": "2025Q1",
+   "range": [
+    "2025-01-01 00:00:00",
+    "2025-03-31 23:59:59"
+   ],
+   "baseline_icir": 0.863196,
+   "joint_winners": [
+    "w13__lag2",
+    "w21__lag2",
+    "w13__lag5"
+   ],
+   "best_by_icir": "w13__lag5",
+   "finished_at": "2026-11-05 13:51:25"
+  },
+  "2025Q2": {
+   "label": "2025Q2",
+   "range": [
+    "2025-04-01 00:00:00",
+    "2025-06-30 23:59:59"
+   ],
+   "baseline_icir": 0.658049,
+   "joint_winners": [
+    "w8__lag2",
+    "w13__lag2",
+    "w21__lag2",
+    "w5__lag3",
+    "w5__lag5",
+    "w8__lag3",
+    "w13__lag5"
+   ],
+   "best_by_icir": "w13__lag5",
+   "finished_at": "2026-11-05 13:51:36"
+  }
+ },
+ "control_per_window": "w5__lag2 (shipped W070), in-run control in every window",
+ "rule": "joint = d_icir>0 AND d_turnover<=0 AND d_ic>-3% (offline three-metric proxy). A variant is interesting ONLY if joint in ALL SIX independent quarters. This proxy CANNOT measure sharpe_ratio / max_drawdown.",
+ "reproduction_guard": "Q1 shipped control reproduced the independent Q1 baseline at exactly 0.0% on ic/icir/turnover (pass=True). Q2..2025Q2 normalise against their own in-run control. All six reports have errors={}.",
+ "result": {
+  "six_window_joint_winners": [],
+  "max_joint_windows": 3,
+  "min_joint_windows": 0,
+  "joint_winners_per_window": {
+   "Q1": [],
+   "Q2": [
+    "w5__lag5"
+   ],
+   "Q3": [
+    "w8__lag2",
+    "w13__lag2",
+    "w21__lag2",
+    "w5__lag3",
+    "w8__lag3",
+    "w13__lag5"
+   ],
+   "Q4": [
+    "w8__lag2",
+    "w5__lag3"
+   ],
+   "2025Q1": [
+    "w13__lag2",
+    "w21__lag2",
+    "w13__lag5"
+   ],
+   "2025Q2": [
+    "w8__lag2",
+    "w13__lag2",
+    "w21__lag2",
+    "w5__lag3",
+    "w5__lag5",
+    "w8__lag3",
+    "w13__lag5"
+   ]
+  },
+  "best_by_icir_per_window": {
+   "Q1": "w5__lag2",
+   "Q2": "w5__lag5",
+   "Q3": "w5__lag5",
+   "Q4": "w8__lag2",
+   "2025Q1": "w13__lag5",
+   "2025Q2": "w13__lag5"
+  },
+  "any_mean_d_icir_positive": [
+   "w13__lag5",
+   "w21__lag2",
+   "w13__lag2",
+   "w8__lag2",
+   "w5__lag3",
+   "w5__lag5",
+   "w8__lag3"
+  ],
+  "corr_base_icir_vs_n_joint_winners": -0.6821,
+  "corr_base_icir_vs_mean_d_icir": -0.6395
+ },
+ "analysis_zh": "六个独立季度（2024Q1—Q4、2025Q1—Q2）一次性并行/续跑完成，每季 9 个变体、各自以 shipped w5/lag2 为控制档，全部 errors={}，Q1 复现守卫精确 0.0% PASS。结论明确：**没有任何变体在 6/6 季度满足联合规则**，最高只有 3/6（w8/lag2、w13/lag2、w21/lag2、w13/lag5），作为今日最受关注的 w5/lag5 只有 2/6。\n机制上第一次得到了可量化的解释：控制档 ICIR 在六个季度间从 0.6002（2024Q3）到 0.9103（2024Q2）大幅波动，而每季联合赢家数 与基线 ICIR 的 Pearson 相关为 -0.6821、每季 9 档平均 ΔICIR 与基线 ICIR 的相关为 -0.6395。即：延长波动率制度滞后期/窗口的增益**集中在事后 ICIR 最低的季度**（2024Q3 六个赢家、2025Q2 七个赢家），在 ICIR 最高的 2024Q2 只有一个赢家、2024Q1 一个都没有；但相关只有 −0.68 而非 −1，同为低 ICIR 的 2024Q4 仅 2 个赢家、平均 ΔICIR −1.110%，是一个明确的反例。\n这既支持「制度估计平滑在噪声大的季度较有用」的解释，也说明**本实验所测的固定参数族内不存在可跨季度外推的赢家**：要想只在低 ICIR 季度启用长滞后参数，必须先知道当季 ICIR，而直接这样做就是需要未来数据的前视制度分类器，属于严禁使用的未来函数。若改用纯因果的制度代理（例如只用过去已实现的波动率），那已是另一个新轴，必须自带新的多窗口 OOS 与双门禁验证，本轴不提供这样的代理、也不能被引用为它的依据。因此 W070 的 w5/lag2 在这族里仍是唯一的因果最优配置。\n逐例复核：w5/lag5 在 Q2 +0.894%、Q3 +8.179%、2025Q2 +6.168%，但 Q1 −1.528%、Q4 −1.959%、2025Q1 −0.514%，且 Q3 换手 +0.181% 使联合失败；w13/lag5 六季平均 ΔICIR +1.959% 为最高，却在 Q1/Q2/Q4 三季转负、joint 仅 3/6。按 13:40 恢复卡的 OOS-first 纪律，平均正增益不构成派生依据。",
+ "verdict": "AXIS CLOSED. No six-window joint winner. NO CANDIDATE, NO SUBMISSION.",
+ "decision": {
+  "derive_candidate": false,
+  "submit_5th_slot": false,
+  "run_w073_gates": false,
+  "reason": "OOS-first discipline: zero of nine variants satisfy the joint rule in all six independent quarters (max 3/6). The observed gains are concentrated in ex-post low-ICIR quarters; conditioning on that requires a future-data regime classifier, which is forbidden. A purely causal regime proxy would be a NEW axis requiring its own multi-window OOS and dual-gate validation."
+ },
+ "discipline_note": "This is the FOURTH Q1-only / single-regime signal falsified out of sample on 11-05 (peer, head, tilt x blend, tilt_vol). Any future axis must run >=3 independent windows in ONE launch before any candidate is considered.",
+ "caveat": "Offline proxies cannot measure sharpe_ratio / max_drawdown (calibration_pass=false). No composite score is predicted. Within-pool percentiles are not official percentiles.",
+ "evidence_chain": [
+  "experiments/tilt-vol-lab-20261105-q1.json",
+  "experiments/tilt-vol-lab-20261105-q2.json",
+  "experiments/tilt-vol-lab-20261105-q3.json",
+  "experiments/tilt-vol-lab-20261105-q4.json",
+  "experiments/tilt-vol-lab-20261105-2025q1.json",
+  "experiments/tilt-vol-lab-20261105-2025q2.json",
+  "experiments/tilt-vol-multindow-verdict-20261105.json",
+  "experiments/clean-regime-calibration-20261105.json",
+  "experiments/metric-percentile-bottleneck-20261105.json"
+ ],
+ "ranked": [
+  {
+   "config": "w13__lag5",
+   "joint_windows": 3,
+   "all_six_joint": false,
+   "n_positive_d_icir": 3,
+   "n_nonpositive_d_turnover": 6,
+   "mean_d_icir_pct": 1.959,
+   "mean_d_turnover_pct": -0.5661,
+   "worst_d_icir_pct": -1.9874,
+   "per_window": {
+    "Q1": {
+     "d_ic_pct": -1.9497,
+     "d_icir_pct": -1.9874,
+     "d_turnover_pct": -0.1894,
+     "joint": false,
+     "icir": 0.806722
+    },
+    "Q2": {
+     "d_ic_pct": -1.4279,
+     "d_icir_pct": -1.6459,
+     "d_turnover_pct": -0.1806,
+     "joint": false,
+     "icir": 0.895334
+    },
+    "Q3": {
+     "d_ic_pct": 3.611,
+     "d_icir_pct": 6.0595,
+     "d_turnover_pct": -0.7724,
+     "joint": true,
+     "icir": 0.636611
+    },
+    "Q4": {
+     "d_ic_pct": 0.6428,
+     "d_icir_pct": -1.8005,
+     "d_turnover_pct": -1.0866,
+     "joint": false,
+     "icir": 0.630781
+    },
+    "2025Q1": {
+     "d_ic_pct": 0.4927,
+     "d_icir_pct": 3.0563,
+     "d_turnover_pct": -0.5035,
+     "joint": true,
+     "icir": 0.889577
+    },
+    "2025Q2": {
+     "d_ic_pct": 5.1512,
+     "d_icir_pct": 8.0719,
+     "d_turnover_pct": -0.6638,
+     "joint": true,
+     "icir": 0.711166
+    }
+   }
+  },
+  {
+   "config": "w21__lag2",
+   "joint_windows": 3,
+   "all_six_joint": false,
+   "n_positive_d_icir": 3,
+   "n_nonpositive_d_turnover": 5,
+   "mean_d_icir_pct": 0.8787,
+   "mean_d_turnover_pct": -0.489,
+   "worst_d_icir_pct": -3.6131,
+   "per_window": {
+    "Q1": {
+     "d_ic_pct": -2.0824,
+     "d_icir_pct": -1.4317,
+     "d_turnover_pct": 0.0976,
+     "joint": false,
+     "icir": 0.811296
+    },
+    "Q2": {
+     "d_ic_pct": -2.8983,
+     "d_icir_pct": -3.6131,
+     "d_turnover_pct": -0.2953,
+     "joint": false,
+     "icir": 0.877426
+    },
+    "Q3": {
+     "d_ic_pct": 0.427,
+     "d_icir_pct": 3.0937,
+     "d_turnover_pct": -0.7495,
+     "joint": true,
+     "icir": 0.618808
+    },
+    "Q4": {
+     "d_ic_pct": -1.5747,
+     "d_icir_pct": -1.4253,
+     "d_turnover_pct": -1.0745,
+     "joint": false,
+     "icir": 0.633191
+    },
+    "2025Q1": {
+     "d_ic_pct": -1.037,
+     "d_icir_pct": 1.5615,
+     "d_turnover_pct": -0.685,
+     "joint": true,
+     "icir": 0.876674
+    },
+    "2025Q2": {
+     "d_ic_pct": 4.6143,
+     "d_icir_pct": 7.0871,
+     "d_turnover_pct": -0.2275,
+     "joint": true,
+     "icir": 0.704686
+    }
+   }
+  },
+  {
+   "config": "w13__lag2",
+   "joint_windows": 3,
+   "all_six_joint": false,
+   "n_positive_d_icir": 3,
+   "n_nonpositive_d_turnover": 6,
+   "mean_d_icir_pct": 0.4062,
+   "mean_d_turnover_pct": -0.4271,
+   "worst_d_icir_pct": -3.0949,
+   "per_window": {
+    "Q1": {
+     "d_ic_pct": -1.3843,
+     "d_icir_pct": -0.3867,
+     "d_turnover_pct": -0.1557,
+     "joint": false,
+     "icir": 0.819897
+    },
+    "Q2": {
+     "d_ic_pct": -2.3867,
+     "d_icir_pct": -3.0949,
+     "d_turnover_pct": -0.5733,
+     "joint": false,
+     "icir": 0.882144
+    },
+    "Q3": {
+     "d_ic_pct": -0.3187,
+     "d_icir_pct": 2.2589,
+     "d_turnover_pct": -0.518,
+     "joint": true,
+     "icir": 0.613798
+    },
+    "Q4": {
+     "d_ic_pct": -0.1501,
+     "d_icir_pct": -0.0695,
+     "d_turnover_pct": -0.7933,
+     "joint": false,
+     "icir": 0.6419
+    },
+    "2025Q1": {
+     "d_ic_pct": -1.2879,
+     "d_icir_pct": 0.5559,
+     "d_turnover_pct": -0.2482,
+     "joint": true,
+     "icir": 0.867995
+    },
+    "2025Q2": {
+     "d_ic_pct": 1.572,
+     "d_icir_pct": 3.1733,
+     "d_turnover_pct": -0.2743,
+     "joint": true,
+     "icir": 0.678931
+    }
+   }
+  },
+  {
+   "config": "w8__lag2",
+   "joint_windows": 3,
+   "all_six_joint": false,
+   "n_positive_d_icir": 3,
+   "n_nonpositive_d_turnover": 5,
+   "mean_d_icir_pct": 0.3701,
+   "mean_d_turnover_pct": -0.3032,
+   "worst_d_icir_pct": -1.4399,
+   "per_window": {
+    "Q1": {
+     "d_ic_pct": -1.7994,
+     "d_icir_pct": -1.0632,
+     "d_turnover_pct": 0.0092,
+     "joint": false,
+     "icir": 0.814329
+    },
+    "Q2": {
+     "d_ic_pct": -0.8875,
+     "d_icir_pct": -1.4399,
+     "d_turnover_pct": -0.3345,
+     "joint": false,
+     "icir": 0.89721
+    },
+    "Q3": {
+     "d_ic_pct": 0.6132,
+     "d_icir_pct": 2.5102,
+     "d_turnover_pct": -0.3469,
+     "joint": true,
+     "icir": 0.615306
+    },
+    "Q4": {
+     "d_ic_pct": 0.4983,
+     "d_icir_pct": 0.5478,
+     "d_turnover_pct": -0.5311,
+     "joint": true,
+     "icir": 0.645866
+    },
+    "2025Q1": {
+     "d_ic_pct": -0.9425,
+     "d_icir_pct": -0.7922,
+     "d_turnover_pct": -0.3095,
+     "joint": false,
+     "icir": 0.856358
+    },
+    "2025Q2": {
+     "d_ic_pct": 1.2593,
+     "d_icir_pct": 2.4579,
+     "d_turnover_pct": -0.3064,
+     "joint": true,
+     "icir": 0.674223
+    }
+   }
+  },
+  {
+   "config": "w5__lag3",
+   "joint_windows": 3,
+   "all_six_joint": false,
+   "n_positive_d_icir": 4,
+   "n_nonpositive_d_turnover": 4,
+   "mean_d_icir_pct": 0.273,
+   "mean_d_turnover_pct": -0.1123,
+   "worst_d_icir_pct": -3.3668,
+   "per_window": {
+    "Q1": {
+     "d_ic_pct": -1.1196,
+     "d_icir_pct": -1.5722,
+     "d_turnover_pct": -0.1863,
+     "joint": false,
+     "icir": 0.810139
+    },
+    "Q2": {
+     "d_ic_pct": 0.0412,
+     "d_icir_pct": 0.3278,
+     "d_turnover_pct": 0.1743,
+     "joint": false,
+     "icir": 0.913302
+    },
+    "Q3": {
+     "d_ic_pct": 1.6957,
+     "d_icir_pct": 2.3905,
+     "d_turnover_pct": -0.1534,
+     "joint": true,
+     "icir": 0.614588
+    },
+    "Q4": {
+     "d_ic_pct": 1.6747,
+     "d_icir_pct": 0.3463,
+     "d_turnover_pct": -0.0808,
+     "joint": true,
+     "icir": 0.644571
+    },
+    "2025Q1": {
+     "d_ic_pct": -3.6554,
+     "d_icir_pct": -3.3668,
+     "d_turnover_pct": 0.1833,
+     "joint": false,
+     "icir": 0.834134
+    },
+    "2025Q2": {
+     "d_ic_pct": 3.6705,
+     "d_icir_pct": 3.5126,
+     "d_turnover_pct": -0.611,
+     "joint": true,
+     "icir": 0.681164
+    }
+   }
+  },
+  {
+   "config": "w5__lag5",
+   "joint_windows": 2,
+   "all_six_joint": false,
+   "n_positive_d_icir": 3,
+   "n_nonpositive_d_turnover": 5,
+   "mean_d_icir_pct": 1.8734,
+   "mean_d_turnover_pct": -0.3069,
+   "worst_d_icir_pct": -1.9585,
+   "per_window": {
+    "Q1": {
+     "d_ic_pct": -0.4699,
+     "d_icir_pct": -1.5281,
+     "d_turnover_pct": -0.4405,
+     "joint": false,
+     "icir": 0.810502
+    },
+    "Q2": {
+     "d_ic_pct": 1.0481,
+     "d_icir_pct": 0.8935,
+     "d_turnover_pct": -0.1264,
+     "joint": true,
+     "icir": 0.918451
+    },
+    "Q3": {
+     "d_ic_pct": 4.9756,
+     "d_icir_pct": 8.1792,
+     "d_turnover_pct": 0.1814,
+     "joint": false,
+     "icir": 0.649334
+    },
+    "Q4": {
+     "d_ic_pct": 2.3576,
+     "d_icir_pct": -1.9585,
+     "d_turnover_pct": -0.3597,
+     "joint": false,
+     "icir": 0.629766
+    },
+    "2025Q1": {
+     "d_ic_pct": -0.1232,
+     "d_icir_pct": -0.5141,
+     "d_turnover_pct": -0.3063,
+     "joint": false,
+     "icir": 0.858759
+    },
+    "2025Q2": {
+     "d_ic_pct": 6.1505,
+     "d_icir_pct": 6.1681,
+     "d_turnover_pct": -0.7901,
+     "joint": true,
+     "icir": 0.698638
+    }
+   }
+  },
+  {
+   "config": "w8__lag3",
+   "joint_windows": 2,
+   "all_six_joint": false,
+   "n_positive_d_icir": 2,
+   "n_nonpositive_d_turnover": 6,
+   "mean_d_icir_pct": 0.2495,
+   "mean_d_turnover_pct": -0.3845,
+   "worst_d_icir_pct": -2.7504,
+   "per_window": {
+    "Q1": {
+     "d_ic_pct": -2.4781,
+     "d_icir_pct": -2.7504,
+     "d_turnover_pct": -0.0885,
+     "joint": false,
+     "icir": 0.800442
+    },
+    "Q2": {
+     "d_ic_pct": -1.3222,
+     "d_icir_pct": -1.2034,
+     "d_turnover_pct": -0.2953,
+     "joint": false,
+     "icir": 0.899363
+    },
+    "Q3": {
+     "d_ic_pct": 0.8507,
+     "d_icir_pct": 2.6614,
+     "d_turnover_pct": -0.4866,
+     "joint": true,
+     "icir": 0.616214
+    },
+    "Q4": {
+     "d_ic_pct": 0.3693,
+     "d_icir_pct": -1.1404,
+     "d_turnover_pct": -0.3747,
+     "joint": false,
+     "icir": 0.635021
+    },
+    "2025Q1": {
+     "d_ic_pct": -1.0435,
+     "d_icir_pct": -0.2538,
+     "d_turnover_pct": -0.5359,
+     "joint": false,
+     "icir": 0.861005
+    },
+    "2025Q2": {
+     "d_ic_pct": 3.331,
+     "d_icir_pct": 4.1835,
+     "d_turnover_pct": -0.5259,
+     "joint": true,
+     "icir": 0.685579
+    }
+   }
+  },
+  {
+   "config": "w5__lag2",
+   "joint_windows": 0,
+   "all_six_joint": false,
+   "n_positive_d_icir": 0,
+   "n_nonpositive_d_turnover": 6,
+   "mean_d_icir_pct": 0.0,
+   "mean_d_turnover_pct": 0.0,
+   "worst_d_icir_pct": 0.0,
+   "per_window": {
+    "Q1": {
+     "d_ic_pct": 0.0,
+     "d_icir_pct": 0.0,
+     "d_turnover_pct": 0.0,
+     "joint": false,
+     "icir": 0.82308
+    },
+    "Q2": {
+     "d_ic_pct": 0.0,
+     "d_icir_pct": 0.0,
+     "d_turnover_pct": 0.0,
+     "joint": false,
+     "icir": 0.910317
+    },
+    "Q3": {
+     "d_ic_pct": 0.0,
+     "d_icir_pct": 0.0,
+     "d_turnover_pct": 0.0,
+     "joint": false,
+     "icir": 0.600239
+    },
+    "Q4": {
+     "d_ic_pct": 0.0,
+     "d_icir_pct": 0.0,
+     "d_turnover_pct": 0.0,
+     "joint": false,
+     "icir": 0.642347
+    },
+    "2025Q1": {
+     "d_ic_pct": 0.0,
+     "d_icir_pct": 0.0,
+     "d_turnover_pct": 0.0,
+     "joint": false,
+     "icir": 0.863196
+    },
+    "2025Q2": {
+     "d_ic_pct": 0.0,
+     "d_icir_pct": 0.0,
+     "d_turnover_pct": 0.0,
+     "joint": false,
+     "icir": 0.658049
+    }
+   }
+  },
+  {
+   "config": "w3__lag2",
+   "joint_windows": 0,
+   "all_six_joint": false,
+   "n_positive_d_icir": 1,
+   "n_nonpositive_d_turnover": 0,
+   "mean_d_icir_pct": -1.82,
+   "mean_d_turnover_pct": 0.4394,
+   "worst_d_icir_pct": -4.4897,
+   "per_window": {
+    "Q1": {
+     "d_ic_pct": 0.8416,
+     "d_icir_pct": -0.7996,
+     "d_turnover_pct": 0.2072,
+     "joint": false,
+     "icir": 0.816499
+    },
+    "Q2": {
+     "d_ic_pct": -0.1128,
+     "d_icir_pct": -2.3196,
+     "d_turnover_pct": 0.4709,
+     "joint": false,
+     "icir": 0.889201
+    },
+    "Q3": {
+     "d_ic_pct": 0.5257,
+     "d_icir_pct": -2.5715,
+     "d_turnover_pct": 0.5685,
+     "joint": false,
+     "icir": 0.584804
+    },
+    "Q4": {
+     "d_ic_pct": -0.062,
+     "d_icir_pct": -4.4897,
+     "d_turnover_pct": 0.9285,
+     "joint": false,
+     "icir": 0.613508
+    },
+    "2025Q1": {
+     "d_ic_pct": -0.1266,
+     "d_icir_pct": 0.0581,
+     "d_turnover_pct": 0.1704,
+     "joint": false,
+     "icir": 0.863697
+    },
+    "2025Q2": {
+     "d_ic_pct": 1.7128,
+     "d_icir_pct": -0.7979,
+     "d_turnover_pct": 0.2908,
+     "joint": false,
+     "icir": 0.652798
+    }
+   }
+  }
+ ]
+}

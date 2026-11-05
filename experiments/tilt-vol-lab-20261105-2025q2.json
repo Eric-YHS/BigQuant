@@ -1,0 +1,199 @@
+{
+ "candidate": "round13_zr/W070.ipynb",
+ "window": [
+  "2025-04-01 00:00:00",
+  "2025-06-30 23:59:59"
+ ],
+ "started_at": "2026-11-05 13:47:15",
+ "axis": "TILT_WINDOW x TILT_LAG_DAYS (smooth the risk estimate, NOT the alpha)",
+ "question": "can a more persistent volatility regime bet raise ic_ir and lower turnover at the same time?",
+ "hypothesis": "cross-day smoothing of the FACTOR failed because alpha is short-lived; smoothing only the vol ESTIMATE keeps alpha intact while making tilt weights persistent",
+ "causality": "only module-level TILT_WINDOW / TILT_LAG_DAYS rebound; TILT_LAG_DAYS only INCREASED (2/3/5) which is strictly more conservative; TILT_K fixed at shipped -0.90; cell-3 frame computed once and reused; no new data source, no extra query beyond W070's own causal _tilt_vol, no label as feature, no in-notebook fit; inherits W070 dual-gate PASS",
+ "label_source": "cpt_gifp_2026_return (retrospective diagnostics only)",
+ "caveat": "FEASIBILITY ONLY. Offline proxies cannot measure sharpe_ratio / max_drawdown (calibration_pass=false). OOS-FIRST: a variant must satisfy the joint rule in Q1 AND Q2 AND Q3 before any candidate is derived. Never predict a composite score.",
+ "reproduction_reference": {
+  "overall_rank_ic": 0.061652670732032025,
+  "mean_rank_ic_ir": 0.823079861632559,
+  "turnover_membership": 0.7293136963031714
+ },
+ "reproduction_tol_pct": 0.2,
+ "specs": [
+  "w5__lag2",
+  "w8__lag2",
+  "w13__lag2",
+  "w21__lag2",
+  "w3__lag2",
+  "w5__lag3",
+  "w5__lag5",
+  "w8__lag3",
+  "w13__lag5"
+ ],
+ "variants": {
+  "w5__lag2": {
+   "overall_rank_ic": 0.04780740428924698,
+   "mean_rank_ic_ir": 0.6580490144763694,
+   "turnover_membership": 0.7353444333406731,
+   "turnover_mean_abs_dz": 0.5787163959905951,
+   "factor_rows": 187840,
+   "seconds": 3.6,
+   "tilt_window": 5,
+   "tilt_lag_days": 2,
+   "d_icir_pct": 0.0,
+   "d_ic_pct": 0.0,
+   "d_turnover_pct": 0.0,
+   "joint_rule_pass": false
+  },
+  "w8__lag2": {
+   "overall_rank_ic": 0.04840946397363457,
+   "mean_rank_ic_ir": 0.6742234452823839,
+   "turnover_membership": 0.7330912546238165,
+   "turnover_mean_abs_dz": 0.5759311561671895,
+   "factor_rows": 187840,
+   "seconds": 3.6,
+   "tilt_window": 8,
+   "tilt_lag_days": 2,
+   "d_icir_pct": 2.4579370913403675,
+   "d_ic_pct": 1.2593440144647472,
+   "d_turnover_pct": -0.3064113379658506,
+   "joint_rule_pass": true
+  },
+  "w13__lag2": {
+   "overall_rank_ic": 0.04855896057100564,
+   "mean_rank_ic_ir": 0.6789306169761451,
+   "turnover_membership": 0.7333276783442192,
+   "turnover_mean_abs_dz": 0.5771059396825171,
+   "factor_rows": 187840,
+   "seconds": 3.4,
+   "tilt_window": 13,
+   "tilt_lag_days": 2,
+   "d_icir_pct": 3.1732594442667406,
+   "d_ic_pct": 1.572049963665778,
+   "d_turnover_pct": -0.27425991209205636,
+   "joint_rule_pass": true
+  },
+  "w21__lag2": {
+   "overall_rank_ic": 0.05001339579933063,
+   "mean_rank_ic_ir": 0.7046859216048291,
+   "turnover_membership": 0.7336714099150285,
+   "turnover_mean_abs_dz": 0.5780091473594742,
+   "factor_rows": 187840,
+   "seconds": 3.4,
+   "tilt_window": 21,
+   "tilt_lag_days": 2,
+   "d_icir_pct": 7.087147933132321,
+   "d_ic_pct": 4.614330233737096,
+   "d_turnover_pct": -0.2275156171433812,
+   "joint_rule_pass": true
+  },
+  "w3__lag2": {
+   "overall_rank_ic": 0.04862626759189449,
+   "mean_rank_ic_ir": 0.6527982673491084,
+   "turnover_membership": 0.7374828793182164,
+   "turnover_mean_abs_dz": 0.5829527616249706,
+   "factor_rows": 187840,
+   "seconds": 3.4,
+   "tilt_window": 3,
+   "tilt_lag_days": 2,
+   "d_icir_pct": -0.7979264479925141,
+   "d_ic_pct": 1.7128378225539809,
+   "d_turnover_pct": 0.2908087530938852,
+   "joint_rule_pass": false
+  },
+  "w5__lag3": {
+   "overall_rank_ic": 0.04956219570830633,
+   "mean_rank_ic_ir": 0.6811637613047786,
+   "turnover_membership": 0.7308516063233045,
+   "turnover_mean_abs_dz": 0.5770862818496887,
+   "factor_rows": 187840,
+   "seconds": 3.4,
+   "tilt_window": 5,
+   "tilt_lag_days": 3,
+   "d_icir_pct": 3.5126178020040477,
+   "d_ic_pct": 3.670543182897812,
+   "d_turnover_pct": -0.6109826652195727,
+   "joint_rule_pass": true
+  },
+  "w5__lag5": {
+   "overall_rank_ic": 0.05074779156052388,
+   "mean_rank_ic_ir": 0.6986383781827749,
+   "turnover_membership": 0.7295342782759618,
+   "turnover_mean_abs_dz": 0.5749005485039225,
+   "factor_rows": 187840,
+   "seconds": 3.4,
+   "tilt_window": 5,
+   "tilt_lag_days": 5,
+   "d_icir_pct": 6.1681368429225,
+   "d_ic_pct": 6.15048508696856,
+   "d_turnover_pct": -0.7901270209275557,
+   "joint_rule_pass": true
+  },
+  "w8__lag3": {
+   "overall_rank_ic": 0.049399892301430756,
+   "mean_rank_ic_ir": 0.6855785564633664,
+   "turnover_membership": 0.7314769194175912,
+   "turnover_mean_abs_dz": 0.5750650183515316,
+   "factor_rows": 187840,
+   "seconds": 3.4,
+   "tilt_window": 8,
+   "tilt_lag_days": 3,
+   "d_icir_pct": 4.183509340699043,
+   "d_ic_pct": 3.331048894746136,
+   "d_turnover_pct": -0.5259459034063552,
+   "joint_rule_pass": true
+  },
+  "w13__lag5": {
+   "overall_rank_ic": 0.0502700774871284,
+   "mean_rank_ic_ir": 0.7111662545633104,
+   "turnover_membership": 0.7304631707814732,
+   "turnover_mean_abs_dz": 0.5750430809436058,
+   "factor_rows": 187840,
+   "seconds": 3.5,
+   "tilt_window": 13,
+   "tilt_lag_days": 5,
+   "d_icir_pct": 8.071927610013674,
+   "d_ic_pct": 5.1512380445958295,
+   "d_turnover_pct": -0.6638062842230785,
+   "joint_rule_pass": true
+  }
+ },
+ "errors": {},
+ "shipped_constants": {
+  "TILT_WINDOW": 5,
+  "TILT_LAG_DAYS": 2,
+  "TILT_K": -0.9
+ },
+ "cell3_seconds": 229.0,
+ "baseline": {
+  "variant": "w5__lag2",
+  "overall_rank_ic": 0.04780740428924698,
+  "mean_rank_ic_ir": 0.6580490144763694,
+  "turnover_membership": 0.7353444333406731,
+  "turnover_mean_abs_dz": 0.5787163959905951,
+  "factor_rows": 187840,
+  "seconds": 3.6,
+  "tilt_window": 5,
+  "tilt_lag_days": 2
+ },
+ "joint_winners": [
+  "w8__lag2",
+  "w13__lag2",
+  "w21__lag2",
+  "w5__lag3",
+  "w5__lag5",
+  "w8__lag3",
+  "w13__lag5"
+ ],
+ "best_by_icir": {
+  "variant": "w13__lag5",
+  "mean_rank_ic_ir": 0.7111662545633104
+ },
+ "finished_at": "2026-11-05 13:51:36",
+ "analysis_zh": "2025Q2（04-01~06-30），9 个变体，7 个联合赢家，是六季中最多的一季；best_by_icir 是 w13/lag5（0.7112）。控制档 ICIR 0.6580 偏低，与 Q3（0.6002）一样是「低 ICIR 季度出现大量赢家」的样本。但这 7 个赢家在 2024Q1 的 ΔICIR 全部转负（7/7）、在 2024Q2 有 5/7 转负，w5/lag5 在 Q1/Q4/2025Q1 也全部转负。单季的宽幅增益无法外推。",
+ "verdict": "MIXED. Seven joint winners in the second-lowest-ICIR quarter; all reversed in high-ICIR quarters.",
+ "reproduction_guard_note": "The reproduction guard is Q1-only by design. Each OOS window is normalised against its OWN in-run shipped control (w5__lag2), so no cross-window or cross-snapshot comparison is involved. Q1 shipped control reproduced the independent Q1 baseline at exactly 0.0% on ic/icir/turnover.",
+ "window_label": "2025Q2",
+ "evidence_chain": [
+  "experiments/tilt-vol-multindow-verdict-20261105.json",
+  "experiments/clean-regime-calibration-20261105.json"
+ ]
+}
