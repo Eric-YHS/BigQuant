@@ -1,0 +1,15 @@
+{
+  "candidate": "W070 frozen head slot masks",
+  "window": "2024Q1",
+  "baseline": {"ic": 0.061652670732032025, "icir": 0.823079861632559, "turnover": 0.7293136963031714},
+  "variants": {
+    "morning": {"ic": 0.0624924850216838, "icir": 0.81722278220347, "turnover": 0.7304919868430261},
+    "afternoon": {"ic": 0.0622614078177831, "icir": 0.8131536868994287, "turnover": 0.7318675941137405},
+    "late_morning": {"ic": 0.062228035254923764, "icir": 0.82044453688245, "turnover": 0.7311579757283251},
+    "early_day": {"ic": 0.06204287467594566, "icir": 0.8132754011054962, "turnover": 0.7304031354983203},
+    "late_day": {"ic": 0.06222395846335231, "icir": 0.8122123419765228, "turnover": 0.7310914082856793},
+    "all_except_0945": {"ic": 0.062868, "icir": 0.8052, "turnover": 0.73262}
+  },
+  "decision": "DO_NOT_SUBMIT",
+  "reason": "Every tested mask reduces ICIR and increases turnover versus W070; no multiwindow candidate." 
+}
