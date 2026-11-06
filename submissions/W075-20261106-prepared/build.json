@@ -1,0 +1,15 @@
+{
+ "candidate": "W075",
+ "derived_from": "W070-20261105-prepared/W070.ipynb",
+ "parent_file_sha256": "9ebdfec5474c1e00c90aef3b4681531daa46a6ae19a696aa8d90a6f44c6a4117",
+ "parent_code_sha256": "16e893574e9fb7cac15e52fcbe380f09a0e30b3e7bc11a2a32513df61ce08812",
+ "file_sha256": "596bc06971342c6327c3780512b775cf86003717fcc78427ca133f8d566717b1",
+ "code_sha256": "93e57c815b98bc67c1273342be4074452da567b1bdd7b27ff434901b9fef9247",
+ "overrides": {
+  "BLEND_WEIGHTS[head]": -0.25,
+  "HEAD_ALLOWED_SLOTS": "13:15-15:00"
+ },
+ "code_cells_before": 6,
+ "code_cells_after": 7,
+ "decision": "prepared only; no submission pending multi-window and runtime gates"
+}
