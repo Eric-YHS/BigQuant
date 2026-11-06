@@ -1,0 +1,118 @@
+{
+ "observed_at": "2026-11-07T00:00:47+08:00",
+ "note": "Same-moment readings of the account bqesrtqa submission records; scores are percentile composites that drift as other teams submit.",
+ "submissions": [
+  {
+   "name": "ZF07",
+   "submission_id": "aeb299aa-ae03-43aa-9616-f5c17fcf859f",
+   "created_at": "2026-11-06T22:21:08+08:00",
+   "public_score": 0.84737,
+   "metrics": {
+    "ic_mean": 0.04825857618780055,
+    "ic_ir": 0.8002137906822432,
+    "sharpe_ratio": 28.04783517903467,
+    "turnover": 0.6067242733699921,
+    "max_drawdown": 0.0848041475647916
+   },
+   "change": "ZF05r + industry-only neutralisation (RISK_STYLES = [])"
+  },
+  {
+   "name": "ZF05r",
+   "submission_id": "995879ad-d631-4f7d-92a7-8bc444a09241",
+   "created_at": "2026-11-06T13:28:00+08:00",
+   "public_score": 0.85493,
+   "metrics": {
+    "ic_mean": 0.04797492714071084,
+    "ic_ir": 0.7850532167317434,
+    "sharpe_ratio": 29.41865280768294,
+    "turnover": 0.58133258010859,
+    "max_drawdown": 0.08696540532340058
+   },
+   "change": "ZF05 with the tilt reading only returns realised before the last requested day (no row after end_date)"
+  },
+  {
+   "name": "ZF05c",
+   "submission_id": "81d1a99a-b6e8-49c7-82b5-0afabfaa68ae",
+   "created_at": "2026-11-06T12:33:16+08:00",
+   "public_score": 0.82747,
+   "metrics": {
+    "ic_mean": 0.047861535915279016,
+    "ic_ir": 0.7784550191900982,
+    "sharpe_ratio": 28.20752792230642,
+    "turnover": 0.582274111037881,
+    "max_drawdown": 0.15407853718179
+   },
+   "change": "ZF05 with tilt volatility from bar1m daily closes"
+  },
+  {
+   "name": "ZG02",
+   "submission_id": "1476a756-5972-4c02-ba21-c900fe015fa8",
+   "created_at": "2026-11-06T12:19:24+08:00",
+   "public_score": 0.75543,
+   "metrics": {
+    "ic_mean": 0.04646908393080291,
+    "ic_ir": 0.7049959413242644,
+    "sharpe_ratio": 21.90830021090797,
+    "turnover": 0.6054831107619796,
+    "max_drawdown": 0.2527017923162893
+   },
+   "change": "bar1m vol + weights base 1 / c_gb 1.2 / other heads 0.2 / book 0"
+  },
+  {
+   "name": "ZG01",
+   "submission_id": "8c0a016f-6248-425c-a704-10150508cff0",
+   "created_at": "2026-11-06T12:18:48+08:00",
+   "public_score": 0.77155,
+   "metrics": {
+    "ic_mean": 0.04671445986797344,
+    "ic_ir": 0.7209281359059748,
+    "sharpe_ratio": 23.151336268548953,
+    "turnover": 0.6086095836606441,
+    "max_drawdown": 0.22727000794007435
+   },
+   "change": "bar1m vol + weights base 1 / c_gb 0.8 / other heads 0.2 / book 0"
+  },
+  {
+   "name": "ZF05",
+   "submission_id": "d516a24d-41ac-40e0-b376-4a9d80400897",
+   "created_at": "2026-11-03T22:33:35+08:00",
+   "public_score": 0.85296,
+   "metrics": {
+    "ic_mean": 0.04790388422981412,
+    "ic_ir": 0.7838934790324881,
+    "sharpe_ratio": 29.317023380983933,
+    "turnover": 0.5813011957442802,
+    "max_drawdown": 0.08696527660541264
+   },
+   "change": "W046fix + trim .37, tilt -0.6, no EWMA, hysteresis 0.5"
+  },
+  {
+   "name": "W046fix",
+   "submission_id": "63d06e9f-e136-407a-85cf-4db42003df7e",
+   "created_at": "2026-11-03T22:22:00+08:00",
+   "public_score": 0.84605,
+   "metrics": {
+    "ic_mean": 0.04611704285853935,
+    "ic_ir": 0.7768688005756547,
+    "sharpe_ratio": 28.391801714536907,
+    "turnover": 0.5638789505068574,
+    "max_drawdown": 0.08914229124881945
+   },
+   "change": "team W046 with the exposure look-ahead fixed (days[i + RISK_LAG])"
+  },
+  {
+   "name": "ZF02",
+   "submission_id": "b7d7d1bb-f01e-4452-83b2-079df6c5295e",
+   "created_at": "2026-11-03T22:14:09+08:00",
+   "public_score": 0.84934,
+   "metrics": {
+    "ic_mean": 0.04659625035785357,
+    "ic_ir": 0.7678374203578531,
+    "sharpe_ratio": 27.547061516732263,
+    "turnover": 0.4915324985092427,
+    "max_drawdown": 0.10823126293398944
+   },
+   "change": "W046fix + tilt -0.6, no EWMA, hysteresis 1.0"
+  }
+ ]
+}

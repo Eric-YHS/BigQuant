@@ -23,5 +23,6 @@ team_factors/
 | zr_v2_linear_gbdt | [线性 + LightGBM](zr_v2_linear_gbdt/README.md) | [五项指标与提交编号](zr_v2_linear_gbdt/evaluation.json) |
 | zr_v3_strict_sealed | [严格口径、按年封存](zr_v3_strict_sealed/README.md) | [五项指标与提交编号](zr_v3_strict_sealed/evaluation.json) |
 | zr_ens_v3_m008_v2 | [v3 + M008 + v2 集成](zr_ens_v3_m008_v2/README.md)、[研究代码](../experiments/zr_v2_v3_ens/README.md) | [五项指标与提交编号](zr_ens_v3_m008_v2/evaluation.json)：同一时刻提交记录 0.90062，v2 0.89753，v3 0.88580 |
+| zr_zf05r | [W046 因果修正 + 压换手后处理](zr_zf05r/README.md)、[研究代码](../experiments/zr_wlab/README.md) | [五项指标与提交编号](zr_zf05r/evaluation.json)：2026-11-07 00:00 同刻 0.85493，本账号合规最佳 |
 
 M008 沿用团队短窗特征，加入按日期选择的成熟历史参数、B004 排名组合和收盘前报价信息。后续公式与参数调整使用新实验编号，与冻结 M008 对照。

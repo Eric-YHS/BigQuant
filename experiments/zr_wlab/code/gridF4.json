@@ -1,0 +1,3 @@
+{"k06_a1_h20": {"tilt": -0.6, "alpha": 1.0, "hyst": 2.0}, "k06_a1_h30": {"tilt": -0.6, "alpha": 1.0, "hyst": 3.0},
+ "t39_k06_a1_h20": {"trim": 0.39, "tilt": -0.6, "alpha": 1.0, "hyst": 2.0}, "t39_k06_a1_h13": {"trim": 0.39, "tilt": -0.6, "alpha": 1.0, "hyst": 1.3},
+ "k06_a1_h20f15": {"tilt": -0.6, "alpha": 1.0, "hyst": 2.0, "hfrac": 0.15}, "k06_a1_h30f07": {"tilt": -0.6, "alpha": 1.0, "hyst": 3.0, "hfrac": 0.07}}

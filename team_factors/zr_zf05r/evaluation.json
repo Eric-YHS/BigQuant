@@ -1,0 +1,26 @@
+{
+  "submission_id": "995879ad-d631-4f7d-92a7-8bc444a09241",
+  "observed_at": "2026-11-07T00:00:47+08:00",
+  "public_score": 0.85493,
+  "metrics": {
+    "ic_mean": 0.04797492714071084,
+    "ic_ir": 0.7850532167317434,
+    "sharpe_ratio": 29.41865280768294,
+    "turnover": 0.58133258010859,
+    "max_drawdown": 0.08696540532340058
+  },
+  "notebook_sha256": "f1e2de0ae366d58db300e05da9506abe41856e6b7aea1eb3d9bc67f3ad4b4206",
+  "notebook_bytes": 1680143,
+  "notebook_source": "workspace file submission/ZF05r.ipynb as uploaded (byte size equals the platform record)",
+  "submitted_at": "2026-11-06T13:28:00+08:00",
+  "same_snapshot_comparison": {
+    "ZF05": 0.85296,
+    "ZF02": 0.84934,
+    "ZF07": 0.84737,
+    "W046fix": 0.84605,
+    "ZF05c": 0.82747,
+    "ZG01": 0.77155,
+    "ZG02": 0.75543
+  },
+  "note": "Public score is a percentile composite that drifts as other submissions arrive; compare the five raw metrics."
+}

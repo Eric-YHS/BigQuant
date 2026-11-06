@@ -1,0 +1,6 @@
+{"zf02": {"tilt": -0.6, "alpha": 1.0, "hyst": 1.0},
+ "t37_k06_a1_h10": {"trim": 0.37, "tilt": -0.6, "alpha": 1.0, "hyst": 1.0}, "t37_k03_a1_h10": {"trim": 0.37, "tilt": -0.3, "alpha": 1.0, "hyst": 1.0},
+ "t37_k0_a1_h10": {"trim": 0.37, "tilt": 0.0, "alpha": 1.0, "hyst": 1.0}, "k03_a1_h10": {"tilt": -0.3, "alpha": 1.0, "hyst": 1.0},
+ "k03_a1_h07f15": {"tilt": -0.3, "alpha": 1.0, "hyst": 0.7, "hfrac": 0.15}, "t37_k03_a1_h07f15": {"trim": 0.37, "tilt": -0.3, "alpha": 1.0, "hyst": 0.7, "hfrac": 0.15},
+ "t37_k06_a1_h07f15": {"trim": 0.37, "tilt": -0.6, "alpha": 1.0, "hyst": 0.7, "hfrac": 0.15}, "t37_k06_a1": {"trim": 0.37, "tilt": -0.6, "alpha": 1.0},
+ "t37_k03_a1_h05": {"trim": 0.37, "tilt": -0.3, "alpha": 1.0, "hyst": 0.5}, "t37_k06_a1_h05": {"trim": 0.37, "tilt": -0.6, "alpha": 1.0, "hyst": 0.5}}
