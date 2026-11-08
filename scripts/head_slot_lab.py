@@ -13,7 +13,7 @@ MASKS={
  "afternoon": tuple(range(8,16)),
  "late_morning": tuple(range(4,12)),
  "early_day": tuple(range(6)),
- "late_day": tuple(range(10,16)),
+ "late_day": tuple(range(10,16)),\n "late_day_no_close": tuple(range(10,15)),\n "late_day_core": tuple(range(10,14)),
  "all": tuple(range(16)),
  "all_except_0945": tuple(i for i in range(16) if i not in {0}),
  "all_except_0945_1130": tuple(i for i in range(16) if i not in {0,7}),
@@ -49,3 +49,4 @@ def main():
  with open(OUT,'w',encoding='utf-8') as fh:json.dump(rep,fh,ensure_ascii=False,indent=1)
  print('WROTE',OUT,'errors',sorted(rep['errors']),flush=True)
 if __name__=='__main__':main()
+
