@@ -28,7 +28,7 @@ def load(path):
   if c.get('cell_type')=='code': exec(compile(''.join(c['source']),f'<cell{i}>','exec'),ns)
  return ns
 def main():
- path=sys.argv[1]; rep={"candidate":path,"window":[START,END],"head_weight":WEIGHT,"masks":VARIANTS,"variants":{},"errors":{},"label_source":"cpt_gifp_2026_return","purpose":"offline signed slot-selective frozen-head diagnostic; no submission"}
+ path=sys.argv[1] if len(sys.argv)>1 else 'round13_zr/W070.ipynb'; rep={"candidate":path,"window":[START,END],"head_weight":WEIGHT,"masks":VARIANTS,"variants":{},"errors":{},"label_source":"cpt_gifp_2026_return","purpose":"offline signed slot-selective frozen-head diagnostic; no submission"}
  try:
   ns=load(path); lab=label_frame(); original_z=ns['_head_z']; bw=ns['BLEND_WEIGHTS']; bw['head']=WEIGHT
   for name in VARIANTS:
@@ -51,3 +51,4 @@ def main():
  with open(OUT,'w',encoding='utf-8') as fh:json.dump(rep,fh,ensure_ascii=False,indent=1)
  print('WROTE',OUT,'errors',sorted(rep['errors']),flush=True)
 if __name__=='__main__':main()
+
