@@ -1,0 +1,55 @@
+{
+  "observed_at": "2026-11-08T20:02:57+08:00",
+  "competition_id": "92662faf-b674-4bfd-84b9-1940cc7a532c",
+  "today_submissions": 2,
+  "today_limit": 5,
+  "team": {
+    "name": "奶家人永不屈服",
+    "rank": 6,
+    "public_score": 0.87815,
+    "submissions": 88
+  },
+  "leaderboard_top": [
+    {"rank": 1, "name": "阿尔法矩阵", "public_score": 0.99719},
+    {"rank": 2, "name": "Divinesys Capital", "public_score": 0.99613},
+    {"rank": 3, "name": "千言万语感谢西财", "public_score": 0.97587},
+    {"rank": 4, "name": "小奶龙爱交易", "public_score": 0.92640},
+    {"rank": 5, "name": "技能量化就是在传统量化的基础上加入技能", "public_score": 0.90607},
+    {"rank": 6, "name": "奶家人永不屈服", "public_score": 0.87815}
+  ],
+  "submissions": {
+    "W075": {
+      "id": "12c11177-e073-4548-b775-6b625f57476d",
+      "public_score": 0.85129,
+      "metrics": {
+        "ic_mean": 0.046134855693945466,
+        "ic_ir": 0.7857561491236577,
+        "sharpe_ratio": 28.989663080667103,
+        "turnover": 0.5762694145758661,
+        "max_drawdown": 0.06443299017415516
+      },
+      "status": "best_clean_user_submission_today"
+    },
+    "W076": {
+      "id": "a026ab17-291f-4756-826e-d4b57f5ea954",
+      "public_score": 0.84475,
+      "metrics": {
+        "ic_mean": 0.046069845324680114,
+        "ic_ir": 0.7854254947229834,
+        "sharpe_ratio": 28.78589912852352,
+        "turnover": 0.5766865671641791,
+        "max_drawdown": 0.06985285210225523
+      },
+      "status": "rejected_vs_W075"
+    }
+  },
+  "research": {
+    "late_day_negative_head": {
+      "q1": {"w": -0.25, "ic": 0.061586354227539386, "icir": 0.8272742978307175, "turnover": 0.7278433297683959},
+      "q2": {"w": -0.25, "ic": 0.06370806921770059, "icir": 0.9046176505323738, "turnover": 0.7256466703357182},
+      "q3": {"w": -0.25, "ic": 0.04687875070217005, "icir": 0.6032061847535894, "turnover": 0.7266863220993305},
+      "decision": "No additional mask or dose has a validated five-metric advantage. W075 is retained; W076 is rejected."
+    }
+  },
+  "decision": "Do not spend the remaining three slots without a new candidate that passes static causality, runtime future, short, and full gates and has evidence beyond W075."
+}
