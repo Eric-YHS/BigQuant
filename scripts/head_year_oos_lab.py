@@ -34,7 +34,8 @@ def main():
       dt=pd.to_datetime(out['date'])
       slots=dt.dt.strftime('%H%M').map({t:i for i,t in enumerate(ns['SLOT_TIMES'])})
       years=dt.dt.year
-      slot_set = tuple(range(10,15)) if name.endswith('no_close') else (tuple(range(10,14)) if name.endswith('core') else tuple(range(10,16)))\n      keep=slots.isin(slot_set) & years.map(_pred)
+      slot_set = tuple(range(10,15)) if name.endswith('no_close') else (tuple(range(10,14)) if name.endswith('core') else tuple(range(10,16)))
+      keep=slots.isin(slot_set) & years.map(_pred)
       out.loc[~keep,'head']=0.0
      return out
     ns['_head_z']=masked
@@ -51,5 +52,6 @@ def main():
  with open(OUT,'w',encoding='utf-8') as fh: json.dump(rep,fh,ensure_ascii=False,indent=1)
  print('WROTE',OUT,'errors',sorted(rep['errors']),flush=True)
 if __name__=='__main__': main()
+
 
 
