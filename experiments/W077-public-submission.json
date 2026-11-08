@@ -1,0 +1,25 @@
+{
+  "candidate": "W077",
+  "submission_id": "e5a9b611-c613-423b-b22d-0e256207a229",
+  "observed_at": "2026-11-08T23:51:30+08:00",
+  "public_score": 0.84894,
+  "metrics": {
+    "ic_mean": 0.04611783502526045,
+    "ic_ir": 0.7847952337950097,
+    "sharpe_ratio": 29.39324910756926,
+    "turnover": 0.5766417910447761,
+    "max_drawdown": 0.06434175807147435
+  },
+  "comparison": {
+    "W075_score": 0.85030,
+    "W070_score": 0.84894,
+    "interpretation": "Restricting the late-day negative head to 2025 had no effect on the evaluated public metrics; the public evaluation window did not include a usable 2025 head contribution. W077 is rejected versus W075."
+  },
+  "gates": {
+    "static": "PASS",
+    "future": "PASS",
+    "short": "PASS",
+    "full": "PASS"
+  },
+  "decision": "reject_for_public_best"
+}
