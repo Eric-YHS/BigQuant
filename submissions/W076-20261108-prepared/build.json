@@ -1,0 +1,12 @@
+{
+  "candidate": "W076",
+  "derived_from": "W075",
+  "parent_file_sha256": "596bc06971342c6327c3780512b775cf86003717fcc78427ca133f8d566717b1",
+  "file_sha256": "cea83f3216de93583742dad7c3cbbbfa3f79f7474144be9a01256fcd49551dea",
+  "code_sha256": "7e05df25dadc6152bed24bd93e144ca6b6b5cbd9c30f6c3fc9e25a3b7eb45899",
+  "override": {
+    "HEAD_W": -0.25,
+    "HEAD_ALLOWED_SLOTS": "13:15, excluding 15:00"
+  },
+  "decision": "prepared only; gates pending"
+}

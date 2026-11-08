@@ -1,0 +1,10 @@
+{
+  "candidate": "W076",
+  "derived_from": "W075",
+  "static_audit": "PASS",
+  "future": {"verdict": "PASS", "changed_rows_gt_tol": 0, "max_abs_diff": 0.0, "report": "cloud:/home/aiuser/work/w076_future_20261108.json"},
+  "short": {"verdict": "PASS", "all_checks_pass": true, "report": "cloud:/home/aiuser/work/w076_short_20261108.json"},
+  "full": {"verdict": "PASS", "total_rows": 3789705, "total_sections": 19376, "report": "cloud:/home/aiuser/work/w076_full_20261108.json"},
+  "research": {"q1_late_day_no_close": {"ic": 0.061650892504377205, "icir": 0.8262953021105436, "turnover": 0.7282223858099345}, "q2_late_day_no_close": {"ic": 0.06384591549950698, "icir": 0.906167089894924, "turnover": 0.726041057735291}, "q3_late_day_no_close": {"ic": 0.04695242032953885, "icir": 0.6034276888542269, "turnover": 0.7273496898555916}},
+  "decision": "READY_FOR_SECOND_SUBMISSION"
+}
