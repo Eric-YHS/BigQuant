@@ -1,0 +1,144 @@
+{
+  "action": "revoke_future_function_submissions",
+  "competition_id": "92662faf-b674-4bfd-84b9-1940cc7a532c",
+  "observed_at": "2026-11-10T16:38:29+08:00",
+  "account": "bqj53iqe",
+  "deleted_count": 30,
+  "basis": [
+    "experiments/causality-audit-20261105.json: M001 and M002 are static-audit FAIL with UNGUARDED_IN_NOTEBOOK_FIT.",
+    "docs/FUTURE_FUNCTION_POLICY.md §4: W011-W059 are quarantined look-ahead candidates and may not be submitted."
+  ],
+  "deleted": [
+    [
+      "M001.ipynb",
+      "8c22557e-8582-4dc2-bb40-5d825e1f87ef"
+    ],
+    [
+      "M002.ipynb",
+      "46effc45-4a11-4e4a-88b1-d8c56dac5e6c"
+    ],
+    [
+      "W011.ipynb",
+      "f2388f7e-5ab3-4515-a346-46d4b6200133"
+    ],
+    [
+      "W014.ipynb",
+      "9c402e19-182d-41db-ba5c-dad49b4a6563"
+    ],
+    [
+      "W015.ipynb",
+      "4d7cc955-b51b-4588-8ffc-0e8b9c800234"
+    ],
+    [
+      "W016.ipynb",
+      "a46e8ca4-e65e-4256-b516-d4f7b7be6b85"
+    ],
+    [
+      "W017.ipynb",
+      "4a8c4671-6d3a-4995-a1c0-022581a8419d"
+    ],
+    [
+      "W018.ipynb",
+      "a69d2703-0b38-45b4-a27b-4e90ee92eae6"
+    ],
+    [
+      "W020.ipynb",
+      "35c9b48a-82b3-42fa-8830-ae660383b2f5"
+    ],
+    [
+      "W022.ipynb",
+      "f34fdfa6-92ee-4171-92b3-92bed90b29c6"
+    ],
+    [
+      "W023.ipynb",
+      "832fb69e-7f65-470b-90c2-62567a60ed76"
+    ],
+    [
+      "W024.ipynb",
+      "84012515-6a14-496d-9856-d91cf1f6e504"
+    ],
+    [
+      "W025.ipynb",
+      "087703c3-36a2-4e42-8a75-d49e29d6f89b"
+    ],
+    [
+      "W028.ipynb",
+      "abc83103-cd8d-4a7e-a374-ab83d1d8ceeb"
+    ],
+    [
+      "W029.ipynb",
+      "1a78ab27-982c-409f-8341-036c6326ce70"
+    ],
+    [
+      "W031.ipynb",
+      "49803e18-7ea5-4f6c-9b33-65dcfba71677"
+    ],
+    [
+      "W035.ipynb",
+      "154b47b0-a9fe-46ce-8c75-2411837c33ce"
+    ],
+    [
+      "W036.ipynb",
+      "a944eb25-60cf-4aa6-8b4b-3ec8b1595a62"
+    ],
+    [
+      "W037.ipynb",
+      "e1c4ce8f-f229-43e8-ac20-71f578d9cb86"
+    ],
+    [
+      "W038.ipynb",
+      "1007b3e9-946e-45a7-84b0-6e3adfb98e46"
+    ],
+    [
+      "W040.ipynb",
+      "7bfe85dc-cd54-4dc9-85e7-4bdd244a8c55"
+    ],
+    [
+      "W041.ipynb",
+      "78955ddc-bf98-4acf-91fb-e332f4591cf3"
+    ],
+    [
+      "W044.ipynb",
+      "6b817ac8-7b13-4231-9272-91b90b549a74"
+    ],
+    [
+      "W045.ipynb",
+      "08b3dbdf-e1da-4ba3-a65f-1cad2e8ab652"
+    ],
+    [
+      "W046.ipynb",
+      "ba6d8def-b95d-471d-8dbe-8399d441d11f"
+    ],
+    [
+      "W050.ipynb",
+      "9a1259d6-2980-4959-bf2a-31d7428e1478"
+    ],
+    [
+      "W054.ipynb",
+      "82bb6c8f-77ed-4fcc-86d8-e36cb809c9b3"
+    ],
+    [
+      "W055.ipynb",
+      "435b19e0-6b2a-42b8-a7f1-ffed7b52322f"
+    ],
+    [
+      "W056.ipynb",
+      "c10436d5-e15c-4d59-9b04-69c0d19f465b"
+    ],
+    [
+      "W057.ipynb",
+      "8c92f300-71c6-4dc6-a1ee-c25455050ada"
+    ]
+  ],
+  "not_submitted_targets": [
+    "W060.ipynb",
+    "W061.ipynb",
+    "W062.ipynb",
+    "W063.ipynb"
+  ],
+  "postcheck": {
+    "visible_submission_count": 37,
+    "remaining_target_names": [],
+    "private_selection_remaining": "M008.ipynb"
+  }
+}
