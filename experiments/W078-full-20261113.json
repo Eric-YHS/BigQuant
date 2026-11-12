@@ -1,0 +1,16 @@
+{
+  "candidate": "W078",
+  "observed_at": "2026-11-13T03:50:21+08:00",
+  "static_audit": "PASS",
+  "future": "PASS",
+  "short": "PASS",
+  "full": {
+    "verdict": "RESOURCE_KILLED",
+    "returncode": -9,
+    "seconds": 321,
+    "resource": "D0(1C/6G) free",
+    "report_present": false
+  },
+  "decision": "DO_NOT_SUBMIT",
+  "reason": "Full validator was killed by the free resource before producing a PASS report. Paid K2(4C/16G) and larger options were listed; no paid resource was authorized."
+}
