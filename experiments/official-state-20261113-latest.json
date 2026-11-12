@@ -1,0 +1,31 @@
+{
+  "observed_at": "2026-11-13T04:35:00+08:00",
+  "source": "BigQuant submissions API",
+  "today_submission_count": 0,
+  "account_submission_count": 37,
+  "current_clean_best_account": {
+    "candidate": "W075",
+    "score": 0.85159,
+    "submission_id": "12c11177-e073-4548-b775-6b625f57476d"
+  },
+  "running_candidate": {
+    "candidate": "W079",
+    "gates": {
+      "static": "PASS",
+      "future": "PASS",
+      "short": "PASS",
+      "full": "PENDING"
+    }
+  },
+  "team": {
+    "name": "奶家人永不屈服",
+    "rank": 7,
+    "score": 0.8527
+  },
+  "leaderboard_top": {
+    "team": "阿尔法矩阵",
+    "rank": 1,
+    "score": 0.99756
+  },
+  "note": "W079 full requires larger resource; no submission created today."
+}
