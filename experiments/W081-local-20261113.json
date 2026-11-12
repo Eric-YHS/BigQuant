@@ -1,0 +1,12 @@
+{
+  "candidate": "W081",
+  "parent": "W080",
+  "change": "base and tree evaluation blocks reduced from six months to two months",
+  "static_audit": "PASS",
+  "compile": "PASS",
+  "cloud_future": "NOT_RUN",
+  "cloud_short": "NOT_RUN",
+  "cloud_full": "NOT_RUN",
+  "official_submission": false,
+  "reason": "AIStudio long-line upload did not produce a verified remote file"
+}

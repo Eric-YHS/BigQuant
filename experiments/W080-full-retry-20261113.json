@@ -1,0 +1,14 @@
+{
+  "candidate": "W080",
+  "mode": "full",
+  "date": "2026-11-13",
+  "command": "python3 round13_zr/validate_candidate_runtime.py round13_zr/W080.ipynb full round13_zr/w080_full_retry.json",
+  "resource": "D0(1C/6G)",
+  "status": "RUNTIME_TERMINATED_NO_REPORT",
+  "observations": [
+    "The process produced early 2021 SLOT_FACTOR_MONTH logs.",
+    "The AIStudio session reached its runtime limit and disconnected; after reconnect, no full report and no validator process remained.",
+    "No official submission was made."
+  ],
+  "decision": "HOLD_UNTIL_FULL_PASS"
+}
