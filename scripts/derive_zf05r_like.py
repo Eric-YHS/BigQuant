@@ -25,7 +25,7 @@ EWMA_ALPHA = 1.0
 EXTREME_LAG_BAND = 0.10
 EXTREME_LAG_BONUS = 0.5
 
-import numpy as _zf_pd
+import pandas as _zf_pd
 import numpy as _zf_np
 
 _zf_inner_main = main
