@@ -1,0 +1,28 @@
+{
+  "candidate": "W080",
+  "date": "2026-11-13",
+  "source": "W070 clean baseline parameter ablation",
+  "cloud_path": "/home/aiuser/work/round13_zr/W080.ipynb",
+  "static_audit": "PASS",
+  "compile": "PASS",
+  "future": {
+    "verdict": "PASS",
+    "overlap_rows": 66880,
+    "rows_a": 66880,
+    "rows_b": 176160,
+    "max_abs_diff": 0.0,
+    "mean_abs_diff": 0.0,
+    "changed_rows_gt_tol": 0,
+    "changed_dates": []
+  },
+  "short": {
+    "verdict": "PASS",
+    "failed_cases": null
+  },
+  "full": {
+    "status": "PENDING",
+    "reason": "D0(1C/6G) is unsuitable for the full five-year gate; larger resource authorization required"
+  },
+  "decision": "HOLD_UNTIL_FULL_PASS",
+  "official_submission": false
+}
