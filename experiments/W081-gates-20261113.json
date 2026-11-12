@@ -1,0 +1,29 @@
+{
+  "candidate": "W081",
+  "date": "2026-11-13",
+  "parent": "W080",
+  "change": "two-month evaluation blocks in base and tree paths; factor parameters unchanged",
+  "static_audit": "PASS",
+  "compile": "PASS",
+  "future": {
+    "verdict": "PASS",
+    "overlap_rows": 66880,
+    "max_abs_diff": 0.0,
+    "changed_rows_gt_tol": 0,
+    "changed_dates": []
+  },
+  "short": {"verdict": "PASS", "failed_cases": null},
+  "full": {
+    "verdict": "PASS",
+    "years": {
+      "2021": {"rows": 737689, "sections": 3888, "duration_seconds": 610.4},
+      "2022": {"rows": 734094, "sections": 3872, "duration_seconds": 1288.7},
+      "2023": {"rows": 735552, "sections": 3872, "duration_seconds": 1352.4},
+      "2024": {"rows": 733768, "sections": 3872, "duration_seconds": 1434.7},
+      "2025": {"rows": 732352, "sections": 3872, "duration_seconds": 1061.1}
+    }
+  },
+  "remote_path": "/home/aiuser/work/round13_zr/W081.ipynb",
+  "official_submission": false,
+  "decision": "READY_FOR_OFFICIAL_SUBMISSION"
+}
