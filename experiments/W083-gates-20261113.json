@@ -1,0 +1,13 @@
+{
+  "candidate": "W083",
+  "date": "2026-11-13",
+  "parent": "W079",
+  "change": "one-month evaluation blocks for minimum peak memory; W079 causal extreme-lag correction retained",
+  "static_audit": "PASS",
+  "compile": "PASS",
+  "future": "RUNNING",
+  "short": "PENDING",
+  "full": "PENDING",
+  "official_submission": false,
+  "decision": "HOLD_UNTIL_ALL_GATES_PASS"
+}

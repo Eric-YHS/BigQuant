@@ -1,0 +1,18 @@
+{
+  "candidate": "W082",
+  "date": "2026-11-13",
+  "parent": "W079",
+  "change": "two-month evaluation blocks for memory-bounded execution; W079 causal extreme-lag correction retained",
+  "static_audit": "PASS",
+  "compile": "PASS",
+  "future": {
+    "verdict": "FAIL",
+    "returncode": -9,
+    "seconds": 415.9,
+    "reason": "D0 free runtime killed the W079-derived candidate during future mode before report generation; no official submission."
+  },
+  "short": "NOT_RUN",
+  "full": "NOT_RUN",
+  "official_submission": false,
+  "decision": "REJECT_MEMORY_LIMIT"
+}

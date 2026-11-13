@@ -1,0 +1,34 @@
+[
+ {
+  "file": "submissions/W083-20261113-prepared/W083.ipynb",
+  "candidate": "W083",
+  "cells": 8,
+  "verdict": "PASS",
+  "blocking": [],
+  "hits": [
+   {
+    "rule": "NEXT_DAY_LABEL_IN_USE",
+    "severity": "info",
+    "count": 4,
+    "meaning": "return_rate is the NEXT-day same-clock return. Any training use needs an explicit label-realisation buffer before the first predicted section."
+   }
+  ],
+  "safeguards": [
+   {
+    "guard": "CUTOFF_LABEL_BOUND",
+    "present": true,
+    "meaning": "training labels end before the fit cut-off"
+   },
+   {
+    "guard": "SNAPSHOT_BOUND",
+    "present": true,
+    "meaning": "frozen model snapshot boundary"
+   },
+   {
+    "guard": "CAUSAL_FEATURE_END",
+    "present": true,
+    "meaning": "1130/1500 windows anchored to the last legal minute"
+   }
+  ]
+ }
+]

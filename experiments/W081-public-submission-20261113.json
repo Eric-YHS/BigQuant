@@ -6,10 +6,17 @@
   "file_id": "e584eef329d44ba1b936d47a2d233f42",
   "file_name": "W081.ipynb",
   "file_size": 1679993,
-  "public_score": null,
-  "public_score_data": {},
+  "public_score": "0.82882",
+  "public_score_data": {
+    "ic_ir": 0.7970229244083307,
+    "ic_mean": 0.04804848716988362,
+    "turnover": 0.6963393558523174,
+    "max_drawdown": 0.0901470456970166,
+    "sharpe_ratio": 26.304562215006943
+  },
   "private_score": null,
   "selected_for_private": false,
   "gates": "experiments/W081-gates-20261113.json",
-  "description": "W081 memory-bounded two-month blocks derived from W080; causal static/future/short/full PASS."
+  "description": "W081 memory-bounded two-month blocks derived from W080; causal static/future/short/full PASS.",
+  "updated_at": "2026-11-13T08:14:56.442565+08:00"
 }
