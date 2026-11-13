@@ -1,0 +1,15 @@
+{
+  "candidate": "W081",
+  "date": "2026-11-13",
+  "submission_id": "6aac7eb9-187a-4f79-ad05-81e68bedbbdf",
+  "created_at": "2026-11-13T08:04:15.858933+08:00",
+  "file_id": "e584eef329d44ba1b936d47a2d233f42",
+  "file_name": "W081.ipynb",
+  "file_size": 1679993,
+  "public_score": null,
+  "public_score_data": {},
+  "private_score": null,
+  "selected_for_private": false,
+  "gates": "experiments/W081-gates-20261113.json",
+  "description": "W081 memory-bounded two-month blocks derived from W080; causal static/future/short/full PASS."
+}
