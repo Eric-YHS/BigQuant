@@ -5,9 +5,18 @@
   "change": "one-month evaluation blocks for minimum peak memory; W079 causal extreme-lag correction retained",
   "static_audit": "PASS",
   "compile": "PASS",
-  "future": "RUNNING",
-  "short": "PENDING",
-  "full": "PENDING",
+  "future": {
+    "verdict": "PASS",
+    "overlap_rows": 176160,
+    "max_abs_diff": 0.0,
+    "changed_rows_gt_tol": 0
+  },
+  "short": {
+    "verdict": "PASS",
+    "failed_cases": null,
+    "runtime_seconds": 483.0
+  },
+  "full": "RUNNING",
   "official_submission": false,
-  "decision": "HOLD_UNTIL_ALL_GATES_PASS"
+  "decision": "HOLD_UNTIL_FULL_PASS"
 }
